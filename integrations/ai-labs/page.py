@@ -13,7 +13,7 @@ STROKE = '<svg viewBox="0 0 250 19" preserveAspectRatio="none" aria-hidden="true
 FILE = '<svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM10 1v5h4M5 9h6m-6 4h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></svg>'
 
 
-def render(ru, data, encoded, css, script):
+def render(ru, data, encoded, css, script, config):
     def t(en, russian):
         return russian if ru else en
 
@@ -198,11 +198,15 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 "Из корня репозитория с Node.js 22 и Python 3.12. Пример проверяет десять заданных ситуаций. Результаты попадают в локальный массив.")}</p>
 {code("pilot-command",pilot)}
 <div class="recipes">
-<details><summary>{t("Connect the local MCP reader","Подключить локальный сервер MCP")}</summary>
+<details id="mcp"><summary>{t("Connect the local MCP reader","Подключить локальный сервер MCP")}</summary>
 <p>{t("The stdio tools record, locate and compare supplied text. They cannot grant an edit or inspect a file by its name. The client controls what it sends to a provider.",
 "Инструменты stdio записывают и сравнивают переданный текст, находят цитаты. Они не могут выдать разрешение на правку или проверить файл по его названию. Клиент определяет, что отправляется поставщику модели.")}</p>
-{code("mcp-command","node integrations/mcp/server.mjs")}
-{link(TOOLS+"mcp/","Client configuration and tools","Настройка клиента и инструменты")}</details>
+<p>{t("For a client that uses mcpServers, add the beforeword entry to your existing configuration. Keep any other servers. On first launch npx downloads the pinned package from npm. Requires Node.js 22 or later.",
+"Если клиент использует mcpServers, добавьте beforeword к имеющимся серверам. При первом запуске npx скачает указанную версию из npm. Нужен Node.js 22 или новее.")}</p>
+{code("mcp-command",config)}
+<div class="links">{link("https://registry.modelcontextprotocol.io/v0.1/servers/io.github.beforeword%2Fbeforeword-mcp/versions/1.0.0-rc.3","MCP Registry","MCP Registry")}
+{link("https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.3","npm package","Пакет npm")}
+{link(TOOLS+"mcp/registry-preview/"+t("README.md","README.md#ru"),"Setup and verification","Настройка и проверка")}</div></details>
 <details><summary>{t("Reproduce the WebAssembly checks","Повторить проверку WebAssembly")}</summary>
 <p>{t("The same binary is available to JavaScript, Python and Go. Each public input starts a fresh session. The check compares every returned step with a stored reference.",
 "Один двоичный модуль доступен из JavaScript, Python и Go. Для каждого примера сеанс начинается заново. Каждый результат шага сверяется с сохранённым эталоном.")}</p>

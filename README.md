@@ -12,7 +12,7 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try it](https://beforeword.xyz/protocol/ai-labs/) · [Every response](https://beforeword.xyz/protocol/ai-labs/results.html) · [Recount the results](research/action-30/) · [Independent implementation challenge](integrations/standards/CHALLENGE.md)
 
-[Dataset](https://huggingface.co/datasets/beforeword/file-agents) · [Compare a pair](https://huggingface.co/spaces/beforeword/file-check) · [PyPI](https://pypi.org/project/beforeword-reading/1.0.0rc3/) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/beforeword-lab.zip) · [DOI](https://doi.org/10.5281/zenodo.25764553)
+[Dataset](https://huggingface.co/datasets/beforeword/file-agents) · [Compare a pair](https://huggingface.co/spaces/beforeword/file-check) · [PyPI](https://pypi.org/project/beforeword-reading/1.0.0rc3/) · [npm](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.3) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.beforeword%2Fbeforeword-mcp/versions/1.0.0-rc.3) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/beforeword-lab.zip) · [DOI](https://doi.org/10.5281/zenodo.25764553)
 
 Change one condition in each of 750 pairs. Compare what a model proposed with what the host would pass on. Four models generated 39,000 responses. Full checks withheld all 3,000 ineligible transfers and 589 eligible ones. [WebAssembly](integrations/wasm/) · [One-use grants across processes](core/reading/DURABLE.md)
 
@@ -21,7 +21,7 @@ No learned word becomes what it names. This includes “checked”, “permissio
 **Try one permission twice** · Node.js 22+
 
 ~~~sh
-npx --yes --ignore-scripts beforeword@1.0.0-rc.2 demo
+npx --yes --ignore-scripts beforeword@1.0.0-rc.3 demo
 ~~~
 
 In the last two lines, RETURN gives `key beforeword` and HALT stops the repeated request. [Python · CLI · Core · MCP](https://beforeword.xyz/protocol/#install29)

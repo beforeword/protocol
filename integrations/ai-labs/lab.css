@@ -127,6 +127,8 @@ tbody tr:hover{background:var(--light)}
 .recipes{margin-top:1.25rem;border-bottom:1px solid var(--line)}
 .recipes details{border-top:1px solid var(--line)}
 .recipes details[open]{padding-bottom:1.3rem}
+#mcp{scroll-margin-top:1.5rem}
+#mcp-command{max-height:none;white-space:pre-wrap;overflow-wrap:anywhere}
 .inputs{display:grid;grid-template-columns:1.3fr 1.1fr auto;gap:1rem}
 .inputs .grant{display:block;grid-column:1/-1;cursor:pointer;min-height:2rem}
 .trace{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--soft);border-radius:.3rem;padding:1.2rem var(--pad);margin:1rem 0}

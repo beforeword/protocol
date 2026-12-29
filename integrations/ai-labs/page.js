@@ -238,3 +238,13 @@ function testClaim() {
 el('challenge-controls').addEventListener('input',testClaim);
 el('save-challenge').onclick = () => download('challenge.jsonl',JSON.stringify(lastInput)+'\n');
 testClaim();
+
+// A direct link from the installation panel opens the configuration.
+function revealMcp() {
+  if (location.hash !== '#mcp') return;
+  const panel = document.getElementById('mcp');
+  panel.open = true;
+  panel.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange', revealMcp);
+revealMcp();

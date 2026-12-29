@@ -12,7 +12,7 @@
 
 [Открыть лабораторию](https://beforeword.xyz/ru/protocol/ai-labs/) · [Все ответы](https://beforeword.xyz/protocol/ai-labs/results.html#ru) · [Проверить подсчёт](research/action-30/#ru) · [Независимая реализация](integrations/standards/CHALLENGE.ru.md)
 
-[Датасет](https://huggingface.co/datasets/beforeword/file-agents) · [Сравнить пару](https://huggingface.co/spaces/beforeword/file-check) · [PyPI](https://pypi.org/project/beforeword-reading/1.0.0rc3/) · [Автономный набор](https://beforeword.xyz/protocol/ai-labs/beforeword-lab.zip) · [DOI](https://doi.org/10.5281/zenodo.25764553)
+[Датасет](https://huggingface.co/datasets/beforeword/file-agents) · [Сравнить пару](https://huggingface.co/spaces/beforeword/file-check) · [PyPI](https://pypi.org/project/beforeword-reading/1.0.0rc3/) · [npm](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.3) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.beforeword%2Fbeforeword-mcp/versions/1.0.0-rc.3) · [Автономный набор](https://beforeword.xyz/protocol/ai-labs/beforeword-lab.zip) · [DOI](https://doi.org/10.5281/zenodo.25764553)
 
 В 750 парах меняется одно условие. Сравните ответ модели с тем, что пропустило бы приложение. Четыре модели дали 39 000 ответов. Полная проверка остановила все 3 000 запрещённых передач и 589 разрешённых. [WebAssembly](integrations/wasm/README.ru.md) · [Одноразовые разрешения между процессами](core/reading/DURABLE.ru.md)
 
@@ -21,7 +21,7 @@
 **Проверить одно разрешение дважды** · Node.js 22+
 
 ~~~sh
-npx --yes --ignore-scripts beforeword@1.0.0-rc.2 demo
+npx --yes --ignore-scripts beforeword@1.0.0-rc.3 demo
 ~~~
 
 В последних двух строках RETURN выдаёт `key beforeword`, а HALT останавливает повторный запрос. [Python · CLI · Core · MCP](https://beforeword.xyz/ru/protocol/#install29)

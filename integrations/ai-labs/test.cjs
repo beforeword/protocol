@@ -46,6 +46,12 @@ for (const prefix of ['','ru/']) {
     assert(ids.includes(name));
   }
   assert(html.includes('href="/protocol/ai-labs/results.html'+(prefix?'#ru':'')+'"'));
+  const config=JSON.parse(html.match(/<pre id="mcp-command">([\s\S]*?)<\/pre>/)[1].replaceAll('&quot;','"'));
+  assert.deepEqual(config,JSON.parse(local('../mcp/registry-preview/client.json')));
+  const spec=JSON.parse(local('../mcp/registry-preview/server.json'));
+  assert.deepEqual(config.mcpServers.beforeword, {command:'npx',args:['--yes','--ignore-scripts',spec.packages[0].identifier+'@'+spec.version]});
+  assert(html.includes('https://registry.modelcontextprotocol.io/v0.1/servers/'+encodeURIComponent(spec.name)+'/versions/'+spec.version));
+  assert(ids.includes('mcp'));
   const oldPage = path.join(root,prefix+'protocol/index.html');
   if (fs.existsSync(oldPage)) assert(read(oldPage).includes('href="/'+prefix+'protocol/ai-labs/"'));
 }

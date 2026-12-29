@@ -10,12 +10,12 @@ Which characters report the check? What was opened? What was compared? A tool ca
 
 The commands pin release candidates. Choose the package you need. [Try the examples](https://beforeword.xyz/protocol/#install29)
 
-### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc2/)
+### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc3/)
 
 Use a virtual environment. The demo runs six local checks.
 
 ~~~sh
-python -m pip install beforeword-reading==1.0.0rc2
+python -m pip install beforeword-reading==1.0.0rc3
 python -m beforeword_reading
 ~~~
 
@@ -29,12 +29,12 @@ The first entry shows an exact match. The other entries test refusals and fresh 
     },
 ~~~
 
-### [npm · CLI · Node.js 22+](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.2)
+### [npm · CLI · Node.js 22+](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.3)
 
 Run the demo in a new project.
 
 ~~~sh
-npm install --save-exact --ignore-scripts beforeword@1.0.0-rc.2
+npm install --save-exact --ignore-scripts beforeword@1.0.0-rc.3
 npx --offline beforeword demo
 ~~~
 
@@ -45,12 +45,12 @@ Last two lines. The edit succeeds once. Reuse is rejected.
 {"step":"HALT","accepted":false,"output":null}
 ~~~
 
-### [npm · Core · Node.js 22+](https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.2)
+### [npm · Core · Node.js 22+](https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.3)
 
 Read the record format identifier in a new project.
 
 ~~~sh
-npm install --save-exact --ignore-scripts beforeword-transform@1.0.0-rc.2
+npm install --save-exact --ignore-scripts beforeword-transform@1.0.0-rc.3
 node --input-type=module -e "import { PROTOCOL } from 'beforeword-transform'; console.log(PROTOCOL)"
 ~~~
 
@@ -60,12 +60,14 @@ Expected output
 beforeword/1.0
 ~~~
 
-### [npm · MCP · Node.js 22+](https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.2)
+### [npm · MCP · Node.js 22+](https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.3)
+
+[Client configuration](mcp/registry-preview/README.md) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.beforeword%2Fbeforeword-mcp/versions/1.0.0-rc.3) · [Verify the published packages](packages/registry/README.md)
 
 In a new project, send a local ping through standard input using a POSIX shell.
 
 ~~~sh
-npm install --save-exact --ignore-scripts beforeword-mcp@1.0.0-rc.2
+npm install --save-exact --ignore-scripts beforeword-mcp@1.0.0-rc.3
 printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"ping"}' | npx --offline beforeword-mcp
 ~~~
 
@@ -80,9 +82,9 @@ Server reply
 Download the files from the project page and run in the download directory. These commands use the archives directly. Node.js 22+ and Python 3.11+ are supported. Use a fresh project and a virtual environment.
 
 ~~~sh
-npm install --offline --ignore-scripts --no-audit --no-fund ./beforeword-1.0.0-rc.2.tgz ./beforeword-mcp-1.0.0-rc.2.tgz ./beforeword-transform-1.0.0-rc.2.tgz
+npm install --offline --ignore-scripts --no-audit --no-fund ./beforeword-1.0.0-rc.3.tgz ./beforeword-mcp-1.0.0-rc.3.tgz ./beforeword-transform-1.0.0-rc.3.tgz
 npx --offline beforeword demo
-python -m pip install --no-index ./beforeword_reading-1.0.0rc2-py3-none-any.whl
+python -m pip install --no-index ./beforeword_reading-1.0.0rc3-py3-none-any.whl
 python -m beforeword_reading
 ~~~
 
@@ -115,12 +117,12 @@ The study tag [3.0.0-rc.4](https://github.com/beforeword/protocol/tree/3.0.0-rc.
 
 Выбери нужный пакет. В командах указаны точные версии кандидатов в релиз. [Проверить примеры](https://beforeword.xyz/ru/protocol/#install29)
 
-### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc2/)
+### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc3/)
 
 Выполни в виртуальном окружении. Пример запускает шесть локальных проверок.
 
 ~~~sh
-python -m pip install beforeword-reading==1.0.0rc2
+python -m pip install beforeword-reading==1.0.0rc3
 python -m beforeword_reading
 ~~~
 
@@ -134,12 +136,12 @@ python -m beforeword_reading
     },
 ~~~
 
-### [npm · CLI · Node.js 22+](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.2)
+### [npm · CLI · Node.js 22+](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.3)
 
 Запусти пример в новом проекте.
 
 ~~~sh
-npm install --save-exact --ignore-scripts beforeword@1.0.0-rc.2
+npm install --save-exact --ignore-scripts beforeword@1.0.0-rc.3
 npx --offline beforeword demo
 ~~~
 
@@ -150,12 +152,12 @@ npx --offline beforeword demo
 {"step":"HALT","accepted":false,"output":null}
 ~~~
 
-### [npm · Core · Node.js 22+](https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.2)
+### [npm · Core · Node.js 22+](https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.3)
 
 Проверь идентификатор формата записи в новом проекте.
 
 ~~~sh
-npm install --save-exact --ignore-scripts beforeword-transform@1.0.0-rc.2
+npm install --save-exact --ignore-scripts beforeword-transform@1.0.0-rc.3
 node --input-type=module -e "import { PROTOCOL } from 'beforeword-transform'; console.log(PROTOCOL)"
 ~~~
 
@@ -165,12 +167,14 @@ node --input-type=module -e "import { PROTOCOL } from 'beforeword-transform'; co
 beforeword/1.0
 ~~~
 
-### [npm · MCP · Node.js 22+](https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.2)
+### [npm · MCP · Node.js 22+](https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.3)
+
+[Настройка клиента](mcp/registry-preview/README.md#ru) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.beforeword%2Fbeforeword-mcp/versions/1.0.0-rc.3) · [Проверить опубликованные пакеты](packages/registry/README.md)
 
 В новом проекте проверь локальный сервер через стандартный ввод. Команда для оболочки POSIX.
 
 ~~~sh
-npm install --save-exact --ignore-scripts beforeword-mcp@1.0.0-rc.2
+npm install --save-exact --ignore-scripts beforeword-mcp@1.0.0-rc.3
 printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"ping"}' | npx --offline beforeword-mcp
 ~~~
 

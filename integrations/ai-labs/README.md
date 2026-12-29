@@ -22,9 +22,9 @@ The small practice set has 20 pairs. Exported JSONL contains only the ID and pro
 
 ## Publishing checks
 
-Use a separate staging directory. The optional `--base` argument takes a snapshot of the existing site root and adds one local navigation link to each protocol page in the generated tree. The existing files are never edited in place.
+Use a separate staging directory. The optional `--base` argument takes a snapshot of the existing site root and updates the four installation cards from the bilingual templates and links each protocol page to the lab. Unknown installation sections fail the build. The existing files are never edited in place.
 
-1. Check that the two source protocol pages still match the current site. Review the two link insertions independently. Preserve the existing pages for rollback.
+1. Check that the two source protocol pages still match the current site. Review the installation and navigation changes in both languages. Preserve the existing pages for rollback.
 2. Stage the externally prepared `protocol/ai-labs/results.html` and `protocol/ai-labs/beforeword-lab.zip` alongside the generated files. Verify both before exposing navigation. Confirm the results page handles the Russian `#ru` fragment and the study links correspond to the same release.
 3. Rebuild with `--require-study --check` and the same `--base`. Check every expected path and digest, reject unexpected changes and confirm the server allows the embedded WebAssembly module.
 4. When publishing is authorized, place dependencies and both new language pages first. Update the two navigation links last. Verify the public bytes and language routes. If a check fails, restore the previous navigation and revert only the changed assets.
@@ -37,4 +37,4 @@ Use a separate staging directory. The optional `--base` argument takes a snapsho
 
 Для собственной модели выгрузите 40 заданий. Код задания оставьте у себя, модели передайте только строку prompt. Публичные эталоны остаются на странице для локального подсчёта. Выбранные файлы не загружаются на сервер. [Проверка ответов и адаптеры](../action-lab/adapters/README.ru.md).
 
-Перед публикацией соберите файлы в отдельной папке. Аргумент `--base` указывает на текущую копию сайта. Сверьте исходные страницы, сохраните их для возврата и проверьте две новые ссылки. Журнал `results.html` и архив `beforeword-lab.zip` готовятся отдельно. Сначала проверьте их наличие, контрольные суммы и обе языковые версии. После разрешения на публикацию разместите материалы и страницы, затем обновите навигацию. При расхождении верните предыдущую навигацию и изменённые файлы.
+Перед публикацией соберите файлы в отдельной папке. Аргумент `--base` указывает на текущую копию сайта. Сверьте исходные страницы, сохраните их для возврата и проверьте ссылки и команды установки в обеих версиях. Журнал `results.html` и архив `beforeword-lab.zip` готовятся отдельно. Сначала проверьте их наличие, контрольные суммы и обе языковые версии. После разрешения на публикацию разместите материалы и страницы, затем обновите навигацию. При расхождении верните предыдущую навигацию и изменённые файлы.

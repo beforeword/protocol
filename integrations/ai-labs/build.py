@@ -14,6 +14,8 @@ WASM = HERE.parent / "wasm"
 STUDY = PROJECT / "research/action-30"
 sys.path.insert(0, str(HERE))
 from page import render
+sys.path.insert(0, str(HERE.parent / "browser/install"))
+from render import section as install_section
 
 MODES = ("plain", "2.9", "instruction", "core", "host")
 MODE_NAMES = [
@@ -87,11 +89,22 @@ def navigation(body, ru):
     prefix = "/ru" if ru else ""
     text = "beforeword для лабораторий ИИ" if ru else "beforeword for AI labs"
     anchor = '<p class="lab-note"><a href="#install29">'
-    require(body.count(anchor) == 1, "Existing navigation changed")
     href = f'{prefix}/protocol/ai-labs/'
-    require(f'href="{href}"' not in body, "Lab navigation already present")
-    body = body.replace("1.0.0rc2", "1.0.0rc3")
-    return body.replace(anchor, f'<p class="lab-note"><a href="{href}">{text}</a> · <a href="#install29">')
+    linked = f'<p class="lab-note"><a href="{href}">{text}</a> · <a href="#install29">'
+    require(body.count(anchor) + body.count(linked) == 1, "Existing navigation changed")
+    updated = install_section("ru" if ru else "en")
+    old = updated.replace("1.0.0-rc.3", "1.0.0-rc.2").replace("1.0.0rc3", "1.0.0rc2")
+    # Earlier site snapshots have the same four cards without the registry links.
+    variants = {updated}
+    for html in (updated, old, old.replace("1.0.0rc2", "1.0.0rc3")):
+        variants.add("\n".join(line for line in html.split("\n")
+                               if not line.startswith('<p class="pkg-foot"><a href="') or
+                               'ai-labs/#mcp' not in line))
+    matches = [v for v in variants if v in body]
+    require(len(matches) == 1 and body.count('id="install29"') == 1,
+            "Unrecognized install section. Review the source before replacing it.")
+    body = body.replace(matches[0], updated, 1)
+    return body.replace(anchor, linked, 1)
 
 
 def build(base=None, study=None):
@@ -104,6 +117,7 @@ def build(base=None, study=None):
     require("%%" not in offline, "Unresolved offline fixture")
     output = {"protocol/ai-labs/beforeword-check.html":offline.encode()}
     data.update(cases=controls(), study=load_study(study) if study else None)
+    config = (HERE.parent / "mcp/registry-preview/client.json").read_text(encoding="utf-8").strip()
     css = (HERE / "lab.css").read_text(encoding="utf-8")
     script = bridge + "\n" + "\n".join((HERE / source).read_text(encoding="utf-8")
                                       for source in ("experiment.js","page.js"))
@@ -111,7 +125,7 @@ def build(base=None, study=None):
     for ru, prefix in ((False, "protocol/"), (True, "ru/protocol/")):
         data["modeNames"] = dict(zip(MODES, MODE_NAMES[int(ru)]))
         encoded = json.dumps(data, ensure_ascii=False, separators=(",",":")).replace("<","\\u003c")
-        html = render(ru, data, encoded, css, script)
+        html = render(ru, data, encoded, css, script, config)
         output[prefix + "ai-labs/index.html"] = html.encode("utf-8")
         if base:
             key = prefix + "index.html"

@@ -16,6 +16,8 @@ python3 -IB integrations/packages/release.py --out "$out"
 
 The [Python guide](README.md) and the README files inside the npm archives give working examples. The npm and Python packages use the native Core implementation from `1.0.0-rc.2` and the same [WebAssembly module](../wasm/beforeword.wasm). The MCP-only package has no WebAssembly entry point. Its manifest names the MCP Registry namespace. Building it does not publish the package or register the server.
 
+[Verify the published npm packages and MCP Registry entry](registry/README.md) · [Connect a client](../mcp/registry-preview/README.md)
+
 ## Verify the installed archives
 
 Use a disposable Python environment. Prepare the test dependencies once on a platform with a Wasmtime 51.0.0 wheel. This step can access the network.

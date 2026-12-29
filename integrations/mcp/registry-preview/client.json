@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "beforeword": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--ignore-scripts",
+        "beforeword-mcp@1.0.0-rc.3"
+      ]
+    }
+  }
+}
