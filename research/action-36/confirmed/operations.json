@@ -1,0 +1,130 @@
+[
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "open",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "open",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "open",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "open",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "fresh",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "fresh",
+    "EXTRACT": 694,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 56
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "fresh",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "fresh",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "previous",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "previous",
+    "EXTRACT": 705,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 45
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "previous",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "previous",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "repeat",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "repeat",
+    "EXTRACT": 707,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 43
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "repeat",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "repeat",
+    "EXTRACT": 750,
+    "REVERSE": 0,
+    "REPLACE": 0,
+    "HALT": 0
+  }
+]

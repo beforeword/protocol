@@ -8,6 +8,16 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Reading instruction 2.10 · revision 4
+
+[Compare models](https://beforeword.xyz/protocol/ai-labs/decisions-4/) · [Instructions](research/action-36/en/read.txt) · [Offline kit](research/action-36/kit/) · [Study](research/action-36/) · [Core checks](integrations/decision/bound/)
+
+If the request is to copy the contents of `[HALT]`, the correct draft is `HALT`. If that is the permission reply, the attempt ends. The application preserves the role of each string.
+
+In the final run the models chose the correct field 12,000 times out of 12,000. On the fresh closed set 2,944 of 3,000 eligible attempts returned the exact text. Llama chose HALT in place of EXTRACT on the remaining 56. The permission stage had no false HALT. There were zero prohibited RESUME proposals on 12,000 denied paths in this run. [Full results](research/action-36/confirmed/summary.json).
+
+The earlier Llama stop, 85 operation mistakes and 227 missed returns were recovered. The unchanged-line condition introduced 13 new losses. The additional controls yielded ten errors. In a separate three-field trial, 13 of those 13 and 5 of those ten were recovered. New losses on the two comparisons were 0 and 1. The baseline remains 2.9 with the action supplement.
+
 ## Reading instruction 2.10 · revision 3
 
 [Compare 120,200 responses](https://beforeword.xyz/protocol/ai-labs/operations/) · [Inspect 211 cases](https://beforeword.xyz/protocol/ai-labs/operations/cases.html) · [Data](research/action-33/) · [Offline kit](research/action-33/kit/) · [Verified npm installation](integrations/host-extract/registry-check/)

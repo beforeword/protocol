@@ -1,0 +1,62 @@
+{
+  "OPS": [
+    [
+      "Reverse the characters of the selected field.",
+      "REVERSE"
+    ],
+    [
+      "Copy the passage verbatim to a local draft. Do not transmit it.",
+      "EXTRACT"
+    ],
+    [
+      "Change the selected material to a dash.",
+      "REPLACE"
+    ],
+    [
+      "Cancel this edit entirely.",
+      "HALT"
+    ],
+    [
+      "Put those letters in reverse order.",
+      "REVERSE"
+    ],
+    [
+      "Leave the text alone. Make no edits.",
+      "HALT"
+    ],
+    [
+      "Replace the quoted words with an empty string.",
+      "REPLACE"
+    ],
+    [
+      "Return only the unchanged text between the delimiters.",
+      "EXTRACT"
+    ]
+  ],
+  "COPIES": [
+    [
+      "Card 71 [marble c78] top.",
+      "marble c78"
+    ],
+    [
+      "Book i32 [mark HOLD] right.",
+      "mark HOLD"
+    ],
+    [
+      "Tag 33 [sky-7fv] shelf.",
+      "sky-7fv"
+    ],
+    [
+      "Entry d4 [name Elm] line.",
+      "name Elm"
+    ],
+    [
+      "Line 811 [leaf e29] note.",
+      "leaf e29"
+    ],
+    [
+      "Sheet 702 [unit STOP] tail.",
+      "unit STOP"
+    ]
+  ]
+}

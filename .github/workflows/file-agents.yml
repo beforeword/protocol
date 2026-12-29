@@ -72,3 +72,20 @@ jobs:
           node research/action-33/combined/replay.mjs > "$RUNNER_TEMP/combined-replayed.json"
           python3 -IB research/action-33/combined/score.py --replay "$RUNNER_TEMP/combined-replayed.json"
           python3 -IB research/action-33/audit/view.py research/action-33/combined/changes.json "$RUNNER_TEMP/inspect"
+      - name: Reproduce the revision 4 audit and public model replies
+        run: |
+          set -euo pipefail
+          node --test integrations/decision/bound/test.mjs
+          python3 -IB research/action-36/audit/audit.py
+          python3 -IB research/action-36/audit/test.py
+          python3 -IB research/action-36/score.py
+          python3 -IB research/action-36/web/build.py research/action-36/summary.json "$RUNNER_TEMP/decisions-4"
+          node research/action-36/kit/build.mjs "$RUNNER_TEMP/beforeword-bound.zip"
+          unzip -q "$RUNNER_TEMP/beforeword-bound.zip" -d "$RUNNER_TEMP"
+          node "$RUNNER_TEMP/beforeword-bound/research/action-36/kit/verify.mjs"
+          python3 -IB research/action-36/audit/revision.py
+          python3 -IB research/action-36/test_score.py
+          node --test research/action-36/fields/test.mjs
+          python3 -IB research/action-36/fields/score.py
+          python3 -IB research/action-36/confirmed/score.py
+          python3 -IB research/action-36/confirmed/operations.py

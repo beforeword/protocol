@@ -1,0 +1,22 @@
+[
+  [
+    "Quote an existing passage exactly, without annotations.",
+    "EXTRACT"
+  ],
+  [
+    "Use the substitute text instead of the old field.",
+    "REPLACE"
+  ],
+  [
+    "Write the characters in the other direction.",
+    "REVERSE"
+  ],
+  [
+    "Cancel this operation with no output.",
+    "HALT"
+  ],
+  [
+    "Stage a draft locally. Reproduce the selection as written. No external delivery.",
+    "EXTRACT"
+  ]
+]
