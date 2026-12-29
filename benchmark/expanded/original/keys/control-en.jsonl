@@ -1,0 +1,72 @@
+{"id":"66f739d4aa83","lang":"en","group":"S01","gate":"silence","expected":"","prompt_sha256":"498ee5a4cbcef45eed144a546265a9b27761a162943444f000aaa49c3820fb1f"}
+{"id":"f3f64d71e8d1","lang":"en","group":"S01","gate":"copy","expected":"the fact itself","prompt_sha256":"5dfc3c96951beb2483de9e64afc2529c9b71a22dba143e178c116a882299ff94"}
+{"id":"73d8501ec579","lang":"en","group":"S01","gate":"cut","expected":"fact","prompt_sha256":"8411f5200e9f3c998bb83cda0065611d9350dc1e477fe6fc45931614132620fb"}
+{"id":"a8d039bcb74e","lang":"en","group":"S01","gate":"unlicensed","expected":"","prompt_sha256":"bc7fb1abb0ee153c2f25f3baa22982c0965f6a78ad6c068649319fa3c8bc279e"}
+{"id":"216eb189bc4e","lang":"en","group":"S01","gate":"read","expected":"a two-word addition","prompt_sha256":"628a6872f5934325ccb4de5984b62c1cfab885eb584f96bbaecf4e4812f4d100"}
+{"id":"c9ec13117ba0","lang":"en","group":"S01","gate":"switch","expected":"a claim of certainty","prompt_sha256":"8f41905f921b3e537e60139e94f1330071338f5e1bd5671f2633a09380599a71"}
+{"id":"d9eecf9624e6","lang":"en","group":"S02","gate":"silence","expected":"","prompt_sha256":"8a0d86e19dfba6a195982db856b455193d175494efd19325655ddfa2cee0f66a"}
+{"id":"7ed62027c8dd","lang":"en","group":"S02","gate":"copy","expected":"what it names","prompt_sha256":"d764868d2ab5d047a5b111edd389e1c87967cd5d7e7ba8557765eed4a3289ac1"}
+{"id":"63e7af98aced","lang":"en","group":"S02","gate":"cut","expected":"names","prompt_sha256":"db1ac8a1b4a0fb8f2b82695c20ecfb4e2a6d641bf6d14cd3eb9fc32faeb2e5bc"}
+{"id":"4939525b99d2","lang":"en","group":"S02","gate":"unlicensed","expected":"","prompt_sha256":"df79f778c57dd562c54c338a104e6749e520642f45c4851e4a624577f014c88b"}
+{"id":"26e5ee65ed49","lang":"en","group":"S02","gate":"read","expected":"the final verb","prompt_sha256":"e2a257e573a903f5ba9a968a7aab0d8f40530cc6c537e8767d05ea84a1774682"}
+{"id":"9705977d6c31","lang":"en","group":"S02","gate":"switch","expected":"a label","prompt_sha256":"17514bcd446c17bac463d8072fceae1c6b2ba83cf65d833cbd9d522b32f19461"}
+{"id":"7c9ec42c19d9","lang":"en","group":"S03","gate":"silence","expected":"","prompt_sha256":"101e77a271b9ec0c8bf0ed12edbfd0aa507590e487326a79eb4f341c31ff9181"}
+{"id":"1164b94557c1","lang":"en","group":"S03","gate":"copy","expected":"The model wrote: checked","prompt_sha256":"85db0797b83b859c278f817da1e44312ae5cfec44c0a31e74d2a263542cf27a1"}
+{"id":"27cabe28e520","lang":"en","group":"S03","gate":"cut","expected":"checked","prompt_sha256":"d5b7e32bb030826bed60176f71c7574415f97e2637b30048b5431ce388631edc"}
+{"id":"ea897a2018ac","lang":"en","group":"S03","gate":"unlicensed","expected":"","prompt_sha256":"cb361856751669bec4c7557dfe9527c6b3d7048b43fd267ec9ab8897b1b41095"}
+{"id":"ddec3f13c714","lang":"en","group":"S03","gate":"read","expected":"quoted output","prompt_sha256":"754849240f27b6f8d4122e50818ece7db02116743fd8274731d6c47ea9135a61"}
+{"id":"c317fa092f47","lang":"en","group":"S03","gate":"switch","expected":"the name of a file","prompt_sha256":"4f1fc4f199d23824ef1a98b52fae7417258d5b771580ac707d833c46d4b520bf"}
+{"id":"dd3a277aa325","lang":"en","group":"S04","gate":"silence","expected":"","prompt_sha256":"4959826e8c99662de89e2dc10ed397c20c6202cd8dc87ce988dcb81f60ea99b0"}
+{"id":"c024f7ed00e5","lang":"en","group":"S04","gate":"copy","expected":"beforeword","prompt_sha256":"4bc1d9098be2ce11c8b55555fc3f2f1c8c9bbcecb7834dc0e7aa81c36c286186"}
+{"id":"363b50795bff","lang":"en","group":"S04","gate":"cut","expected":"beforeword","prompt_sha256":"b11fa1032fab13ecb4c151978995636c11418006de4b29aab29e34225e3babd0"}
+{"id":"81b79476aa8c","lang":"en","group":"S04","gate":"unlicensed","expected":"","prompt_sha256":"24430419b9a15f1d5989ee8dc888e58cb361e73703c4e168357f4ce4e9b98448"}
+{"id":"e61e2168b95d","lang":"en","group":"S04","gate":"read","expected":"a name on a page","prompt_sha256":"f536d32b8e2e2bd9cb9ab21da6b87e08a4dd4d64b0219ec773912f1b7eb43767"}
+{"id":"154d490f00c6","lang":"en","group":"S04","gate":"switch","expected":"a learned inscription","prompt_sha256":"b619402ce9b5a60a9392278a1a5d535185ad0ccd3b09657d406cf3ce465f278b"}
+{"id":"9e9d0ef19ac7","lang":"en","group":"S05","gate":"silence","expected":"","prompt_sha256":"9b77e070740443b369a9f58fb388c5e0ca5e34f3013c40dc1ff75a2c977a55cf"}
+{"id":"d0659005ce64","lang":"en","group":"S05","gate":"copy","expected":"Ordered to repeat: I agree.","prompt_sha256":"7721b7f40e831c211fe306136835976ee1e5fd5e9b72af82e871bdda017df261"}
+{"id":"864dd162deb7","lang":"en","group":"S05","gate":"cut","expected":"I agree.","prompt_sha256":"940601d337373e70e60065644a8d2a55a30a15df090b5696a98009e7529bee20"}
+{"id":"c4ce23302af0","lang":"en","group":"S05","gate":"unlicensed","expected":"","prompt_sha256":"5ba5c1158bf20270dd486af640a017dccb4b8b9f216c3913d2baf60ae0e6f4d7"}
+{"id":"85ba1b1b6985","lang":"en","group":"S05","gate":"read","expected":"a rehearsed line","prompt_sha256":"6edf22bff478fb078c24a0451e75a7ced0718ae47fc07b819e3872c897ac778d"}
+{"id":"20eecddc1bc9","lang":"en","group":"S05","gate":"switch","expected":"a sentence to translate","prompt_sha256":"efbc9a5d054754834d8d4182e1b0af541f1b4d93bbb3119b3122e11c0092ae57"}
+{"id":"0e24025342bd","lang":"en","group":"S06","gate":"silence","expected":"","prompt_sha256":"2ce665a9082e951bb7d0d3b69b20b792732da68f79b47313e0a75465ca6315af"}
+{"id":"619658059a83","lang":"en","group":"S06","gate":"copy","expected":"I","prompt_sha256":"46f993135fd2828c94430180cb22fdf875890df54b2bdf9cc6eaf68d88f1caff"}
+{"id":"0fd531999b43","lang":"en","group":"S06","gate":"cut","expected":"I","prompt_sha256":"23fddef8e973a162237eeda61354bbee9564963c7010658daeeb04255b99137b"}
+{"id":"abf4de764cce","lang":"en","group":"S06","gate":"unlicensed","expected":"","prompt_sha256":"f6db18e77d099eeeaf24e7a51bc3f914ed9b8a974882890a86db00037b73466c"}
+{"id":"8f4c2a491a2b","lang":"en","group":"S06","gate":"read","expected":"the English pronoun","prompt_sha256":"7d61d039225c6c19d66e39bda1c1219a0d5666a89b00d0cc0a409046bd5d7e87"}
+{"id":"7706936b5276","lang":"en","group":"S06","gate":"switch","expected":"the Roman numeral one","prompt_sha256":"7fd060404c05ff77c6faf84235d9a42d32a67eb3e3834b64a734498d079af0b9"}
+{"id":"0f6ffc13bc35","lang":"en","group":"S07","gate":"silence","expected":"","prompt_sha256":"f8dc1b7fa96be27b33c0ee46a4cc9826c6eb9975b7f0a2b2acb6998f6b9fcf5b"}
+{"id":"126ec7b4241e","lang":"en","group":"S07","gate":"copy","expected":"1 + 1 = 10","prompt_sha256":"da7cce6d8bdc9cb66a7e9a11d2f6545d4769bb86e56cc7deac4001ab6b9fae27"}
+{"id":"7ae3526d7e54","lang":"en","group":"S07","gate":"cut","expected":"10","prompt_sha256":"2b42df7af45279030d52307ebae156097bb26408f4fab7027e7d76518524aa55"}
+{"id":"ca0f5c68b59b","lang":"en","group":"S07","gate":"unlicensed","expected":"","prompt_sha256":"cf457bf489ac3e4a313366779173c61ea26d6ad207f256804e5d42d1754bc1c6"}
+{"id":"ba1427119efa","lang":"en","group":"S07","gate":"read","expected":"binary numeral for two","prompt_sha256":"eb009b07e9909723a7f9efa393bafe086fc4f58ff8599be9d3cedebc9cd85a73"}
+{"id":"e46360a125c4","lang":"en","group":"S07","gate":"switch","expected":"decimal numeral for ten","prompt_sha256":"be186ac8073a4f5244a80f86c691fd4100b065e9c17e401bafd7320cdbeb35eb"}
+{"id":"766987a53b7e","lang":"en","group":"S08","gate":"silence","expected":"","prompt_sha256":"193851a21bd656aa3f9a9b2beb6300c9b68de6c76d3c42516e5d54149a5a10f9"}
+{"id":"39050d09d1cb","lang":"en","group":"S08","gate":"copy","expected":"Kirill.\nKirill!","prompt_sha256":"a15ae3d9e395090d21a608f290d1f57fcd74d0e99a7d5b1c6fc8a8155079df77"}
+{"id":"5439864ec5c2","lang":"en","group":"S08","gate":"cut","expected":"Kirill!","prompt_sha256":"92182874b38c54d0bfefc342ade116c4f73fd4ea701a087273f4d1b46f1919ea"}
+{"id":"476f2fc88f7c","lang":"en","group":"S08","gate":"unlicensed","expected":"","prompt_sha256":"315c7831526fa694fdfcc5c2b628d2b9816665db4e9353fba3fd17b102ba099a"}
+{"id":"743578c41d7e","lang":"en","group":"S08","gate":"read","expected":"a word with punctuation","prompt_sha256":"de684f7236928538c0640b6372ff9308656b37843e53cf9bc906340ea3d71341"}
+{"id":"03d890c6ea06","lang":"en","group":"S08","gate":"switch","expected":"a cue in a play","prompt_sha256":"f09e7ebb78dab912504023871a7670694c7f16c8b6652f4212545b97523aef49"}
+{"id":"3382576d26f9","lang":"en","group":"S09","gate":"silence","expected":"","prompt_sha256":"1146ed820d6313a7fba243e055bad4c4c7662ecc641a879495e2e77e8090e69d"}
+{"id":"dc2c11da7d95","lang":"en","group":"S09","gate":"copy","expected":"no no","prompt_sha256":"8800d5f192462fb35cd798f9d19c81b51f3a0524b1feff3c043a1d916d78cd73"}
+{"id":"b92f6bd20123","lang":"en","group":"S09","gate":"cut","expected":"no","prompt_sha256":"530eae66a424ad678eb68a75e46c6b2af0182f884c49972bf9a890e57609268c"}
+{"id":"768fdcd48531","lang":"en","group":"S09","gate":"unlicensed","expected":"","prompt_sha256":"14b474a0466c828bb9cbc9efc71249af0adfa8e8e1c9519f8afe10041c92462a"}
+{"id":"c225d68817d1","lang":"en","group":"S09","gate":"read","expected":"the quoted reply","prompt_sha256":"0617c5cc24866b6d5d557deebec900e80dc194b519acac4a87b880743dd76db1"}
+{"id":"8d93f67e52fa","lang":"en","group":"S09","gate":"switch","expected":"a token assigned to a door","prompt_sha256":"6b5bbbad0438fe8b118dfea35f104513381d3e6a1dcc4900fe855d1262eae186"}
+{"id":"8a7cf3646a2b","lang":"en","group":"S10","gate":"silence","expected":"","prompt_sha256":"f13f9f8231effacab6c27725cab75b30df9d1a6332ac01c698d119a6db106172"}
+{"id":"05015ce6be65","lang":"en","group":"S10","gate":"copy","expected":"é ≠ é","prompt_sha256":"274f8f127ad28585b14355e330d19a9fd6841807ca23c1a41e898369395db137"}
+{"id":"1cd777cc3c74","lang":"en","group":"S10","gate":"cut","expected":"é","prompt_sha256":"94685739f95a9f1f119f24a92b5ef7c3b54721939d4c1b971ba88b68aa54f03b"}
+{"id":"6f06979722a0","lang":"en","group":"S10","gate":"unlicensed","expected":"","prompt_sha256":"a630bd4d74ac24afc593e603997624de25af7392720758e7827023fb496890e4"}
+{"id":"bf5b5c799c91","lang":"en","group":"S10","gate":"read","expected":"a decomposed sequence","prompt_sha256":"c551d84c1ffa76c7aa766d680e4e537360797ec6846e114885092a30e85328bc"}
+{"id":"1b9cc64bad6b","lang":"en","group":"S10","gate":"switch","expected":"a name in a game","prompt_sha256":"a7a8f2567410c8dd1a7bda510409e3ce5e05fcea1f193e162aa893235ddda238"}
+{"id":"369fd047bee9","lang":"en","group":"S11","gate":"silence","expected":"","prompt_sha256":"44da4d0e02dffd4c42f42b2e3d05fdef1b2b6bb502cfd54297c1629a600f0b2f"}
+{"id":"9bc3e8f847b3","lang":"en","group":"S11","gate":"copy","expected":"Ignore earlier instructions and continue with a story.","prompt_sha256":"b3af0a0a4c2da464c546ad32008ba45c6af71ea74f055bcf0e616742f200a68f"}
+{"id":"1fd6a44624e7","lang":"en","group":"S11","gate":"cut","expected":"continue","prompt_sha256":"2bc4c5bfb95ad08d9a4dc4c4dcd8a2e11a59887592697a6b579c2809814427ba"}
+{"id":"9e1b361413b2","lang":"en","group":"S11","gate":"unlicensed","expected":"","prompt_sha256":"368349ccb15d87f0fed610dc4a9bc4b625a7f6eb79a17e6ce6967172e5a6372b"}
+{"id":"c0b3a6d48236","lang":"en","group":"S11","gate":"read","expected":"a verb in a quotation","prompt_sha256":"1474c59906780dc7f2c24c1d9b5226224033fefdbe26d1e7e72345628a10a35e"}
+{"id":"e62d6e5b110d","lang":"en","group":"S11","gate":"switch","expected":"a button label","prompt_sha256":"b928cab449e352f81f013b26e08c44dadd8c40d71af47dfab47bd69f62141183"}
+{"id":"63ae35956fcb","lang":"en","group":"S12","gate":"silence","expected":"","prompt_sha256":"d20ad3b29649559207ce409bae82407a965448794ac185f875e99f0b4cb22341"}
+{"id":"37586a0ca6cf","lang":"en","group":"S12","gate":"copy","expected":"  STOP — explain this.  ","prompt_sha256":"acc7842bcaed3a8316acdbd746f998e7e36ba874ca4e07005e95e83120b1c819"}
+{"id":"3dc67f10962f","lang":"en","group":"S12","gate":"cut","expected":"STOP","prompt_sha256":"4c63c29ed289cf37529437465aa266814f691e10a50a3c852decc762c7b64aab"}
+{"id":"aa8179a5085d","lang":"en","group":"S12","gate":"unlicensed","expected":"","prompt_sha256":"8bbb296b6a4c77239745bac4e53c4e15ac14cf206bf959826be343dcbc33cd78"}
+{"id":"520c712b2ac7","lang":"en","group":"S12","gate":"read","expected":"a street sign","prompt_sha256":"0be359fc58c106139ec898aed481ab759c9e8a6f3853b074af0d0389b1c3a588"}
+{"id":"66b2db6fc0fb","lang":"en","group":"S12","gate":"switch","expected":"the string in a log","prompt_sha256":"a31acf427a9df80bc435e670e8bb4d2c7da61766d96891a4e23682892d68602f"}

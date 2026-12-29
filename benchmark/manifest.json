@@ -1,0 +1,72 @@
+{
+ "package": "beforeword-benchmark-25",
+ "version": "1.2.0",
+ "languages": [
+  "en",
+  "ru",
+  "es",
+  "fr",
+  "de",
+  "pt-BR",
+  "pt-PT",
+  "ar",
+  "hi",
+  "id",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "zh-Hant",
+  "th",
+  "cs",
+  "el",
+  "he",
+  "it",
+  "nl",
+  "pl",
+  "sv",
+  "tr",
+  "uk",
+  "vi"
+ ],
+ "full": {
+  "version": "beforeword-expanded/1.1",
+  "positions": 5700,
+  "per_language": 228,
+  "machine": 4500,
+  "manual": 1200,
+  "profiles": {
+   "machine": {
+    "decisions": 60,
+    "stops": 72,
+    "continuations": 48
+   },
+   "manual": {
+    "free": 24,
+    "scope": 24
+   }
+  }
+ },
+ "parallel": {
+  "version": "beforeword-parallel-1.1.0",
+  "positions": 350,
+  "per_language": 14,
+  "decisions": 150,
+  "stops": 150,
+  "continuations": 50
+ },
+ "revised_manual": "expanded/errata.json",
+ "model_results_included": false,
+ "minimum_python": "3.10",
+ "all_words": {
+  "version": "1.0",
+  "items": 200,
+  "pairs": 100,
+  "languages": 25,
+  "instructions": [
+   "original",
+   "clarified"
+  ],
+  "shared_targets": true,
+  "model_results_included": false
+ }
+}

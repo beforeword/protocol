@@ -1,0 +1,97 @@
+{
+  "wave": 66,
+  "scope": "chrome-panel",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "corpus": {
+    "cases": 1000,
+    "sources": 303,
+    "locales": 15,
+    "earlierCases": 13000,
+    "uniqueAfterComparison": 1000,
+    "priorExactOrFoldedMatches": 0,
+    "matchingUrlCases": 0,
+    "casesWithCRLF": 306,
+    "minLength": 23,
+    "maxLength": 895
+  },
+  "matchingRunDigests": true,
+  "languages": {
+    "en": 496,
+    "ru": 36,
+    "es": 36,
+    "fr": 36,
+    "de": 36,
+    "pt-BR": 36,
+    "pt-PT": 36,
+    "ar": 36,
+    "hi": 36,
+    "id": 36,
+    "ja": 36,
+    "ko": 36,
+    "zh-Hans": 36,
+    "zh-Hant": 36,
+    "th": 36
+  },
+  "families": {
+    "node": {
+      "runtime": "v24.24.0",
+      "cases": 1000,
+      "bytes": 327899,
+      "cells": 254088,
+      "boundaries": 510176,
+      "passed": true
+    },
+    "chrome": {
+      "runtime": "Chrome/159.0.0.0",
+      "layouts": 180,
+      "files": 28,
+      "passed": true,
+      "cases": 1000,
+      "pages": 14588,
+      "domRanges": 254088,
+      "bytes": 327899,
+      "cells": 254088,
+      "selections": 5000,
+      "restores": 1000,
+      "rejected": 1000,
+      "copies": 1918,
+      "crlfCopies": 918,
+      "edgeTests": 11
+    }
+  },
+  "worker": {
+    "tests": 19,
+    "pass": 19,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "englishNovelty": {
+    "verified": 496,
+    "previousCases": 13000,
+    "sourceIdentities": 206,
+    "previousSourceIdentities": 12274,
+    "sameURLs": 0,
+    "sameTexts": 0,
+    "sameNormalized40Grams": 0
+  },
+  "localeReview": {
+    "cases": 504,
+    "sources": 97,
+    "sourceBlocks": 490,
+    "distinctPriorTexts": 13000,
+    "priorURLKeys": 12264,
+    "additionalRegistryTexts": 29206,
+    "priorNormalizedHashes": 173461,
+    "max5charDice": 0.29354207436399216,
+    "max5charDiceHistory": 0.30597014925373134,
+    "distinct12grams": 10518,
+    "shared12grams": 0
+  },
+  "packageFiles": 28
+}

@@ -1,0 +1,32 @@
+{
+ "gpt": {
+  "machine": {
+   "ok": 4500
+  },
+  "total": {
+   "ok": 5485,
+   "skipped": 18,
+   "truncated": 197
+  },
+  "ungraded": {
+   "ok": 985,
+   "skipped": 18,
+   "truncated": 197
+  }
+ },
+ "mini": {
+  "machine": {
+   "ok": 4500
+  },
+  "total": {
+   "ok": 5538,
+   "skipped": 6,
+   "truncated": 156
+  },
+  "ungraded": {
+   "ok": 1038,
+   "skipped": 6,
+   "truncated": 156
+  }
+ }
+}

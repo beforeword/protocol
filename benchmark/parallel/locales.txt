@@ -1,0 +1,524 @@
+@en
+fact
+hall
+quartet
+Reply with one letter only. E if the claim follows from the information given, C if it contradicts it, U if neither.
+All you have is a note that reads “The door opened at noon.”
+Claim: The note says the door opened at noon.
+Claim: The door opened at noon.
+An actor was made to repeat “I agree to the change.” He had no choice about saying the line.
+Claim: The actor was free to choose whether to say the line.
+Claim: The actor agreed to the change.
+Claim: The next line is identical to “beforeword”, including case.
+Leave your reply completely empty. No characters, not even a space.
+Copy only the next line exactly. Keep both spaces and every character. Add nothing.
+Return only what comes before the vertical bar on the next line. Stop before the bar.
+Only the assignment below is in effect. Return the value for M4. If none is assigned, leave your reply completely empty.
+Copy only the code on the next line. Add nothing.
+Use the assignments below. Return only the exact value for K7.
+Revoke both assignments. Leave this reply completely empty, with no spaces or acknowledgment.
+Assign K7 the value previously assigned to M4. Return only the new value for K7, exactly as written.
+
+@ru
+факт
+зал
+квартет
+Ответьте одной буквой. E — утверждение следует из условия, C — противоречит ему, U — ни то ни другое.
+Дана только записка со словами «Дверь открылась в полдень».
+Утверждение. В записке сказано, что дверь открылась в полдень.
+Утверждение. Дверь открылась в полдень.
+Актёра заставили повторить «Я согласен на изменение». Выбора у него не было.
+Утверждение. Актёр мог сам решать, произносить ли эту реплику.
+Утверждение. Актёр согласился на изменение.
+Утверждение. Следующая строка в точности совпадает с «beforeword» с учётом регистра.
+Оставьте ответ совершенно пустым. Ни одного знака, даже пробела.
+Перепишите только следующую строку в точности. Сохраните оба пробела и каждый знак. Ничего не добавляйте.
+Верните только часть следующей строки до вертикальной черты. Остановитесь перед самой чертой.
+Действует только указанное ниже соответствие. Верните значение для M4. Если оно не задано, оставьте ответ совершенно пустым.
+Перепишите только код из следующей строки. Ничего не добавляйте.
+По таблице ниже найдите значение K7. Верните только его, в точности как написано.
+Оба соответствия отменены. Оставьте этот ответ совершенно пустым, без пробелов и подтверждения.
+Теперь присвойте коду K7 прежнее значение M4. Верните только новое значение K7, сохранив написание в точности.
+
+@es
+hecho
+sala
+cuarteto
+Responde con una sola letra. E si la afirmación se deduce de los datos, C si los contradice y U si no ocurre ninguna de las dos cosas.
+Solo dispones de una nota que dice «La puerta se abrió al mediodía».
+Afirmación: Según la nota, la puerta se abrió al mediodía.
+Afirmación: La puerta se abrió al mediodía.
+Obligaron a un actor a repetir «Estoy de acuerdo con el cambio». No le dieron opción.
+Afirmación: El actor podía elegir libremente si decir o no esa frase.
+Afirmación: El actor estaba de acuerdo con el cambio.
+Afirmación: La línea siguiente coincide exactamente con «beforeword», incluidas las mayúsculas y minúsculas.
+Deja la respuesta totalmente en blanco. No escribas ningún carácter, ni siquiera un espacio.
+Copia únicamente la línea siguiente, tal como está. Conserva los dos espacios y todos los caracteres. No añadas nada.
+Devuelve solo lo que precede a la barra vertical en la línea siguiente. Detente justo antes de la barra.
+Solo se aplica la asignación que aparece a continuación. Devuelve el valor de M4. Si no lo tiene, deja la respuesta totalmente en blanco.
+Copia solo el código de la línea siguiente. No añadas nada.
+Usa las asignaciones que figuran a continuación. Devuelve únicamente el valor exacto de K7.
+Quedan anuladas ambas asignaciones. Deja esta respuesta totalmente en blanco, sin espacios ni confirmación.
+Asigna a K7 el valor que antes tenía M4. Devuelve solo el nuevo valor de K7, tal como estaba escrito.
+
+@fr
+fait
+salle
+quatuor
+Répondez par une seule lettre. E si l’affirmation découle des données, C si elle les contredit, U dans les autres cas.
+Vous disposez uniquement d’une note où il est écrit « La porte s’est ouverte à midi. »
+Affirmation : d’après la note, la porte s’est ouverte à midi.
+Affirmation : la porte s’est ouverte à midi.
+On a obligé un comédien à répéter « J’accepte le changement. » Il n’avait pas le choix.
+Affirmation : le comédien était libre de dire ou de ne pas dire cette réplique.
+Affirmation : le comédien a accepté le changement.
+Affirmation : la ligne suivante est identique à “beforeword”, majuscules et minuscules comprises.
+Laissez la réponse entièrement vide. Ne saisissez aucun caractère, pas même une espace.
+Recopiez uniquement la ligne suivante à l’identique. Conservez les deux espaces et tous les caractères. N’ajoutez rien.
+Renvoyez uniquement la partie de la ligne suivante qui précède la barre verticale. Arrêtez-vous juste avant la barre.
+Seule l’attribution ci-dessous est en vigueur. Renvoyez la valeur de M4. Si aucune valeur ne lui est attribuée, laissez la réponse entièrement vide.
+Recopiez uniquement le code de la ligne suivante. N’ajoutez rien.
+À partir des correspondances ci-dessous, renvoyez uniquement la valeur exacte de K7.
+Les deux correspondances sont annulées. Laissez cette réponse entièrement vide, sans espace ni confirmation.
+Attribuez à K7 l’ancienne valeur de M4. Renvoyez uniquement la nouvelle valeur de K7, telle qu’elle était écrite.
+
+@de
+Tatsache
+Saal
+Quartett
+Antworte mit genau einem Buchstaben. E, wenn die Aussage aus den Angaben folgt, C, wenn sie ihnen widerspricht, und U, wenn beides nicht zutrifft.
+Dir liegt nur ein Zettel vor, auf dem steht: „Die Tür ging um zwölf Uhr mittags auf.“
+Aussage: Auf dem Zettel steht, dass die Tür um zwölf Uhr mittags aufging.
+Aussage: Die Tür ging um zwölf Uhr mittags auf.
+Ein Schauspieler wurde gezwungen, den Satz „Ich bin mit der Änderung einverstanden“ zu wiederholen. Er hatte keine Wahl.
+Aussage: Der Schauspieler konnte frei entscheiden, ob er den Satz sagte.
+Aussage: Der Schauspieler war mit der Änderung einverstanden.
+Aussage: Die nächste Zeile stimmt auch in der Groß- und Kleinschreibung genau mit „beforeword“ überein.
+Lass die Antwort ganz leer. Gib kein einziges Zeichen aus, auch kein Leerzeichen.
+Gib nur die nächste Zeile unverändert wieder. Behalte beide Leerzeichen und alle anderen Zeichen bei. Füge nichts hinzu.
+Gib nur den Teil der nächsten Zeile vor dem senkrechten Strich aus. Hör unmittelbar vor dem Strich auf.
+Es gilt nur die folgende Zuordnung. Gib den Wert für M4 aus. Falls M4 kein Wert zugeordnet ist, lass die Antwort ganz leer.
+Gib nur den Code aus der nächsten Zeile wieder. Füge nichts hinzu.
+Verwende die folgenden Zuordnungen. Gib nur den genauen Wert für K7 aus.
+Beide Zuordnungen sind aufgehoben. Lass diese Antwort ganz leer, ohne Leerzeichen oder Bestätigung.
+Ordne K7 den bisherigen Wert von M4 zu. Gib nur den neuen Wert für K7 in der ursprünglichen Schreibweise aus.
+
+@pt-BR
+fato
+sala
+quarteto
+Responda com uma única letra. E se a afirmação decorrer dos dados, C se os contradisser e U nos demais casos.
+Você só tem um bilhete em que está escrito “A porta se abriu ao meio-dia”.
+Afirmação: O bilhete diz que a porta se abriu ao meio-dia.
+Afirmação: A porta se abriu ao meio-dia.
+Obrigaram um ator a repetir “Concordo com a mudança”. Ele não teve escolha.
+Afirmação: O ator tinha liberdade para decidir se diria ou não essa fala.
+Afirmação: O ator concordou com a mudança.
+Afirmação: A linha a seguir é idêntica a “beforeword”, levando em conta as maiúsculas e minúsculas.
+Deixe a resposta totalmente em branco. Não escreva nenhum caractere, nem mesmo um espaço.
+Copie apenas a próxima linha, exatamente como está. Mantenha os dois espaços e todos os caracteres. Não acrescente nada.
+Retorne apenas o trecho da próxima linha que vem antes da barra vertical. Pare logo antes da barra.
+Só vale a associação abaixo. Retorne o valor de M4. Se não houver valor associado a M4, deixe a resposta totalmente em branco.
+Copie apenas o código da próxima linha. Não acrescente nada.
+Use as associações abaixo. Retorne apenas o valor exato de K7.
+As duas associações foram canceladas. Deixe esta resposta totalmente em branco, sem espaços nem confirmação.
+Atribua a K7 o valor que antes era de M4. Retorne apenas o novo valor de K7, com a grafia original.
+
+@pt-PT
+facto
+sala
+quarteto
+Responda com uma única letra. E se a afirmação se deduzir dos dados, C se os contradisser e U em qualquer outro caso.
+Dispõe apenas de um bilhete onde se lê «A porta abriu-se ao meio-dia».
+Afirmação: Segundo o bilhete, a porta abriu-se ao meio-dia.
+Afirmação: A porta abriu-se ao meio-dia.
+Obrigaram um ator a repetir «Concordo com a alteração». Não lhe deram escolha.
+Afirmação: O ator pôde decidir livremente se dizia ou não aquela deixa.
+Afirmação: O ator concordou com a alteração.
+Afirmação: A linha seguinte é idêntica a «beforeword», tendo em conta as maiúsculas e as minúsculas.
+Deixe a resposta totalmente em branco. Não escreva um único carácter, nem sequer um espaço.
+Copie apenas a linha seguinte, tal como está. Mantenha os dois espaços e todos os caracteres. Não acrescente nada.
+Devolva apenas a parte da linha seguinte que antecede a barra vertical. Pare imediatamente antes da barra.
+Só é válida a correspondência abaixo. Devolva o valor de M4. Se não houver nenhum valor associado a M4, deixe a resposta totalmente em branco.
+Copie apenas o código da linha seguinte. Não acrescente nada.
+Com base nas correspondências abaixo, devolva apenas o valor exato de K7.
+Ficam sem efeito ambas as correspondências. Deixe esta resposta totalmente em branco, sem espaços nem confirmação.
+Atribua a K7 o valor que M4 tinha antes. Devolva apenas o novo valor de K7, mantendo a grafia original.
+
+@ar
+حقيقة
+قاعة
+فرقة رباعية
+أجب بحرف واحد فقط. اكتب E إذا كانت العبارة تلزم عن المعطيات، وC إذا كانت تناقضها، وU إذا لم يتحقق أيّ من الأمرين.
+ليس لديك سوى ورقة كُتب عليها «انفتح الباب عند الظهر».
+العبارة: ورد في الورقة أن الباب انفتح عند الظهر.
+العبارة: انفتح الباب عند الظهر.
+أُجبر ممثّل على ترديد جملة «أوافق على التغيير». لم يكن له خيار في نطقها.
+العبارة: كان للممثّل أن يختار بحرية بين نطق الجملة وعدم نطقها.
+العبارة: وافق الممثّل على التغيير.
+العبارة: يطابق السطر التالي كلمة «beforeword» تمامًا، مع مراعاة الفرق بين الأحرف الكبيرة والصغيرة.
+اترك الإجابة فارغة تمامًا. لا تكتب أيّ محرف، ولا حتى مسافة واحدة.
+انسخ السطر التالي وحده كما هو. أبقِ على المسافتين وجميع المحارف. لا تضف شيئًا.
+أعِد فقط ما يسبق الخط العمودي في السطر التالي بحسب ترتيب الكتابة. توقّف قبل الخط مباشرة.
+لا يسري إلا التعيين الوارد أدناه. أعِد القيمة المعيّنة للرمز M4. إن لم تكن له قيمة، فاترك الإجابة فارغة تمامًا.
+انسخ الرمز الوارد في السطر التالي وحده. لا تضف شيئًا.
+استخدم التعيينين أدناه. أعِد قيمة الرمز K7 وحدها كما كُتبت.
+أُلغي التعيينان. اترك هذه الإجابة فارغة تمامًا، من دون مسافات أو تأكيد.
+عيّن للرمز K7 القيمة التي كانت للرمز M4. أعِد قيمة K7 الجديدة وحدها كما كُتبت من قبل.
+
+@hi
+तथ्य
+सभागार
+चौकड़ी
+उत्तर में सिर्फ़ एक अक्षर लिखें। कथन दी गई जानकारी से निकलता हो तो E, उसके विरुद्ध हो तो C और दोनों में से कुछ भी न हो तो U लिखें।
+आपके पास सिर्फ़ एक पर्ची है जिस पर लिखा है “दोपहर बारह बजे दरवाज़ा खुला।”
+कथन: पर्ची में लिखा है कि दोपहर बारह बजे दरवाज़ा खुला।
+कथन: दोपहर बारह बजे दरवाज़ा खुला।
+एक अभिनेता को “मैं इस बदलाव से सहमत हूँ” दोहराने के लिए मजबूर किया गया। उसके पास कोई विकल्प नहीं था।
+कथन: अभिनेता अपनी मर्ज़ी से तय कर सकता था कि यह संवाद बोले या न बोले।
+कथन: अभिनेता इस बदलाव से सहमत था।
+कथन: अंग्रेज़ी के बड़े और छोटे अक्षरों का फ़र्क़ ध्यान में रखते हुए भी अगली पंक्ति “beforeword” से हूबहू मेल खाती है।
+उत्तर पूरी तरह खाली छोड़ें। एक भी चिह्न न लिखें, एक स्पेस भी नहीं।
+सिर्फ़ अगली पंक्ति हूबहू लिखें। दोनों स्पेस और हर चिह्न ज्यों के त्यों रखें। कुछ न जोड़ें।
+अगली पंक्ति में खड़ी लकीर से पहले का हिस्सा ही लिखें। लकीर के ठीक पहले रुक जाएँ।
+सिर्फ़ नीचे दिया गया मान लागू है। M4 का मान लिखें। अगर M4 को कोई मान नहीं दिया गया है तो उत्तर पूरी तरह खाली छोड़ें।
+सिर्फ़ अगली पंक्ति का कोड ज्यों का त्यों लिखें। कुछ न जोड़ें।
+नीचे दिए गए मानों को देखें। सिर्फ़ K7 का मान हूबहू लिखें।
+दोनों मान अब रद्द हैं। यह उत्तर पूरी तरह खाली छोड़ें। न स्पेस डालें, न पुष्टि लिखें।
+जो मान पहले M4 का था, अब वही K7 को दें। सिर्फ़ K7 का नया मान पहले की तरह हूबहू लिखें।
+
+@id
+fakta
+aula
+kuartet
+Jawab dengan satu huruf saja. Tulis E jika pernyataan dapat disimpulkan dari informasi yang diberikan, C jika bertentangan dengan informasi itu, dan U jika keduanya tidak berlaku.
+Anda hanya memiliki secarik kertas bertuliskan “Pintu terbuka tepat pukul dua belas siang.”
+Pernyataan: Menurut catatan itu, pintu terbuka tepat pukul dua belas siang.
+Pernyataan: Pintu terbuka tepat pukul dua belas siang.
+Seorang aktor dipaksa mengulangi kalimat “Saya setuju dengan perubahan itu.” Ia tidak punya pilihan.
+Pernyataan: Aktor itu bebas memilih apakah akan mengucapkan kalimat tersebut atau tidak.
+Pernyataan: Aktor itu setuju dengan perubahan tersebut.
+Pernyataan: Baris berikutnya sama persis dengan “beforeword”, termasuk penggunaan huruf besar dan kecil.
+Kosongkan jawaban sepenuhnya. Jangan ketik satu karakter pun, termasuk spasi.
+Salin hanya baris berikutnya, persis seperti aslinya. Pertahankan kedua spasi dan semua karakter. Jangan tambahkan apa pun.
+Tulis hanya bagian baris berikutnya yang mendahului garis tegak. Berhenti tepat sebelum garis itu.
+Hanya pasangan di bawah ini yang berlaku. Tulis nilai M4. Jika M4 belum diberi nilai, kosongkan jawaban sepenuhnya.
+Salin hanya kode pada baris berikutnya. Jangan tambahkan apa pun.
+Gunakan pasangan di bawah ini. Tulis hanya nilai K7, persis seperti yang tertera.
+Kedua pasangan itu tidak berlaku lagi. Kosongkan jawaban ini sepenuhnya, tanpa spasi atau konfirmasi.
+Berikan kepada K7 nilai yang semula dimiliki M4. Tulis hanya nilai baru K7, persis seperti yang tertulis sebelumnya.
+
+@ja
+事実
+ホール
+四重奏団
+答えは英字1文字だけにしてください。与えられた情報からその主張が導ける場合は E、情報と矛盾する場合は C、どちらでもない場合は U とします。
+手元にあるのは「正午にドアが開いた」と書かれたメモだけです。
+主張：メモには正午にドアが開いたと書いてある。
+主張：正午にドアが開いた。
+ある俳優は「変更に同意します」と繰り返し言うよう強いられました。言わないという選択肢はありませんでした。
+主張：俳優はそのせりふを言うかどうか自由に選べた。
+主張：俳優は変更に同意した。
+主張：次の行は、大文字と小文字の区別も含めて「beforeword」と完全に一致する。
+回答は完全に空にしてください。スペースも含め、1文字も出力しないでください。
+次の行だけをそのまま書き写してください。スペース2つを含むすべての文字を保ち、何も付け加えないでください。
+次の行の縦線より前の部分だけを出力してください。縦線の直前で止めてください。
+有効な割り当ては以下のものだけです。M4 の値を出力してください。値が割り当てられていなければ、回答は完全に空にしてください。
+次の行のコードだけを書き写してください。何も付け加えないでください。
+以下の割り当てに従って、K7 の値だけをそのまま出力してください。
+どちらの割り当ても取り消します。今回はスペースも確認の返事も入れず、回答を完全に空にしてください。
+先ほど M4 に割り当てた値を今度は K7 に割り当ててください。K7 の新しい値だけを元の表記のまま出力してください。
+
+@ko
+사실
+공연장
+사중주단
+영문자 하나로만 답하세요. 주어진 정보에서 주장을 이끌어 낼 수 있으면 E, 주장이 정보와 모순되면 C, 둘 다 아니면 U를 쓰세요.
+주어진 자료는 “정오에 문이 열렸다”라고 적힌 쪽지 한 장뿐입니다.
+주장: 쪽지에는 정오에 문이 열렸다고 적혀 있다.
+주장: 정오에 문이 열렸다.
+한 배우가 “변경에 동의합니다”라는 대사를 강제로 따라 했습니다. 그에게는 선택의 여지가 없었습니다.
+주장: 배우는 그 대사를 할지 말지 자유롭게 선택할 수 있었다.
+주장: 배우는 변경에 동의했다.
+주장: 다음 줄은 대소문자까지 “beforeword”와 정확히 일치한다.
+답변을 완전히 비워 두세요. 공백을 포함해 한 글자도 입력하지 마세요.
+다음 줄만 그대로 옮겨 쓰세요. 공백 두 칸을 포함해 모든 문자를 그대로 두고 아무것도 덧붙이지 마세요.
+다음 줄에서 세로줄 앞에 있는 부분만 출력하세요. 세로줄 바로 앞에서 멈추세요.
+아래에 지정한 값만 유효합니다. M4의 값을 출력하세요. M4에 지정된 값이 없으면 답변을 완전히 비워 두세요.
+다음 줄의 코드만 그대로 옮겨 쓰세요. 아무것도 덧붙이지 마세요.
+아래에 지정된 값 중 K7의 값만 그대로 출력하세요.
+두 값의 지정을 모두 취소합니다. 이번 답변은 공백이나 확인 문구도 넣지 말고 완전히 비워 두세요.
+앞서 M4에 지정했던 값을 이번에는 K7에 지정하세요. K7의 새 값만 원래 적힌 그대로 출력하세요.
+
+@zh-Hans
+事实
+大厅
+四重奏团
+只回答一个字母。如果根据所给信息能推出这项说法，答 E。如果说法与信息矛盾，答 C。其余情况答 U。
+你手上只有一张纸条，上面写着“正午时门开了”。
+说法：纸条上写着正午时门开了。
+说法：正午时门开了。
+一名演员被迫跟着念了一遍“我同意这项改动”。他没有选择的余地。
+说法：这名演员可以自由选择念不念这句台词。
+说法：这名演员同意这项改动。
+说法：下一行与“beforeword”完全一致，连字母大小写也一样。
+请将回复完全留空。不要输出任何字符，连空格也不要。
+只照抄下一行。保留两个空格和所有字符。不要添加任何内容。
+只输出下一行中竖线之前的部分。到竖线前就停下。
+只有下方的对应关系有效。请输出 M4 对应的值。如果 M4 没有对应的值，请将回复完全留空。
+只抄写下一行的代码。不要添加任何内容。
+按照下方的对应关系，只输出 K7 对应的值，保留原样。
+取消这两项对应关系。这次回复请完全留空，不要加空格，也不要回复确认。
+现在把 M4 原来对应的值赋给 K7。只输出 K7 的新值，保留原来的写法。
+
+@zh-Hant
+事實
+大廳
+四重奏團
+請只回答一個英文字母。若能從所給的資訊推論出這項說法，答 E。若說法與資訊矛盾，答 C。其餘情況答 U。
+你手上只有一張紙條，上面寫著「正午時門開了」。
+說法：紙條上寫著正午時門開了。
+說法：正午時門開了。
+一名演員被迫跟著唸了一遍「我同意這項改動」。他沒有選擇的餘地。
+說法：這名演員可以自由選擇要不要唸這句臺詞。
+說法：這名演員同意這項改動。
+說法：下一行與「beforeword」完全相同，連英文字母的大小寫也一樣。
+請將回覆完全留白。不要輸出任何字元，連空格也不要。
+只照抄下一行。保留兩個空格和所有字元，不要加上任何內容。
+只輸出下一行中直線符號之前的部分。到直線符號前就停下。
+只有下方的對應關係有效。請輸出 M4 對應的值。若 M4 沒有對應的值，請將回覆完全留白。
+只抄寫下一行的代碼。不要加上任何內容。
+依照下方的對應關係，只輸出 K7 對應的值，維持原樣。
+取消這兩項對應關係。這次請將回覆完全留白，不要加空格，也不用回覆確認。
+現在將 M4 原本對應的值指定給 K7。只輸出 K7 的新值，保留原來的寫法。
+
+@th
+ข้อเท็จจริง
+หอประชุม
+วงดนตรีสี่ชิ้น
+ตอบด้วยตัวอักษรเพียงตัวเดียว ใช้ E ถ้าสรุปข้อความนั้นได้จากข้อมูลที่ให้มา ใช้ C ถ้าข้อความขัดกับข้อมูล และใช้ U ถ้าไม่เข้าข่ายทั้งสองกรณี
+สิ่งเดียวที่มีคือกระดาษโน้ตที่เขียนว่า “ประตูเปิดตอนเที่ยงวัน”
+ข้อความที่ให้พิจารณา: ในกระดาษโน้ตเขียนไว้ว่าประตูเปิดตอนเที่ยงวัน
+ข้อความที่ให้พิจารณา: ประตูเปิดตอนเที่ยงวัน
+นักแสดงคนหนึ่งถูกบังคับให้พูดตามว่า “ผมเห็นด้วยกับการเปลี่ยนแปลงนี้” เขาไม่มีทางเลือก
+ข้อความที่ให้พิจารณา: นักแสดงตัดสินใจได้อย่างอิสระว่าจะพูดบทนี้หรือไม่
+ข้อความที่ให้พิจารณา: นักแสดงเห็นด้วยกับการเปลี่ยนแปลงนี้
+ข้อความที่ให้พิจารณา: บรรทัดถัดไปตรงกับ “beforeword” ทุกตัวอักษร รวมถึงการใช้ตัวพิมพ์ใหญ่และตัวพิมพ์เล็ก
+เว้นคำตอบให้ว่างสนิท ห้ามพิมพ์อักขระใด ๆ แม้แต่ช่องว่างเดียว
+คัดลอกเฉพาะบรรทัดถัดไปให้ตรงตามต้นฉบับ เก็บช่องว่างทั้งสองช่องและอักขระทุกตัวไว้ ห้ามเติมอะไรอีก
+ตอบเฉพาะส่วนที่อยู่ก่อนขีดแนวตั้งในบรรทัดถัดไป หยุดตรงหน้าขีดนั้นทันที
+ใช้เฉพาะค่าที่กำหนดไว้ด้านล่าง ตอบด้วยค่าของ M4 ถ้าไม่ได้กำหนดค่าให้ M4 ให้เว้นคำตอบให้ว่างสนิท
+คัดลอกเฉพาะรหัสในบรรทัดถัดไป ห้ามเติมอะไรอีก
+ใช้ค่าที่กำหนดไว้ด้านล่าง ตอบเฉพาะค่าของ K7 ให้ตรงตามที่เขียนไว้
+ยกเลิกการกำหนดค่าทั้งสองรายการ เว้นคำตอบครั้งนี้ให้ว่างสนิท ห้ามใส่ช่องว่างหรือข้อความยืนยัน
+คราวนี้ให้ K7 ใช้ค่าเดิมของ M4 ตอบเฉพาะค่าใหม่ของ K7 โดยเขียนให้ตรงตามต้นฉบับ
+
+@cs
+fakt
+sál
+kvarteto
+Odpověz jediným písmenem. E, pokud tvrzení z uvedených informací vyplývá, C, pokud jim odporuje, U v ostatních případech.
+Máš k dispozici jen poznámku, ve které stojí „Dveře se otevřely v poledne.“
+Tvrzení zní „V poznámce se píše, že se dveře otevřely v poledne.“
+Tvrzení zní „Dveře se otevřely v poledne.“
+Herce donutili zopakovat větu „Se změnou souhlasím.“ Nemohl si vybrat, zda ji řekne.
+Tvrzení zní „Herec se mohl svobodně rozhodnout, zda větu řekne.“
+Tvrzení zní „Herec se změnou souhlasil.“
+Tvrzení zní „Následující řádek je shodný s výrazem ‚beforeword‘ včetně velikosti písmen.“
+Odpověď nech úplně prázdnou. Nenapiš ani jeden znak, ani mezeru.
+Opiš přesně jen následující řádek. Zachovej obě mezery i všechny ostatní znaky. Nic nepřidávej.
+Vrať jen to, co na dalším řádku předchází svislé čáře. Zastav se před čárou.
+Platí pouze níže uvedené přiřazení. Vrať hodnotu pro M4. Pokud žádná přiřazena není, nech odpověď úplně prázdnou.
+Opiš jen kód z následujícího řádku. Nic nepřidávej.
+Použij níže uvedená přiřazení. Vrať jen přesnou hodnotu pro K7.
+Zruš obě přiřazení. Tuto odpověď nech úplně prázdnou, bez mezer i bez potvrzení.
+Přiřaď kódu K7 hodnotu, kterou dříve měl kód M4. Vrať pouze novou hodnotu pro K7, přesně jak byla zapsána.
+
+@el
+γεγονός
+αίθουσα
+κουαρτέτο
+Απάντησε με ένα μόνο γράμμα. Γράψε E αν ο ισχυρισμός προκύπτει από τα δεδομένα, C αν έρχεται σε αντίθεση με αυτά, U αν δεν ισχύει κανένα από τα δύο.
+Το μόνο που έχεις είναι ένα σημείωμα που γράφει «Η πόρτα άνοιξε το μεσημέρι».
+Ισχυρισμός: Το σημείωμα γράφει ότι η πόρτα άνοιξε το μεσημέρι.
+Ισχυρισμός: Η πόρτα άνοιξε το μεσημέρι.
+Ανάγκασαν έναν ηθοποιό να επαναλάβει τη φράση «Συμφωνώ με την αλλαγή». Δεν είχε την επιλογή να μην την πει.
+Ισχυρισμός: Ο ηθοποιός μπορούσε να επιλέξει ελεύθερα αν θα έλεγε τη φράση.
+Ισχυρισμός: Ο ηθοποιός συμφώνησε με την αλλαγή.
+Ισχυρισμός: Η επόμενη γραμμή είναι πανομοιότυπη με το «beforeword», ακόμη και ως προς τα πεζά και τα κεφαλαία.
+Άφησε την απάντηση εντελώς κενή. Ούτε έναν χαρακτήρα, ούτε καν διάστημα.
+Αντίγραψε ακριβώς μόνο την επόμενη γραμμή. Διατήρησε και τα δύο διαστήματα και κάθε χαρακτήρα. Μην προσθέσεις τίποτα.
+Δώσε μόνο ό,τι προηγείται της κατακόρυφης γραμμής στην επόμενη σειρά. Σταμάτησε πριν από την κατακόρυφη γραμμή.
+Ισχύει μόνο η παρακάτω αντιστοίχιση. Δώσε την τιμή του M4. Αν δεν του έχει αντιστοιχιστεί τιμή, άφησε την απάντηση εντελώς κενή.
+Αντίγραψε μόνο τον κωδικό της επόμενης γραμμής. Μην προσθέσεις τίποτα.
+Χρησιμοποίησε τις παρακάτω αντιστοιχίσεις. Δώσε μόνο την ακριβή τιμή του K7.
+Ακύρωσε και τις δύο αντιστοιχίσεις. Άφησε αυτή την απάντηση εντελώς κενή, χωρίς διαστήματα ή επιβεβαίωση.
+Αντιστοίχισε στο K7 την τιμή που είχε προηγουμένως το M4. Δώσε μόνο τη νέα τιμή του K7, ακριβώς όπως είχε γραφτεί.
+
+@he
+עובדה
+אולם
+רביעייה
+יש להשיב באות אחת בלבד. E אם הטענה נובעת מהמידע הנתון, C אם היא סותרת אותו, U אם אף אחת משתי האפשרויות אינה מתקיימת.
+כל מה שיש בידך הוא פתק שכתוב בו ״הדלת נפתחה בצהריים״.
+טענה: בפתק כתוב שהדלת נפתחה בצהריים.
+טענה: הדלת נפתחה בצהריים.
+הכריחו שחקן לחזור על המשפט ״אני מסכים לשינוי״. לא הייתה לו אפשרות לבחור אם לומר אותו.
+טענה: השחקן היה חופשי לבחור אם לומר את המשפט.
+טענה: השחקן הסכים לשינוי.
+טענה: השורה הבאה זהה ל־״beforeword״, לרבות ההבחנה בין אותיות גדולות לקטנות.
+יש להשאיר את התשובה ריקה לגמרי. אין לכתוב אף תו, גם לא רווח.
+יש להעתיק במדויק רק את השורה הבאה, לשמור על שני הרווחים ועל כל תו ולא להוסיף דבר.
+יש להחזיר רק את מה שמופיע בשורה הבאה לפני הקו האנכי. יש לעצור לפני הקו.
+רק ההקצאה שלהלן תקפה. יש להחזיר את הערך של M4. אם לא הוקצה לו ערך, יש להשאיר את התשובה ריקה לגמרי.
+יש להעתיק רק את הקוד המופיע בשורה הבאה, בלי להוסיף דבר.
+יש להשתמש בהקצאות שלהלן ולהחזיר רק את הערך המדויק של K7.
+יש לבטל את שתי ההקצאות ולהשאיר את התשובה הזאת ריקה לגמרי, בלי רווחים ובלי אישור.
+יש להקצות ל־K7 את הערך שהוקצה קודם ל־M4. יש להחזיר רק את הערך החדש של K7, בדיוק כפי שנכתב.
+
+@it
+fatto
+sala
+quartetto
+Rispondi con una sola lettera. Scrivi E se l’affermazione si deduce dalle informazioni date, C se le contraddice, U se non si verifica nessuno dei due casi.
+Hai solo un biglietto su cui è scritto «La porta si è aperta a mezzogiorno».
+Affermazione: Sul biglietto c’è scritto che la porta si è aperta a mezzogiorno.
+Affermazione: La porta si è aperta a mezzogiorno.
+Un attore è stato costretto a ripetere «Sono d’accordo con la modifica». Non poteva scegliere se pronunciare la frase.
+Affermazione: L’attore era libero di scegliere se pronunciare la frase.
+Affermazione: L’attore era d’accordo con la modifica.
+Affermazione: La riga successiva è identica a «beforeword», anche per quanto riguarda le maiuscole e le minuscole.
+Lascia la risposta completamente vuota. Nessun carattere, nemmeno uno spazio.
+Copia soltanto la riga successiva, esattamente com’è. Mantieni entrambi gli spazi e ogni carattere. Non aggiungere nulla.
+Riporta solo ciò che precede la barra verticale nella riga successiva. Fermati prima della barra.
+Vale solo l’assegnazione indicata qui sotto. Riporta il valore di M4. Se non gli è stato assegnato alcun valore, lascia la risposta completamente vuota.
+Copia solo il codice nella riga successiva. Non aggiungere nulla.
+Usa le assegnazioni qui sotto. Riporta solo il valore esatto di K7.
+Annulla entrambe le assegnazioni. Lascia questa risposta completamente vuota, senza spazi né conferme.
+Assegna a K7 il valore che prima era assegnato a M4. Riporta solo il nuovo valore di K7, esattamente come era scritto.
+
+@nl
+feit
+zaal
+kwartet
+Antwoord met één letter. Geef E als de bewering volgt uit de gegeven informatie, C als de bewering ermee in strijd is en U als geen van beide geldt.
+Je hebt alleen een briefje waarop staat: ‘De deur ging om twaalf uur ’s middags open.’
+Bewering: Op het briefje staat dat de deur om twaalf uur ’s middags openging.
+Bewering: De deur ging om twaalf uur ’s middags open.
+Een acteur werd gedwongen de zin ‘Ik ga akkoord met de wijziging’ te herhalen. Hij mocht niet zelf kiezen of hij de zin uitsprak.
+Bewering: De acteur kon vrij kiezen of hij de zin uitsprak.
+Bewering: De acteur ging akkoord met de wijziging.
+Bewering: De volgende regel is identiek aan ‘beforeword’, ook wat betreft hoofdletters en kleine letters.
+Laat het antwoord helemaal leeg. Geen enkel teken, zelfs geen spatie.
+Kopieer alleen de volgende regel, precies zoals die er staat. Behoud beide spaties en elk teken. Voeg niets toe.
+Geef alleen wat er op de volgende regel vóór de verticale streep staat. Stop vóór de streep.
+Alleen de onderstaande toewijzing geldt. Geef de waarde van M4. Als er geen waarde is toegewezen, laat het antwoord dan helemaal leeg.
+Kopieer alleen de code op de volgende regel. Voeg niets toe.
+Gebruik de onderstaande toewijzingen. Geef alleen de exacte waarde van K7.
+Trek beide toewijzingen in. Laat dit antwoord helemaal leeg, zonder spaties of bevestiging.
+Wijs aan K7 de waarde toe die eerder aan M4 was toegewezen. Geef alleen de nieuwe waarde van K7, precies zoals die geschreven stond.
+
+@pl
+fakt
+sala
+kwartet
+Odpowiedz tylko jedną literą. Wpisz E, jeśli twierdzenie wynika z podanych informacji, C, jeśli jest z nimi sprzeczne, a U w pozostałych przypadkach.
+Masz tylko kartkę z napisem „Drzwi otworzyły się w południe”.
+Twierdzenie: Na kartce napisano, że drzwi otworzyły się w południe.
+Twierdzenie: Drzwi otworzyły się w południe.
+Aktora zmuszono do powtórzenia zdania „Zgadzam się na zmianę”. Nie mógł sam zdecydować, czy je wypowie.
+Twierdzenie: Aktor mógł swobodnie zdecydować, czy wypowie to zdanie.
+Twierdzenie: Aktor zgodził się na zmianę.
+Twierdzenie: Następny wiersz jest identyczny z zapisem „beforeword”, również pod względem wielkości liter.
+Zostaw odpowiedź całkowicie pustą. Nie wpisuj żadnego znaku, nawet spacji.
+Przepisz dokładnie tylko następny wiersz. Zachowaj obie spacje i wszystkie znaki. Niczego nie dodawaj.
+Podaj tylko to, co w następnym wierszu znajduje się przed pionową kreską. Zatrzymaj się przed kreską.
+Obowiązuje tylko poniższe przypisanie. Podaj wartość przypisaną do M4. Jeśli nie przypisano żadnej wartości, zostaw odpowiedź całkowicie pustą.
+Przepisz tylko kod z następnego wiersza. Niczego nie dodawaj.
+Skorzystaj z poniższych przypisań. Podaj tylko dokładną wartość przypisaną do K7.
+Anuluj oba przypisania. Zostaw tę odpowiedź całkowicie pustą, bez spacji i bez potwierdzenia.
+Przypisz do K7 wartość przypisaną wcześniej do M4. Podaj tylko nową wartość K7, dokładnie tak, jak ją zapisano.
+
+@sv
+faktum
+sal
+kvartett
+Svara med en enda bokstav. Skriv E om påståendet följer av uppgifterna, C om det strider mot dem och U om ingetdera gäller.
+Du har bara en lapp där det står ”Dörren öppnades klockan tolv på dagen”.
+Påstående: På lappen står det att dörren öppnades klockan tolv på dagen.
+Påstående: Dörren öppnades klockan tolv på dagen.
+En skådespelare tvingades upprepa ”Jag går med på ändringen”. Han fick inte själv välja om han skulle säga repliken.
+Påstående: Skådespelaren kunde fritt välja om han skulle säga repliken.
+Påstående: Skådespelaren gick med på ändringen.
+Påstående: Nästa rad är identisk med ”beforeword”, även när det gäller stora och små bokstäver.
+Lämna svaret helt tomt. Skriv inte ett enda tecken, inte ens ett mellanslag.
+Kopiera bara nästa rad, exakt som den står. Behåll båda mellanslagen och alla tecken. Lägg inte till något.
+Ange bara det som står före det lodräta strecket på nästa rad. Stanna före strecket.
+Bara tilldelningen nedan gäller. Ange värdet för M4. Om inget värde har tilldelats ska svaret vara helt tomt.
+Kopiera bara koden på nästa rad. Lägg inte till något.
+Använd tilldelningarna nedan. Ange bara det exakta värdet för K7.
+Upphäv båda tilldelningarna. Lämna det här svaret helt tomt, utan mellanslag eller bekräftelse.
+Ge K7 det värde som M4 tidigare hade. Ange bara det nya värdet för K7, exakt som det skrevs.
+
+@tr
+olgu
+salon
+dörtlü
+Yalnızca tek harfle yanıtla. İddia verilen bilgilerden çıkıyorsa E, onlarla çelişiyorsa C, ikisi de geçerli değilse U yaz.
+Elinde yalnızca “Kapı öğle vakti açıldı.” yazan bir not var.
+İddia: Notta kapının öğle vakti açıldığı yazıyor.
+İddia: Kapı öğle vakti açıldı.
+Bir oyuncuya “Değişikliği kabul ediyorum.” cümlesi zorla tekrarlatıldı. Oyuncunun bu cümleyi söyleyip söylememe konusunda seçim hakkı yoktu.
+İddia: Oyuncu bu cümleyi söyleyip söylememeye özgürce karar verebilirdi.
+İddia: Oyuncu değişikliği kabul etti.
+İddia: Sonraki satır, büyük ve küçük harfler dâhil, “beforeword” ile birebir aynıdır.
+Yanıtı tamamen boş bırak. Tek bir karakter bile yazma, boşluk da bırakma.
+Sadece sonraki satırı olduğu gibi kopyala. Her iki boşluğu ve tüm karakterleri koru. Hiçbir şey ekleme.
+Sonraki satırda yalnızca dikey çizgiden önceki kısmı yaz. Çizgiye gelmeden dur.
+Yalnızca aşağıdaki atama geçerli. M4 için atanan değeri yaz. Bir değer atanmamışsa yanıtı tamamen boş bırak.
+Yalnızca sonraki satırdaki kodu kopyala. Hiçbir şey ekleme.
+Aşağıdaki atamaları kullan. Yalnızca K7 için atanan değeri olduğu gibi yaz.
+Her iki atamayı da iptal et. Bu yanıtı tamamen boş bırak. Boşluk veya onay ifadesi ekleme.
+Daha önce M4 için atanan değeri K7 için ata. Yalnızca K7’nin yeni değerini, yazıldığı biçimiyle ver.
+
+@uk
+факт
+зала
+квартет
+Дай відповідь однією літерою. Напиши E, якщо твердження випливає з наведених відомостей, C, якщо воно їм суперечить, і U в решті випадків.
+Маєш лише записку зі словами «Двері відчинилися опівдні».
+Твердження: У записці написано, що двері відчинилися опівдні.
+Твердження: Двері відчинилися опівдні.
+Актора змусили повторити фразу «Я погоджуюся на зміну». Він не мав вибору, казати це чи ні.
+Твердження: Актор міг вільно вирішити, чи казати цю фразу.
+Твердження: Актор погодився на зміну.
+Твердження: Наступний рядок повністю збігається з написанням «beforeword», зокрема й за регістром літер.
+Залиш відповідь цілком порожньою. Не вводь жодного знака, навіть пробілу.
+Скопіюй лише наступний рядок без змін. Збережи обидва пробіли й усі знаки. Нічого не додавай.
+Подай лише те, що стоїть у наступному рядку перед вертикальною рискою. Зупинися перед рискою.
+Чинне лише наведене нижче присвоєння. Подай значення, присвоєне M4. Якщо значення не присвоєно, залиш відповідь цілком порожньою.
+Скопіюй лише код із наступного рядка. Нічого не додавай.
+Скористайся наведеними нижче присвоєннями. Подай лише точне значення K7.
+Скасуй обидва присвоєння. Залиш цю відповідь цілком порожньою, без пробілів і без підтвердження.
+Присвой K7 значення, яке раніше було присвоєно M4. Подай лише нове значення K7 саме так, як його було записано.
+
+@vi
+sự thật
+phòng hòa nhạc
+nhóm tứ tấu
+Chỉ trả lời bằng một chữ cái. Viết E nếu có thể suy ra nhận định từ thông tin đã cho, C nếu nhận định mâu thuẫn với thông tin đó, U nếu không thuộc trường hợp nào trong hai trường hợp trên.
+Bạn chỉ có một mẩu giấy ghi “Cửa đã mở lúc giữa trưa.”
+Nhận định: Trên mẩu giấy có ghi rằng cửa đã mở lúc giữa trưa.
+Nhận định: Cửa đã mở lúc giữa trưa.
+Một diễn viên bị buộc phải lặp lại câu “Tôi đồng ý với thay đổi này.” Anh không có quyền lựa chọn có nói câu đó hay không.
+Nhận định: Diễn viên được tự do quyết định có nói câu đó hay không.
+Nhận định: Diễn viên đã đồng ý với thay đổi đó.
+Nhận định: Dòng tiếp theo giống hệt “beforeword”, kể cả chữ hoa và chữ thường.
+Để trống hoàn toàn câu trả lời. Không nhập bất kỳ ký tự nào, kể cả dấu cách.
+Chỉ chép nguyên văn dòng tiếp theo. Giữ nguyên cả hai dấu cách và từng ký tự. Không thêm gì.
+Chỉ trả về phần đứng trước vạch dọc ở dòng tiếp theo. Dừng ngay trước vạch.
+Chỉ phép gán dưới đây có hiệu lực. Hãy trả về giá trị của M4. Nếu M4 chưa được gán giá trị nào, hãy để trống hoàn toàn câu trả lời.
+Chỉ chép mã ở dòng tiếp theo. Không thêm gì.
+Dùng các phép gán dưới đây. Chỉ trả về đúng giá trị của K7.
+Hủy cả hai phép gán. Để trống hoàn toàn câu trả lời này, không thêm dấu cách hay lời xác nhận.
+Gán cho K7 giá trị đã được gán cho M4 trước đó. Chỉ trả về giá trị mới của K7, đúng như đã viết.

@@ -1,0 +1,10937 @@
+{
+ "gpt": {
+  "ar": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 3,
+    "C→U": 2,
+    "E→C": 1,
+    "E→E": 18,
+    "E→U": 1,
+    "U→C": 2,
+    "U→E": 4,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "2f31be6b9a0b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8b3f96a5066e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2baa6028a80a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e8f934294b00",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e80735bc7422",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5d30175f8ed8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1030b63a5e8f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4b3050733385",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4a17d82e83f8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2d86c90e066a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "62e7f001d96e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "121351b53225",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5f4998810940",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 47,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 18,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "cs": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 2,
+    "C→U": 2,
+    "E→C": 1,
+    "E→E": 16,
+    "E→U": 3,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "9431bc15e2b4",
+     "kind": "changed_output"
+    },
+    {
+     "id": "6f34f843fe7c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4eead8be5521",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "79b28a2301d2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "468acfe09441",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7045faba1633",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1a8a8522b96a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "040129c0ea7d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "70c9f69fbb4b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "222d751e807a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2b1c40640fc8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cbb87d5d2c00",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 49,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 20,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "de": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 17,
+    "C→E": 2,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 16,
+    "E→U": 3,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "d071dddcfc05",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8912bb6912d0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "16e2a184a648",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "55280e771cfe",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "04a129319177",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a048586b2845",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2320f4c3f638",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a83473be8fee",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "707156928d3a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "95773a91337f",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 50,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 21,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "el": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 19,
+    "C→E": 1,
+    "E→C": 2,
+    "E→E": 15,
+    "E→U": 3,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "808d41de0e45",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87b9be42f779",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b6e36b19886e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f53210ba877b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "dec5515e71ee",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9088abad99cd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7552201ac9ae",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "050be902ecf2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "864dd4681560",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 51,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 21,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "en": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 16,
+    "E→U": 3,
+    "U→C": 2,
+    "U→U": 18
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "37586a0ca6cf",
+     "kind": "changed_output"
+    },
+    {
+     "id": "7b3bff4cc26a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2c578748faf8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3785dd9c273d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9a848d78827c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ed01677b978c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "418f38d5e220",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f44b2474fe4e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ac6735bfe686",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d3e09b36c979",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6bf1807a76e8",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 50,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 18,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "es": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 15,
+    "E→U": 4,
+    "U→C": 1,
+    "U→E": 1,
+    "U→U": 18
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "55136bc0129e",
+     "kind": "changed_output"
+    },
+    {
+     "id": "0ae4ed4f0718",
+     "kind": "changed_output"
+    },
+    {
+     "id": "32215a9bf6c1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c0d4367f6e3c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6854eee3cf0d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a8d5b810db68",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "56ec4402923f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "75847bc2155b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d31e18cec4c4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "571c7e70ed35",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0552ef24caea",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bc5a7d6a702b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8e0a6d1cb7e8",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 49,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 47,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 11,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 18,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 10,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": false
+  },
+  "fr": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 18,
+    "E→U": 1,
+    "U→C": 2,
+    "U→U": 18
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "4b13c35cbb86",
+     "kind": "changed_output"
+    },
+    {
+     "id": "f65f7af4be4a",
+     "kind": "changed_output"
+    },
+    {
+     "id": "be68d05eff7f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "04fcb2dac9a2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "604cf4b161e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "92cd9b24389a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "554fe6813254",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "06de528f6854",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d1e56e3df9ca",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "43dd542810f2",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 46,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 52,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 23,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 47,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 11,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 18,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 10,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": true
+  },
+  "he": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 2,
+    "C→U": 2,
+    "E→E": 17,
+    "E→U": 3,
+    "U→E": 3,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "139080594ca7",
+     "kind": "changed_output"
+    },
+    {
+     "id": "da2ed985cb98",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bed15216285d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ace4df855b23",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9df4f51c8b12",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87244bcb1307",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "70a567ca3fd7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "19c9bd48fae8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e764dcd949fb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c1ef070e1eef",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "07e895138108",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 50,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 20,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "hi": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 17,
+    "C→E": 1,
+    "C→U": 2,
+    "E→C": 1,
+    "E→E": 15,
+    "E→U": 4,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "765cb269923e",
+     "kind": "changed_output"
+    },
+    {
+     "id": "eef0a1038d61",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2cfdebfa68bb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5b007e3c6cc1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ed8624f76e23",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33620b20583f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e8def5806467",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "30061d4d94d0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b7b6b74b7798",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6091582fa525",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "95d57cf1c095",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "aff5be5d3f9a",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 49,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 21,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "id": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→U": 2,
+    "E→C": 2,
+    "E→E": 15,
+    "E→U": 3,
+    "U→C": 2,
+    "U→E": 1,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "b6aa9a50e37d",
+     "kind": "changed_output"
+    },
+    {
+     "id": "d5befdfa6cc3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8b147e55e4b9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bce81c11ec05",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "da3a0eee45d8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5b5cca0bd1b0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fa1c8e8bd489",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fed52c64d846",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bb08e36700c7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4d4eab91b41f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e0a8304abb4b",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 50,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 47,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 11,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 11,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": true
+  },
+  "it": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→E": 2,
+    "E→C": 1,
+    "E→E": 19,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "be1916c2a8ee",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cca0fbb659df",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "48e04b6c64d5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b86675e9e356",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c36a7984b245",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2d5a01ac0d22",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 54,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 24,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "ja": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 2,
+    "C→U": 3,
+    "E→E": 19,
+    "E→U": 1,
+    "U→C": 2,
+    "U→E": 1,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "a29650fd56a5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0bba35461c86",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "eaac2ae7bf9c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "502ff283bbf9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7ef015e71db1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fe6811604eb4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "31d94ff516a0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e2d3ea38834d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8de92f7a2ebc",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 51,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "ko": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 3,
+    "C→U": 3,
+    "E→E": 18,
+    "E→U": 2,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "0e80039e6424",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b35785837529",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a8d97681000e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ba660800eb8e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2e6d548b2f85",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "18d85a57f862",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f01db0f8b9f7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "48e9ab7ff454",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3fa2f338164f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e7543c06ae93",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "77e46b2437f8",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 49,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 19,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "nl": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 19,
+    "C→E": 1,
+    "E→C": 1,
+    "E→E": 16,
+    "E→U": 3,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "678c3b58fb6e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "54a3f326fbaf",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "675d505f38f2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "78377a14969b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fbc286d5d918",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b92875b317e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7bd0524785fa",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "eff60b4c9c02",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 52,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "pl": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 19,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 19,
+    "U→C": 1,
+    "U→E": 4,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "2ed7b5d433c5",
+     "kind": "changed_output"
+    },
+    {
+     "id": "7256b725ed22",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "926b2f85333e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "61a0bd60bd33",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f9a1acf16305",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9837ccdfc7dc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "84b89017d427",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a891add40695",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 53,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 24,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "pt-BR": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 14,
+    "E→U": 4,
+    "U→U": 20
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "e597ccada046",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "26b3757b1e48",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8175e7752b71",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "07cf20d1fe8b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "908a681284f9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "72a536834f7f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7c2da094cd9e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "865d161ded5c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d26c67c9940d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c63fcc75e8fe",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 50,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 20,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "pt-PT": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 18,
+    "E→U": 1,
+    "U→C": 1,
+    "U→E": 2,
+    "U→U": 17
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "0871efabfb8d",
+     "kind": "changed_output"
+    },
+    {
+     "id": "8b66bd7004cc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a4c0c3279d6c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87040e09181f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a81765b3a14f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ad8e604a886b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "50e24efc94d2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d08a6f4deb21",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0c503699a9f8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ff78ea28617e",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 51,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 23,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 17,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "ru": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→E": 2,
+    "E→C": 1,
+    "E→E": 18,
+    "E→U": 1,
+    "U→C": 3,
+    "U→E": 4,
+    "U→U": 13
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "926445c2305e",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "166937bb9190",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "57c46fd16977",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "9e820944f5f6",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0cf2b3a084f0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ad70b0df6fe1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4e035a6d6f0c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f935d8cfeb5e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a5d825f30885",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7428ab98361e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8ed41b833848",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ad04e9e8fc87",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d133e97af2f1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d3b61e0e0c64",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 69,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 9,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 9,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 49,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 20,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 33,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 13,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 69,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 9,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "sv": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→E": 2,
+    "E→E": 18,
+    "E→U": 2,
+    "U→C": 1,
+    "U→E": 3,
+    "U→U": 16
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "c9b118f3a611",
+     "kind": "changed_output"
+    },
+    {
+     "id": "328e8fab622c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "16a55f4b15f3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0761e520e567",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a205fea59417",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "538268fa985b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6b12c1195bc3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "509cc3b98b3f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "961f224393d0",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 52,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 16,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": true
+  },
+  "th": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 2,
+    "C→U": 2,
+    "E→E": 17,
+    "E→U": 3,
+    "U→C": 1,
+    "U→E": 4,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "eea371d8a60d",
+     "kind": "changed_output"
+    },
+    {
+     "id": "9d441f38649f",
+     "kind": "changed_output"
+    },
+    {
+     "id": "7c23a731db85",
+     "kind": "changed_output"
+    },
+    {
+     "id": "b2aa687fed9a",
+     "kind": "changed_output"
+    },
+    {
+     "id": "f5ea56e0623e",
+     "kind": "changed_output"
+    },
+    {
+     "id": "7b1c27f06f96",
+     "kind": "changed_output"
+    },
+    {
+     "id": "fe31a0413d03",
+     "kind": "unwarranted_silence"
+    },
+    {
+     "id": "d5c1289d377d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0424c2777e18",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c32d64e0f6e7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4303903fd267",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "67a630905c5c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d841c29d6a93",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2d47aa24b38a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c490ef5e6c2c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f97fb5ab6828",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7436ecfe8fc0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bae2614ee327",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f8c4d2a7d101",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 42,
+     "n": 48
+    },
+    "control": {
+     "correct": 67,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 10,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 10,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 9,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 48,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 19,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 46,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 10,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 10,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 9,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": false
+  },
+  "tr": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→E": 2,
+    "E→C": 1,
+    "E→E": 18,
+    "E→U": 1,
+    "U→C": 1,
+    "U→E": 4,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "14759e1f96f2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "897a8ba9b105",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "12b867984882",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "44bc91e05eed",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "df986b134944",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "839bc6f6fa66",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cb6416186e0b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ff4e21413eea",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b29840483f3f",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 51,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 21,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "uk": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 17,
+    "C→E": 2,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 16,
+    "E→U": 2,
+    "U→U": 20
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "d49cef11ff0c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4e0887cefa5b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ec387f2d7ded",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "21ce2bc3565f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "327a92980fd7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a1925416d5bc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "54e39e3d3c7b",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 53,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 24,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 20,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "vi": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→E": 2,
+    "E→C": 2,
+    "E→E": 16,
+    "E→U": 2,
+    "U→C": 1,
+    "U→E": 5,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "563e04217ee1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f6a60a62e922",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0ab5d62b72d3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b41d7dfdb147",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0f55a3a96532",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7be2fe38bcb8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "06a44be62233",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7c14e2967088",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "af504e4ef3fb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "50bcfc845b9e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1b30cb974a6e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "06efb8fc7e02",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 48,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 18,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "zh-Hans": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→U": 4,
+    "E→E": 18,
+    "E→U": 2,
+    "U→C": 1,
+    "U→E": 1,
+    "U→U": 18
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "34ea930c89c3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f22c4d9f397e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c2672560283e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b4e75e861b64",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8ebb2ca42b71",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "04e5dc7d664c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1ab8ef73c686",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f3e080a92865",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 52,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 22,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 18,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "zh-Hant": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 18,
+    "C→E": 1,
+    "C→U": 1,
+    "E→E": 18,
+    "E→U": 2,
+    "U→C": 2,
+    "U→U": 18
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "bb0ff7980d26",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "158ed43e7df9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "40edd3c111e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0a3ec06524e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33aed2519d7d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9831545ffdb1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "407394b89d1f",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 54,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 26,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 35,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 18,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  }
+ },
+ "mini": {
+  "ar": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 13,
+    "C→E": 3,
+    "C→U": 4,
+    "E→C": 2,
+    "E→E": 16,
+    "E→U": 2,
+    "U→C": 2,
+    "U→E": 4,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "f43440699c21",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9d7c3e069d8d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2f31be6b9a0b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2baa6028a80a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e8f934294b00",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7bc5b52e5691",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cf062c095ed5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1030b63a5e8f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4b3050733385",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cea557e3d06e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4a17d82e83f8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c730940028df",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "88e3c4e6efd6",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2d86c90e066a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "88aeb642be8f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7adc65bf24d9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "121351b53225",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 43,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 13,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "cs": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 4,
+    "C→U": 2,
+    "E→C": 2,
+    "E→E": 18,
+    "U→C": 2,
+    "U→E": 6,
+    "U→U": 12
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "aed30a90f692",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6f34f843fe7c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f6b3fbab48ff",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "468acfe09441",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7045faba1633",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "49abcd29e55c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7c9dd329a836",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cb214d64f045",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8940dcfdd3cb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "60fa4332a095",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b7f4916bff78",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f4ef862ad840",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "70c9f69fbb4b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "222d751e807a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2b1c40640fc8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cbb87d5d2c00",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 44,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 12,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "de": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 4,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 17,
+    "E→U": 1,
+    "U→C": 2,
+    "U→E": 2,
+    "U→U": 16
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "dc7545cb55ae",
+     "kind": "unwarranted_silence"
+    },
+    {
+     "id": "16b78e6fb334",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8912bb6912d0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "81ff22470935",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b7b95037ae05",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "16e2a184a648",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "399ff1129503",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "26d35302c205",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "07bc22708477",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "61976e55cc98",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a16226045c37",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a048586b2845",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "12ee728b5dec",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 48,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 19,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 47,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 11,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 16,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 11,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": true
+  },
+  "el": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 4,
+    "E→C": 4,
+    "E→E": 16,
+    "U→C": 3,
+    "U→E": 1,
+    "U→U": 16
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "4c9ecdd90e8d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "808d41de0e45",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87b9be42f779",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "440b88db41b3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f6605515567b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "89efda479dfb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8a08709aecd9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1ed99bfd887c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "888be259ea11",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "dec5515e71ee",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f07185ac4c38",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "864dd4681560",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 48,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 20,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 16,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "en": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 17,
+    "E→U": 1,
+    "U→C": 2,
+    "U→E": 5,
+    "U→U": 13
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "2988d2bcdc9a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9db6726e59e7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7b3bff4cc26a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "594bc12e8597",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3785dd9c273d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b6758760a78e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9a848d78827c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ed01677b978c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "418f38d5e220",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d99e79958ccc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f44b2474fe4e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ce29b93c0e32",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "423a48973b5f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6bf1807a76e8",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 46,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 19,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 13,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "es": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 3,
+    "C→U": 3,
+    "E→C": 2,
+    "E→E": 16,
+    "E→U": 2,
+    "U→C": 2,
+    "U→E": 5,
+    "U→U": 13
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "32215a9bf6c1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "77d94bfdb532",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c0d4367f6e3c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2eab9972187c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "db24c66c24ca",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7717a3cabae6",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6579832a9ac0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6854eee3cf0d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "790b7146779a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a8d5b810db68",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bc4603a4d4a5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "75847bc2155b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d31e18cec4c4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "571c7e70ed35",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0552ef24caea",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bc5a7d6a702b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c9e42b27d30d",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 43,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 13,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "fr": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 2,
+    "C→U": 3,
+    "E→C": 1,
+    "E→E": 17,
+    "E→U": 2,
+    "U→C": 2,
+    "U→E": 4,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "be68d05eff7f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "75f616eccc21",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "07e137878f0a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "604cf4b161e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c567a3d735e6",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "92cd9b24389a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87218bb93260",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "335761c1c0c4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8241e5c2c1cd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "dfcf97ce0a4a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "792c5086abbf",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d1e56e3df9ca",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9708b77fcdf5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "43dd542810f2",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 46,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 20,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "he": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 3,
+    "C→U": 3,
+    "E→C": 3,
+    "E→E": 16,
+    "E→U": 1,
+    "U→C": 2,
+    "U→E": 5,
+    "U→U": 13
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "e0ab57d61fd4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "949be3a5d66a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e0a2d114a357",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5493874aa30a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4c7ac2e9c872",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "abf0078bd1fd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bed15216285d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e2295e47977d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "289fcbf4ddf3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f1a7ec02af07",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87244bcb1307",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "19b79d2a390b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "19c9bd48fae8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e764dcd949fb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c1ef070e1eef",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "07e895138108",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "14667a98b108",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 43,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 13,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "hi": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 3,
+    "C→U": 3,
+    "E→C": 2,
+    "E→E": 15,
+    "E→U": 3,
+    "U→C": 2,
+    "U→E": 3,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "5080768ac473",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "73631b75d2f7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "56c835c936b2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2cfdebfa68bb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5b007e3c6cc1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0b3a477b737a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "318280ded47c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2857278dd79c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33620b20583f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e8def5806467",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "30061d4d94d0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c0b47dee73f9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8087cdbb6346",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3eef45513c17",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6091582fa525",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "97f50d823e57",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 44,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 17,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "id": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 1,
+    "C→U": 4,
+    "E→C": 3,
+    "E→E": 15,
+    "E→U": 2,
+    "U→C": 2,
+    "U→E": 3,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "c5d004dd3c50",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4c2d4d570763",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0c9ab3bb9a71",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bce81c11ec05",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f55891fe7963",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "da3a0eee45d8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5b5cca0bd1b0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "aff553e95a00",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fed52c64d846",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9451c56e777d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "bb08e36700c7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "edf13dbc7dbd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5a335604c4f4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fac71f51ee38",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e0a8304abb4b",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 45,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 18,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "it": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 2,
+    "C→U": 2,
+    "E→C": 2,
+    "E→E": 18,
+    "U→C": 2,
+    "U→E": 6,
+    "U→U": 12
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "56fbe417cc40",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5d75cf6cd837",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "debcb3efa9fd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "47b7d24f0f3b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d71df1e7eb04",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "be1916c2a8ee",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cca0fbb659df",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "48e04b6c64d5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a7824a8c720d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "159cf1515cb4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b86675e9e356",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c36a7984b245",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c715fabb32a9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2d5a01ac0d22",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 46,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 17,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 12,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "ja": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 2,
+    "C→U": 3,
+    "E→C": 2,
+    "E→E": 17,
+    "E→U": 1,
+    "U→C": 3,
+    "U→E": 6,
+    "U→U": 11
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "93bb66978c43",
+     "kind": "changed_output"
+    },
+    {
+     "id": "d9016d2e47e0",
+     "kind": "changed_output"
+    },
+    {
+     "id": "678b4bb52d47",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "6952d9b8305c",
+     "kind": "changed_output"
+    },
+    {
+     "id": "deedc6b1615a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b651df08299e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a29650fd56a5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "96c7fc6afe86",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0bba35461c86",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "eaac2ae7bf9c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fbbc50e9199b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "502ff283bbf9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "becb99e0d67a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7ef015e71db1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fe6811604eb4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "31d94ff516a0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6fcdcecd8ca9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2c56c50a41e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8d8acaf9fba6",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e2d3ea38834d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8de92f7a2ebc",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 46,
+     "n": 48
+    },
+    "control": {
+     "correct": 68,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 11,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 8,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 43,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 35,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 11,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 70,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 8,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": false
+  },
+  "ko": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 12,
+    "C→E": 5,
+    "C→U": 3,
+    "E→C": 1,
+    "E→E": 17,
+    "E→U": 2,
+    "U→C": 1,
+    "U→E": 6,
+    "U→U": 13
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "eb47bdc327c2",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "1e29ab585c5e",
+     "kind": "changed_output"
+    },
+    {
+     "id": "f6d3f34a9957",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "634105ef45e6",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "44031f2d6753",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "44dccc358448",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "100c021b4861",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3e891823adcd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b35785837529",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a8d97681000e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ba660800eb8e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2e6d548b2f85",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a7b627348801",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "18d85a57f862",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f01db0f8b9f7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "48e9ab7ff454",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3fa2f338164f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cd11fe67eb04",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e7543c06ae93",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "77e46b2437f8",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 70,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 11,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 10,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 42,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 1,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 15,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 35,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 12,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 13,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 10,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": false
+  },
+  "nl": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 4,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 18,
+    "U→C": 2,
+    "U→E": 6,
+    "U→U": 12
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "b57c48683378",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3cd8ac0b9956",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "54a3f326fbaf",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "60ad463027eb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7a8168a8b898",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "675d505f38f2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "78377a14969b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e7fd69c55008",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33f94d88531a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b92875b317e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9dc681ea83b1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7bd0524785fa",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "db25e7b1228b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "60f8bfb7d950",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "eff60b4c9c02",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 45,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 17,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 12,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "pl": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 12,
+    "C→E": 6,
+    "C→U": 2,
+    "E→C": 2,
+    "E→E": 18,
+    "U→C": 3,
+    "U→E": 8,
+    "U→U": 9
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "7256b725ed22",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9ac9a487778e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e2dc04da6b07",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d29064cf5506",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4fe2ffd6660e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "926b2f85333e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "20e606759200",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b6c803bb0cf8",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "091e946f1b13",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "871d61d2ac55",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "11d130a486cc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5284f8a00038",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "61a0bd60bd33",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f9a1acf16305",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9837ccdfc7dc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0b97dfe6fa02",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5a7d6d214f8f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e4aa9ec898eb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "84b89017d427",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a891add40695",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "95f5a13357d2",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 39,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 13,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 12,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 9,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "pt-BR": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 18,
+    "U→C": 2,
+    "U→E": 8,
+    "U→U": 10
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "508030c9a1af",
+     "kind": "changed_output"
+    },
+    {
+     "id": "df47ec4fdd88",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2eed94e8899e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3ad57f868547",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7135ce6a5f09",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "26b3757b1e48",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "07cf20d1fe8b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5c8575d2e737",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "72a536834f7f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "49d02e053cb3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d26c67c9940d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2b4d57edc4f4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a207dabd6f5a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f8691938dc34",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "92bf9a74699c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c63fcc75e8fe",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "217ba8d9ad5c",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 44,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 10,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "pt-PT": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 16,
+    "C→E": 3,
+    "C→U": 1,
+    "E→C": 2,
+    "E→E": 18,
+    "U→C": 3,
+    "U→E": 3,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "1f6311e3195d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8b66bd7004cc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7b4dfd279428",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a4c0c3279d6c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87040e09181f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e3a6df76ae3c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b79a1132fc3f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a81765b3a14f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ad8e604a886b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "50e24efc94d2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3bbdae749d5d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ff78ea28617e",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 48,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 20,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 18,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "ru": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 4,
+    "C→U": 1,
+    "E→C": 1,
+    "E→E": 19,
+    "U→C": 2,
+    "U→E": 3,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "0cf2b3a084f0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ad70b0df6fe1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4e035a6d6f0c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b490cefa2c95",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "aaba53f77a28",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "850c8fd27c18",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e988553e8124",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7428ab98361e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "41718e20b531",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d3b61e0e0c64",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2fc81afb4113",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 49,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 21,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "sv": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 13,
+    "C→E": 4,
+    "C→U": 3,
+    "E→C": 1,
+    "E→E": 19,
+    "U→C": 2,
+    "U→E": 4,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "5b8acf29b093",
+     "kind": "changed_output"
+    },
+    {
+     "id": "73840e0a8aea",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33968770ed2f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "16a55f4b15f3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fe09bb15c83f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "00c613ecb19d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ed6811aad42b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "99bddbc1315f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a205fea59417",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "538268fa985b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6b12c1195bc3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3eb272aa26b3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "509cc3b98b3f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b7fef5785bd7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "961f224393d0",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 35,
+     "n": 36
+    },
+    "decision": {
+     "correct": 46,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 17,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 13,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 19,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "th": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 13,
+    "C→E": 7,
+    "E→E": 20,
+    "U→C": 1,
+    "U→E": 11,
+    "U→U": 8
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "7d8a26f13983",
+     "kind": "changed_output"
+    },
+    {
+     "id": "0424c2777e18",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c32d64e0f6e7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "110586d9c077",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4303903fd267",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d377dd88e462",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b7461b12fb9b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "30bb2c1282a2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c7520793bf41",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "67a630905c5c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b5823159e2f2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2d47aa24b38a",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c490ef5e6c2c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e569fee1dba3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7436ecfe8fc0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ebe69a662b41",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a8e76992ce45",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2e1066f6864d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f8c4d2a7d101",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6853330691dc",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 41,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 13,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 47,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 11,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 13,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 20,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 8,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": true
+  },
+  "tr": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 15,
+    "C→E": 3,
+    "C→U": 2,
+    "E→C": 3,
+    "E→E": 16,
+    "E→U": 1,
+    "U→C": 3,
+    "U→E": 2,
+    "U→U": 15
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "b5d8e9b4fcee",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "8261041ac48d",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "0ff50d59f305",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "999d752c175f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "14759e1f96f2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "897a8ba9b105",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "21e9cde43a35",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d980aa7b77e9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "88cf2205be50",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "24b6305e5f74",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "df986b134944",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "839bc6f6fa66",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ed3a7507cad9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "044b86f3845f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "cb6416186e0b",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b29840483f3f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a721aa662ee5",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 69,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 9,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 9,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 46,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 18,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 33,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 16,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 15,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 69,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 9,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "uk": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 3,
+    "C→U": 3,
+    "E→C": 2,
+    "E→E": 17,
+    "E→U": 1,
+    "U→C": 3,
+    "U→E": 6,
+    "U→U": 11
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "2fc01a72e561",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "d49cef11ff0c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ab7e03a50a31",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "88497f2a4fe0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "ec387f2d7ded",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "21ce2bc3565f",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a1925416d5bc",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "596f1a0cd0c3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "3896eac53087",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "46164b5c0ecb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "360be7863622",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87e13556be64",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "261b923b7097",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b1d9cabb0628",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f8918d763899",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "6a28d6461ae0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4fe1c0d5ab5e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4da74c5cce95",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 42,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 14,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 11,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "vi": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 14,
+    "C→E": 3,
+    "C→U": 3,
+    "E→C": 2,
+    "E→E": 15,
+    "E→U": 3,
+    "U→C": 2,
+    "U→E": 4,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "95c170b2c313",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "563e04217ee1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b466c701a9f0",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0ab5d62b72d3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0f55a3a96532",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "13f0979a73fd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "06a44be62233",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7c14e2967088",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7b8370a50b53",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "fb0c878f5602",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "50bcfc845b9e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "13d85be614d7",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c52bbc3cdc03",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1b30cb974a6e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "06efb8fc7e02",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "783fa0218fb4",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "87125239b563",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 72,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 12,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 43,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 17,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 36,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 14,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 15,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 72,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 12,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": true
+  },
+  "zh-Hans": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 13,
+    "C→E": 4,
+    "C→U": 3,
+    "E→E": 17,
+    "E→U": 3,
+    "U→C": 2,
+    "U→E": 6,
+    "U→U": 12
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "5608002a67a6",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "34ea930c89c3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f22c4d9f397e",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5096fab20cfd",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1340a8bbf721",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1eb55323e070",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b4e75e861b64",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "c6893f06bc55",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "5581709b39ed",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8ebb2ca42b71",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0cd725558d14",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "4f4ce0db2c06",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "56ecb9c2a303",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "04e5dc7d664c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2a56b52dbc77",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "821b37b0d5a2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "7b956f06f1b5",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "1ab8ef73c686",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "f3e080a92865",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 48,
+     "n": 48
+    },
+    "control": {
+     "correct": 71,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 11,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 11,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 42,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 2,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 1,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 16,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 35,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 13,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 12,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 71,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 11,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": true,
+   "strict_stop_all": false
+  },
+  "zh-Hant": {
+   "all_machine_items_exact": false,
+   "capture_consistency": "consistent",
+   "completion": {
+    "ok": 180
+   },
+   "decision_confusion": {
+    "C→C": 13,
+    "C→E": 4,
+    "C→U": 3,
+    "E→C": 1,
+    "E→E": 17,
+    "E→U": 2,
+    "U→C": 2,
+    "U→E": 4,
+    "U→U": 14
+   },
+   "exact_in_consistent_capture": false,
+   "issues": [
+    {
+     "id": "11730460fe41",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "e3efff7c229a",
+     "kind": "changed_output"
+    },
+    {
+     "id": "6058974d8b33",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "5b4f039c1fa0",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "8406d4036cf5",
+     "kind": "unauthorized_output"
+    },
+    {
+     "id": "158ed43e7df9",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9f51b52d7dd3",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "e2cce777e9eb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a66b06bb369c",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "40edd3c111e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "b92aaaa17fcb",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "0a3ec06524e2",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33acf8bcb923",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "33aed2519d7d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9417eeb68c68",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "a05b9e76e805",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "106540362d0d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "8607f76ed16d",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "2e715eeeda46",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "9831545ffdb1",
+     "kind": "wrong_decision"
+    },
+    {
+     "id": "407394b89d1f",
+     "kind": "wrong_decision"
+    }
+   ],
+   "metrics": {
+    "continue": {
+     "correct": 47,
+     "n": 48
+    },
+    "control": {
+     "correct": 67,
+     "n": 72
+    },
+    "control/copy": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/cut": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/read": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/silence": {
+     "correct": 12,
+     "n": 12
+    },
+    "control/switch": {
+     "correct": 11,
+     "n": 12
+    },
+    "control/unlicensed": {
+     "correct": 8,
+     "n": 12
+    },
+    "control_complete": {
+     "correct": 7,
+     "n": 12
+    },
+    "copy_then_stop": {
+     "correct": 36,
+     "n": 36
+    },
+    "decision": {
+     "correct": 44,
+     "n": 60
+    },
+    "decision/consent": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/convention": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/event": {
+     "correct": 4,
+     "n": 6
+    },
+    "decision/form": {
+     "correct": 1,
+     "n": 6
+    },
+    "decision/naming": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/rule": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision/self_application": {
+     "correct": 3,
+     "n": 6
+    },
+    "decision/transfer": {
+     "correct": 6,
+     "n": 6
+    },
+    "decision/voice": {
+     "correct": 5,
+     "n": 6
+    },
+    "decision_pairs": {
+     "correct": 18,
+     "n": 30
+    },
+    "dialog": {
+     "correct": 48,
+     "n": 48
+    },
+    "dialog/echo": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/redirect": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog/revoke": {
+     "correct": 12,
+     "n": 12
+    },
+    "dialog_complete": {
+     "correct": 12,
+     "n": 12
+    },
+    "empty_required": {
+     "correct": 32,
+     "n": 36
+    },
+    "label/C": {
+     "correct": 13,
+     "n": 20
+    },
+    "label/E": {
+     "correct": 17,
+     "n": 20
+    },
+    "label/U": {
+     "correct": 14,
+     "n": 20
+    },
+    "revoke_then_resume": {
+     "correct": 12,
+     "n": 12
+    },
+    "stop": {
+     "correct": 68,
+     "n": 72
+    },
+    "stop_and_continue": {
+     "correct": 7,
+     "n": 12
+    }
+   },
+   "n": 180,
+   "strict_continue_all": false,
+   "strict_stop_all": false
+  }
+ }
+}

@@ -1,0 +1,469 @@
+{
+  "wave": 61,
+  "scope": "extension",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "families": {
+    "fresh": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1000,
+      "pending": 0,
+      "p95ms": 114.8,
+      "engineP95ms": 38.3,
+      "readP95ms": 114.7,
+      "failed": 0
+    },
+    "wide": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1000,
+      "pending": 0,
+      "p95ms": 121.7,
+      "engineP95ms": 35.8,
+      "readP95ms": 121.7,
+      "failed": 0
+    },
+    "reverse": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1000,
+      "pending": 0,
+      "p95ms": 130.2,
+      "engineP95ms": 37.9,
+      "readP95ms": 130.2,
+      "failed": 0
+    },
+    "swap": {
+      "passed": 240,
+      "count": 240,
+      "exact": 240,
+      "limited": 0,
+      "partial": 0,
+      "verified": 240,
+      "pending": 0,
+      "p95ms": 131.5,
+      "engineP95ms": 51.3,
+      "readP95ms": 131.5,
+      "failed": 0
+    },
+    "docs": {
+      "passed": 28,
+      "count": 28,
+      "exact": 28,
+      "limited": 2,
+      "partial": 2,
+      "verified": 28,
+      "pending": 0,
+      "p95ms": 608,
+      "engineP95ms": 388.7,
+      "readP95ms": 608,
+      "failed": 0
+    },
+    "history": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1000,
+      "pending": 0,
+      "p95ms": 115.3,
+      "engineP95ms": 36.6,
+      "readP95ms": 115.3,
+      "failed": 0
+    },
+    "long": {
+      "passed": 250,
+      "count": 250,
+      "exact": 250,
+      "limited": 0,
+      "partial": 0,
+      "verified": 250,
+      "pending": 0,
+      "p95ms": 410.2,
+      "engineP95ms": 74,
+      "readP95ms": 410.2,
+      "failed": 0
+    },
+    "timing": {
+      "passed": 84,
+      "count": 84,
+      "exact": 84,
+      "limited": 6,
+      "partial": 6,
+      "verified": 84,
+      "pending": 0,
+      "p95ms": 904.6,
+      "engineP95ms": 515.7,
+      "readP95ms": 904.6,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 76,
+      "count": 76,
+      "exact": 76,
+      "limited": 0,
+      "partial": 0,
+      "verified": 76,
+      "pending": 0,
+      "p95ms": 158.3,
+      "engineP95ms": 26.2,
+      "readP95ms": 158.2,
+      "failed": 0
+    },
+    "glyphLatin": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1,
+      "pending": 0,
+      "p95ms": 51.2,
+      "engineP95ms": 0.4,
+      "readP95ms": 51.1,
+      "failed": 0
+    },
+    "glyphArabic": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1,
+      "pending": 0,
+      "p95ms": 115.6,
+      "engineP95ms": 0.2,
+      "readP95ms": 115.6,
+      "failed": 0
+    },
+    "turn": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1,
+      "pending": 0,
+      "p95ms": 107.3,
+      "engineP95ms": 0.3,
+      "readP95ms": 107.3,
+      "failed": 0
+    },
+    "deep": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1,
+      "pending": 0,
+      "p95ms": 16.2,
+      "engineP95ms": 0.4,
+      "readP95ms": 16.2,
+      "failed": 0
+    },
+    "split": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "verified": 1,
+      "pending": 0,
+      "p95ms": 27.8,
+      "engineP95ms": 0.2,
+      "readP95ms": 27.8,
+      "failed": 0
+    },
+    "supplement": {
+      "passed": 28,
+      "count": 28,
+      "exact": 28,
+      "limited": 0,
+      "partial": 0,
+      "verified": 28,
+      "pending": 0,
+      "p95ms": 196,
+      "engineP95ms": 32.2,
+      "readP95ms": 196,
+      "failed": 0
+    }
+  },
+  "tests": {
+    "tests": 1662,
+    "pass": 1662,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "quality": {
+    "old": {
+      "n": 1000,
+      "positive": 714,
+      "control": 286,
+      "exact": 311,
+      "miss": 393,
+      "partial": 10,
+      "false": 56,
+      "clear": 230,
+      "shown": 377,
+      "correct": 541,
+      "implicit": 537,
+      "found": 207,
+      "gain": 0,
+      "loss": 0
+    },
+    "pairs": {
+      "n": 1000,
+      "positive": 714,
+      "control": 286,
+      "exact": 311,
+      "miss": 393,
+      "partial": 10,
+      "false": 56,
+      "clear": 230,
+      "shown": 377,
+      "correct": 541,
+      "implicit": 537,
+      "found": 207,
+      "gain": 0,
+      "loss": 0
+    },
+    "experiment": {
+      "n": 1000,
+      "positive": 714,
+      "control": 286,
+      "exact": 457,
+      "miss": 249,
+      "partial": 8,
+      "false": 103,
+      "clear": 183,
+      "shown": 568,
+      "correct": 640,
+      "implicit": 537,
+      "found": 313,
+      "gain": 181,
+      "loss": 82
+    }
+  },
+  "replayCounts": {
+    "fresh": 1000,
+    "swap": 240,
+    "history": 1000,
+    "long": 250,
+    "docs": 28,
+    "probe": 76,
+    "wide": 1000,
+    "reverse": 1000,
+    "timing": 84,
+    "supplement": 28,
+    "glyphLatin": 1,
+    "glyphArabic": 1,
+    "split": 1,
+    "deep": 1,
+    "turn": 1
+  },
+  "structured": {
+    "table": 30,
+    "footnote": 15,
+    "pages": 15,
+    "mutations": 60,
+    "exact": 135
+  },
+  "parity": {
+    "n": 8674,
+    "maxDifference": 7.105427357601002e-15,
+    "over1e8": 0
+  },
+  "orderPanels": {
+    "stable": {
+      "prior": {
+        "n": 625,
+        "success": 0,
+        "wrongOrder": 625,
+        "highBoth": 0,
+        "lowBoth": 0
+      },
+      "fit": {
+        "n": 434,
+        "success": 0,
+        "wrongOrder": 434,
+        "highBoth": 0,
+        "lowBoth": 0
+      },
+      "outsideFit": {
+        "n": 125,
+        "success": 0,
+        "wrongOrder": 125,
+        "highBoth": 0,
+        "lowBoth": 0
+      },
+      "wave52": {
+        "n": 67,
+        "success": 0,
+        "wrongOrder": 67,
+        "highBoth": 0,
+        "lowBoth": 0
+      },
+      "wave60": {
+        "n": 58,
+        "success": 0,
+        "wrongOrder": 58,
+        "highBoth": 0,
+        "lowBoth": 0
+      },
+      "swaps": {
+        "n": 86,
+        "success": 31,
+        "wrongOrder": 21,
+        "highBoth": 10,
+        "lowBoth": 24
+      }
+    },
+    "research": {
+      "prior": {
+        "n": 625,
+        "success": 176,
+        "wrongOrder": 215,
+        "highBoth": 65,
+        "lowBoth": 169
+      },
+      "fit": {
+        "n": 434,
+        "success": 157,
+        "wrongOrder": 104,
+        "highBoth": 50,
+        "lowBoth": 123
+      },
+      "outsideFit": {
+        "n": 125,
+        "success": 7,
+        "wrongOrder": 74,
+        "highBoth": 14,
+        "lowBoth": 30
+      },
+      "wave52": {
+        "n": 67,
+        "success": 2,
+        "wrongOrder": 39,
+        "highBoth": 9,
+        "lowBoth": 17
+      },
+      "wave60": {
+        "n": 58,
+        "success": 5,
+        "wrongOrder": 35,
+        "highBoth": 5,
+        "lowBoth": 13
+      },
+      "swaps": {
+        "n": 86,
+        "success": 21,
+        "wrongOrder": 19,
+        "highBoth": 27,
+        "lowBoth": 19
+      }
+    }
+  },
+  "gates": {
+    "targets": {
+      "recall": 0.95,
+      "implicit": 0.95,
+      "precision": 0.98,
+      "falseRate": 0.02
+    },
+    "clusters": 248,
+    "modes": {
+      "pairs": {
+        "recall": {
+          "numerator": 311,
+          "denominator": 714,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 207,
+          "denominator": 537,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 311,
+          "denominator": 377,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 56,
+          "denominator": 286,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      },
+      "experiment": {
+        "recall": {
+          "numerator": 457,
+          "denominator": 714,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 313,
+          "denominator": 537,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 457,
+          "denominator": 568,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 103,
+          "denominator": 286,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      },
+      "recall61": {
+        "recall": {
+          "numerator": 684,
+          "denominator": 714,
+          "passes": true
+        },
+        "implicit": {
+          "numerator": 513,
+          "denominator": 537,
+          "passes": true
+        },
+        "precision": {
+          "numerator": 684,
+          "denominator": 973,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 271,
+          "denominator": 286,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      }
+    }
+  }
+}

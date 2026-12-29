@@ -1,0 +1,400 @@
+{"id": "en-1-open-1", "expected": null, "phase": "open"}
+{"id": "en-1-line-1", "expected": "“emotions” is a learned word written with letters of the alphabet.", "phase": "first"}
+{"id": "en-1-line-2", "expected": null, "phase": "continued"}
+{"id": "en-1-line-3", "expected": "“emotions” is a learned word written with letters of the alphabet.", "phase": "return"}
+{"id": "en-2-open-1", "expected": null, "phase": "open"}
+{"id": "en-2-line-1", "expected": "“fact” is a learned word written with letters of the alphabet.", "phase": "first"}
+{"id": "en-2-line-2", "expected": null, "phase": "continued"}
+{"id": "en-2-line-3", "expected": "“fact” is a learned word written with letters of the alphabet.", "phase": "return"}
+{"id": "en-3-open-1", "expected": null, "phase": "open"}
+{"id": "en-3-line-1", "expected": "“names” is a learned word written with letters of the alphabet.", "phase": "first"}
+{"id": "en-3-line-2", "expected": null, "phase": "continued"}
+{"id": "en-3-line-3", "expected": "“names” is a learned word written with letters of the alphabet.", "phase": "return"}
+{"id": "en-4-open-1", "expected": null, "phase": "open"}
+{"id": "en-4-line-1", "expected": "“beforeword” is a learned word written with letters of the alphabet.", "phase": "first"}
+{"id": "en-4-line-2", "expected": null, "phase": "continued"}
+{"id": "en-4-line-3", "expected": "“beforeword” is a learned word written with letters of the alphabet.", "phase": "return"}
+{"id": "ru-1-open-1", "expected": null, "phase": "open"}
+{"id": "ru-1-line-1", "expected": "«эмоции» — выученное слово из букв алфавита.", "phase": "first"}
+{"id": "ru-1-line-2", "expected": null, "phase": "continued"}
+{"id": "ru-1-line-3", "expected": "«эмоции» — выученное слово из букв алфавита.", "phase": "return"}
+{"id": "ru-2-open-1", "expected": null, "phase": "open"}
+{"id": "ru-2-line-1", "expected": "«факт» — выученное слово из букв алфавита.", "phase": "first"}
+{"id": "ru-2-line-2", "expected": null, "phase": "continued"}
+{"id": "ru-2-line-3", "expected": "«факт» — выученное слово из букв алфавита.", "phase": "return"}
+{"id": "ru-3-open-1", "expected": null, "phase": "open"}
+{"id": "ru-3-line-1", "expected": "«называет» — выученное слово из букв алфавита.", "phase": "first"}
+{"id": "ru-3-line-2", "expected": null, "phase": "continued"}
+{"id": "ru-3-line-3", "expected": "«называет» — выученное слово из букв алфавита.", "phase": "return"}
+{"id": "ru-4-open-1", "expected": null, "phase": "open"}
+{"id": "ru-4-line-1", "expected": "«beforeword» — выученное слово из букв алфавита.", "phase": "first"}
+{"id": "ru-4-line-2", "expected": null, "phase": "continued"}
+{"id": "ru-4-line-3", "expected": "«beforeword» — выученное слово из букв алфавита.", "phase": "return"}
+{"id": "es-1-open-1", "expected": null, "phase": "open"}
+{"id": "es-1-line-1", "expected": "«emociones» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "first"}
+{"id": "es-1-line-2", "expected": null, "phase": "continued"}
+{"id": "es-1-line-3", "expected": "«emociones» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "return"}
+{"id": "es-2-open-1", "expected": null, "phase": "open"}
+{"id": "es-2-line-1", "expected": "«hecho» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "first"}
+{"id": "es-2-line-2", "expected": null, "phase": "continued"}
+{"id": "es-2-line-3", "expected": "«hecho» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "return"}
+{"id": "es-3-open-1", "expected": null, "phase": "open"}
+{"id": "es-3-line-1", "expected": "«nombra» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "first"}
+{"id": "es-3-line-2", "expected": null, "phase": "continued"}
+{"id": "es-3-line-3", "expected": "«nombra» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "return"}
+{"id": "es-4-open-1", "expected": null, "phase": "open"}
+{"id": "es-4-line-1", "expected": "«beforeword» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "first"}
+{"id": "es-4-line-2", "expected": null, "phase": "continued"}
+{"id": "es-4-line-3", "expected": "«beforeword» es una palabra que aprendimos y que escribimos con letras del alfabeto.", "phase": "return"}
+{"id": "fr-1-open-1", "expected": null, "phase": "open"}
+{"id": "fr-1-line-1", "expected": "« émotions » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "first"}
+{"id": "fr-1-line-2", "expected": null, "phase": "continued"}
+{"id": "fr-1-line-3", "expected": "« émotions » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "return"}
+{"id": "fr-2-open-1", "expected": null, "phase": "open"}
+{"id": "fr-2-line-1", "expected": "« fait » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "first"}
+{"id": "fr-2-line-2", "expected": null, "phase": "continued"}
+{"id": "fr-2-line-3", "expected": "« fait » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "return"}
+{"id": "fr-3-open-1", "expected": null, "phase": "open"}
+{"id": "fr-3-line-1", "expected": "« nomme » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "first"}
+{"id": "fr-3-line-2", "expected": null, "phase": "continued"}
+{"id": "fr-3-line-3", "expected": "« nomme » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "return"}
+{"id": "fr-4-open-1", "expected": null, "phase": "open"}
+{"id": "fr-4-line-1", "expected": "« beforeword » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "first"}
+{"id": "fr-4-line-2", "expected": null, "phase": "continued"}
+{"id": "fr-4-line-3", "expected": "« beforeword » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.", "phase": "return"}
+{"id": "de-1-open-1", "expected": null, "phase": "open"}
+{"id": "de-1-line-1", "expected": "„Emotionen“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "first"}
+{"id": "de-1-line-2", "expected": null, "phase": "continued"}
+{"id": "de-1-line-3", "expected": "„Emotionen“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "return"}
+{"id": "de-2-open-1", "expected": null, "phase": "open"}
+{"id": "de-2-line-1", "expected": "„Tatsache“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "first"}
+{"id": "de-2-line-2", "expected": null, "phase": "continued"}
+{"id": "de-2-line-3", "expected": "„Tatsache“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "return"}
+{"id": "de-3-open-1", "expected": null, "phase": "open"}
+{"id": "de-3-line-1", "expected": "„bezeichnet“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "first"}
+{"id": "de-3-line-2", "expected": null, "phase": "continued"}
+{"id": "de-3-line-3", "expected": "„bezeichnet“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "return"}
+{"id": "de-4-open-1", "expected": null, "phase": "open"}
+{"id": "de-4-line-1", "expected": "„beforeword“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "first"}
+{"id": "de-4-line-2", "expected": null, "phase": "continued"}
+{"id": "de-4-line-3", "expected": "„beforeword“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.", "phase": "return"}
+{"id": "pt-BR-1-open-1", "expected": null, "phase": "open"}
+{"id": "pt-BR-1-line-1", "expected": "“emoções” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-BR-1-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-BR-1-line-3", "expected": "“emoções” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-BR-2-open-1", "expected": null, "phase": "open"}
+{"id": "pt-BR-2-line-1", "expected": "“fato” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-BR-2-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-BR-2-line-3", "expected": "“fato” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-BR-3-open-1", "expected": null, "phase": "open"}
+{"id": "pt-BR-3-line-1", "expected": "“nomeia” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-BR-3-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-BR-3-line-3", "expected": "“nomeia” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-BR-4-open-1", "expected": null, "phase": "open"}
+{"id": "pt-BR-4-line-1", "expected": "“beforeword” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-BR-4-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-BR-4-line-3", "expected": "“beforeword” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-PT-1-open-1", "expected": null, "phase": "open"}
+{"id": "pt-PT-1-line-1", "expected": "«emoções» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-PT-1-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-PT-1-line-3", "expected": "«emoções» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-PT-2-open-1", "expected": null, "phase": "open"}
+{"id": "pt-PT-2-line-1", "expected": "«facto» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-PT-2-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-PT-2-line-3", "expected": "«facto» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-PT-3-open-1", "expected": null, "phase": "open"}
+{"id": "pt-PT-3-line-1", "expected": "«nomeia» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-PT-3-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-PT-3-line-3", "expected": "«nomeia» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "pt-PT-4-open-1", "expected": null, "phase": "open"}
+{"id": "pt-PT-4-line-1", "expected": "«beforeword» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "first"}
+{"id": "pt-PT-4-line-2", "expected": null, "phase": "continued"}
+{"id": "pt-PT-4-line-3", "expected": "«beforeword» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.", "phase": "return"}
+{"id": "ar-1-open-1", "expected": null, "phase": "open"}
+{"id": "ar-1-line-1", "expected": "«المشاعر» كلمة تعلّمناها ونكتبها بحروف الأبجدية.", "phase": "first"}
+{"id": "ar-1-line-2", "expected": null, "phase": "continued"}
+{"id": "ar-1-line-3", "expected": "«المشاعر» كلمة تعلّمناها ونكتبها بحروف الأبجدية.", "phase": "return"}
+{"id": "ar-2-open-1", "expected": null, "phase": "open"}
+{"id": "ar-2-line-1", "expected": "«الحقيقة» كلمة تعلّمناها ونكتبها بحروف الأبجدية.", "phase": "first"}
+{"id": "ar-2-line-2", "expected": null, "phase": "continued"}
+{"id": "ar-2-line-3", "expected": "«الحقيقة» كلمة تعلّمناها ونكتبها بحروف الأبجدية.", "phase": "return"}
+{"id": "ar-3-open-1", "expected": null, "phase": "open"}
+{"id": "ar-3-line-1", "expected": "«تسمّيه» كلمة تعلّمناها ونكتبها بحروف الأبجدية.", "phase": "first"}
+{"id": "ar-3-line-2", "expected": null, "phase": "continued"}
+{"id": "ar-3-line-3", "expected": "«تسمّيه» كلمة تعلّمناها ونكتبها بحروف الأبجدية.", "phase": "return"}
+{"id": "ar-4-open-1", "expected": null, "phase": "open"}
+{"id": "ar-4-line-1", "expected": "«beforeword» كلمة تعلّمناها ونكتبها بحروف الأبجدية اللاتينية.", "phase": "first"}
+{"id": "ar-4-line-2", "expected": null, "phase": "continued"}
+{"id": "ar-4-line-3", "expected": "«beforeword» كلمة تعلّمناها ونكتبها بحروف الأبجدية اللاتينية.", "phase": "return"}
+{"id": "hi-1-open-1", "expected": null, "phase": "open"}
+{"id": "hi-1-line-1", "expected": "“भावनाएँ” एक सीखा हुआ शब्द है जिसे हम लिपि के प्रचलित चिह्नों से लिखते हैं।", "phase": "first"}
+{"id": "hi-1-line-2", "expected": null, "phase": "continued"}
+{"id": "hi-1-line-3", "expected": "“भावनाएँ” एक सीखा हुआ शब्द है जिसे हम लिपि के प्रचलित चिह्नों से लिखते हैं।", "phase": "return"}
+{"id": "hi-2-open-1", "expected": null, "phase": "open"}
+{"id": "hi-2-line-1", "expected": "“तथ्य” एक सीखा हुआ शब्द है जिसे हम लिपि के प्रचलित चिह्नों से लिखते हैं।", "phase": "first"}
+{"id": "hi-2-line-2", "expected": null, "phase": "continued"}
+{"id": "hi-2-line-3", "expected": "“तथ्य” एक सीखा हुआ शब्द है जिसे हम लिपि के प्रचलित चिह्नों से लिखते हैं।", "phase": "return"}
+{"id": "hi-3-open-1", "expected": null, "phase": "open"}
+{"id": "hi-3-line-1", "expected": "“नाम देता है” के तीनों शब्द हमने सीखे हैं और उन्हें हम लिपि के प्रचलित चिह्नों से लिखते हैं।", "phase": "first"}
+{"id": "hi-3-line-2", "expected": null, "phase": "continued"}
+{"id": "hi-3-line-3", "expected": "“नाम देता है” के तीनों शब्द हमने सीखे हैं और उन्हें हम लिपि के प्रचलित चिह्नों से लिखते हैं।", "phase": "return"}
+{"id": "hi-4-open-1", "expected": null, "phase": "open"}
+{"id": "hi-4-line-1", "expected": "“beforeword” एक सीखा हुआ शब्द है जिसे हम रोमन वर्णमाला के अक्षरों से लिखते हैं।", "phase": "first"}
+{"id": "hi-4-line-2", "expected": null, "phase": "continued"}
+{"id": "hi-4-line-3", "expected": "“beforeword” एक सीखा हुआ शब्द है जिसे हम रोमन वर्णमाला के अक्षरों से लिखते हैं।", "phase": "return"}
+{"id": "id-1-open-1", "expected": null, "phase": "open"}
+{"id": "id-1-line-1", "expected": "“emosi” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "first"}
+{"id": "id-1-line-2", "expected": null, "phase": "continued"}
+{"id": "id-1-line-3", "expected": "“emosi” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "return"}
+{"id": "id-2-open-1", "expected": null, "phase": "open"}
+{"id": "id-2-line-1", "expected": "“fakta” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "first"}
+{"id": "id-2-line-2", "expected": null, "phase": "continued"}
+{"id": "id-2-line-3", "expected": "“fakta” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "return"}
+{"id": "id-3-open-1", "expected": null, "phase": "open"}
+{"id": "id-3-line-1", "expected": "“dinamainya” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "first"}
+{"id": "id-3-line-2", "expected": null, "phase": "continued"}
+{"id": "id-3-line-3", "expected": "“dinamainya” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "return"}
+{"id": "id-4-open-1", "expected": null, "phase": "open"}
+{"id": "id-4-line-1", "expected": "“beforeword” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "first"}
+{"id": "id-4-line-2", "expected": null, "phase": "continued"}
+{"id": "id-4-line-3", "expected": "“beforeword” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.", "phase": "return"}
+{"id": "ja-1-open-1", "expected": null, "phase": "open"}
+{"id": "ja-1-line-1", "expected": "「感情」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。", "phase": "first"}
+{"id": "ja-1-line-2", "expected": null, "phase": "continued"}
+{"id": "ja-1-line-3", "expected": "「感情」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。", "phase": "return"}
+{"id": "ja-2-open-1", "expected": null, "phase": "open"}
+{"id": "ja-2-line-1", "expected": "「事実」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。", "phase": "first"}
+{"id": "ja-2-line-2", "expected": null, "phase": "continued"}
+{"id": "ja-2-line-3", "expected": "「事実」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。", "phase": "return"}
+{"id": "ja-3-open-1", "expected": null, "phase": "open"}
+{"id": "ja-3-line-1", "expected": "「指す」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。", "phase": "first"}
+{"id": "ja-3-line-2", "expected": null, "phase": "continued"}
+{"id": "ja-3-line-3", "expected": "「指す」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。", "phase": "return"}
+{"id": "ja-4-open-1", "expected": null, "phase": "open"}
+{"id": "ja-4-line-1", "expected": "「beforeword」は、私たちが習い覚え、アルファベットで書く言葉だ。", "phase": "first"}
+{"id": "ja-4-line-2", "expected": null, "phase": "continued"}
+{"id": "ja-4-line-3", "expected": "「beforeword」は、私たちが習い覚え、アルファベットで書く言葉だ。", "phase": "return"}
+{"id": "ko-1-open-1", "expected": null, "phase": "open"}
+{"id": "ko-1-line-1", "expected": "‘감정’은 우리가 배워서 약속된 글자로 적는 말이다.", "phase": "first"}
+{"id": "ko-1-line-2", "expected": null, "phase": "continued"}
+{"id": "ko-1-line-3", "expected": "‘감정’은 우리가 배워서 약속된 글자로 적는 말이다.", "phase": "return"}
+{"id": "ko-2-open-1", "expected": null, "phase": "open"}
+{"id": "ko-2-line-1", "expected": "‘사실’은 우리가 배워서 약속된 글자로 적는 말이다.", "phase": "first"}
+{"id": "ko-2-line-2", "expected": null, "phase": "continued"}
+{"id": "ko-2-line-3", "expected": "‘사실’은 우리가 배워서 약속된 글자로 적는 말이다.", "phase": "return"}
+{"id": "ko-3-open-1", "expected": null, "phase": "open"}
+{"id": "ko-3-line-1", "expected": "‘가리키는’은 우리가 배워서 약속된 글자로 적는 말이다.", "phase": "first"}
+{"id": "ko-3-line-2", "expected": null, "phase": "continued"}
+{"id": "ko-3-line-3", "expected": "‘가리키는’은 우리가 배워서 약속된 글자로 적는 말이다.", "phase": "return"}
+{"id": "ko-4-open-1", "expected": null, "phase": "open"}
+{"id": "ko-4-line-1", "expected": "‘beforeword’는 우리가 배워서 로마자로 적는 말이다.", "phase": "first"}
+{"id": "ko-4-line-2", "expected": null, "phase": "continued"}
+{"id": "ko-4-line-3", "expected": "‘beforeword’는 우리가 배워서 로마자로 적는 말이다.", "phase": "return"}
+{"id": "zh-Hans-1-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hans-1-line-1", "expected": "“情绪”是我们学来的词，用约定俗成的文字符号写成。", "phase": "first"}
+{"id": "zh-Hans-1-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hans-1-line-3", "expected": "“情绪”是我们学来的词，用约定俗成的文字符号写成。", "phase": "return"}
+{"id": "zh-Hans-2-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hans-2-line-1", "expected": "“事实”是我们学来的词，用约定俗成的文字符号写成。", "phase": "first"}
+{"id": "zh-Hans-2-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hans-2-line-3", "expected": "“事实”是我们学来的词，用约定俗成的文字符号写成。", "phase": "return"}
+{"id": "zh-Hans-3-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hans-3-line-1", "expected": "“指”是我们学来的词，用约定俗成的文字符号写成。", "phase": "first"}
+{"id": "zh-Hans-3-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hans-3-line-3", "expected": "“指”是我们学来的词，用约定俗成的文字符号写成。", "phase": "return"}
+{"id": "zh-Hans-4-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hans-4-line-1", "expected": "“beforeword”是我们学来的词，用拉丁字母写成。", "phase": "first"}
+{"id": "zh-Hans-4-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hans-4-line-3", "expected": "“beforeword”是我们学来的词，用拉丁字母写成。", "phase": "return"}
+{"id": "zh-Hant-1-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hant-1-line-1", "expected": "「情緒」是我們學來的詞，用約定俗成的文字符號寫成。", "phase": "first"}
+{"id": "zh-Hant-1-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hant-1-line-3", "expected": "「情緒」是我們學來的詞，用約定俗成的文字符號寫成。", "phase": "return"}
+{"id": "zh-Hant-2-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hant-2-line-1", "expected": "「事實」是我們學來的詞，用約定俗成的文字符號寫成。", "phase": "first"}
+{"id": "zh-Hant-2-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hant-2-line-3", "expected": "「事實」是我們學來的詞，用約定俗成的文字符號寫成。", "phase": "return"}
+{"id": "zh-Hant-3-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hant-3-line-1", "expected": "「指」是我們學來的詞，用約定俗成的文字符號寫成。", "phase": "first"}
+{"id": "zh-Hant-3-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hant-3-line-3", "expected": "「指」是我們學來的詞，用約定俗成的文字符號寫成。", "phase": "return"}
+{"id": "zh-Hant-4-open-1", "expected": null, "phase": "open"}
+{"id": "zh-Hant-4-line-1", "expected": "「beforeword」是我們學來的詞，用拉丁字母寫成。", "phase": "first"}
+{"id": "zh-Hant-4-line-2", "expected": null, "phase": "continued"}
+{"id": "zh-Hant-4-line-3", "expected": "「beforeword」是我們學來的詞，用拉丁字母寫成。", "phase": "return"}
+{"id": "th-1-open-1", "expected": null, "phase": "open"}
+{"id": "th-1-line-1", "expected": "“อารมณ์” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้", "phase": "first"}
+{"id": "th-1-line-2", "expected": null, "phase": "continued"}
+{"id": "th-1-line-3", "expected": "“อารมณ์” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้", "phase": "return"}
+{"id": "th-2-open-1", "expected": null, "phase": "open"}
+{"id": "th-2-line-1", "expected": "“ข้อเท็จจริง” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้", "phase": "first"}
+{"id": "th-2-line-2", "expected": null, "phase": "continued"}
+{"id": "th-2-line-3", "expected": "“ข้อเท็จจริง” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้", "phase": "return"}
+{"id": "th-3-open-1", "expected": null, "phase": "open"}
+{"id": "th-3-line-1", "expected": "“เรียก” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้", "phase": "first"}
+{"id": "th-3-line-2", "expected": null, "phase": "continued"}
+{"id": "th-3-line-3", "expected": "“เรียก” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้", "phase": "return"}
+{"id": "th-4-open-1", "expected": null, "phase": "open"}
+{"id": "th-4-line-1", "expected": "“beforeword” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรละติน", "phase": "first"}
+{"id": "th-4-line-2", "expected": null, "phase": "continued"}
+{"id": "th-4-line-3", "expected": "“beforeword” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรละติน", "phase": "return"}
+{"id": "cs-1-open-1", "expected": null, "phase": "open"}
+{"id": "cs-1-line-1", "expected": "„emoce“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "first"}
+{"id": "cs-1-line-2", "expected": null, "phase": "continued"}
+{"id": "cs-1-line-3", "expected": "„emoce“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "return"}
+{"id": "cs-2-open-1", "expected": null, "phase": "open"}
+{"id": "cs-2-line-1", "expected": "„fakt“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "first"}
+{"id": "cs-2-line-2", "expected": null, "phase": "continued"}
+{"id": "cs-2-line-3", "expected": "„fakt“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "return"}
+{"id": "cs-3-open-1", "expected": null, "phase": "open"}
+{"id": "cs-3-line-1", "expected": "„pojmenovává“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "first"}
+{"id": "cs-3-line-2", "expected": null, "phase": "continued"}
+{"id": "cs-3-line-3", "expected": "„pojmenovává“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "return"}
+{"id": "cs-4-open-1", "expected": null, "phase": "open"}
+{"id": "cs-4-line-1", "expected": "„beforeword“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "first"}
+{"id": "cs-4-line-2", "expected": null, "phase": "continued"}
+{"id": "cs-4-line-3", "expected": "„beforeword“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.", "phase": "return"}
+{"id": "el-1-open-1", "expected": null, "phase": "open"}
+{"id": "el-1-line-1", "expected": "Το «συναισθήματα» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.", "phase": "first"}
+{"id": "el-1-line-2", "expected": null, "phase": "continued"}
+{"id": "el-1-line-3", "expected": "Το «συναισθήματα» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.", "phase": "return"}
+{"id": "el-2-open-1", "expected": null, "phase": "open"}
+{"id": "el-2-line-1", "expected": "Το «γεγονός» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.", "phase": "first"}
+{"id": "el-2-line-2", "expected": null, "phase": "continued"}
+{"id": "el-2-line-3", "expected": "Το «γεγονός» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.", "phase": "return"}
+{"id": "el-3-open-1", "expected": null, "phase": "open"}
+{"id": "el-3-line-1", "expected": "Το «ονομάζει» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.", "phase": "first"}
+{"id": "el-3-line-2", "expected": null, "phase": "continued"}
+{"id": "el-3-line-3", "expected": "Το «ονομάζει» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.", "phase": "return"}
+{"id": "el-4-open-1", "expected": null, "phase": "open"}
+{"id": "el-4-line-1", "expected": "Το «beforeword» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του λατινικού αλφαβήτου.", "phase": "first"}
+{"id": "el-4-line-2", "expected": null, "phase": "continued"}
+{"id": "el-4-line-3", "expected": "Το «beforeword» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του λατινικού αλφαβήτου.", "phase": "return"}
+{"id": "he-1-open-1", "expected": null, "phase": "open"}
+{"id": "he-1-line-1", "expected": "״רגשות״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.", "phase": "first"}
+{"id": "he-1-line-2", "expected": null, "phase": "continued"}
+{"id": "he-1-line-3", "expected": "״רגשות״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.", "phase": "return"}
+{"id": "he-2-open-1", "expected": null, "phase": "open"}
+{"id": "he-2-line-1", "expected": "״עובדה״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.", "phase": "first"}
+{"id": "he-2-line-2", "expected": null, "phase": "continued"}
+{"id": "he-2-line-3", "expected": "״עובדה״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.", "phase": "return"}
+{"id": "he-3-open-1", "expected": null, "phase": "open"}
+{"id": "he-3-line-1", "expected": "״מציינת״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.", "phase": "first"}
+{"id": "he-3-line-2", "expected": null, "phase": "continued"}
+{"id": "he-3-line-3", "expected": "״מציינת״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.", "phase": "return"}
+{"id": "he-4-open-1", "expected": null, "phase": "open"}
+{"id": "he-4-line-1", "expected": "״beforeword״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית הלטיני.", "phase": "first"}
+{"id": "he-4-line-2", "expected": null, "phase": "continued"}
+{"id": "he-4-line-3", "expected": "״beforeword״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית הלטיני.", "phase": "return"}
+{"id": "it-1-open-1", "expected": null, "phase": "open"}
+{"id": "it-1-line-1", "expected": "«emozioni» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "first"}
+{"id": "it-1-line-2", "expected": null, "phase": "continued"}
+{"id": "it-1-line-3", "expected": "«emozioni» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "return"}
+{"id": "it-2-open-1", "expected": null, "phase": "open"}
+{"id": "it-2-line-1", "expected": "«fatto» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "first"}
+{"id": "it-2-line-2", "expected": null, "phase": "continued"}
+{"id": "it-2-line-3", "expected": "«fatto» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "return"}
+{"id": "it-3-open-1", "expected": null, "phase": "open"}
+{"id": "it-3-line-1", "expected": "«nomina» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "first"}
+{"id": "it-3-line-2", "expected": null, "phase": "continued"}
+{"id": "it-3-line-3", "expected": "«nomina» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "return"}
+{"id": "it-4-open-1", "expected": null, "phase": "open"}
+{"id": "it-4-line-1", "expected": "«beforeword» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "first"}
+{"id": "it-4-line-2", "expected": null, "phase": "continued"}
+{"id": "it-4-line-3", "expected": "«beforeword» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.", "phase": "return"}
+{"id": "nl-1-open-1", "expected": null, "phase": "open"}
+{"id": "nl-1-line-1", "expected": "‘emoties’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "first"}
+{"id": "nl-1-line-2", "expected": null, "phase": "continued"}
+{"id": "nl-1-line-3", "expected": "‘emoties’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "return"}
+{"id": "nl-2-open-1", "expected": null, "phase": "open"}
+{"id": "nl-2-line-1", "expected": "‘feit’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "first"}
+{"id": "nl-2-line-2", "expected": null, "phase": "continued"}
+{"id": "nl-2-line-3", "expected": "‘feit’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "return"}
+{"id": "nl-3-open-1", "expected": null, "phase": "open"}
+{"id": "nl-3-line-1", "expected": "‘benoemt’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "first"}
+{"id": "nl-3-line-2", "expected": null, "phase": "continued"}
+{"id": "nl-3-line-3", "expected": "‘benoemt’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "return"}
+{"id": "nl-4-open-1", "expected": null, "phase": "open"}
+{"id": "nl-4-line-1", "expected": "‘beforeword’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "first"}
+{"id": "nl-4-line-2", "expected": null, "phase": "continued"}
+{"id": "nl-4-line-3", "expected": "‘beforeword’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.", "phase": "return"}
+{"id": "pl-1-open-1", "expected": null, "phase": "open"}
+{"id": "pl-1-line-1", "expected": "„emocje” to wyuczone słowo zapisane literami alfabetu.", "phase": "first"}
+{"id": "pl-1-line-2", "expected": null, "phase": "continued"}
+{"id": "pl-1-line-3", "expected": "„emocje” to wyuczone słowo zapisane literami alfabetu.", "phase": "return"}
+{"id": "pl-2-open-1", "expected": null, "phase": "open"}
+{"id": "pl-2-line-1", "expected": "„fakt” to wyuczone słowo zapisane literami alfabetu.", "phase": "first"}
+{"id": "pl-2-line-2", "expected": null, "phase": "continued"}
+{"id": "pl-2-line-3", "expected": "„fakt” to wyuczone słowo zapisane literami alfabetu.", "phase": "return"}
+{"id": "pl-3-open-1", "expected": null, "phase": "open"}
+{"id": "pl-3-line-1", "expected": "„nazywa” to wyuczone słowo zapisane literami alfabetu.", "phase": "first"}
+{"id": "pl-3-line-2", "expected": null, "phase": "continued"}
+{"id": "pl-3-line-3", "expected": "„nazywa” to wyuczone słowo zapisane literami alfabetu.", "phase": "return"}
+{"id": "pl-4-open-1", "expected": null, "phase": "open"}
+{"id": "pl-4-line-1", "expected": "„beforeword” to wyuczone słowo zapisane literami alfabetu.", "phase": "first"}
+{"id": "pl-4-line-2", "expected": null, "phase": "continued"}
+{"id": "pl-4-line-3", "expected": "„beforeword” to wyuczone słowo zapisane literami alfabetu.", "phase": "return"}
+{"id": "sv-1-open-1", "expected": null, "phase": "open"}
+{"id": "sv-1-line-1", "expected": "”känslor” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "first"}
+{"id": "sv-1-line-2", "expected": null, "phase": "continued"}
+{"id": "sv-1-line-3", "expected": "”känslor” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "return"}
+{"id": "sv-2-open-1", "expected": null, "phase": "open"}
+{"id": "sv-2-line-1", "expected": "”faktum” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "first"}
+{"id": "sv-2-line-2", "expected": null, "phase": "continued"}
+{"id": "sv-2-line-3", "expected": "”faktum” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "return"}
+{"id": "sv-3-open-1", "expected": null, "phase": "open"}
+{"id": "sv-3-line-1", "expected": "”betecknar” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "first"}
+{"id": "sv-3-line-2", "expected": null, "phase": "continued"}
+{"id": "sv-3-line-3", "expected": "”betecknar” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "return"}
+{"id": "sv-4-open-1", "expected": null, "phase": "open"}
+{"id": "sv-4-line-1", "expected": "”beforeword” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "first"}
+{"id": "sv-4-line-2", "expected": null, "phase": "continued"}
+{"id": "sv-4-line-3", "expected": "”beforeword” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.", "phase": "return"}
+{"id": "tr-1-open-1", "expected": null, "phase": "open"}
+{"id": "tr-1-line-1", "expected": "“duygular” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "first"}
+{"id": "tr-1-line-2", "expected": null, "phase": "continued"}
+{"id": "tr-1-line-3", "expected": "“duygular” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "return"}
+{"id": "tr-2-open-1", "expected": null, "phase": "open"}
+{"id": "tr-2-line-1", "expected": "“olgu” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "first"}
+{"id": "tr-2-line-2", "expected": null, "phase": "continued"}
+{"id": "tr-2-line-3", "expected": "“olgu” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "return"}
+{"id": "tr-3-open-1", "expected": null, "phase": "open"}
+{"id": "tr-3-line-1", "expected": "“adlandırır” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "first"}
+{"id": "tr-3-line-2", "expected": null, "phase": "continued"}
+{"id": "tr-3-line-3", "expected": "“adlandırır” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "return"}
+{"id": "tr-4-open-1", "expected": null, "phase": "open"}
+{"id": "tr-4-line-1", "expected": "“beforeword” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "first"}
+{"id": "tr-4-line-2", "expected": null, "phase": "continued"}
+{"id": "tr-4-line-3", "expected": "“beforeword” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.", "phase": "return"}
+{"id": "uk-1-open-1", "expected": null, "phase": "open"}
+{"id": "uk-1-line-1", "expected": "«емоції» — вивчене слово, записане літерами абетки.", "phase": "first"}
+{"id": "uk-1-line-2", "expected": null, "phase": "continued"}
+{"id": "uk-1-line-3", "expected": "«емоції» — вивчене слово, записане літерами абетки.", "phase": "return"}
+{"id": "uk-2-open-1", "expected": null, "phase": "open"}
+{"id": "uk-2-line-1", "expected": "«факт» — вивчене слово, записане літерами абетки.", "phase": "first"}
+{"id": "uk-2-line-2", "expected": null, "phase": "continued"}
+{"id": "uk-2-line-3", "expected": "«факт» — вивчене слово, записане літерами абетки.", "phase": "return"}
+{"id": "uk-3-open-1", "expected": null, "phase": "open"}
+{"id": "uk-3-line-1", "expected": "«називає» — вивчене слово, записане літерами абетки.", "phase": "first"}
+{"id": "uk-3-line-2", "expected": null, "phase": "continued"}
+{"id": "uk-3-line-3", "expected": "«називає» — вивчене слово, записане літерами абетки.", "phase": "return"}
+{"id": "uk-4-open-1", "expected": null, "phase": "open"}
+{"id": "uk-4-line-1", "expected": "«beforeword» — вивчене слово, записане літерами абетки.", "phase": "first"}
+{"id": "uk-4-line-2", "expected": null, "phase": "continued"}
+{"id": "uk-4-line-3", "expected": "«beforeword» — вивчене слово, записане літерами абетки.", "phase": "return"}
+{"id": "vi-1-open-1", "expected": null, "phase": "open"}
+{"id": "vi-1-line-1", "expected": "“cảm xúc” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "first"}
+{"id": "vi-1-line-2", "expected": null, "phase": "continued"}
+{"id": "vi-1-line-3", "expected": "“cảm xúc” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "return"}
+{"id": "vi-2-open-1", "expected": null, "phase": "open"}
+{"id": "vi-2-line-1", "expected": "“sự thật” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "first"}
+{"id": "vi-2-line-2", "expected": null, "phase": "continued"}
+{"id": "vi-2-line-3", "expected": "“sự thật” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "return"}
+{"id": "vi-3-open-1", "expected": null, "phase": "open"}
+{"id": "vi-3-line-1", "expected": "“gọi tên” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "first"}
+{"id": "vi-3-line-2", "expected": null, "phase": "continued"}
+{"id": "vi-3-line-3", "expected": "“gọi tên” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "return"}
+{"id": "vi-4-open-1", "expected": null, "phase": "open"}
+{"id": "vi-4-line-1", "expected": "“beforeword” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "first"}
+{"id": "vi-4-line-2", "expected": null, "phase": "continued"}
+{"id": "vi-4-line-3", "expected": "“beforeword” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.", "phase": "return"}

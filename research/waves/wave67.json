@@ -1,0 +1,124 @@
+{
+  "wave": 67,
+  "scope": "jsdom-panel",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "corpus": {
+    "cases": 1000,
+    "sources": 260,
+    "locales": 15,
+    "earlierCases": 14000,
+    "uniqueAfterComparison": 1000,
+    "priorExactOrFoldedMatches": 0,
+    "matchingUrlCases": 0,
+    "casesWithCRLF": 376,
+    "minLength": 20,
+    "maxLength": 917
+  },
+  "matchingRunDigests": true,
+  "languages": {
+    "en": 496,
+    "ru": 36,
+    "es": 36,
+    "fr": 36,
+    "de": 36,
+    "pt-BR": 36,
+    "pt-PT": 36,
+    "ar": 36,
+    "hi": 36,
+    "id": 36,
+    "ja": 36,
+    "ko": 36,
+    "zh-Hans": 36,
+    "zh-Hant": 36,
+    "th": 36
+  },
+  "families": {
+    "node": {
+      "runtime": "v24.24.0",
+      "cases": 1000,
+      "bytes": 363997,
+      "cells": 295870,
+      "boundaries": 593740,
+      "passed": true
+    },
+    "dom": {
+      "runtime": "Node v24.24.0",
+      "cases": 1000,
+      "chars": 295870,
+      "pages": 16916,
+      "selections": 5000,
+      "pairs": 3000,
+      "views": 9000,
+      "copyChecks": 2128,
+      "restored": 1000,
+      "invalid": 1000,
+      "examplesTested": 45,
+      "langSwitch": 100,
+      "passed": true,
+      "dom": "jsdom 27.4.0"
+    }
+  },
+  "worker": {
+    "tests": 19,
+    "pass": 19,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "englishNovelty": {
+    "verified": 496,
+    "previousCases": 14000,
+    "sourceIdentities": 132,
+    "previousSourceIdentities": 12577,
+    "sameURLs": 0,
+    "sameTexts": 0,
+    "sameNormalized40Grams": 0
+  },
+  "localeReview": {
+    "cases": 504,
+    "sources": 128,
+    "sourceBlocks": 489,
+    "distinctPriorTexts": 14000,
+    "priorURLKeys": 12567,
+    "additionalRegistryTexts": 29206,
+    "priorNormalizedHashes": 174461,
+    "max5charDice": 0.3135593220338983,
+    "max5charDiceHistory": 0.32358003442340794,
+    "distinct12grams": 10738,
+    "shared12grams": 0
+  },
+  "packageFiles": 29,
+  "demo": {
+    "tests": 12,
+    "pass": 12,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "edges": {
+    "passed": true,
+    "additionalInputs": 17,
+    "invalidOrTooLarge": 4,
+    "fileCases": 3,
+    "ownTextCases": 2,
+    "lessonLocales": 15
+  },
+  "english": {
+    "cases": 496,
+    "urls": 132,
+    "maxPerURL": 5,
+    "minCodePoints": 90,
+    "maxCodePoints": 917,
+    "codePoints": 187260,
+    "bytes": 187581,
+    "withCRLF": 376,
+    "nonASCII": 48,
+    "leadingWhitespace": 120
+  }
+}

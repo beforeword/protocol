@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version used and identify the language edition, data format or study."
+type: software
+title: "beforeword: Reading Protocol"
+version: "2.0.0-rc.1"
+date-released: 2026-12-29
+authors:
+  - family-names: Shebetov
+    given-names: Kirill
+    orcid: "https://orcid.org/0009-0001-6500-098X"
+repository-code: "https://github.com/beforeword/protocol"
+url: "https://beforeword.xyz/protocol/"
+keywords:
+  - reading
+  - language
+  - UTF-8
+  - reproducibility

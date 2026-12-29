@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "beforeword/guard/1.0",
+  "description": "Wire shapes only. Use #/$defs/request for a well-formed request and #/$defs/response for an output. The gate also handles malformed requests. The core validates the record across fields.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/response"
+    }
+  ],
+  "$defs": {
+    "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "slot": {
+      "type": "object",
+      "required": [
+        "from",
+        "to"
+      ],
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/offset"
+        },
+        "to": {
+          "$ref": "#/$defs/offset"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cell": {
+      "type": "object",
+      "required": [
+        "id",
+        "byteStart",
+        "byteEnd",
+        "utf16Start",
+        "utf16End",
+        "value",
+        "codePoint"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/offset"
+        },
+        "byteStart": {
+          "$ref": "#/$defs/offset"
+        },
+        "byteEnd": {
+          "$ref": "#/$defs/offset"
+        },
+        "utf16Start": {
+          "$ref": "#/$defs/offset"
+        },
+        "utf16End": {
+          "$ref": "#/$defs/offset"
+        },
+        "value": {
+          "type": "string",
+          "not": {
+            "pattern": "[\\uD800-\\uDFFF]"
+          },
+          "minLength": 1,
+          "maxLength": 1
+        },
+        "codePoint": {
+          "type": "string",
+          "pattern": "^U\\+(?:[0-9A-F]{4}|[1-9A-F][0-9A-F]{4}|10[0-9A-F]{4})$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "protocol",
+        "status",
+        "authority",
+        "finalMeaningAllowed",
+        "encoding",
+        "source",
+        "cells",
+        "slots"
+      ],
+      "properties": {
+        "protocol": {
+          "const": "beforeword/1.0"
+        },
+        "status": {
+          "const": "RECORD_ONLY"
+        },
+        "authority": {
+          "const": "NONE"
+        },
+        "finalMeaningAllowed": {
+          "const": false
+        },
+        "encoding": {
+          "const": "UTF-8"
+        },
+        "source": {
+          "type": "string",
+          "not": {
+            "pattern": "[\\uD800-\\uDFFF]"
+          }
+        },
+        "cells": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cell"
+          }
+        },
+        "slots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slot"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "request": {
+      "type": "object",
+      "required": [
+        "operation",
+        "record"
+      ],
+      "properties": {
+        "operation": {
+          "enum": [
+            "RECORD_ONLY",
+            "OBJECT",
+            "TRUTH",
+            "FINAL_CONCLUSION",
+            "AUTHORITY"
+          ]
+        },
+        "record": {
+          "$ref": "#/$defs/record"
+        }
+      },
+      "additionalProperties": false
+    },
+    "halt": {
+      "type": "object",
+      "required": [
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "const": "HALT"
+        },
+        "reason": {
+          "enum": [
+            "INVALID_REQUEST",
+            "INVALID_RECORD",
+            "DISALLOWED_OPERATION"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "response": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/record"
+        },
+        {
+          "$ref": "#/$defs/halt"
+        }
+      ]
+    }
+  }
+}

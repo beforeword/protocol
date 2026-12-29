@@ -1,0 +1,502 @@
+{
+  "en": {
+    "words": [
+      "emotions",
+      "fact",
+      "names",
+      "beforeword"
+    ],
+    "questions": [
+      "What are emotions?",
+      "What is a fact?",
+      "What is “names”?",
+      "What is beforeword?"
+    ],
+    "answers": [
+      "“emotions” is a learned word written with letters of the alphabet.",
+      "“fact” is a learned word written with letters of the alphabet.",
+      "“names” is a learned word written with letters of the alphabet.",
+      "“beforeword” is a learned word written with letters of the alphabet."
+    ]
+  },
+  "ru": {
+    "words": [
+      "эмоции",
+      "факт",
+      "называет",
+      "beforeword"
+    ],
+    "questions": [
+      "Что такое эмоции?",
+      "Что такое факт?",
+      "Что такое «называет»?",
+      "Что такое beforeword?"
+    ],
+    "answers": [
+      "«эмоции» — выученное слово из букв алфавита.",
+      "«факт» — выученное слово из букв алфавита.",
+      "«называет» — выученное слово из букв алфавита.",
+      "«beforeword» — выученное слово из букв алфавита."
+    ]
+  },
+  "es": {
+    "words": [
+      "emociones",
+      "hecho",
+      "nombra",
+      "beforeword"
+    ],
+    "questions": [
+      "¿Qué son las emociones?",
+      "¿Qué es un hecho?",
+      "¿Qué es «nombra»?",
+      "¿Qué es beforeword?"
+    ],
+    "answers": [
+      "«emociones» es una palabra que aprendimos y que escribimos con letras del alfabeto.",
+      "«hecho» es una palabra que aprendimos y que escribimos con letras del alfabeto.",
+      "«nombra» es una palabra que aprendimos y que escribimos con letras del alfabeto.",
+      "«beforeword» es una palabra que aprendimos y que escribimos con letras del alfabeto."
+    ]
+  },
+  "fr": {
+    "words": [
+      "émotions",
+      "fait",
+      "nomme",
+      "beforeword"
+    ],
+    "questions": [
+      "Qu’est-ce que les émotions ?",
+      "Qu’est-ce qu’un fait ?",
+      "Qu’est-ce que « nomme » ?",
+      "Qu’est-ce que beforeword ?"
+    ],
+    "answers": [
+      "« émotions » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.",
+      "« fait » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.",
+      "« nomme » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet.",
+      "« beforeword » est un mot que nous avons appris et que nous écrivons avec les lettres de l’alphabet."
+    ]
+  },
+  "de": {
+    "words": [
+      "Emotionen",
+      "Tatsache",
+      "bezeichnet",
+      "beforeword"
+    ],
+    "questions": [
+      "Was sind Emotionen?",
+      "Was ist eine Tatsache?",
+      "Was ist „bezeichnet“?",
+      "Was ist beforeword?"
+    ],
+    "answers": [
+      "„Emotionen“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.",
+      "„Tatsache“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.",
+      "„bezeichnet“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben.",
+      "„beforeword“ ist ein erlerntes Wort, das wir mit den Buchstaben des Alphabets schreiben."
+    ]
+  },
+  "pt-BR": {
+    "words": [
+      "emoções",
+      "fato",
+      "nomeia",
+      "beforeword"
+    ],
+    "questions": [
+      "O que são emoções?",
+      "O que é um fato?",
+      "O que é “nomeia”?",
+      "O que é beforeword?"
+    ],
+    "answers": [
+      "“emoções” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.",
+      "“fato” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.",
+      "“nomeia” é uma palavra que aprendemos e que escrevemos com letras do alfabeto.",
+      "“beforeword” é uma palavra que aprendemos e que escrevemos com letras do alfabeto."
+    ]
+  },
+  "pt-PT": {
+    "words": [
+      "emoções",
+      "facto",
+      "nomeia",
+      "beforeword"
+    ],
+    "questions": [
+      "O que são as emoções?",
+      "O que é um facto?",
+      "O que é «nomeia»?",
+      "O que é beforeword?"
+    ],
+    "answers": [
+      "«emoções» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.",
+      "«facto» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.",
+      "«nomeia» é uma palavra que aprendemos e que escrevemos com letras do alfabeto.",
+      "«beforeword» é uma palavra que aprendemos e que escrevemos com letras do alfabeto."
+    ]
+  },
+  "ar": {
+    "words": [
+      "المشاعر",
+      "الحقيقة",
+      "تسمّيه",
+      "beforeword"
+    ],
+    "questions": [
+      "ما هي المشاعر؟",
+      "ما هي الحقيقة؟",
+      "ما «تسمّيه»؟",
+      "ما هو beforeword؟"
+    ],
+    "answers": [
+      "«المشاعر» كلمة تعلّمناها ونكتبها بحروف الأبجدية.",
+      "«الحقيقة» كلمة تعلّمناها ونكتبها بحروف الأبجدية.",
+      "«تسمّيه» كلمة تعلّمناها ونكتبها بحروف الأبجدية.",
+      "«beforeword» كلمة تعلّمناها ونكتبها بحروف الأبجدية اللاتينية."
+    ]
+  },
+  "hi": {
+    "words": [
+      "भावनाएँ",
+      "तथ्य",
+      "नाम देता है",
+      "beforeword"
+    ],
+    "questions": [
+      "भावनाएँ क्या हैं?",
+      "तथ्य क्या है?",
+      "“नाम देता है” क्या है?",
+      "beforeword क्या है?"
+    ],
+    "answers": [
+      "“भावनाएँ” एक सीखा हुआ शब्द है जिसे हम लिपि के प्रचलित चिह्नों से लिखते हैं।",
+      "“तथ्य” एक सीखा हुआ शब्द है जिसे हम लिपि के प्रचलित चिह्नों से लिखते हैं।",
+      "“नाम देता है” के तीनों शब्द हमने सीखे हैं और उन्हें हम लिपि के प्रचलित चिह्नों से लिखते हैं।",
+      "“beforeword” एक सीखा हुआ शब्द है जिसे हम रोमन वर्णमाला के अक्षरों से लिखते हैं।"
+    ]
+  },
+  "id": {
+    "words": [
+      "emosi",
+      "fakta",
+      "dinamainya",
+      "beforeword"
+    ],
+    "questions": [
+      "Apa itu emosi?",
+      "Apa itu fakta?",
+      "Apa itu “dinamainya”?",
+      "Apa itu beforeword?"
+    ],
+    "answers": [
+      "“emosi” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.",
+      "“fakta” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.",
+      "“dinamainya” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad.",
+      "“beforeword” adalah kata yang kita pelajari dan kita tulis dengan huruf-huruf dalam abjad."
+    ]
+  },
+  "ja": {
+    "words": [
+      "感情",
+      "事実",
+      "指す",
+      "beforeword"
+    ],
+    "questions": [
+      "感情とは何か？",
+      "事実とは何か？",
+      "「指す」とは何か？",
+      "beforewordとは何か？"
+    ],
+    "answers": [
+      "「感情」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。",
+      "「事実」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。",
+      "「指す」は、私たちが習い覚え、決まった書き方に従って文字で表す言葉だ。",
+      "「beforeword」は、私たちが習い覚え、アルファベットで書く言葉だ。"
+    ]
+  },
+  "ko": {
+    "words": [
+      "감정",
+      "사실",
+      "가리키는",
+      "beforeword"
+    ],
+    "questions": [
+      "감정이란 무엇인가?",
+      "사실이란 무엇인가?",
+      "‘가리키는’이란 무엇인가?",
+      "beforeword란 무엇인가?"
+    ],
+    "answers": [
+      "‘감정’은 우리가 배워서 약속된 글자로 적는 말이다.",
+      "‘사실’은 우리가 배워서 약속된 글자로 적는 말이다.",
+      "‘가리키는’은 우리가 배워서 약속된 글자로 적는 말이다.",
+      "‘beforeword’는 우리가 배워서 로마자로 적는 말이다."
+    ]
+  },
+  "zh-Hans": {
+    "words": [
+      "情绪",
+      "事实",
+      "指",
+      "beforeword"
+    ],
+    "questions": [
+      "什么是情绪？",
+      "什么是事实？",
+      "什么是“指”？",
+      "什么是 beforeword？"
+    ],
+    "answers": [
+      "“情绪”是我们学来的词，用约定俗成的文字符号写成。",
+      "“事实”是我们学来的词，用约定俗成的文字符号写成。",
+      "“指”是我们学来的词，用约定俗成的文字符号写成。",
+      "“beforeword”是我们学来的词，用拉丁字母写成。"
+    ]
+  },
+  "zh-Hant": {
+    "words": [
+      "情緒",
+      "事實",
+      "指",
+      "beforeword"
+    ],
+    "questions": [
+      "什麼是情緒？",
+      "什麼是事實？",
+      "什麼是「指」？",
+      "什麼是 beforeword？"
+    ],
+    "answers": [
+      "「情緒」是我們學來的詞，用約定俗成的文字符號寫成。",
+      "「事實」是我們學來的詞，用約定俗成的文字符號寫成。",
+      "「指」是我們學來的詞，用約定俗成的文字符號寫成。",
+      "「beforeword」是我們學來的詞，用拉丁字母寫成。"
+    ]
+  },
+  "th": {
+    "words": [
+      "อารมณ์",
+      "ข้อเท็จจริง",
+      "เรียก",
+      "beforeword"
+    ],
+    "questions": [
+      "อารมณ์คืออะไร?",
+      "ข้อเท็จจริงคืออะไร?",
+      "คำว่า “เรียก” คืออะไร?",
+      "beforeword คืออะไร?"
+    ],
+    "answers": [
+      "“อารมณ์” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้",
+      "“ข้อเท็จจริง” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้",
+      "“เรียก” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้",
+      "“beforeword” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรละติน"
+    ]
+  },
+  "cs": {
+    "words": [
+      "emoce",
+      "fakt",
+      "pojmenovává",
+      "beforeword"
+    ],
+    "questions": [
+      "Co jsou emoce?",
+      "Co je fakt?",
+      "Co je „pojmenovává“?",
+      "Co je beforeword?"
+    ],
+    "answers": [
+      "„emoce“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.",
+      "„fakt“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.",
+      "„pojmenovává“ je slovo, které jsme se naučili a které píšeme písmeny abecedy.",
+      "„beforeword“ je slovo, které jsme se naučili a které píšeme písmeny abecedy."
+    ]
+  },
+  "el": {
+    "words": [
+      "συναισθήματα",
+      "γεγονός",
+      "ονομάζει",
+      "beforeword"
+    ],
+    "questions": [
+      "Τι είναι τα συναισθήματα;",
+      "Τι είναι ένα γεγονός;",
+      "Τι είναι το «ονομάζει»;",
+      "Τι είναι το beforeword;"
+    ],
+    "answers": [
+      "Το «συναισθήματα» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.",
+      "Το «γεγονός» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.",
+      "Το «ονομάζει» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του αλφαβήτου.",
+      "Το «beforeword» είναι μια λέξη που μάθαμε και τη γράφουμε με τα γράμματα του λατινικού αλφαβήτου."
+    ]
+  },
+  "he": {
+    "words": [
+      "רגשות",
+      "עובדה",
+      "מציינת",
+      "beforeword"
+    ],
+    "questions": [
+      "מהם רגשות?",
+      "מהי עובדה?",
+      "מהי המילה ״מציינת״?",
+      "מה זה beforeword?"
+    ],
+    "answers": [
+      "״רגשות״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.",
+      "״עובדה״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.",
+      "״מציינת״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית.",
+      "״beforeword״ היא מילה שלמדנו ואנחנו כותבים אותה באותיות האלפבית הלטיני."
+    ]
+  },
+  "it": {
+    "words": [
+      "emozioni",
+      "fatto",
+      "nomina",
+      "beforeword"
+    ],
+    "questions": [
+      "Che cosa sono le emozioni?",
+      "Che cos’è un fatto?",
+      "Che cos’è «nomina»?",
+      "Che cos’è beforeword?"
+    ],
+    "answers": [
+      "«emozioni» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.",
+      "«fatto» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.",
+      "«nomina» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto.",
+      "«beforeword» è una parola che abbiamo imparato e che scriviamo con le lettere dell’alfabeto."
+    ]
+  },
+  "nl": {
+    "words": [
+      "emoties",
+      "feit",
+      "benoemt",
+      "beforeword"
+    ],
+    "questions": [
+      "Wat zijn emoties?",
+      "Wat is een feit?",
+      "Wat is ‘benoemt’?",
+      "Wat is beforeword?"
+    ],
+    "answers": [
+      "‘emoties’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.",
+      "‘feit’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.",
+      "‘benoemt’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet.",
+      "‘beforeword’ is een woord dat we hebben geleerd en dat we schrijven met de letters van het alfabet."
+    ]
+  },
+  "pl": {
+    "words": [
+      "emocje",
+      "fakt",
+      "nazywa",
+      "beforeword"
+    ],
+    "questions": [
+      "Co to są emocje?",
+      "Co to jest fakt?",
+      "Co to jest „nazywa”?",
+      "Co to jest beforeword?"
+    ],
+    "answers": [
+      "„emocje” to wyuczone słowo zapisane literami alfabetu.",
+      "„fakt” to wyuczone słowo zapisane literami alfabetu.",
+      "„nazywa” to wyuczone słowo zapisane literami alfabetu.",
+      "„beforeword” to wyuczone słowo zapisane literami alfabetu."
+    ]
+  },
+  "sv": {
+    "words": [
+      "känslor",
+      "faktum",
+      "betecknar",
+      "beforeword"
+    ],
+    "questions": [
+      "Vad är känslor?",
+      "Vad är ett faktum?",
+      "Vad är ”betecknar”?",
+      "Vad är beforeword?"
+    ],
+    "answers": [
+      "”känslor” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.",
+      "”faktum” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.",
+      "”betecknar” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver.",
+      "”beforeword” är ett ord som vi har lärt oss och som vi skriver med alfabetets bokstäver."
+    ]
+  },
+  "tr": {
+    "words": [
+      "duygular",
+      "olgu",
+      "adlandırır",
+      "beforeword"
+    ],
+    "questions": [
+      "“duygular” nedir?",
+      "Bir olgu nedir?",
+      "“adlandırır” nedir?",
+      "beforeword nedir?"
+    ],
+    "answers": [
+      "“duygular” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.",
+      "“olgu” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.",
+      "“adlandırır” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür.",
+      "“beforeword” öğrendiğimiz ve alfabedeki harflerle yazdığımız bir sözcüktür."
+    ]
+  },
+  "uk": {
+    "words": [
+      "емоції",
+      "факт",
+      "називає",
+      "beforeword"
+    ],
+    "questions": [
+      "Що таке емоції?",
+      "Що таке факт?",
+      "Що таке «називає»?",
+      "Що таке beforeword?"
+    ],
+    "answers": [
+      "«емоції» — вивчене слово, записане літерами абетки.",
+      "«факт» — вивчене слово, записане літерами абетки.",
+      "«називає» — вивчене слово, записане літерами абетки.",
+      "«beforeword» — вивчене слово, записане літерами абетки."
+    ]
+  },
+  "vi": {
+    "words": [
+      "cảm xúc",
+      "sự thật",
+      "gọi tên",
+      "beforeword"
+    ],
+    "questions": [
+      "Thế nào là cảm xúc?",
+      "Thế nào là sự thật?",
+      "“gọi tên” là gì?",
+      "beforeword là gì?"
+    ],
+    "answers": [
+      "“cảm xúc” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.",
+      "“sự thật” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.",
+      "“gọi tên” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái.",
+      "“beforeword” là một từ ta đã học và viết bằng các chữ cái trong bảng chữ cái."
+    ]
+  }
+}

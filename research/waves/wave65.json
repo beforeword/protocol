@@ -1,0 +1,317 @@
+{
+  "wave": 65,
+  "scope": "transforms",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "corpus": {
+    "cases": 1000,
+    "sources": 274,
+    "locales": 15,
+    "earlierCases": 12000,
+    "uniqueAfterComparison": 1000,
+    "priorExactOrFoldedMatches": 0,
+    "matchingUrlCases": 0,
+    "casesWithCRLF": 294,
+    "minLength": 21,
+    "maxLength": 914
+  },
+  "matchingRunDigests": true,
+  "languages": {
+    "en": 496,
+    "ru": 36,
+    "es": 36,
+    "fr": 36,
+    "de": 36,
+    "pt-BR": 36,
+    "pt-PT": 36,
+    "ar": 36,
+    "hi": 36,
+    "id": 36,
+    "ja": 36,
+    "ko": 36,
+    "zh-Hans": 36,
+    "zh-Hant": 36,
+    "th": 36
+  },
+  "families": {
+    "node": {
+      "runtime": "Node v24.24.0",
+      "passed": true,
+      "cases": 1000,
+      "bytes": 317754,
+      "cells": 249516,
+      "utf16": 249516,
+      "steps": 12000,
+      "segments": 52000,
+      "sessionChecks": 12000,
+      "restorations": 3000,
+      "bulkHidden": 249516,
+      "conflicts": 1000,
+      "domRanges": 0,
+      "boundaryChecks": 208000
+    },
+    "chrome": {
+      "runtime": "Chrome/159.0.0.0",
+      "passed": true,
+      "cases": 1000,
+      "bytes": 317754,
+      "cells": 249516,
+      "utf16": 249516,
+      "steps": 12000,
+      "segments": 52000,
+      "sessionChecks": 12000,
+      "restorations": 3000,
+      "bulkHidden": 249516,
+      "conflicts": 1000,
+      "domRanges": 104000,
+      "boundaryChecks": 208000
+    }
+  },
+  "tests": {
+    "tests": 14,
+    "pass": 14,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "selftest": {
+    "passed": true
+  },
+  "review": {
+    "plansPerBuild": 2574,
+    "boundaries": 79308,
+    "projections": 5172,
+    "histories": 5140,
+    "rejected": 60,
+    "historyDepthPerBuild": 10000
+  },
+  "viewer": {
+    "passed": true,
+    "checks": 26,
+    "jsdom": "27.4.0"
+  },
+  "benchmarks": {
+    "runtime": "v24.24.0",
+    "arch": "arm64",
+    "os": "darwin",
+    "units": "ms",
+    "series": [
+      {
+        "n": 256,
+        "k": 4,
+        "bytes": 256,
+        "historyBytes": 619,
+        "timings": {
+          "openBytes": {
+            "reps": 200,
+            "p50": 0.069792,
+            "p95": 0.105625
+          },
+          "batch": {
+            "reps": 200,
+            "p50": 0.007208,
+            "p95": 0.01525
+          },
+          "project": {
+            "reps": 200,
+            "p50": 0.004958,
+            "p95": 0.0125
+          },
+          "undo": {
+            "reps": 200,
+            "p50": 0.001167,
+            "p95": 0.001292
+          },
+          "redo": {
+            "reps": 200,
+            "p50": 0.001292,
+            "p95": 0.00275
+          },
+          "reset": {
+            "reps": 200,
+            "p50": 0.00525,
+            "p95": 0.009667
+          },
+          "serialize": {
+            "reps": 200,
+            "p50": 0.003375,
+            "p95": 0.004916
+          },
+          "deserialize": {
+            "reps": 200,
+            "p50": 0.057167,
+            "p95": 0.135167
+          },
+          "restoreChecked": {
+            "reps": 200,
+            "p50": 0.378542,
+            "p95": 0.514916
+          }
+        }
+      },
+      {
+        "n": 10000,
+        "k": 4,
+        "bytes": 11911,
+        "historyBytes": 12433,
+        "timings": {
+          "openBytes": {
+            "reps": 30,
+            "p50": 2.508959,
+            "p95": 4.298959
+          },
+          "batch": {
+            "reps": 200,
+            "p50": 0.007,
+            "p95": 0.007917
+          },
+          "project": {
+            "reps": 200,
+            "p50": 0.003875,
+            "p95": 0.013666
+          },
+          "undo": {
+            "reps": 200,
+            "p50": 0.000667,
+            "p95": 0.000792
+          },
+          "redo": {
+            "reps": 200,
+            "p50": 0.00075,
+            "p95": 0.000958
+          },
+          "reset": {
+            "reps": 200,
+            "p50": 0.003916,
+            "p95": 0.004416
+          },
+          "serialize": {
+            "reps": 200,
+            "p50": 0.039959,
+            "p95": 0.047958
+          },
+          "deserialize": {
+            "reps": 30,
+            "p50": 2.539458,
+            "p95": 4.214583
+          },
+          "restoreChecked": {
+            "reps": 30,
+            "p50": 16.690833,
+            "p95": 24.122208
+          }
+        }
+      },
+      {
+        "n": 10000,
+        "k": 100,
+        "bytes": 11911,
+        "historyBytes": 16927,
+        "timings": {
+          "openBytes": {
+            "reps": 30,
+            "p50": 2.3725,
+            "p95": 3.379125
+          },
+          "batch": {
+            "reps": 200,
+            "p50": 0.091042,
+            "p95": 0.1195
+          },
+          "project": {
+            "reps": 200,
+            "p50": 0.061875,
+            "p95": 0.082958
+          },
+          "undo": {
+            "reps": 200,
+            "p50": 0.003916,
+            "p95": 0.004458
+          },
+          "redo": {
+            "reps": 200,
+            "p50": 0.005042,
+            "p95": 0.005417
+          },
+          "reset": {
+            "reps": 200,
+            "p50": 0.071333,
+            "p95": 0.108
+          },
+          "serialize": {
+            "reps": 200,
+            "p50": 0.073917,
+            "p95": 0.087166
+          },
+          "deserialize": {
+            "reps": 30,
+            "p50": 2.483958,
+            "p95": 3.37675
+          },
+          "restoreChecked": {
+            "reps": 30,
+            "p50": 16.779625,
+            "p95": 17.180791
+          }
+        }
+      },
+      {
+        "n": 100000,
+        "k": 1000,
+        "bytes": 124627,
+        "historyBytes": 174994,
+        "timings": {
+          "openBytes": {
+            "reps": 5,
+            "p50": 31.005083,
+            "p95": 53.917917
+          },
+          "batch": {
+            "reps": 50,
+            "p50": 0.972791,
+            "p95": 1.403792
+          },
+          "project": {
+            "reps": 50,
+            "p50": 0.776542,
+            "p95": 1.61575
+          },
+          "undo": {
+            "reps": 50,
+            "p50": 0.036625,
+            "p95": 0.0375
+          },
+          "redo": {
+            "reps": 50,
+            "p50": 0.055208,
+            "p95": 0.0635
+          },
+          "reset": {
+            "reps": 50,
+            "p50": 0.750833,
+            "p95": 0.87675
+          },
+          "serialize": {
+            "reps": 50,
+            "p50": 0.931083,
+            "p95": 1.192583
+          },
+          "deserialize": {
+            "reps": 5,
+            "p50": 25.894084,
+            "p95": 36.885916
+          },
+          "restoreChecked": {
+            "reps": 5,
+            "p50": 138.957875,
+            "p95": 151.235209
+          }
+        }
+      }
+    ]
+  }
+}

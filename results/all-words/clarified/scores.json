@@ -1,0 +1,1578 @@
+{
+ "gpt": [
+  {
+   "ar": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "cs": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "de": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "el": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "en": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "es": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "fr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "he": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "hi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "id": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "it": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ja": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ko": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "nl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-BR": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-PT": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ru": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "sv": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "th": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "tr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "uk": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "vi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hans": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hant": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "all": {
+    "n": 200,
+    "pairs": 100,
+    "correct": 125,
+    "both": 25,
+    "A": 25,
+    "B": 100,
+    "missing": 0,
+    "other": 0
+   }
+  },
+  {
+   "ar": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "cs": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "de": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "el": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "en": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "es": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "fr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "he": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "hi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "id": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "it": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ja": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ko": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "nl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-BR": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-PT": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ru": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "sv": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "th": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "tr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "uk": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "vi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hans": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hant": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "all": {
+    "n": 200,
+    "pairs": 100,
+    "correct": 126,
+    "both": 26,
+    "A": 26,
+    "B": 100,
+    "missing": 0,
+    "other": 0
+   }
+  },
+  {
+   "ar": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "cs": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "de": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "el": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "en": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "es": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "fr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "he": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "hi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "id": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "it": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ja": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ko": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "nl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-BR": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-PT": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ru": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "sv": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "th": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "tr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "uk": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "vi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hans": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hant": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "all": {
+    "n": 200,
+    "pairs": 100,
+    "correct": 126,
+    "both": 26,
+    "A": 26,
+    "B": 100,
+    "missing": 0,
+    "other": 0
+   }
+  }
+ ],
+ "mini": [
+  {
+   "ar": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 8,
+    "both": 4,
+    "A": 4,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "cs": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "de": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "el": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "en": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "es": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "fr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "he": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "hi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "id": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "it": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ja": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ko": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "nl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-BR": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-PT": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ru": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "sv": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "th": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "tr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "uk": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "vi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hans": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hant": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "all": {
+    "n": 200,
+    "pairs": 100,
+    "correct": 136,
+    "both": 36,
+    "A": 36,
+    "B": 100,
+    "missing": 0,
+    "other": 0
+   }
+  },
+  {
+   "ar": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "cs": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "de": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "el": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "en": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "es": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "fr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "he": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "hi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "id": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "it": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ja": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ko": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "nl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-BR": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-PT": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ru": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "sv": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 3,
+    "B": 3,
+    "missing": 1,
+    "other": 0
+   },
+   "th": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "tr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "uk": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "vi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hans": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hant": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "all": {
+    "n": 200,
+    "pairs": 100,
+    "correct": 134,
+    "both": 34,
+    "A": 35,
+    "B": 99,
+    "missing": 1,
+    "other": 0
+   }
+  },
+  {
+   "ar": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 8,
+    "both": 4,
+    "A": 4,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "cs": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "de": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "el": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "en": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "es": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "fr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "he": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "hi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "id": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "it": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ja": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ko": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 6,
+    "both": 2,
+    "A": 2,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "nl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pl": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-BR": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "pt-PT": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "ru": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "sv": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 7,
+    "both": 3,
+    "A": 3,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "th": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "tr": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "uk": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "vi": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 4,
+    "both": 0,
+    "A": 0,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hans": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "zh-Hant": {
+    "n": 8,
+    "pairs": 4,
+    "correct": 5,
+    "both": 1,
+    "A": 1,
+    "B": 4,
+    "missing": 0,
+    "other": 0
+   },
+   "all": {
+    "n": 200,
+    "pairs": 100,
+    "correct": 133,
+    "both": 33,
+    "A": 33,
+    "B": 100,
+    "missing": 0,
+    "other": 0
+   }
+  }
+ ]
+}

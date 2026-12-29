@@ -1,0 +1,238 @@
+{
+  "wave": 64,
+  "scope": "record",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "corpus": {
+    "cases": 1000,
+    "sources": 230,
+    "locales": 15,
+    "earlierCases": 11000,
+    "uniqueAfterComparison": 1000,
+    "priorExactOrFoldedMatches": 0,
+    "matchingUrlCases": 0,
+    "casesWithCRLF": 316,
+    "minLength": 21,
+    "maxLength": 919
+  },
+  "matchingRunDigests": true,
+  "languages": {
+    "en": 496,
+    "ru": 36,
+    "es": 36,
+    "fr": 36,
+    "de": 36,
+    "pt-BR": 36,
+    "pt-PT": 36,
+    "ar": 36,
+    "hi": 36,
+    "id": 36,
+    "ja": 36,
+    "ko": 36,
+    "zh-Hans": 36,
+    "zh-Hant": 36,
+    "th": 36
+  },
+  "families": {
+    "node": {
+      "runtime": "Node v24.24.0",
+      "passed": true,
+      "cases": 1000,
+      "bytes": 319327,
+      "utf16": 250739,
+      "cells": 250739,
+      "slots": 250739,
+      "edges": 251739,
+      "rejectedInteriors": 68588,
+      "domRanges": 0
+    },
+    "chrome": {
+      "runtime": "Chrome/159.0.0.0",
+      "passed": true,
+      "vectors": 65,
+      "domVectors": 8761,
+      "cases": 1000,
+      "bytes": 319327,
+      "utf16": 250739,
+      "cells": 250739,
+      "slots": 250739,
+      "edges": 251739,
+      "rejectedInteriors": 68588,
+      "domRanges": 250739
+    }
+  },
+  "tests": {
+    "tests": 77,
+    "pass": 77,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "selftest": {
+    "valid": 31,
+    "invalid": 34,
+    "unpairedSurrogates": 4,
+    "passed": true
+  },
+  "review": {
+    "vectors": 65,
+    "valid": 2019,
+    "invalid": 5149,
+    "allIntervals": 35044,
+    "validBoundaryChecks": 1968,
+    "rejectedInteriorChecks": 508,
+    "compact": {
+      "chunkCases": 55,
+      "badMaps": 131,
+      "badBytes": 476
+    }
+  },
+  "schema": {
+    "verified": 3093,
+    "rejected": 6187
+  },
+  "scale": [
+    {
+      "mode": "compact",
+      "scalars": 4096,
+      "bytes": 9216,
+      "heapDelta": 21960,
+      "jsonBytes": 4226
+    },
+    {
+      "mode": "structure",
+      "scalars": 4096,
+      "bytes": 9216,
+      "heapDelta": 508392,
+      "jsonBytes": 411749
+    },
+    {
+      "mode": "record",
+      "scalars": 4096,
+      "bytes": 9216,
+      "heapDelta": 736488,
+      "jsonBytes": 565617
+    },
+    {
+      "mode": "compact",
+      "scalars": 65536,
+      "bytes": 147456,
+      "heapDelta": 65168,
+      "jsonBytes": 65666
+    },
+    {
+      "mode": "structure",
+      "scalars": 65536,
+      "bytes": 147456,
+      "heapDelta": 8054992,
+      "jsonBytes": 7123837
+    },
+    {
+      "mode": "record",
+      "scalars": 65536,
+      "bytes": 147456,
+      "heapDelta": 11782120,
+      "jsonBytes": 9585545
+    },
+    {
+      "mode": "compact",
+      "scalars": 262144,
+      "bytes": 589824,
+      "heapDelta": 265776,
+      "jsonBytes": 262274
+    },
+    {
+      "mode": "structure",
+      "scalars": 262144,
+      "bytes": 589824,
+      "heapDelta": 33447600,
+      "jsonBytes": 29789625
+    },
+    {
+      "mode": "record",
+      "scalars": 262144,
+      "bytes": 589824,
+      "heapDelta": 48483280,
+      "jsonBytes": 39636421
+    }
+  ],
+  "viewer": {
+    "passed": true,
+    "checks": 16,
+    "jsdom": "27.4.0"
+  },
+  "benchmarks": {
+    "runtime": "v24.24.0",
+    "arch": "arm64",
+    "os": "darwin",
+    "units": "ms",
+    "series": [
+      {
+        "scalars": 256,
+        "bytes": 256,
+        "timings": {
+          "beforeword": {
+            "samples": 200,
+            "p50": 0.0685,
+            "p95": 0.11133
+          },
+          "structureOnly": {
+            "samples": 200,
+            "p50": 0.02988,
+            "p95": 0.06871
+          },
+          "compactStructure": {
+            "samples": 200,
+            "p50": 0.01058,
+            "p95": 0.01292
+          },
+          "fromString": {
+            "samples": 200,
+            "p50": 0.0615,
+            "p95": 0.09483
+          },
+          "restoreChecked": {
+            "samples": 200,
+            "p50": 0.37754,
+            "p95": 0.47929
+          }
+        }
+      },
+      {
+        "scalars": 10000,
+        "bytes": 11804,
+        "timings": {
+          "beforeword": {
+            "samples": 200,
+            "p50": 2.08962,
+            "p95": 2.68867
+          },
+          "structureOnly": {
+            "samples": 200,
+            "p50": 0.9445,
+            "p95": 1.06729
+          },
+          "compactStructure": {
+            "samples": 200,
+            "p50": 0.334,
+            "p95": 0.39129
+          },
+          "fromString": {
+            "samples": 200,
+            "p50": 1.79279,
+            "p95": 2.13992
+          },
+          "restoreChecked": {
+            "samples": 60,
+            "p50": 12.78233,
+            "p95": 13.27487
+          }
+        }
+      }
+    ]
+  }
+}

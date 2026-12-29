@@ -1,0 +1,338 @@
+{
+  "wave": 53,
+  "scope": "extension",
+  "fresh": {
+    "passed": 999,
+    "count": 1000,
+    "failed": 1
+  },
+  "families": {
+    "fresh": {
+      "passed": 999,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 37,
+      "engineP95ms": 6.7,
+      "failed": 1
+    },
+    "wide": {
+      "passed": 999,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 22.4,
+      "engineP95ms": 5.2,
+      "failed": 1
+    },
+    "reverse": {
+      "passed": 999,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 22,
+      "engineP95ms": 4.5,
+      "failed": 1
+    },
+    "swap": {
+      "passed": 240,
+      "count": 240,
+      "exact": 240,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 24.8,
+      "engineP95ms": 5.5,
+      "failed": 0
+    },
+    "docs": {
+      "passed": 25,
+      "count": 28,
+      "exact": 28,
+      "limited": 2,
+      "partial": 2,
+      "p95ms": 320,
+      "engineP95ms": 189.3,
+      "failed": 3
+    },
+    "history": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 22.3,
+      "engineP95ms": 5.2,
+      "failed": 0
+    },
+    "long": {
+      "passed": 92,
+      "count": 250,
+      "exact": 250,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 103.8,
+      "engineP95ms": 12.7,
+      "failed": 158
+    },
+    "timing": {
+      "passed": 75,
+      "count": 84,
+      "exact": 84,
+      "limited": 9,
+      "partial": 9,
+      "p95ms": 214.4,
+      "engineP95ms": 179.8,
+      "failed": 9
+    },
+    "probe": {
+      "passed": 6,
+      "count": 6,
+      "exact": 6,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 168,
+      "engineP95ms": 2.7,
+      "failed": 0
+    },
+    "glyphLatin": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 10.3,
+      "engineP95ms": 0.1,
+      "failed": 0
+    },
+    "glyphArabic": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 32,
+      "engineP95ms": 0.4,
+      "failed": 0
+    },
+    "turn": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 10.9,
+      "engineP95ms": 0.3,
+      "failed": 0
+    },
+    "deep": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 29.1,
+      "engineP95ms": 0.1,
+      "failed": 0
+    },
+    "split": {
+      "passed": 1,
+      "count": 1,
+      "exact": 1,
+      "limited": 0,
+      "partial": 0,
+      "p95ms": 9,
+      "engineP95ms": 0.1,
+      "failed": 0
+    }
+  },
+  "tests": {
+    "tests": 1204,
+    "pass": 1204,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "quality": {
+    "old": {
+      "n": 1000,
+      "positive": 491,
+      "control": 509,
+      "exact": 251,
+      "miss": 229,
+      "partial": 11,
+      "false": 110,
+      "clear": 399,
+      "shown": 372,
+      "correct": 650,
+      "implicit": 373,
+      "found": 181,
+      "gain": 0,
+      "loss": 0
+    },
+    "pairs": {
+      "n": 1000,
+      "positive": 491,
+      "control": 509,
+      "exact": 251,
+      "miss": 229,
+      "partial": 11,
+      "false": 110,
+      "clear": 399,
+      "shown": 372,
+      "correct": 650,
+      "implicit": 373,
+      "found": 181,
+      "gain": 0,
+      "loss": 0
+    },
+    "experiment": {
+      "n": 1000,
+      "positive": 491,
+      "control": 509,
+      "exact": 250,
+      "miss": 230,
+      "partial": 11,
+      "false": 107,
+      "clear": 402,
+      "shown": 368,
+      "correct": 652,
+      "implicit": 373,
+      "found": 180,
+      "gain": 7,
+      "loss": 5
+    }
+  },
+  "replayCounts": {
+    "fresh": 1000,
+    "swap": 240,
+    "history": 1000,
+    "long": 250,
+    "docs": 28,
+    "probe": 6,
+    "wide": 1000,
+    "reverse": 1000,
+    "timing": 84
+  },
+  "separateRunA": {
+    "fresh": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000
+    },
+    "wide": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000
+    },
+    "reverse": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000
+    },
+    "swap": {
+      "passed": 240,
+      "count": 240,
+      "exact": 240
+    },
+    "docs": {
+      "passed": 28,
+      "count": 28,
+      "exact": 28
+    },
+    "history": {
+      "passed": 1000,
+      "count": 1000,
+      "exact": 1000
+    },
+    "long": {
+      "passed": 250,
+      "count": 250,
+      "exact": 250
+    },
+    "timing": {
+      "passed": 84,
+      "count": 84,
+      "exact": 84
+    },
+    "probe": {
+      "passed": 6,
+      "count": 6,
+      "exact": 6
+    }
+  },
+  "recheck": {
+    "total": 4608,
+    "rechecked": 1172,
+    "contextRejected": 173,
+    "main": {
+      "fresh": {
+        "n": 1000,
+        "verified": 1000,
+        "firstChecksRejected": 1,
+        "elements": 34319,
+        "active": 1000
+      },
+      "wide": {
+        "n": 1000,
+        "verified": 1000,
+        "firstChecksRejected": 1,
+        "elements": 34319,
+        "active": 1000
+      },
+      "reverse": {
+        "n": 1000,
+        "verified": 1000,
+        "firstChecksRejected": 1,
+        "elements": 34319,
+        "active": 1000
+      },
+      "swap": {
+        "n": 240,
+        "verified": 240,
+        "firstChecksRejected": 0,
+        "elements": 8428,
+        "active": 240
+      },
+      "docs": {
+        "n": 28,
+        "verified": 28,
+        "firstChecksRejected": 3,
+        "elements": 1704,
+        "active": 28
+      },
+      "history": {
+        "n": 1000,
+        "verified": 1000,
+        "firstChecksRejected": 0,
+        "elements": 35699,
+        "active": 1000
+      },
+      "long": {
+        "n": 250,
+        "verified": 250,
+        "firstChecksRejected": 158,
+        "elements": 28754,
+        "active": 250
+      },
+      "timing": {
+        "n": 84,
+        "verified": 84,
+        "firstChecksRejected": 9,
+        "elements": 5112,
+        "active": 84
+      },
+      "probe": {
+        "n": 6,
+        "verified": 6,
+        "firstChecksRejected": 0,
+        "elements": 93,
+        "active": 6
+      }
+    },
+    "addedCases": 20
+  }
+}

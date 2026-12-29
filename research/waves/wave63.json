@@ -1,0 +1,160 @@
+{
+  "wave": 63,
+  "scope": "extension",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "families": {
+    "docs": {
+      "passed": 28,
+      "exactInput": 28,
+      "full": 0,
+      "anchorExact": 28,
+      "noAsk": 28,
+      "count": 28,
+      "readP95ms": 321.7,
+      "engineP95ms": 217.4,
+      "failed": 0
+    },
+    "fresh": {
+      "passed": 1000,
+      "exactInput": 1000,
+      "full": 1000,
+      "anchorExact": 1000,
+      "noAsk": 1000,
+      "count": 1000,
+      "readP95ms": 68,
+      "engineP95ms": 12.1,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 76,
+      "exactInput": 76,
+      "full": 76,
+      "anchorExact": 76,
+      "noAsk": 76,
+      "count": 76,
+      "readP95ms": 132.7,
+      "engineP95ms": 26.4,
+      "failed": 0
+    },
+    "swap": {
+      "passed": 144,
+      "exactInput": 144,
+      "full": 144,
+      "anchorExact": 144,
+      "noAsk": 144,
+      "count": 144,
+      "readP95ms": 122.3,
+      "engineP95ms": 12.9,
+      "failed": 0
+    },
+    "timing": {
+      "passed": 84,
+      "exactInput": 84,
+      "full": 0,
+      "anchorExact": 84,
+      "noAsk": 84,
+      "count": 84,
+      "readP95ms": 534.9,
+      "engineP95ms": 285.3,
+      "failed": 0
+    }
+  },
+  "tests": {
+    "tests": 1840,
+    "pass": 1840,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "gates": {
+    "targets": {
+      "recall": 0.95,
+      "precision": 0.98,
+      "implicit": 0.95,
+      "falseRate": 0.02
+    },
+    "clusters": 360,
+    "modes": {
+      "pairs": {
+        "recall": {
+          "numerator": 228,
+          "denominator": 693,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 228,
+          "denominator": 278,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 181,
+          "denominator": 582,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 44,
+          "denominator": 307,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      },
+      "old": {
+        "recall": {
+          "numerator": 219,
+          "denominator": 693,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 219,
+          "denominator": 270,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 176,
+          "denominator": 582,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 45,
+          "denominator": 307,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      },
+      "experiment": {
+        "recall": {
+          "numerator": 423,
+          "denominator": 693,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 423,
+          "denominator": 542,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 336,
+          "denominator": 582,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 109,
+          "denominator": 307,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      }
+    }
+  }
+}

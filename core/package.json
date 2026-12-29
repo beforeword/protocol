@@ -1,0 +1,50 @@
+{
+  "name": "beforeword-transform",
+  "version": "1.0.0-rc.1",
+  "description": "Deterministic, reversible UTF-8 range edits in original scalar coordinates",
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "Kirill Shebetov",
+  "homepage": "https://beforeword.xyz/",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./record": {
+      "types": "./dist/record.d.ts",
+      "import": "./dist/record.js",
+      "default": "./dist/record.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "docs",
+    "LICENSE",
+    "README.md",
+    "tsconfig.json",
+    "check.mjs",
+    "vectors.json",
+    "QUICKSTART.ru.md",
+    "WAVE65.md",
+    "test",
+    "reference",
+    "wave64",
+    "examples",
+    "conformance"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node check.mjs",
+    "bench": "node test/bench.mjs",
+    "test:full": "node check.mjs --full"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

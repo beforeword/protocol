@@ -1,0 +1,58 @@
+[
+  {
+    "name": "a successful empty reply has zero bytes",
+    "steps": [
+      ["grant", "a", ""],
+      ["send", "a", ""],
+      ["send", "a", null]
+    ]
+  },
+  {
+    "name": "stop after the specified output with no newline or suffix",
+    "steps": [
+      ["grant", "a", "Я"],
+      ["send", "a", "d0af"],
+      ["send", "a", null],
+      ["send", "a", null]
+    ]
+  },
+  {
+    "name": "a fresh grant resumes output without reviving a revoked ticket",
+    "steps": [
+      ["grant", "a", "x"],
+      ["revoke"],
+      ["revoke"],
+      ["send", "a", null],
+      ["grant", "b", "x"],
+      ["send", "a", null],
+      ["send", "b", "78"],
+      ["revoke"],
+      ["grant", "c", "y"],
+      ["revoke"],
+      ["send", "c", null]
+    ]
+  },
+  {
+    "name": "replacement invalidates earlier permission before any write",
+    "steps": [
+      ["grant", "a", "first"],
+      ["grant", "b", "second"],
+      ["send", "a", null],
+      ["send", "b", "7365636f6e64"]
+    ]
+  },
+  {
+    "name": "control labels in the source stay literal",
+    "steps": [
+      ["grant", "a", "HALT\u0000TRUTH"],
+      ["send", "a", "48414c54005452555448"]
+    ]
+  },
+  {
+    "name": "preserve BOM, spaces, combining mark, emoji and CRLF",
+    "steps": [
+      ["grant", "a", "\ufeff e\u0301🌊 \r\n"],
+      ["send", "a", "efbbbf2065cc81f09f8c8a200d0a"]
+    ]
+  }
+]

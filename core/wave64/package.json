@@ -1,0 +1,16 @@
+{
+  "name":"beforeword-core",
+  "version":"1.0.0-rc.1",
+  "description":"Lossless UTF-8 record maps with scalar, byte and UTF-16 boundaries",
+  "type":"module",
+  "sideEffects":false,
+  "license":"MIT",
+  "author":"Kirill Shebetov",
+  "homepage":"https://beforeword.xyz/",
+  "types":"./dist/index.d.ts",
+  "main":"./dist/index.js",
+  "exports":{".":{"types":"./dist/index.d.ts","import":"./dist/index.js","default":"./dist/index.js"}},
+  "files":["dist","src","docs","LICENSE","README.md","tsconfig.json"],
+  "scripts":{"build":"tsc -p tsconfig.json","test":"node --test --test-concurrency=1 test/*.test.mjs","bench":"node test/bench.mjs"},
+  "devDependencies":{"typescript":"5.9.3"}
+}

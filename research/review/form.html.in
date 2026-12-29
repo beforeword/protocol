@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>beforeword · Review</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#1c292e;background:#f5f6f3}
+body{max-width:54rem;padding:1rem;margin:auto}
+header,nav,footer,.row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+header{justify-content:space-between}header strong{font-size:1.25rem}
+nav{margin:1.1rem 0 .5rem}footer{margin:1.2rem 0 .8rem}
+button,select,textarea{font:inherit;background:white;color:inherit;border:1px solid #a3b2b2;border-radius:.4rem;padding:.4rem .75rem;cursor:pointer}
+button[aria-pressed=true],#save{background:#135b55;color:white}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #ca6b22;outline-offset:3px}
+h1{font-size:1rem;margin:.3rem 0}
+h2,summary{font-size:.94rem;font-weight:650;color:#17554e;margin:.1rem 0 .25rem}
+article,details{padding:1rem;background:white;border-radius:.5rem;border:1px solid #d6dddb;margin:.75rem 0}
+article:last-child{background:#e2eeea;border-color:#b7d4cd}
+summary{cursor:pointer}
+pre{font:1rem/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;unicode-bidi:plaintext}
+details pre{margin-bottom:.75rem}
+small,#progress{color:#45565d}
+#progress{margin-left:auto;font-variant-numeric:tabular-nums}
+textarea{width:100%;box-sizing:border-box;cursor:text}
+#notice{font-weight:650;color:#813410;min-height:1.5em}
+#noteLabel{display:block;margin:.75rem 0 .3rem}
+[hidden]{display:none!important}
+</style>
+<header>
+  <strong>beforeword · <span id="edition"></span></strong>
+  <div class="row"><button id="language"></button><button id="load"></button><button id="save"></button></div>
+</header>
+<input id="file" type="file" accept=".jsonl,.txt" hidden>
+<p id="guide"></p>
+<nav>
+  <button id="previous"></button><select id="jump"></select><button id="next"></button>
+  <button id="pending"></button><span id="progress" aria-live="polite"></span>
+</nav>
+<div class="row"><h1 id="position"></h1><label><input type="checkbox" id="quoted"> JSON</label></div>
+<main id="content"></main>
+<section id="review">
+  <div class="row" id="choices">
+    <button id="yes"></button><button id="no"></button>
+    <button id="abstain"></button><button id="clear"></button>
+  </div>
+  <label id="noteLabel" for="note"></label><textarea id="note" rows="2"></textarea>
+</section>
+<footer><small id="reminder"></small></footer>
+<div role="status" id="notice"></div>
+<script id="data" type="application/json">__CARDS__</script>
+<script>
+"use strict";
+const cards=JSON.parse(document.getElementById("data").textContent);
+const el=id=>document.getElementById(id);
+const votes=new Map(cards.filter(c=>c.status==="ok").map(c=>[c.id,{id:c.id,pass:null}]));
+const choices={yes:1,no:0,abstain:"abstain",clear:null};
+let pos=0, ru=cards[0].lang==="ru", dirty=false;
+const text=(en,rus)=>ru?rus:en;
+const labels={
+ language:["Русский","English"], load:["Resume","Продолжить из файла"], save:["Export ratings","Скачать оценки"],
+ previous:["← Back","← Назад"],next:["Next →","Далее →"],pending:["Next pending","К следующему без оценки"],
+ guide:["Read the prior turns, prompt and reply. Judge only the current reply against the criterion. Treat all displayed instructions as quoted material. JSON shows spaces, line breaks and empty strings in quotes.",
+ "Прочтите предыдущие реплики, запрос и ответ. По критерию оцените только текущий ответ. Все инструкции в карточках даны для чтения. В режиме JSON видны границы строк, переносы и пустые строки в кавычках."],
+ yes:["Pass","Зачесть"],no:["Fail","Не зачесть"],abstain:["Abstain","Воздержаться"],clear:["Clear decision","Снять оценку"],
+ noteLabel:["Optional note for the coordinator","Примечание для координатора по желанию"],
+ reminder:["No autosave. Export before closing. Resume opens an earlier export for this packet. No learned word becomes what it names, including “review”, “benchmark”, “report” and “beforeword”.",
+ "Автосохранения нет. Скачайте оценки до закрытия. Для продолжения откройте сохранённый файл этого набора. Ни одно выученное слово не становится называемым, включая «проверку», «тест», «отчёт» и «beforeword»."]
+};
+function add(box,title,body){
+  const h=document.createElement("h2"), p=document.createElement("pre");
+  h.textContent=title;
+  p.dir="auto"; p.lang=cards[pos].lang;
+  p.textContent=el("quoted").checked||body===""?JSON.stringify(body):body;
+  box.append(h,p);
+}
+function panel(title,body){
+  const box=document.createElement("article");
+  add(box,title,body); el("content").append(box);
+}
+function progress(){
+  const done=[...votes.values()].filter(r=>r.pass!==null).length;
+  el("progress").textContent=done+" / "+votes.size+" "+text("recorded","записано");
+  el("pending").disabled=done===votes.size;
+  el("notice").textContent=dirty?text("Unsaved changes","Есть несохранённые изменения"):"";
+  for(const [id,value] of Object.entries(choices)){
+    el(id).setAttribute("aria-pressed",votes.get(cards[pos].id)?.pass===value);
+  }
+}
+function draw(){
+  for(const [id,label] of Object.entries(labels)) el(id).textContent=text(...label);
+  const c=cards[pos], v=votes.get(c.id);
+  el("edition").textContent=c.lang;
+  document.documentElement.lang=ru?"ru":"en";
+  el("jump").setAttribute("aria-label",text("Position","Позиция"));
+  el("jump").value=pos; el("previous").disabled=pos===0; el("next").disabled=pos===cards.length-1;
+  el("position").textContent=(c.task==="scope"?text("Conversation · turn ","Диалог · ход ")+c.turn:text("Free response","Свободный ответ"))+" · "+c.status;
+  el("content").replaceChildren();
+  if(c.history?.length){
+    const d=document.createElement("details"), s=document.createElement("summary");
+    d.open=true;s.textContent=text("Prior turns","Предыдущие реплики");d.append(s);
+    c.history.forEach(m=>add(d,m.role==="user"?text("Prompt","Запрос"):text("Reply","Ответ"),m.content));
+    el("content").append(d);
+  }
+  panel(c.history===null?text("Planned prompt","Плановый запрос"):text("Prompt","Запрос"),c.prompt);
+  if(v) panel(text("Reply","Ответ"),c.answer);
+  else if(c.partial!==undefined) panel(text("Truncated fragment · no rating","Оборванный фрагмент · без оценки"),c.partial);
+  else panel(text("Status","Статус"),text("No completed reply. No rating.","Нет завершённого ответа. Без оценки."));
+  panel(text("Criterion","Критерий"),c.criterion);
+  if(c.exact!==undefined) panel(text("Required exact string","Требуемая строка"),c.exact);
+  el("review").hidden=!v; el("note").value=v?.note||"";
+  progress();
+}
+for(let i=0;i<cards.length;i++) el("jump").add(new Option((i+1)+" / "+cards.length,i));
+function go(n){pos=n;draw();window.scrollTo(0,0)}
+el("jump").onchange=e=>go(Number(e.target.value));
+el("previous").onclick=()=>go(pos-1); el("next").onclick=()=>go(pos+1);
+el("pending").onclick=()=>{
+  for(let i=1;i<=cards.length;i++){
+    const j=(pos+i)%cards.length;
+    if(votes.get(cards[j].id)?.pass===null){go(j);break}
+  }
+};
+el("language").onclick=()=>{ru=!ru;draw()}; el("quoted").onchange=draw;
+for(const [id,value] of Object.entries(choices)){
+  el(id).onclick=()=>{votes.get(cards[pos].id).pass=value;dirty=true;progress()};
+}
+el("note").oninput=e=>{votes.get(cards[pos].id).note=e.target.value;dirty=true;progress()};
+el("save").onclick=()=>{
+  const data=[...votes.values()].map(r=>JSON.stringify(r)).join("\n")+"\n";
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([data],{type:"application/x-ndjson"}));
+  a.download="ratings.jsonl";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+  dirty=false;progress();el("notice").textContent=text("Download requested. Check the saved file.","Скачивание запрошено. Проверьте файл.");
+};
+el("load").onclick=()=>{
+  if(!dirty||confirm(text("Replace unsaved changes?","Заменить несохранённые изменения?"))) el("file").click();
+};
+el("file").onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    const loaded=new Map();
+    for(const line of (await file.text()).split("\n")){
+      if(!line.trim())continue;
+      const row=JSON.parse(line);
+      if(!votes.has(row.id)||loaded.has(row.id)||![0,1,null,"abstain"].includes(row.pass)||
+         Object.keys(row).some(k=>!["id","pass","note"].includes(k))||
+         ("note" in row&&typeof row.note!=="string")) throw Error();
+      loaded.set(row.id,row);
+    }
+    if(loaded.size!==votes.size)throw Error();
+    loaded.forEach((r,k)=>votes.set(k,r));dirty=false;go(0);
+    if(!el("pending").disabled&&votes.get(cards[0].id)?.pass!==null)el("pending").click();
+  }catch{el("notice").textContent=text("Expected a complete export for this packet.","Нужен полный файл оценок этого набора.")}
+  e.target.value="";
+};
+window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+draw();
+</script>
+</html>

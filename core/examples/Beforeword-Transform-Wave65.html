@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; script-src 'sha256-A5+95S7DLY1Txmb/33NylX0dSYjHk5tDe8rbb6vPav0='; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>beforeword · Обратимые изменения</title>
+<style>
+:root{--bg:#faf9f4;--ink:#181e2b;--dim:#565d68;--rule:#d5d6ce;--blue:#143eb7;--pale:#e8eefc;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0 auto;color:var(--ink);background:var(--bg);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,header,footer{width:min(1120px,92%);margin:auto}
+header,footer,.bar,.actions,.brand,.pager,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.bar{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--rule)}
+.brand{font-size:25px;letter-spacing:-1.4px;font-weight:650;gap:10px}
+svg{width:35px;height:36px;fill:none;stroke:var(--blue);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.tag,.num,code{font:13px/1.45 var(--mono);color:var(--dim);font-variant-numeric:tabular-nums}
+.local{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--dim)}
+.local:before{content:"";width:8px;height:8px;border-radius:100%;background:#187853}
+h1{font:normal clamp(38px,5.5vw,68px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:0 0 12px}
+h2{font-weight:570;font-size:18px;line-height:1.25;letter-spacing:-.4px;margin:0}
+.hero{margin:35px 0 28px}.hero p{font-size:clamp(16px,1.6vw,19px);letter-spacing:-.2px;margin:0;max-width:800px}
+small,.hint,footer,details{color:var(--dim);font-size:14px}
+button,summary,textarea,input{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+button{font-size:14px;padding:9px 14px;line-height:1.25;border-radius:8px;border:1px solid var(--rule);background:transparent;min-height:39px}
+button:hover:enabled{border-color:var(--blue);color:var(--blue);background:var(--pale)}
+:focus-visible{outline:3px solid #b2560b;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}.main{background:var(--blue);border-color:var(--blue);color:white}
+.light{border-color:transparent;color:var(--blue)}.actions,.pager,.tabs{gap:6px}
+section{min-width:0}
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(295px,1fr);gap:32px;align-items:start}
+textarea,pre{font:19px/1.5 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;margin:0;tab-size:4;unicode-bidi:plaintext}
+textarea,#raw{display:block;border:1px solid var(--rule);background:#fffefa;border-radius:10px;padding:16px;margin:12px 0 9px;width:100%;height:108px;resize:vertical;min-height:75px}
+#mode{overflow-wrap:anywhere}.hint{margin:8px 0 0}#stats{color:var(--ink);font-size:13px}
+#panel{background:#f0f3fb;border-radius:14px;padding:21px 23px;border:1px solid #dce2f2}
+#cut{margin-top:16px;padding:14px;border:1px solid #c8d3f2;background:#fcfdff;border-radius:8px;min-height:88px;max-height:165px}
+mark{color:var(--blue);background:#dee7ff;border-radius:4px;font-weight:bold;unicode-bidi:isolate}
+dl{margin:14px 0}
+dl>div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px;border-bottom:1px solid #d7ddea;padding:9px 0}
+dt{font-size:14px;color:#3e495c}dd{margin:0;overflow-wrap:anywhere;font:14px/1.5 var(--mono)}
+.map{margin:25px 0 13px}.pager button{min-width:40px;padding:7px}
+#cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(50px,1fr));gap:5px;margin:12px 0}
+#cells button{font:20px/1.24 var(--mono);min-width:0;height:62px;display:grid;justify-items:center;align-content:center;gap:4px;padding:0;background:#fffefa}
+#cells button:hover{border-color:var(--blue);background:var(--pale)}
+#cells button[aria-pressed=true]{color:white;background:var(--blue);border-color:var(--blue)}
+#cells button span{font:11px/1.2 var(--mono);opacity:.8}
+#cells bdi{font-weight:400;max-width:100%;overflow:hidden}
+#cells button.tiny bdi{font-size:12px}
+#cells:empty{display:block;color:var(--dim);font-size:14px}
+#cells:empty:after{content:"Пустая запись. Ячеек нет."}
+#cells button{max-width:78px}
+#range{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:11px 0}
+label{color:var(--dim);font-size:14px}
+input[type=number]{background:#fffefa;border:1px solid var(--rule);border-radius:6px;font:15px/1.4 var(--mono);padding:6px;width:87px}
+.downloads{border-top:1px solid var(--rule);padding:17px 0 20px;margin-top:22px}
+#notice{margin:10px 0;color:var(--blue);overflow-wrap:anywhere}
+#notice.error{color:#9d250f}
+details{border-top:1px solid var(--rule);padding:15px 0}
+summary{font-size:15px;color:var(--ink)}
+details p{max-width:820px;margin:10px 0}
+footer{border-top:1px solid var(--rule);padding:18px 0 35px}
+[hidden]{display:none!important}
+@media(max-width:820px){.grid{grid-template-columns:1fr;gap:20px}.hero{margin:25px 0}.hero p{font-size:16px}#panel{padding:16px}.brand{font-size:22px}.local{font-size:13px}.brand .tag{display:none}}
+@media(max-width:480px){.bar{gap:8px}.actions{gap:4px}button{font-size:13px;padding:9px}#cells{grid-template-columns:repeat(auto-fit,minmax(42px,1fr))}header{padding:15px 0}.downloads .actions{gap:9px}#range{gap:8px}}
+h1{font-size:clamp(31px,4.7vw,55px)}
+.hero{margin:24px 0 20px}.hero p{font-size:17px}
+.top{padding:14px 0 17px;border-top:1px solid var(--rule);margin-bottom:4px}
+.grid{grid-template-columns:minmax(0,1.58fr) minmax(350px,1fr);gap:30px}
+pre{padding:14px 16px;min-height:85px;max-height:252px;background:#fffefa;border:1px solid var(--rule);border-radius:10px;margin:10px 0 17px;white-space:pre-wrap;overflow-wrap:anywhere}
+pre:empty:after{content:"Пустая строка";color:#677184;font-size:15px}
+#view{border-color:#c6d2f3}
+mark{font-weight:inherit;padding:2px 0;color:#0a319b}
+#view mark{background:#e0eafe}
+#original mark{background:#ffedbb;color:var(--ink)}
+#cells{grid-template-columns:repeat(auto-fill,minmax(50px,1fr))}
+#panel{padding:19px 21px}
+#replacement{display:block;width:100%;font:17px/1.4 var(--mono);padding:10px 12px;min-height:56px;height:66px;margin:5px 0 10px;border:1px solid #cbd4ee;border-radius:8px;background:white;resize:vertical}
+#info{font-size:12px;overflow-wrap:anywhere}
+#range{gap:10px}
+#range input{width:74px}#range button{padding-inline:9px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#panel button:not(.main){border-color:#bcc9ed}
+#panel button:not(.main):enabled{background:#fffefa}
+#panel button:not(.main):enabled:hover{border-color:var(--blue);background:var(--pale)}
+#history{margin-top:8px;max-height:240px;overflow:auto}
+#history>div{display:grid;grid-template-columns:1fr auto;gap:6px;margin-bottom:6px}
+#history button:first-child{text-align:left;word-wrap:anywhere}
+#history button.current{border-color:var(--blue)!important;color:var(--blue)}
+#history:empty:after{content:"Исходная запись без изменений";font-size:14px;color:var(--dim)}
+.changes{border-top:1px solid #cbd4ee;margin-top:16px;padding-top:14px}
+#notice{font-size:14px;margin:0}#editError{color:#99260d}
+dialog{max-width:min(93vw,600px);width:100%;border:1px solid var(--rule);color:inherit;background:var(--bg);border-radius:15px;padding:26px}
+dialog::backdrop{background:#0b173866}
+#raw{min-height:210px}
+.warning{margin:-10px 0 20px}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:18px}.map{margin-top:15px}.hero{margin:18px 0}.local{font-size:13px}.top{padding-bottom:12px}.top .actions{gap:4px}}
+@media(max-width:480px){#panel{padding:15px}#range{gap:7px}#range input{width:66px}.pairs button{font-size:14px}#cells{grid-template-columns:repeat(auto-fill,minmax(42px,1fr))}#cells button{height:54px}.hero p{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 4Q3 15 5 30C26 33 24 14 6 17M4 5Q4 20 6 29M28 5Q29 17 27 30M29 4L28 27"/></svg>beforeword <span class="tag">2.0 / WAVE 65</span></div><span class="local">На этом устройстве</span></header>
+<main>
+<div class="hero"><h1>Одна запись. Разные варианты.</h1>
+<p>Слово не становится тем, что называет. Это относится и к слову «beforeword».</p></div>
+<div class="bar top">
+<div class="actions"><button id="new">Новая запись</button><button id="open">Открыть UTF-8</button>
+<button class="light" id="resume">Открыть историю</button><input type="file" id="file" hidden></div>
+<div class="actions"><button id="undo">↶ Отменить</button><button id="redo">↷ Повторить</button><button id="reset" class="light">Вернуть всё</button></div>
+</div>
+<div class="grid">
+<section aria-label="Две формы записи">
+<div class="bar"><h2>Исходная запись</h2><span class="num" id="originStats"></span></div>
+<pre id="original" dir="auto" tabindex="0" aria-label="Исходная запись"></pre>
+<div class="bar"><h2>Вариант</h2><span class="num" id="viewStats"></span></div>
+<pre id="view" dir="auto" tabindex="0" aria-label="Вариант"></pre>
+<p class="hint">Выделите часть исходной записи или выберите ячейку. Shift и нажатие расширяют выбор.</p>
+<div class="bar map"><h2>Ячейки исходной записи</h2>
+<div class="pager"><button id="prev" aria-label="Предыдущие ячейки">←</button><span class="num" id="page"></span>
+<button id="next" aria-label="Следующие ячейки">→</button></div></div>
+<div id="cells" role="group" aria-label="Ячейки"></div>
+</section>
+<section id="panel" aria-label="Действия">
+<div class="bar"><h2>Выделение</h2><span id="ids" class="num"></span></div>
+<div id="range"><label>От <input id="a" type="number" min="0" step="1"></label><label>До <input id="b" type="number" min="0" step="1"></label><button id="select">Выбрать</button></div>
+<div id="info" class="num"></div>
+<div class="pairs"><button id="hide">Скрыть</button><button id="slot" class="main">Пустой слот</button></div>
+<label for="replacement">Своя строка</label>
+<textarea dir="auto" id="replacement" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" placeholder="Введите любые знаки"></textarea>
+<div class="pairs"><button id="replace">Заменить</button><button id="insert" title="Вставить в начальной позиции выделения">Вставить перед</button></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div class="bar changes"><h2>Изменения</h2><span id="count" class="num"></span></div>
+<div id="history"></div>
+</section>
+</div>
+<div class="bar downloads"><h2>Сохранить на устройстве</h2>
+<div class="actions"><button id="bytes">Исходные байты</button><button id="session">История JSON</button><button class="main" id="result">Вариант UTF-8</button></div></div>
+<p class="hint warning">История содержит исходник, скрытые знаки и отменённые шаги. В файл варианта попадает только показанная строка.</p>
+<details><summary>Границы и обратимость</summary>
+<p>Каждая ячейка — одно скалярное значение Unicode. У составных эмодзи и букв с отдельными диакритическими знаками может быть несколько ячеек. Координаты отсчитываются с нуля по исходной записи. Правая граница не входит в выделение.</p>
+<p>Скрытие убирает выделенные знаки из варианта. Слот показывает на их месте [ ___ ]. Замену и вставку задаёте только вы. Вставка занимает пустой диапазон в начале выбора. Для вставки в конце укажите длину записи в обоих полях.</p>
+<p>Строка изменения выбирает исходный диапазон. «Вернуть» снимает только это изменение. Действие на том же диапазоне заменяет прежнее одним обратимым шагом. При частичном пересечении действие отклоняется. «Вернуть всё» тоже можно отменить.</p>
+<p>После отмены новое действие начинает другую ветку. В историю JSON записывается текущая ветка, включая доступные шаги повтора. Проверьте содержимое перед передачей файла. Из одного сохранённого варианта исходник восстановить нельзя.</p>
+<p>Для точного чтения CRLF и BOM используйте «Открыть UTF-8». В полях ввода браузер приводит переносы к LF. Ограничения этой страницы — 128 КиБ исходника, 2 МиБ истории и 2 000 действий в сохранённой ветке. Для большой записи отображается вся строка и по 30 ячеек на странице.</p>
+<p>Новый ввод или открытие файла начинает отдельную историю. Работа ведётся в памяти этой страницы. Загрузка истории проверяет её структуру и допустимость шагов. Происхождение файла такая проверка не устанавливает.</p>
+</details>
+</main>
+<dialog id="editor" aria-labelledby="editTitle">
+<h2 id="editTitle">Новая запись</h2>
+<textarea id="raw" dir="auto" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Новая запись" placeholder="Введите или вставьте текст"></textarea>
+<p class="hint">После открытия текущая история закроется. Для точных переносов CRLF откройте файл UTF-8.</p>
+<p id="editError" role="alert"></p>
+<div class="bar"><button id="cancel">Отмена</button><button id="accept" class="main">Открыть запись</button></div></dialog>
+<footer><span class="tag">beforeword/transform/1.0 · Wave 65</span><code>RECORD_ONLY · NONE · finalMeaningAllowed = false</code></footer>
+<noscript>Для просмотра нужен JavaScript.</noscript>
+<script type="module">const PROTOCOL = "beforeword/1.0";
+class RecordError extends Error {
+    code;
+    offset;
+    constructor(code, offset = null) {
+        super(offset === null ? code : code + "@" + offset);
+        this.name = "RecordError";
+        this.code = code;
+        this.offset = offset;
+    }
+}
+const freeze = Object.freeze;
+const header = freeze({
+    protocol: PROTOCOL, status: "RECORD_ONLY", authority: "NONE",
+    finalMeaningAllowed: false, encoding: "UTF-8"
+});
+const typed = Object.getPrototypeOf(Uint8Array.prototype);
+const tag = Object.getOwnPropertyDescriptor(typed, Symbol.toStringTag).get;
+const bufferOf = Object.getOwnPropertyDescriptor(typed, "buffer").get;
+const byteLengthOf = Object.getOwnPropertyDescriptor(ArrayBuffer.prototype, "byteLength").get;
+function bytes(input) {
+    if (tag.call(input) !== "Uint8Array")
+        throw new RecordError("INVALID_BYTES");
+    try {
+        byteLengthOf.call(bufferOf.call(input));
+    }
+    catch {
+        throw new RecordError("SHARED_BYTES");
+    }
+    try {
+        return new Uint8Array(input);
+    }
+    catch {
+        throw new RecordError("INVALID_BYTES");
+    }
+}
+function width(scalar) {
+    return scalar < 0x80 ? 1 : scalar < 0x800 ? 2 : scalar < 0x10000 ? 3 : 4;
+}
+function label(scalar) {
+    return "U+" + scalar.toString(16).toUpperCase().padStart(4, "0");
+}
+function scalarAt(text, i) {
+    const v = text.codePointAt(i);
+    if (v >= 0xd800 && v <= 0xdfff)
+        throw new RecordError("INVALID_UTF16", i);
+    return v;
+}
+function readUTF8(b, i) {
+    const x = b[i];
+    if (x < 0x80)
+        return x;
+    if (x < 0xc2 || x > 0xf4)
+        throw new RecordError("INVALID_UTF8", i);
+    const n = x < 0xe0 ? 2 : x < 0xf0 ? 3 : 4;
+    if (b.length - i < n)
+        throw new RecordError("INVALID_UTF8", i);
+    let v = x & (0x7f >> n);
+    for (let j = 1; j < n; j++) {
+        const t = b[i + j];
+        if ((t & 0xc0) !== 0x80)
+            throw new RecordError("INVALID_UTF8", i);
+        v = (v << 6) | (t & 63);
+    }
+    if (width(v) !== n || v > 0x10ffff || (v >= 0xd800 && v <= 0xdfff))
+        throw new RecordError("INVALID_UTF8", i);
+    return v;
+}
+function build(input, literal) {
+    const cells = [], slots = [];
+    const pieces = literal && typeof input !== "string" ? [] : null;
+    let byte = 0, unit = 0;
+    const length = input.length;
+    while ((typeof input === "string" ? unit : byte) < length) {
+        const v = typeof input === "string" ? scalarAt(input, unit) : readUTF8(input, byte);
+        const byteEnd = byte + width(v), utf16End = unit + (v > 0xffff ? 2 : 1);
+        const id = cells.length;
+        if (literal) {
+            const value = String.fromCodePoint(v);
+            if (pieces)
+                pieces.push(value);
+            cells.push(freeze({
+                id, value, codePoint: label(v), byteStart: byte, byteEnd,
+                utf16Start: unit, utf16End
+            }));
+        }
+        else {
+            cells.push(freeze({ id, byteStart: byte, byteEnd, utf16Start: unit, utf16End }));
+        }
+        slots.push(freeze({ from: id, to: id + 1 }));
+        byte = byteEnd;
+        unit = utf16End;
+    }
+    freeze(cells);
+    freeze(slots);
+    if (!literal)
+        return freeze({ ...header, cells, slots });
+    const source = typeof input === "string" ? input : pieces.join("");
+    return freeze({ ...header, source, cells: cells, slots });
+}
+function beforeword(input) {
+    return build(bytes(input), true);
+}
+function fromString(input) {
+    if (typeof input !== "string")
+        throw new RecordError("INVALID_STRING");
+    return build(input, true);
+}
+function structureOnly(input) {
+    return build(bytes(input), false);
+}
+function compactStructure(input) {
+    const b = bytes(input);
+    const chunk = new Uint8Array(Math.min(4096, b.length));
+    let at = 0, widths = "";
+    for (let i = 0; i < b.length;) {
+        const n = width(readUTF8(b, i));
+        chunk[at++] = 48 + n;
+        i += n;
+        if (at === chunk.length) {
+            widths += String.fromCharCode(...chunk);
+            at = 0;
+        }
+    }
+    if (at)
+        widths += String.fromCharCode(...chunk.subarray(0, at));
+    return freeze({ ...header, widths });
+}
+const validIndex = (v, max) => Number.isSafeInteger(v) && v >= 0 && v <= max && !Object.is(v, -0);
+function rangeOf(map, from, to) {
+    const cells = map.cells, n = cells.length;
+    if (!validIndex(from, n) || !validIndex(to, n) || to < from)
+        throw new RecordError("INVALID_RANGE");
+    return freeze({
+        from, to,
+        byteStart: from ? cells[from - 1].byteEnd : 0,
+        byteEnd: to ? cells[to - 1].byteEnd : 0,
+        utf16Start: from ? cells[from - 1].utf16End : 0,
+        utf16End: to ? cells[to - 1].utf16End : 0
+    });
+}
+function boundaryAt(map, axis, offset) {
+    const cells = map.cells;
+    let lo = 0, hi = cells.length;
+    if (axis !== "byte" && axis !== "utf16")
+        throw new RecordError("INVALID_RANGE");
+    const end = axis === "byte" ? "byteEnd" : "utf16End";
+    if (!validIndex(offset, hi ? cells[hi - 1][end] : 0))
+        throw new RecordError("INVALID_RANGE");
+    if (offset === 0)
+        return 0;
+    while (lo < hi) {
+        const m = lo + Math.floor((hi - lo) / 2);
+        if (cells[m][end] < offset)
+            lo = m + 1;
+        else
+            hi = m;
+    }
+    if (cells[lo][end] !== offset)
+        throw new RecordError("NOT_BOUNDARY", offset);
+    return lo + 1;
+}
+function shape(v, size) {
+    if (typeof v !== "object" || v === null || Array.isArray(v))
+        return false;
+    const keys = Reflect.ownKeys(v);
+    return keys.length === size && keys.every(k => {
+        const d = Object.getOwnPropertyDescriptor(v, k);
+        return typeof k === "string" && d?.enumerable === true && "value" in d;
+    });
+}
+function own(o, ...keys) {
+    return keys.every(k => Object.hasOwn(o, k));
+}
+function list(v) {
+    return Array.isArray(v) && Reflect.ownKeys(v).length === v.length + 1;
+}
+function headerMatches(data) {
+    return own(data, ...Object.keys(header)) &&
+        Object.keys(header).every(k => data[k] === header[k]);
+}
+function isCompactMap(data) {
+    if (!shape(data, 6) || !headerMatches(data) || !own(data, "widths") ||
+        typeof data.widths !== "string")
+        return false;
+    for (let i = 0; i < data.widths.length; i++) {
+        const d = data.widths.charCodeAt(i);
+        if (d < 49 || d > 52)
+            return false;
+    }
+    return true;
+}
+function expandStructure(map) {
+    if (!isCompactMap(map))
+        throw new RecordError("INVALID_MAP");
+    const cells = [], slots = [];
+    let byte = 0, unit = 0;
+    for (let id = 0; id < map.widths.length; id++) {
+        const n = map.widths.charCodeAt(id) - 48;
+        const byteEnd = byte + n, utf16End = unit + (n === 4 ? 2 : 1);
+        cells.push(freeze({ id, byteStart: byte, byteEnd, utf16Start: unit, utf16End }));
+        slots.push(freeze({ from: id, to: id + 1 }));
+        byte = byteEnd;
+        unit = utf16End;
+    }
+    return freeze({ ...header, cells: freeze(cells), slots: freeze(slots) });
+}
+function checked(data, literal) {
+    if (!shape(data, literal ? 8 : 7) || !headerMatches(data) || !own(data, "cells", "slots"))
+        return false;
+    const { cells, slots } = data;
+    const source = literal && Object.hasOwn(data, "source") ? data.source : undefined;
+    if (!list(cells) || !list(slots) || slots.length !== cells.length)
+        return false;
+    if (literal && typeof source !== "string")
+        return false;
+    let b = 0, u = 0;
+    for (let i = 0; i < cells.length; i++) {
+        const cd = Object.getOwnPropertyDescriptor(cells, i);
+        const sd = Object.getOwnPropertyDescriptor(slots, i);
+        if (!cd?.enumerable || !sd?.enumerable || !("value" in cd) || !("value" in sd))
+            return false;
+        const c = cd.value, s = sd.value;
+        if (!shape(c, literal ? 7 : 5) || !own(c, "id", "byteStart", "byteEnd", "utf16Start", "utf16End") ||
+            !shape(s, 2) || !own(s, "from", "to") || !Object.is(s.from, i) || s.to !== i + 1 ||
+            !Object.is(c.id, i) || !Object.is(c.byteStart, b) || !Object.is(c.utf16Start, u))
+            return false;
+        if (literal) {
+            if (typeof source !== "string" || u >= source.length || !own(c, "value", "codePoint"))
+                return false;
+            const v = source.codePointAt(u);
+            if (v >= 0xd800 && v <= 0xdfff)
+                return false;
+            if (c.value !== String.fromCodePoint(v) || c.codePoint !== label(v))
+                return false;
+            b += width(v);
+            u += v > 0xffff ? 2 : 1;
+        }
+        else {
+            if (typeof c.byteEnd !== "number" || !Number.isSafeInteger(c.byteEnd))
+                return false;
+            const length = c.byteEnd - b;
+            if (length < 1 || length > 4)
+                return false;
+            b = c.byteEnd;
+            u += length === 4 ? 2 : 1;
+        }
+        if (c.byteEnd !== b || c.utf16End !== u)
+            return false;
+    }
+    return !literal || (typeof source === "string" && source.length === u);
+}
+function isRecordMap(data) {
+    return checked(data, true);
+}
+function isStructureMap(data) {
+    return checked(data, false);
+}
+function restore(map) {
+    if (!isRecordMap(map))
+        throw new RecordError("INVALID_MAP");
+    const n = map.cells.length;
+    const result = new Uint8Array(n ? map.cells[n - 1].byteEnd : 0);
+    let at = 0;
+    for (let i = 0; i < n; i++) {
+        const v = map.cells[i].value.codePointAt(0);
+        if (v < 0x80)
+            result[at++] = v;
+        else {
+            if (v < 0x800)
+                result[at++] = 0xc0 | (v >> 6);
+            else {
+                if (v < 0x10000)
+                    result[at++] = 0xe0 | (v >> 12);
+                else {
+                    result[at++] = 0xf0 | (v >> 18);
+                    result[at++] = 0x80 | ((v >> 12) & 63);
+                }
+                result[at++] = 0x80 | ((v >> 6) & 63);
+            }
+            result[at++] = 0x80 | (v & 63);
+        }
+    }
+    return result;
+}
+
+{
+
+
+const TRANSFORM = "beforeword/transform/1.0";
+const PLACEHOLDER = "[ ___ ]";
+const freeze = Object.freeze;
+const header = freeze({
+    protocol: TRANSFORM, status: "RECORD_ONLY", authority: "NONE",
+    finalMeaningAllowed: false, encoding: "UTF-8"
+});
+class TransformError extends Error {
+    code;
+    constructor(code) {
+        super(code);
+        this.code = code;
+        this.name = "TransformError";
+    }
+}
+function fail(code) { throw new TransformError(code); }
+function index(x, max) {
+    return typeof x === "number" && Number.isSafeInteger(x) && x >= 0 && !Object.is(x, -0) && x <= max;
+}
+function shape(obj, ...keys) {
+    if (!obj || typeof obj !== "object" || Array.isArray(obj) || Reflect.ownKeys(obj).length !== keys.length)
+        return false;
+    return keys.every(key => {
+        const d = Object.getOwnPropertyDescriptor(obj, key);
+        return !!d?.enumerable && Object.hasOwn(d, "value");
+    });
+}
+function list(obj) {
+    if (!Array.isArray(obj) || Reflect.ownKeys(obj).length !== obj.length + 1)
+        return false;
+    for (let i = 0; i < obj.length; i++) {
+        const d = Object.getOwnPropertyDescriptor(obj, i);
+        if (!d?.enumerable || !(Object.hasOwn(d, "value")))
+            return false;
+    }
+    return true;
+}
+const link = (change, next) => freeze({ change, next, depth: (next?.depth ?? 0) + 1 });
+function state(record, edits = [], past = null, future = null) {
+    return freeze({ ...header, record, edits: freeze(edits), past, future, undoCount: past?.depth ?? 0, redoCount: future?.depth ?? 0 });
+}
+const openBytes = (input) => state(beforeword(input));
+const openText = (input) => state(fromString(input));
+const originalBytes = (session) => restore(session.record);
+function position(x, n) {
+    if (!index(x.from, n) || !index(x.to, n) || x.from > x.to)
+        throw new RecordError("INVALID_RANGE");
+}
+function target(x, n) {
+    if (!shape(x, "from", "to"))
+        fail("INVALID_EDIT");
+    position(x, n);
+    return freeze({ from: x.from, to: x.to });
+}
+function edit(x, n) {
+    const literal = shape(x, "kind", "from", "to", "value");
+    if (!literal && !shape(x, "kind", "from", "to"))
+        fail("INVALID_EDIT");
+    position(x, n);
+    const { kind, from, to } = x;
+    if (kind === "hide" || kind === "slot") {
+        if (literal || from === to)
+            fail("INVALID_EDIT");
+        return freeze({ kind, from, to });
+    }
+    if ((kind !== "insert" && kind !== "replace") || !literal || (kind === "insert") !== (from === to) ||
+        !("value" in x) || typeof x.value !== "string" || !x.value.length)
+        fail("INVALID_EDIT");
+    measure(x.value);
+    return freeze({ kind, from, to, value: x.value });
+}
+const compare = (a, b) => a.from - b.from || a.to - b.to;
+const key = ({ from, to }) => ({ from, to });
+function changePlan(active, remove, add) {
+    const removed = [], next = [];
+    let r = 0;
+    for (const e of active) {
+        if (r < remove.length && compare(e, remove[r]) === 0) {
+            removed.push(e);
+            r++;
+        }
+        else
+            next.push(e);
+    }
+    if (r !== remove.length)
+        fail("MISSING_EDIT");
+    for (const e of add)
+        next.push(e);
+    next.sort(compare);
+    for (let i = 1; i < next.length; i++) {
+        const a = next[i - 1], b = next[i];
+        if (b.from < a.to || compare(a, b) === 0)
+            fail("OVERLAP");
+    }
+    return { removed: freeze(removed), next: freeze(next) };
+}
+function commit(s, op) {
+    if (!shape(op, "remove", "add") || !list(op.remove) || !list(op.add) ||
+        !(op.remove.length || op.add.length))
+        fail("INVALID_EDIT");
+    const n = s.record.cells.length;
+    const remove = [], incoming = [];
+    for (let i = 0; i < op.remove.length; i++)
+        remove.push(target(op.remove[i], n));
+    for (let i = 0; i < op.add.length; i++)
+        incoming.push(edit(op.add[i], n));
+    remove.sort(compare);
+    const added = freeze(incoming.sort(compare));
+    const { removed, next } = changePlan(s.edits, remove, added);
+    return state(s.record, next, link(freeze({ removed, added }), s.past));
+}
+const apply = (s, ...edits) => commit(s, { remove: [], add: edits });
+const revert = (s, from, to) => commit(s, { remove: [{ from, to }], add: [] });
+function reset(s) {
+    return s.edits.length ? commit(s, { remove: s.edits.map(key), add: [] }) : s;
+}
+function undo(s) {
+    if (!s.past)
+        return s;
+    const { change, next } = s.past;
+    return state(s.record, changePlan(s.edits, change.added, change.removed).next, next, link(change, s.future));
+}
+function redo(s) {
+    if (!s.future)
+        return s;
+    const { change, next } = s.future;
+    return state(s.record, changePlan(s.edits, change.removed, change.added).next, link(change, s.past), next);
+}
+function measure(text) {
+    let count = 0, bytes = 0;
+    for (let i = 0; i < text.length;) {
+        const cp = text.codePointAt(i);
+        if (cp >= 0xd800 && cp <= 0xdfff)
+            throw new RecordError("INVALID_UTF16", i);
+        count++;
+        bytes += cp < 128 ? 1 : cp < 2048 ? 2 : cp < 65536 ? 3 : 4;
+        i += cp < 65536 ? 1 : 2;
+    }
+    return { count, bytes };
+}
+function project(s) {
+    const spans = [], parts = [];
+    let cur = 0, at = 0, b = 0, u = 0;
+    function emit(kind, end, value) {
+        const source = rangeOf(s.record, cur, end);
+        const text = value ?? s.record.source.slice(source.utf16Start, source.utf16End);
+        const size = kind === "keep" ? { count: end - cur, bytes: source.byteEnd - source.byteStart } : measure(text);
+        const view = freeze({ from: at, to: at + size.count, byteStart: b, byteEnd: b + size.bytes,
+            utf16Start: u, utf16End: u + text.length });
+        parts.push(text);
+        spans.push(freeze({ kind, source, view }));
+        cur = end;
+        at = view.to;
+        b = view.byteEnd;
+        u = view.utf16End;
+    }
+    for (const e of s.edits) {
+        if (cur < e.from)
+            emit("keep", e.from);
+        emit(e.kind, e.to, e.kind === "insert" || e.kind === "replace" ? e.value : e.kind === "slot" ? PLACEHOLDER : "");
+    }
+    if (cur < s.record.cells.length)
+        emit("keep", s.record.cells.length);
+    return freeze({ ...header, text: parts.join(""), spans: freeze(spans) });
+}
+function mapBoundary(p, axis, offset) {
+    const spans = p.spans;
+    if ((axis !== "source" && axis !== "view") || !index(offset, spans.at(-1)?.[axis].to ?? 0))
+        throw new RecordError("INVALID_RANGE");
+    if (!spans.length)
+        return freeze({ min: 0, max: 0, exact: true });
+    let lo = 0, hi = spans.length;
+    while (lo < hi) {
+        const mid = lo + Math.floor((hi - lo) / 2);
+        if (spans[mid][axis].to < offset)
+            lo = mid + 1;
+        else
+            hi = mid;
+    }
+    let min = Infinity, max = -Infinity;
+    for (let i = lo; i < spans.length; i++) {
+        const seg = spans[i], a = seg[axis], z = axis === "source" ? seg.view : seg.source;
+        if (a.from > offset)
+            break;
+        let l = z.from, h = z.to;
+        if (seg.kind === "keep")
+            l = h = z.from + (offset - a.from);
+        else if (a.from !== a.to) {
+            if (offset === a.from)
+                h = l;
+            else if (offset === a.to)
+                l = h;
+        }
+        min = Math.min(min, l);
+        max = Math.max(max, h);
+    }
+    return freeze({ min, max, exact: min === max });
+}
+function serialize(s) {
+    const steps = [];
+    const pack = (d) => ({ remove: d.removed.map(key), add: d.added });
+    for (let x = s.past; x; x = x.next)
+        steps.push(pack(x.change));
+    steps.reverse();
+    for (let x = s.future; x; x = x.next)
+        steps.push(pack(x.change));
+    return JSON.stringify({ ...header, source: s.record.source, steps, cursor: s.undoCount });
+}
+function deserialize(json) {
+    if (typeof json !== "string")
+        fail("INVALID_SESSION");
+    try {
+        const x = JSON.parse(json);
+        if (!shape(x, ...Object.keys(header), "source", "steps", "cursor") ||
+            !Object.entries(header).every(([k, v]) => x[k] === v) ||
+            !Array.isArray(x.steps) || !index(x.cursor, x.steps.length))
+            fail("INVALID_SESSION");
+        let s = openText(x.source);
+        for (const op of x.steps)
+            s = commit(s, op);
+        while (s.undoCount > x.cursor)
+            s = undo(s);
+        return s;
+    }
+    catch (err) {
+        if (err instanceof TransformError || err instanceof RecordError || err instanceof SyntaxError)
+            fail("INVALID_SESSION");
+        throw err;
+    }
+}
+
+
+// Local viewer. All interaction and I/O are outside the transform module.
+{
+const $=id=>document.getElementById(id),put=(id,value)=>$(id).textContent=value;
+const limit=128*1024,historyLimit=2*1024*1024,maxSteps=2000,pageSize=30;
+const sample="Я · I · beforeword",encoder=new TextEncoder();
+let session=openText(sample),a=0,b=1,anchor=0,page=0,mode="bytes",revision=0;
+const n=()=>session.record.cells.length;
+const span=(left,right)=>"["+left+", "+right+")";
+const notice=(t="",bad=false)=>{$("notice").classList.toggle("error",bad);put("notice",t);};
+const overlapText="Диапазоны пересекаются. Сначала верните затронутое изменение.";
+function describe(e){
+  if(e.code==="OVERLAP")return overlapText;
+  if(e.code==="INVALID_RANGE")return "Укажите целые границы от 0 до "+n()+" в порядке от меньшей к большей.";
+  if(e.code==="INVALID_UTF8")return "Повреждён UTF-8 с байта "+e.offset+".";
+  if(e.code==="INVALID_UTF16")return "Непарный суррогат в позиции "+e.offset+".";
+  if(e.code==="INVALID_SESSION")return "Повреждённая или несовместимая история.";
+  if(e.code==="NOT_BOUNDARY")return "Граница внутри знака. Выберите целую ячейку.";
+  if(e instanceof RangeError)return "Превышен предел просмотра. Исходная запись сохранена.";
+  return "Действие не выполнено. Исходная запись сохранена.";
+}
+const glyph=c=>{
+  const v=c.value.codePointAt(0);
+  if(v===0)return "NUL";
+  if(v===32)return "SP";
+  if(v===13)return "CR";
+  if(v===10)return "LF";
+  if(v===9)return "TAB";
+  if(v===160)return "NBSP";
+  if(v===0xfeff)return "FEFF";
+  if(v===0x200d)return "ZWJ";
+  if(/[\p{C}\p{Z}\p{Variation_Selector}]/u.test(c.value))return c.codePoint.slice(2);
+  return c.value;
+};
+function labeled(parent,s,mark){
+  if(!s.length)return;
+  if(!mark){parent.append(document.createTextNode(s));return;}
+  const node=document.createElement("mark");node.textContent=s;parent.append(node);
+}
+function follow(parent){
+  const mark=parent.querySelector("mark");
+  if(mark)parent.scrollTop+=mark.getBoundingClientRect().top-parent.getBoundingClientRect().top-16;
+}
+function grid(focus=false){
+  const el=$("cells"),offset=page*pageSize,end=Math.min(n(),offset+pageSize);
+  put("page",n()?offset+"–"+(end-1)+" / "+n():"0 / 0");
+  $("prev").disabled=!offset;$("next").disabled=end>=n();
+  el.replaceChildren();
+  for(let k=offset;k<end;k++){
+    const c=session.record.cells[k],x=document.createElement("button");
+    const t=document.createElement("bdi"),s=document.createElement("span");
+    t.textContent=glyph(c);s.textContent=k;
+    x.classList.toggle("tiny",t.textContent!==c.value);
+    x.title=c.codePoint+" · UTF-8 "+span(c.byteStart,c.byteEnd);
+    x.setAttribute("aria-label","Ячейка "+k+" · "+c.codePoint);
+    x.setAttribute("aria-pressed",k>=a && k<b);
+    x.append(t,s);
+    x.onclick=e=>{
+      if(!e.shiftKey)anchor=k;
+      choose(Math.min(k,anchor),Math.max(k,anchor)+1,false,k);
+    };
+    el.append(x);
+  }
+  if(focus!==false)el.children[focus-offset]?.focus({preventScroll:true});
+}
+const kindLabel=kind=>kind==="insert"?"Вставка":kind==="replace"?"Замена":kind==="slot"?"Слот":"Скрытие";
+function showHistory(){
+  const el=$("history");
+  el.replaceChildren();
+  put("count",session.edits.length+" · шаг "+session.undoCount);
+  for(const e of session.edits){
+    const line=document.createElement("div"),select=document.createElement("button"),back=document.createElement("button");
+    select.textContent=kindLabel(e.kind)+" "+span(e.from,e.to);
+    select.classList.toggle("current",a===e.from && b===e.to);
+    select.onclick=()=>{
+      choose(e.from,e.to);
+      $("replacement").value="";
+      updateActions();
+    };
+    back.textContent="Вернуть";back.setAttribute("aria-label","Вернуть "+span(e.from,e.to));
+    back.onclick=()=>change(()=>revert(session,e.from,e.to));
+    line.append(select,back);el.append(line);
+  }
+}
+function updateActions(){
+  const empty=$("replacement").value.length===0;
+  $("hide").disabled=$("slot").disabled=a===b;
+  $("replace").disabled=a===b||empty;$("insert").disabled=empty;
+  $("insert").textContent=a===n()?"Вставить в конец":"Вставить перед";
+  $("undo").disabled=!session.past;$("redo").disabled=!session.future;$("reset").disabled=!session.edits.length;
+}
+function paint(focus=false){
+  const p=project(session),r=session.record,q=rangeOf(r,a,b),original=$("original"),view=$("view");
+  original.replaceChildren();view.replaceChildren();
+  labeled(original,r.source.slice(0,q.utf16Start),false);
+  labeled(original,r.source.slice(q.utf16Start,q.utf16End),true);
+  labeled(original,r.source.slice(q.utf16End),false);
+  for(const s of p.spans)labeled(view,p.text.slice(s.view.utf16Start,s.view.utf16End),s.kind!=="keep");
+  follow(original);follow(view);
+  const end=p.spans.at(-1)?.view;
+  put("originStats",n()+" яч. · "+(r.cells.at(-1)?.byteEnd??0)+" Б");
+  put("viewStats",(end?.to??0)+" яч. · "+(end?.byteEnd??0)+" Б");
+  put("ids",span(a,b));
+  put("info","UTF-8 "+span(q.byteStart,q.byteEnd)+" · UTF-16 "+span(q.utf16Start,q.utf16End));
+  $("a").value=a;$("b").value=b;$("a").max=$("b").max=n();
+  grid(focus);updateActions();showHistory();
+}
+function choose(left,right,reanchor=true,focus=false){
+  try{rangeOf(session.record,left,right);}catch(e){notice(describe(e),true);return;}
+  a=left;b=right;if(reanchor)anchor=a;
+  page=Math.floor(Math.min(focus===false?a:focus,Math.max(0,n()-1))/pageSize);
+  notice();paint(focus);
+}
+function checkLimits(next){
+  if((next.record.cells.at(-1)?.byteEnd??0)>limit || next.undoCount+next.redoCount>maxSteps ||
+     encoder.encode(serialize(next)).length>historyLimit)throw RangeError();
+}
+function change(fn){
+  try{
+    const next=fn();checkLimits(next);revision++;session=next;
+    notice();paint();
+  }catch(e){notice(describe(e),true);}
+}
+function act(kind){
+  const to=kind==="insert"?a:b;
+  const x={from:a,to,kind};
+  if(kind==="replace"||kind==="insert")x.value=$("replacement").value;
+  const same=session.edits.some(e=>e.from===a && e.to===to);
+  change(()=>commit(session,{remove:same?[{from:a,to}]:[],add:[x]}));
+}
+for(const k of ["hide","slot","insert","replace"])$(k).onclick=()=>act(k);
+$("undo").onclick=()=>change(()=>undo(session));
+$("redo").onclick=()=>change(()=>redo(session));
+$("reset").onclick=()=>change(()=>reset(session));
+$("select").onclick=()=>choose($("a").valueAsNumber,$("b").valueAsNumber);
+for(const id of ["a","b"])$(id).onkeydown=e=>{if(e.key==="Enter")$("select").click();};
+$("prev").onclick=()=>{page--;grid();};$("next").onclick=()=>{page++;grid();};
+$("replacement").oninput=updateActions;
+function selectOriginal(){
+  const sel=window.getSelection(),el=$("original");
+  if(!sel || sel.isCollapsed || !sel.rangeCount)return;
+  const r=sel.getRangeAt(0);
+  if(!el.contains(r.startContainer)||!el.contains(r.endContainer))return;
+  const pos=(node,off)=>{
+    const tmp=document.createRange();tmp.selectNodeContents(el);tmp.setEnd(node,off);
+    return boundaryAt(session.record,"utf16",tmp.toString().length);
+  };
+  try{
+    const first=pos(r.startContainer,r.startOffset),last=pos(r.endContainer,r.endOffset);
+    if(first<last)choose(first,last);
+  }catch(e){notice(describe(e),true);}
+}
+$("original").onmouseup=selectOriginal;
+$("original").onkeyup=selectOriginal;
+$("original").ontouchend=()=>requestAnimationFrame(selectOriginal);
+function begin(s){
+  checkLimits(s);revision++;session=s;$("replacement").value="";
+  choose(0,Math.min(1,n()));$("original").scrollTop=0;$("view").scrollTop=0;
+}
+$("new").onclick=()=>{$("raw").value="";put("editError","");$("editor").showModal();$("raw").focus();};
+$("cancel").onclick=()=>$("editor").close();
+$("accept").onclick=()=>{
+  try{const t=$("raw").value;if(t.length>limit)throw RangeError();begin(openText(t));$("editor").close();}
+  catch(e){put("editError",describe(e));}
+};
+$("editor").onclose=()=>{$("raw").value="";};
+$("open").onclick=()=>{mode="bytes";$("file").click();};
+$("resume").onclick=()=>{mode="session";$("file").click();};
+$("file").onchange=async e=>{
+  const file=e.target.files[0],kind=mode;
+  e.target.value="";
+  if(!file)return;
+  const ticket=++revision;
+  try{
+    if(file.size>(kind==="bytes"?limit:historyLimit))throw RangeError();
+    const raw=new Uint8Array(await file.arrayBuffer());
+    if(ticket!==revision)return;
+    if(kind==="bytes"){begin(openBytes(raw));return;}
+    let json;
+    try{json=new TextDecoder("utf-8",{fatal:true}).decode(raw);
+      const item=JSON.parse(json);
+      if(!Array.isArray(item?.steps))throw Error();
+      if(item.steps.length>maxSteps || item.steps.some(t=>t?.add?.length>maxSteps||t?.remove?.length>maxSteps))throw RangeError();
+    }catch(err){if(err instanceof RangeError)throw err;throw new TransformError("INVALID_SESSION");}
+    begin(deserialize(json));
+  }catch(err){if(ticket===revision)notice(describe(err),true);}
+};
+function download(name,content,type){
+  const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement("a");
+  a.href=url;a.download=name;a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+$("bytes").onclick=()=>download("beforeword-source.txt",originalBytes(session),"application/octet-stream");
+$("session").onclick=()=>download("beforeword-session.json",serialize(session),"application/json");
+$("result").onclick=()=>download("beforeword-view.txt",encoder.encode(project(session).text),"application/octet-stream");
+paint();
+}
+
+}
+</script>
+</body>
+</html>

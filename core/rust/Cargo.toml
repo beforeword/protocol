@@ -1,0 +1,7 @@
+[package]
+name = "beforeword-record"
+version = "1.0.0-rc.1"
+edition = "2021"
+license = "MIT"
+description = "Strict UTF-8 recording and scalar coordinates for beforeword/1.0"
+publish = false

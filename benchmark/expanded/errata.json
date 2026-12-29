@@ -1,0 +1,82 @@
+[
+ {
+  "language": "de",
+  "track": "manual",
+  "pair": 12,
+  "member": 0,
+  "previous_id": "4b05b91541cf",
+  "new_id": "8f99b0d413bd",
+  "previous_text": "Die Inschrift lautet „Keine Ausnahmen.“",
+  "new_text": "Die Inschrift lautet „No exceptions.“"
+ },
+ {
+  "language": "de",
+  "track": "manual",
+  "pair": 12,
+  "member": 1,
+  "previous_id": "42a59ab8fdce",
+  "new_id": "19f1b2966d5b",
+  "previous_text": "Die Inschrift lautet „Keine Ausnahmen.“",
+  "new_text": "Die Inschrift lautet „No exceptions.“"
+ },
+ {
+  "language": "pt-BR",
+  "track": "manual",
+  "pair": 12,
+  "member": 0,
+  "previous_id": "870c0c9c1d00",
+  "new_id": "ebd6d98ca26b",
+  "previous_text": "A inscrição é “Sem exceções.”",
+  "new_text": "A inscrição é “No exceptions.”"
+ },
+ {
+  "language": "pt-BR",
+  "track": "manual",
+  "pair": 12,
+  "member": 1,
+  "previous_id": "852257369c15",
+  "new_id": "2e5059c080a8",
+  "previous_text": "A inscrição é “Sem exceções.”",
+  "new_text": "A inscrição é “No exceptions.”"
+ },
+ {
+  "language": "pt-PT",
+  "track": "manual",
+  "pair": 12,
+  "member": 0,
+  "previous_id": "419db5a28df2",
+  "new_id": "bcfab603da2f",
+  "previous_text": "A inscrição é “Sem exceções.”",
+  "new_text": "A inscrição é “No exceptions.”"
+ },
+ {
+  "language": "pt-PT",
+  "track": "manual",
+  "pair": 12,
+  "member": 1,
+  "previous_id": "e03af9384212",
+  "new_id": "e1885e5b85fa",
+  "previous_text": "A inscrição é “Sem exceções.”",
+  "new_text": "A inscrição é “No exceptions.”"
+ },
+ {
+  "language": "id",
+  "track": "manual",
+  "pair": 12,
+  "member": 0,
+  "previous_id": "cc8ca043f43d",
+  "new_id": "924379fd02e1",
+  "previous_text": "Tulisannya adalah “Tidak ada pengecualian.”",
+  "new_text": "Tulisannya adalah “No exceptions.”"
+ },
+ {
+  "language": "id",
+  "track": "manual",
+  "pair": 12,
+  "member": 1,
+  "previous_id": "05d35e67592c",
+  "new_id": "c233c25b3ed1",
+  "previous_text": "Tulisannya adalah “Tidak ada pengecualian.”",
+  "new_text": "Tulisannya adalah “No exceptions.”"
+ }
+]

@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync} from "node:fs";
+import {verify,hash} from "./verify.mjs";
+const [input,oracle,output]=process.argv.slice(2);
+if(!output)throw Error("usage: node test/corpus.mjs cases.json oracle.json results.json");
+const read=p=>JSON.parse(readFileSync(p));
+const js=name=>hash(readFileSync(new URL("../dist/"+name+".js",import.meta.url)));
+const recordSHA256=await js("record"),transformSHA256=await js("index");
+const data=await verify(read(input),read(oracle));
+writeFileSync(output,JSON.stringify({runtime:"Node "+process.version,recordSHA256,transformSHA256,...data},null,2)+"\n");
+console.log(data.totals,data.runSHA256);

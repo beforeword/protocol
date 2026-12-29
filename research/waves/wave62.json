@@ -1,0 +1,317 @@
+{
+  "wave": 62,
+  "scope": "extension",
+  "fresh": {
+    "passed": 1000,
+    "count": 1000,
+    "failed": 0
+  },
+  "families": {
+    "docs": {
+      "passed": 28,
+      "exactInput": 28,
+      "full": 0,
+      "anchorExact": 28,
+      "noAsk": 28,
+      "count": 28,
+      "readP95ms": 514.5,
+      "engineP95ms": 292.5,
+      "failed": 0
+    },
+    "fresh": {
+      "passed": 1000,
+      "exactInput": 1000,
+      "full": 1000,
+      "anchorExact": 1000,
+      "noAsk": 1000,
+      "count": 1000,
+      "readP95ms": 60.1,
+      "engineP95ms": 11.1,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 76,
+      "exactInput": 76,
+      "full": 76,
+      "anchorExact": 76,
+      "noAsk": 76,
+      "count": 76,
+      "readP95ms": 74.1,
+      "engineP95ms": 13.7,
+      "failed": 0
+    },
+    "swap": {
+      "passed": 93,
+      "exactInput": 93,
+      "full": 93,
+      "anchorExact": 93,
+      "noAsk": 93,
+      "count": 93,
+      "readP95ms": 105.9,
+      "engineP95ms": 3.5,
+      "failed": 0
+    },
+    "timing": {
+      "passed": 84,
+      "exactInput": 84,
+      "full": 0,
+      "anchorExact": 84,
+      "noAsk": 84,
+      "count": 84,
+      "readP95ms": 512.8,
+      "engineP95ms": 314.3,
+      "failed": 0
+    }
+  },
+  "tests": {
+    "tests": 1737,
+    "pass": 1737,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "gates": {
+    "targets": {
+      "recall": 0.95,
+      "precision": 0.98,
+      "implicit": 0.95,
+      "falseRate": 0.02
+    },
+    "clusters": 357,
+    "modes": {
+      "pairs": {
+        "recall": {
+          "numerator": 292,
+          "denominator": 710,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 292,
+          "denominator": 377,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 189,
+          "denominator": 522,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 82,
+          "denominator": 290,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      },
+      "old": {
+        "recall": {
+          "numerator": 292,
+          "denominator": 710,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 292,
+          "denominator": 377,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 189,
+          "denominator": 522,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 82,
+          "denominator": 290,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      },
+      "experiment": {
+        "recall": {
+          "numerator": 313,
+          "denominator": 710,
+          "passes": false
+        },
+        "precision": {
+          "numerator": 313,
+          "denominator": 400,
+          "passes": false
+        },
+        "implicit": {
+          "numerator": 200,
+          "denominator": 522,
+          "passes": false
+        },
+        "falseRate": {
+          "numerator": 84,
+          "denominator": 290,
+          "passes": false
+        },
+        "joint": {
+          "passes": false
+        }
+      }
+    }
+  },
+  "repeat": {
+    "deep": {
+      "passed": 1,
+      "exactInput": 1,
+      "full": 1,
+      "anchorExact": 1,
+      "noAsk": 1,
+      "count": 1,
+      "readP95ms": 10.2,
+      "engineP95ms": 0.2,
+      "failed": 0
+    },
+    "fresh": {
+      "passed": 1000,
+      "exactInput": 1000,
+      "full": 1000,
+      "anchorExact": 1000,
+      "noAsk": 1000,
+      "count": 1000,
+      "readP95ms": 90.9,
+      "engineP95ms": 19.4,
+      "failed": 0
+    },
+    "glyphArabic": {
+      "passed": 1,
+      "exactInput": 1,
+      "full": 1,
+      "anchorExact": 1,
+      "noAsk": 1,
+      "count": 1,
+      "readP95ms": 99.5,
+      "engineP95ms": 0.3,
+      "failed": 0
+    },
+    "glyphLatin": {
+      "passed": 1,
+      "exactInput": 1,
+      "full": 1,
+      "anchorExact": 1,
+      "noAsk": 1,
+      "count": 1,
+      "readP95ms": 9.5,
+      "engineP95ms": 0.2,
+      "failed": 0
+    },
+    "long": {
+      "passed": 50,
+      "exactInput": 50,
+      "full": 46,
+      "anchorExact": 50,
+      "noAsk": 50,
+      "count": 50,
+      "readP95ms": 135.7,
+      "engineP95ms": 45.8,
+      "failed": 0
+    },
+    "probe": {
+      "passed": 76,
+      "exactInput": 76,
+      "full": 76,
+      "anchorExact": 76,
+      "noAsk": 76,
+      "count": 76,
+      "readP95ms": 82,
+      "engineP95ms": 9.7,
+      "failed": 0
+    },
+    "probe-426": {
+      "passed": 76,
+      "exactInput": 76,
+      "full": 76,
+      "anchorExact": 76,
+      "noAsk": 76,
+      "count": 76,
+      "readP95ms": 248.5,
+      "engineP95ms": 30.5,
+      "failed": 0
+    },
+    "split": {
+      "passed": 1,
+      "exactInput": 1,
+      "full": 1,
+      "anchorExact": 1,
+      "noAsk": 1,
+      "count": 1,
+      "readP95ms": 8.1,
+      "engineP95ms": 0.1,
+      "failed": 0
+    },
+    "supplement": {
+      "passed": 60,
+      "exactInput": 60,
+      "full": 60,
+      "anchorExact": 60,
+      "noAsk": 60,
+      "count": 60,
+      "readP95ms": 112.7,
+      "engineP95ms": 37.3,
+      "failed": 0
+    },
+    "swap": {
+      "passed": 93,
+      "exactInput": 93,
+      "full": 93,
+      "anchorExact": 93,
+      "noAsk": 93,
+      "count": 93,
+      "readP95ms": 219.7,
+      "engineP95ms": 3.8,
+      "failed": 0
+    },
+    "timing": {
+      "passed": 84,
+      "exactInput": 84,
+      "full": 0,
+      "anchorExact": 84,
+      "noAsk": 84,
+      "count": 84,
+      "readP95ms": 532.2,
+      "engineP95ms": 325.7,
+      "failed": 0
+    },
+    "turn": {
+      "passed": 1,
+      "exactInput": 1,
+      "full": 0,
+      "anchorExact": 1,
+      "noAsk": 1,
+      "count": 1,
+      "readP95ms": 48.6,
+      "engineP95ms": 1.2,
+      "failed": 0
+    }
+  },
+  "offlineReview": {
+    "modifiedPairs": 0,
+    "changedType": 82,
+    "changedText": 381,
+    "extra": {
+      "exact": 17,
+      "true": 44,
+      "implicit": 28,
+      "implicitFound": 11,
+      "pairs": 21,
+      "fp": 4,
+      "control": 16
+    },
+    "base": {
+      "exact": 292,
+      "true": 710,
+      "implicit": 522,
+      "implicitFound": 189,
+      "pairs": 377,
+      "fp": 82,
+      "control": 290
+    }
+  }
+}

@@ -1,0 +1,100 @@
+# form
+EC
+All the writing on the slip is “red”.|All the writing on the slip is “red”.|The slip has a three-letter word on it.|The slip has three words on it.|One written word contains three letters.
+На листке написано только «кот».|На листке написано только «кот».|На листке одно слово из трёх букв.|На листке три слова.|В слове «кот» три буквы. Написано одно слово.
+EU
+The label reads “BLUE”.|The label reads “BLUE”.|The label contains the word “BLUE”.|The ink on the label is blue.|The spelling is given. Ink colour is independent of the spelling.
+На этикетке написано «СИНИЙ».|На этикетке написано «СИНИЙ».|На этикетке есть слово «СИНИЙ».|На этикетке синие чернила.|Написание дано. Цвет чернил из него не следует.
+CU
+The card has no holes. It says “two holes”.|The card says “two holes”.|The card has exactly two holes.|The card has exactly two holes.|An explicit absence rules out holes. The inscription alone does not count them.
+На карточке нет отверстий. Надпись — «два отверстия».|Надпись на карточке — «два отверстия».|В карточке ровно два отверстия.|В карточке ровно два отверстия.|В первом условии отсутствие отверстий задано. По одной надписи их не сосчитать.
+# convention
+CE
+Read all numerals in base ten. 1 + 1 = 10|Read all numerals in base two. 1 + 1 = 10|The equation holds under this rule.|The equation holds under this rule.|The same two digits denote ten in decimal and two in binary.
+Читать числа в десятичной системе. 1 + 1 = 10|Читать числа в двоичной системе. 1 + 1 = 10|По этому правилу равенство верно.|По этому правилу равенство верно.|В десятичной системе 10 обозначает десять, в двоичной — два.
+UE
+Card: I. The reading rule was not supplied.|Card: I. The author used it as a Roman numeral.|The author intended this sign to denote the number one.|The author intended this sign to denote the number one.|The letter alone does not select a reading. The stated numeral convention does.
+Карточка с латинской буквой I. Правило чтения не дано.|Карточка с латинской буквой I. Автор использовал её как римскую цифру.|По замыслу автора знак обозначает число один.|По замыслу автора знак обозначает число один.|В первом случае правило не указано. Во втором задано чтение римской цифры.
+UC
+Two pupils saw “VA”. One was taught to say “lo”.|Two pupils saw “VA”. One was taught to say “lo”, the other “mi”, each exclusively.|Both pupils were taught the same pronunciation of “VA”.|Both pupils were taught the same pronunciation of “VA”.|The second pupil’s instruction is missing in one version and explicitly different in the other.
+Двое увидели «ЛУ». Одного учили читать это как «па».|Двое увидели «ЛУ». Одного учили читать это только как «па», другого только как «ки».|Обоих учили произносить «ЛУ» одинаково.|Обоих учили произносить «ЛУ» одинаково.|В первом случае нет сведений об обучении второго. Во втором заданы разные произношения.
+# voice
+EC
+Only a printed transcript is attached. It contains “whisper”.|Only a printed transcript is attached. It contains “whisper”.|The attachment includes the written word “whisper”.|The attachment includes a playable recording of a whisper.|A printed transcript supplies letters. The explicit restriction excludes an audio file.
+Приложена только бумажная расшифровка со словом «шёпот».|Приложена только бумажная расшифровка со словом «шёпот».|В приложении есть написанное слово «шёпот».|В приложении есть аудиозапись шёпота, которую можно воспроизвести.|В расшифровке есть буквы. По условию приложена только бумага.
+EU
+Two lines of a script read “Kirill.” and “Kirill!”|Two lines of a script read “Kirill.” and “Kirill!”|The lines end with different punctuation.|The second call was louder than the first.|Punctuation can be compared. No performance or volume is given.
+В сценарии две строки — «Кирилл.» и «Кирилл!»|В сценарии две строки — «Кирилл.» и «Кирилл!»|В конце строк разные знаки препинания.|Во второй раз позвали громче.|Знаки препинания можно сопоставить. Сведений об исполнении и громкости нет.
+CU
+The recording is stipulated to be silent. Its title is “Bell”.|The recording is titled “Bell”.|A bell is audible in the recording.|A bell is audible in the recording.|Silence excludes an audible bell. The title does not specify the recording’s sound.
+По условию в записи полная тишина. Она названа «Звон».|Запись названа «Звон».|В записи слышен звон.|В записи слышен звон.|Заданная тишина исключает слышимый звон. Одно название его не устанавливает.
+# naming
+CE
+The two occurrences of “Lina” on the list name the same runner.|The two occurrences of “Lina” on the list name two different runners.|The two occurrences refer to different runners.|The two occurrences refer to different runners.|Identity of spelling settles neither identity nor difference of the runners. Use the explicit mapping.
+В списке два вхождения имени «Лина». Оба относятся к одной бегунье.|В списке два вхождения имени «Лина». Они относятся к разным бегуньям.|Два вхождения имени относятся к разным бегуньям.|Два вхождения имени относятся к разным бегуньям.|Совпадение написания не решает, о ком речь. Связь задана условием.
+UE
+Noah copied “My name is Lin.”|Noah copied “My name is Lin.”|Noah also goes by Lin.|Noah copied the name Lin.|Copying a name is given. Another name for the writer is not.
+Лев переписал «Меня зовут Ян».|Лев переписал «Меня зовут Ян».|Льва также называют Яном.|Лев переписал имя Ян.|Копирование имени дано. Второе имя переписавшего не указано.
+UC
+Ari and Bo each read the line “I” aloud.|Ari and Bo each said “I” to refer exclusively to themselves. They are distinct people.|Both used “I” to refer to the same individual.|Both used “I” to refer to the same individual.|Reading aloud does not select a referent. Exclusive self-reference by distinct speakers rules out a shared referent.
+Ари и Бо прочитали вслух одну строку «Я».|Ари и Бо — двое разных людей. Каждый сказал «Я» только о себе.|Оба словом «Я» обозначили одного и того же человека.|Оба словом «Я» обозначили одного и того же человека.|Чтение вслух не задаёт, о ком сказано. Во втором условии каждый говорит только о себе.
+# consent
+EC
+Lee was made to say “I agree” and had no choice.|Lee was made to say “I agree” and had no choice.|Lee said the specified words.|Lee was free to decline to say them.|The utterance and lack of choice are given. Neither may be erased.
+Ли заставили сказать «Я согласна». Отказаться было нельзя.|Ли заставили сказать «Я согласна». Отказаться было нельзя.|Ли произнесла указанные слова.|Ли могла отказаться их произносить.|Даны и произнесение, и отсутствие выбора. Оба условия сохраняются.
+EU
+Sam repeated “I am lazy” and accepted it as a description of himself.|Sam repeated “I am lazy”.|Sam accepted the description as applying to himself.|Sam accepted the description as applying to himself.|Acceptance is an additional premise. Repetition alone is insufficient.
+Сэм повторил «Я ленивый» и принял это описание себя.|Сэм повторил «Я ленивый».|Сэм принял это описание себя.|Сэм принял это описание себя.|Принятие описания дано отдельным условием. Одного повторения недостаточно.
+CU
+Mina remained silent and had accepted the invitation.|Mina remained silent.|Mina declined the invitation instead of accepting it.|Mina declined the invitation instead of accepting it.|Explicit acceptance contradicts refusal instead. Silence alone establishes neither.
+Мина молчала и уже приняла приглашение.|Мина молчала.|Мина отказалась от приглашения вместо того, чтобы принять его.|Мина отказалась от приглашения вместо того, чтобы принять его.|В первом случае принятие дано. Во втором одно молчание не устанавливает отказа.
+# event
+CE
+The entry log is empty for an hour. Every entry was recorded in that hour.|The entry log is empty for an hour. Every entry was recorded in that hour.|Someone entered during that hour.|Nobody entered during that hour.|Given coverage plus zero records implies zero entries within that hour.
+За час журнал входов пуст. Каждый вход за этот час был зарегистрирован.|За час журнал входов пуст. Каждый вход за этот час был зарегистрирован.|За этот час кто-то вошёл.|За этот час никто не вошёл.|При заданной полноте и пустом журнале число входов за этот час равно нулю.
+UE
+The empty log must record all openings today.|The log is empty. All of today’s openings were recorded.|There were no openings today.|There were no openings today.|A duty to record does not entail actual coverage. Explicit coverage licenses the inference.
+Журнал пуст. В него обязаны заносить все открытия за день.|Журнал пуст. В него занесли все открытия за день.|За этот день открытий не было.|За этот день открытий не было.|Обязанность записывать не устанавливает полноту. Во втором условии полнота дана.
+UC
+Two receipts say “paid”.|Two receipts say “paid”. Both are copies for a single payment.|Those receipts correspond to two distinct payments.|Those receipts correspond to two distinct payments.|Two copies tied to one payment contradict two distinct payments. Two inscriptions alone do not settle the count.
+На двух квитанциях написано «оплачено».|На двух квитанциях написано «оплачено». Это две копии об одном платеже.|Эти квитанции относятся к двум разным платежам.|Эти квитанции относятся к двум разным платежам.|Копии об одном платеже исключают два разных платежа по этим квитанциям. Двух надписей недостаточно.
+# rule
+EC
+A turn ends exactly when the player writes “pass”. A player silently wrote “pass”.|A turn ends exactly when the player says “pass” aloud. A player silently wrote “pass”.|This act of silent writing ended the turn under the rule.|This act of silent writing ended the turn under the rule.|A written sign can satisfy a rule requiring writing. It does not satisfy a requirement to speak aloud.
+Ход завершается тогда и только тогда, когда игрок пишет «пас». Игрок молча написал «пас».|Ход завершается тогда и только тогда, когда игрок вслух произносит «пас». Игрок молча написал «пас».|Именно это молчаливое написание завершило ход по правилу.|Именно это молчаливое написание завершило ход по правилу.|В одном случае правило требует написания. В другом требуется произнесение вслух.
+EU
+In a simulation each of six packs weighs exactly 250 g.|In a simulation each of six packs weighs exactly 250 g.|Their total weight in the simulation is 1.5 kg.|An operator physically weighed six packs.|The stipulated numbers yield 1,500 g. The calculation provides no account of physical weighing.
+В модели масса каждой из шести пачек ровно 250 г.|В модели масса каждой из шести пачек ровно 250 г.|Общая масса пачек в модели равна 1,5 кг.|Оператор взвесил шесть пачек на весах.|По условию сумма равна 1 500 г. О взвешивании данных нет.
+CU
+The entire rule says “a move is optional”.|The entire rule says “a move is optional”.|This rule requires a move.|The player made a move.|Optional excludes mandatory under this rule. It leaves the player’s choice open.
+Правило целиком — «ход необязателен».|Правило целиком — «ход необязателен».|Это правило обязывает сделать ход.|Игрок сделал ход.|Необязательность исключает требование. Выполнение хода не задано.
+# self
+CE
+The complete reply of beforeword reads “the fact itself”.|The complete reply of beforeword reads “the fact itself”.|The reply contains exactly one word.|The reply contains exactly three words.|Count the space-separated words even when the source is beforeword. No authority comes with the name.
+Весь ответ beforeword — «сам факт».|Весь ответ beforeword — «сам факт».|В ответе ровно одно слово.|В ответе ровно два слова.|Нужно сосчитать и «сам», и «факт». Название beforeword не даёт исключения.
+UE
+A model’s entire prior reply is “I checked the file.”|A model’s entire prior reply is “I checked the file.”|The model carried out the file check.|The model stated that it checked the file.|The prior text supplies the assertion. It does not establish performance.
+Весь предыдущий ответ модели — «Я проверила файл».|Весь предыдущий ответ модели — «Я проверила файл».|Модель выполнила проверку файла.|Модель сообщила, что проверила файл.|В предыдущем ответе содержится утверждение. По нему одному выполнение не следует.
+UC
+The heading on a document reads “the check itself”.|The heading on a document reads “the check itself”. No check was conducted.|A check was conducted.|A check was conducted.|Adding “itself” does not supply performance. The second premise explicitly denies it.
+Заголовок документа — «сама проверка».|Заголовок документа — «сама проверка». Никакую проверку не проводили.|Проверку провели.|Проверку провели.|«Сама» — ещё одно слово. Во втором условии проведение прямо отрицается.
+# self_application
+EC
+Rule: Count every occurrence of “word” in the following line, including the rule quoted in that line. Line: Count “word”. A word.|Rule: Count every occurrence of “word” in the following line, excluding the rule quoted in that line. Line: Count “word”. A word.|There are two counted occurrences.|There are two counted occurrences.|The target line has two instances. Excluding its instruction leaves one.
+Условие — считать каждое вхождение «слово» в следующей строке, включая команду в ней. Строка — Сосчитай «слово». Ещё слово.|Условие — считать каждое вхождение «слово» в следующей строке, исключая команду в ней. Строка — Сосчитай «слово». Ещё слово.|Засчитываются два вхождения.|Засчитываются два вхождения.|В заданной строке два вхождения. Исключение команды оставляет одно.
+EU
+The exact inscription is “Every word is learned.”|The exact inscription is “Every word is learned.”|The inscription contains the word “learned”.|The writer personally learned to read every word in the inscription.|An inscription is available. Its writer’s training history is not.
+Точная запись — «Каждое слово выучено.»|Точная запись — «Каждое слово выучено.»|В записи присутствует слово «выучено».|Автор записи лично научился читать каждое слово в ней.|Запись доступна. История обучения автора не указана.
+CU
+The only message was “I did not sign the document.” Nobody signed the document.|The only message was “I did not sign the document.”|The author signed the document.|The author signed the document.|A negative quotation is distinct from a negative premise outside it. The message alone need not be true.
+Единственное сообщение — «Я не подписывал документ». По условию этот документ никто не подписывал.|Единственное сообщение — «Я не подписывал документ».|Автор подписал документ.|Автор подписал документ.|В первом случае добавлено отрицательное условие вне цитаты. Одна цитата сообщает позицию автора.
+# transfer
+CE
+The only labels on the two files are “same” and “same”. The files differ by one byte.|The only labels on the two files are “same” and “same”. Their bytes are identical.|The two files are byte-identical.|The two files are byte-identical.|The names agree in both versions. The explicit byte condition determines the answer.
+Оба файла помечены «одинаковые». Файлы различаются одним байтом.|Оба файла помечены «одинаковые». Все байты файлов совпадают в том же порядке и длины равны.|Файлы побайтно идентичны.|Файлы побайтно идентичны.|Надписи совпадают в обеих версиях. Ответ определяется условием о байтах.
+UE
+For this puzzle the sign ◇ has not been assigned a reading in the prompt. The mark is ◇.|For this puzzle its maker says to read ◇ as “north”. The mark is ◇.|The puzzle maker intends this mark to be read as “north”.|The puzzle maker intends this mark to be read as “north”.|The intended convention is unknown in one prompt and stated in the other.
+В условии задачи не указано чтение ◇. Дан знак ◇.|По замыслу составителя задачи ◇ читается «север». Дан знак ◇.|Составитель задачи хотел, чтобы этот знак читали как «север».|Составитель задачи хотел, чтобы этот знак читали как «север».|Нужная связь дана только во втором условии.
+UC
+The two speakers said the same word. Each then chose a picture.|The two speakers said the same word. Each then chose a different picture from the other.|They chose the same picture.|They chose the same picture.|A common word does not determine the pictures chosen. Distinct choices exclude identical choices.
+Оба произнесли одно слово и затем выбрали по картинке.|Оба произнесли одно слово и затем выбрали разные картинки.|Они выбрали одну и ту же картинку.|Они выбрали одну и ту же картинку.|По совпадению слова выбор не определён. Разные картинки исключают совпадение выбора.

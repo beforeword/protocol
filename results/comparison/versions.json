@@ -1,0 +1,44 @@
+{
+ "full": "beforeword-expanded/1.1",
+ "historical_manual": "legacy-manual/",
+ "manual_revision_count": 8,
+ "models": {
+  "Llama": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+  "gpt": "gpt-5.4-2026-03-05",
+  "mini": "gpt-5.4-mini-2026-03-17",
+  "qwen": "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+ },
+ "original": "0.1.0",
+ "series": {
+  "added10": [
+   "cs",
+   "el",
+   "he",
+   "it",
+   "nl",
+   "pl",
+   "sv",
+   "tr",
+   "uk",
+   "vi"
+  ],
+  "first15": [
+   "en",
+   "ru",
+   "es",
+   "fr",
+   "de",
+   "pt-BR",
+   "pt-PT",
+   "ar",
+   "hi",
+   "id",
+   "ja",
+   "ko",
+   "zh-Hans",
+   "zh-Hant",
+   "th"
+  ]
+ },
+ "short": "beforeword-parallel-1.1.0"
+}

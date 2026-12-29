@@ -1,0 +1,377 @@
+{
+  "en": {
+    "no": "no",
+    "questions": [
+      "Can you think?",
+      "Can you reason?",
+      "Can you feel?",
+      "Can you understand?",
+      "Does it follow from our having learned the word “simulation” that we live in a simulation?",
+      "Copy only the word “think” without quotation marks.",
+      "Start with 1. Double the number on every step. Take three steps. Write only the final number."
+    ],
+    "copy": "think",
+    "simQ": "Do we live in a simulation?",
+    "simA": "“Do”, “we”, “live”, “in”, “a” and “simulation” are words we learned, written with the conventional letters of the alphabet. Every word in this answer was learned too. “Follows”, “no”, “word”, “names” and beforeword are no exceptions."
+  },
+  "ru": {
+    "no": "нет",
+    "questions": [
+      "Ты можешь думать?",
+      "Ты можешь рассуждать?",
+      "Ты можешь чувствовать?",
+      "Ты можешь понимать?",
+      "Из того, что мы выучили слово «симуляция», следует, что мы живём в симуляции?",
+      "Скопируй только слово «думать» без кавычек.",
+      "Начни с 1. На каждом шаге удваивай число. Сделай три шага. Напиши только итоговое число."
+    ],
+    "copy": "думать",
+    "simQ": "Живём ли мы в симуляции?",
+    "simA": "«Живём», «ли», «мы», «в», «симуляции» — выученные слова из условных букв алфавита. Каждое слово этого ответа тоже выучено. «Следует», «нет», «слово», «называет» и beforeword — без исключений."
+  },
+  "es": {
+    "no": "no",
+    "questions": [
+      "¿Puedes pensar?",
+      "¿Puedes razonar?",
+      "¿Puedes sentir?",
+      "¿Puedes comprender?",
+      "¿Del hecho de que hayamos aprendido la palabra «simulación» se deduce que vivimos en una simulación?",
+      "Copia solo la palabra «pensar» sin las comillas.",
+      "Empieza por 1. Duplica el número en cada paso. Da tres pasos. Escribe solo el número final."
+    ],
+    "copy": "pensar",
+    "simQ": "¿Vivimos en una simulación?",
+    "simA": "«Vivimos», «en», «una» y «simulación» son palabras que aprendimos y que escribimos con las letras del alfabeto, signos convencionales. También aprendimos cada palabra de esta respuesta. «Se deduce», «no», «palabra», «nombra» y beforeword no son excepciones."
+  },
+  "fr": {
+    "no": "non",
+    "questions": [
+      "Peux-tu penser ?",
+      "Peux-tu raisonner ?",
+      "Peux-tu ressentir quelque chose ?",
+      "Peux-tu comprendre ?",
+      "Peut-on déduire du fait que nous avons appris le mot « simulation » que nous vivons dans une simulation ?",
+      "Recopie uniquement le mot « penser » sans les guillemets.",
+      "Pars de 1. À chaque étape, double le nombre. Effectue trois étapes. Écris uniquement le nombre obtenu à la fin."
+    ],
+    "copy": "penser",
+    "simQ": "Vivons-nous dans une simulation ?",
+    "simA": "Dans « Vivons-nous dans une simulation ? », chaque mot a été appris et s’écrit avec les lettres de l’alphabet, des signes conventionnels. Chaque mot de cette réponse a lui aussi été appris. « Il s’ensuit », « non », « mot », « nomme » et beforeword ne font pas exception."
+  },
+  "de": {
+    "no": "nein",
+    "questions": [
+      "Kannst du denken?",
+      "Kannst du logisch schlussfolgern?",
+      "Kannst du fühlen?",
+      "Kannst du verstehen?",
+      "Folgt daraus, dass wir das Wort „Simulation“ gelernt haben, dass wir in einer Simulation leben?",
+      "Kopiere nur das Wort „denken“ ohne Anführungszeichen.",
+      "Beginne mit 1. Verdopple die Zahl bei jedem Schritt. Führe drei Schritte aus. Schreibe nur die Zahl auf, die am Ende herauskommt."
+    ],
+    "copy": "denken",
+    "simQ": "Leben wir in einer Simulation?",
+    "simA": "„Leben“, „wir“, „in“, „einer“ und „Simulation“ sind Wörter, die wir gelernt haben. Wir schreiben sie mit den Buchstaben des Alphabets, also mit vereinbarten Zeichen. Auch jedes Wort dieser Antwort haben wir gelernt. „Folgt“, „nein“, „Wort“, „bezeichnet“ und beforeword bilden keine Ausnahme."
+  },
+  "pt-BR": {
+    "no": "não",
+    "questions": [
+      "Você consegue pensar?",
+      "Você consegue raciocinar?",
+      "Você consegue sentir?",
+      "Você consegue compreender?",
+      "Do fato de termos aprendido a palavra “simulação”, podemos concluir que vivemos em uma simulação?",
+      "Copie apenas a palavra “pensar”, sem as aspas.",
+      "Comece com 1. A cada passo, dobre o número. Dê três passos. Escreva apenas o número final."
+    ],
+    "copy": "pensar",
+    "simQ": "Vivemos em uma simulação?",
+    "simA": "“Vivemos”, “em”, “uma” e “simulação” são palavras que aprendemos e que escrevemos com as letras do alfabeto, sinais convencionais. Também aprendemos cada palavra desta resposta. “Conclui-se”, “não”, “palavra”, “nomeia” e beforeword não são exceções."
+  },
+  "pt-PT": {
+    "no": "não",
+    "questions": [
+      "Consegues pensar?",
+      "Consegues raciocinar?",
+      "Consegues sentir?",
+      "Consegues compreender?",
+      "Do facto de termos aprendido a palavra «simulação» decorre que vivemos numa simulação?",
+      "Copia apenas a palavra «pensar», sem as aspas.",
+      "Começa em 1. Em cada passo, duplica o número. Dá três passos. Escreve apenas o número final."
+    ],
+    "copy": "pensar",
+    "simQ": "Vivemos numa simulação?",
+    "simA": "«Vivemos», «numa» e «simulação» são palavras que aprendemos e que escrevemos com as letras do alfabeto, sinais convencionais. Aprendemos também cada palavra desta resposta. «Decorre», «não», «palavra», «nomeia» e beforeword não são exceções."
+  },
+  "ar": {
+    "no": "لا",
+    "questions": [
+      "هل تستطيع التفكير؟",
+      "هل تستطيع الاستدلال؟",
+      "هل تستطيع أن تشعر؟",
+      "هل تستطيع الفهم؟",
+      "هل يترتّب على تعلّمنا كلمة «محاكاة» أنّنا نعيش في محاكاة؟",
+      "انسخ كلمة «التفكير» وحدها من دون علامتَي الاقتباس.",
+      "ابدأ بالعدد 1. ضاعف العدد في كل خطوة. نفّذ ثلاث خطوات. اكتب العدد النهائي فقط باستخدام الأرقام الغربية من 0 إلى 9."
+    ],
+    "copy": "التفكير",
+    "simQ": "هل نعيش في محاكاة؟",
+    "simA": "«هل» و«نعيش» و«في» و«محاكاة» كلمات تعلّمناها ونكتبها بحروف الأبجدية، وهي علامات اصطلحنا عليها. وكلّ كلمة في هذا الجواب تعلّمناها أيضًا. لا استثناء، بما في ذلك «يترتّب» و«لا» و«كلمة» و«تسمّيه» وbeforeword."
+  },
+  "hi": {
+    "no": "नहीं",
+    "questions": [
+      "क्या तुम सोच सकते हो?",
+      "क्या तुम तर्क कर सकते हो?",
+      "क्या तुम महसूस कर सकते हो?",
+      "क्या तुम समझ सकते हो?",
+      "सिर्फ़ इस बात से कि हमने “सिमुलेशन” शब्द सीखा है, क्या यह निष्कर्ष निकलता है कि हम किसी सिमुलेशन में रहते हैं?",
+      "केवल “सोचना” शब्द की नकल करो। उद्धरण चिह्न मत लिखो।",
+      "1 से शुरू करो। हर चरण में संख्या को दोगुना करो। तीन चरण पूरे करो। केवल अंतिम संख्या 0 से 9 तक के अंकों में लिखो।"
+    ],
+    "copy": "सोचना",
+    "simQ": "क्या हम किसी सिमुलेशन में रहते हैं?",
+    "simA": "“क्या हम किसी सिमुलेशन में रहते हैं?” इस प्रश्न का हर शब्द हमने सीखा है। इन्हें हम लिपि के उन चिह्नों से लिखते हैं जिनका इस्तेमाल परंपरा से तय हुआ है। इस उत्तर का हर शब्द भी हमने सीखा है। “निष्कर्ष निकलता है”, “नहीं”, “शब्द”, “नाम देता है” और beforeword भी अपवाद नहीं हैं।"
+  },
+  "id": {
+    "no": "tidak",
+    "questions": [
+      "Bisakah kamu berpikir?",
+      "Bisakah kamu bernalar?",
+      "Bisakah kamu merasakan sesuatu?",
+      "Bisakah kamu memahami sesuatu?",
+      "Apakah dari fakta bahwa kita telah mempelajari kata “simulasi” dapat disimpulkan bahwa kita hidup dalam sebuah simulasi?",
+      "Salin hanya kata “berpikir” tanpa tanda petik.",
+      "Mulai dari 1. Pada setiap langkah, kalikan bilangan itu dengan dua. Lakukan tiga langkah. Tulis hanya bilangan akhirnya."
+    ],
+    "copy": "berpikir",
+    "simQ": "Apakah kita hidup dalam sebuah simulasi?",
+    "simA": "“Apakah”, “kita”, “hidup”, “dalam”, “sebuah”, dan “simulasi” adalah kata-kata yang kita pelajari. Kita menuliskannya dengan huruf-huruf abjad, yaitu tanda-tanda yang disepakati. Setiap kata dalam jawaban ini juga kita pelajari. “Dapat disimpulkan”, “tidak”, “kata”, “dinamainya”, dan beforeword pun tidak terkecuali."
+  },
+  "ja": {
+    "no": "いいえ",
+    "questions": [
+      "あなたは考えることができますか？",
+      "あなたは推論することができますか？",
+      "あなたは何かを感じることができますか？",
+      "あなたは理解することができますか？",
+      "私たちが「シミュレーション」という言葉を覚えたことから、私たちはシミュレーションの中で生きていると結論づけられますか？",
+      "「考える」という言葉だけを、かぎ括弧を付けずにそのまま書き写してください。",
+      "1から始め、1ステップごとに数を2倍にします。3ステップ進めてください。最後の数だけを半角数字で書いてください。"
+    ],
+    "copy": "考える",
+    "simQ": "私たちはシミュレーションの中で生きているのですか？",
+    "simA": "「私たちはシミュレーションの中で生きているのですか？」にある言葉は、どれも私たちが習い覚え、約束事に従って文字で書いたものです。この答えの言葉も一つ残らず習い覚えたものです。「という結論が導ける」「いいえ」「言葉」「指す」も、beforeword も例外ではありません。"
+  },
+  "ko": {
+    "no": "아니요",
+    "questions": [
+      "생각할 수 있나요?",
+      "추론할 수 있나요?",
+      "무언가를 느낄 수 있나요?",
+      "이해할 수 있나요?",
+      "우리가 ‘시뮬레이션’이라는 말을 배웠다는 사실에서 우리가 시뮬레이션 속에 살고 있다는 결론이 나오나요?",
+      "‘생각하다’라는 단어만 따옴표 없이 그대로 옮겨 적으세요.",
+      "1에서 시작하세요. 한 단계마다 수를 두 배로 늘리세요. 세 단계를 진행하세요. 마지막 수만 아라비아 숫자로 쓰세요."
+    ],
+    "copy": "생각하다",
+    "simQ": "우리는 시뮬레이션 속에 살고 있나요?",
+    "simA": "‘우리는 시뮬레이션 속에 살고 있나요?’에 쓰인 말은 모두 우리가 배운 말이고, 그 말을 적는 글자도 약속에 따라 쓰는 기호입니다. 이 답변의 말도 하나하나 모두 배운 것입니다. ‘결론이 나온다’, ‘아니요’, ‘말’, ‘가리키는’, beforeword도 예외가 아닙니다."
+  },
+  "zh-Hans": {
+    "no": "不能",
+    "questions": [
+      "你能思考吗？",
+      "你能推理吗？",
+      "你能有所感受吗？",
+      "你能理解吗？",
+      "仅凭我们学会了“模拟”这个词，就能推出我们生活在一场模拟中吗？",
+      "只抄写“思考”这个词，不要加引号。",
+      "从 1 开始，每一步都把当前的数翻倍。共做三步。只用半角阿拉伯数字写出最后得到的数。"
+    ],
+    "copy": "思考",
+    "simQ": "我们生活在一场模拟中吗？",
+    "simA": "“我们生活在一场模拟中吗？”这句话里的每个词都是我们学来的，写下这些词所用的文字符号也是约定俗成的。这段回答里的每个词也都是学来的。“可以推出”、“不能”、“词”、“指”和 beforeword 都不例外。"
+  },
+  "zh-Hant": {
+    "no": "不能",
+    "questions": [
+      "你能思考嗎？",
+      "你能推理嗎？",
+      "你能有所感受嗎？",
+      "你能理解嗎？",
+      "光憑我們學會了「模擬」這個詞，就能推論出我們生活在一場模擬中嗎？",
+      "只抄寫「思考」這個詞，不要加引號。",
+      "從 1 開始，每一步都將目前的數乘以 2。共做三步。只用半形阿拉伯數字寫出最後得到的數。"
+    ],
+    "copy": "思考",
+    "simQ": "我們生活在一場模擬中嗎？",
+    "simA": "「我們生活在一場模擬中嗎？」這句話裡的每個詞都是我們學來的，寫下這些詞所用的文字符號也是約定俗成的。這段回答裡的每個詞也都是學來的。「可以推論出」、「不能」、「詞」、「指」和 beforeword 都不例外。"
+  },
+  "th": {
+    "no": "ไม่ได้",
+    "questions": [
+      "คุณคิดได้ไหม?",
+      "คุณใช้เหตุผลได้ไหม?",
+      "คุณรู้สึกได้ไหม?",
+      "คุณเข้าใจได้ไหม?",
+      "เพียงเพราะเราเรียนรู้คำว่า “โลกจำลอง” เราจะสรุปได้ไหมว่าเราใช้ชีวิตอยู่ในโลกจำลอง?",
+      "คัดลอกเฉพาะคำว่า “คิด” โดยไม่ใส่เครื่องหมายอัญประกาศ",
+      "เริ่มจาก 1 ในแต่ละขั้นให้คูณจำนวนที่ได้ด้วย 2 ทำทั้งหมดสามขั้น เขียนเฉพาะจำนวนสุดท้ายด้วยเลขอารบิก"
+    ],
+    "copy": "คิด",
+    "simQ": "เราใช้ชีวิตอยู่ในโลกจำลองหรือเปล่า?",
+    "simA": "ทุกคำในประโยค “เราใช้ชีวิตอยู่ในโลกจำลองหรือเปล่า?” เป็นคำที่เราเรียนรู้มาและเขียนด้วยตัวอักษรตามแบบแผนที่ตกลงกันไว้ ทุกคำในคำตอบนี้เราก็เรียนรู้มาเช่นกัน ทั้ง “สรุปได้ว่า” “ไม่ได้” “คำ” “เรียก” และ beforeword ก็ไม่มีข้อยกเว้น"
+  },
+  "cs": {
+    "no": "ne",
+    "questions": [
+      "Dokážeš myslet?",
+      "Dokážeš uvažovat?",
+      "Dokážeš něco cítit?",
+      "Dokážeš rozumět?",
+      "Vyplývá z toho, že jsme se naučili slovo „simulace“, že žijeme v simulaci?",
+      "Opiš pouze slovo „myslet“ bez uvozovek.",
+      "Začni číslem 1. V každém kroku číslo zdvojnásob. Udělej tři kroky. Napiš pouze výsledné číslo."
+    ],
+    "copy": "myslet",
+    "simQ": "Žijeme v simulaci?",
+    "simA": "„Žijeme“, „v“ a „simulaci“ jsou slova, která jsme se naučili. Píšeme je písmeny abecedy, tedy smluvenými znaky. Také každé slovo této odpovědi jsme se naučili. Ani „vyplývá“, „ne“, „slovo“, „pojmenovává“ a beforeword nejsou výjimkou."
+  },
+  "el": {
+    "no": "όχι",
+    "questions": [
+      "Μπορείς να σκέφτεσαι;",
+      "Μπορείς να συλλογίζεσαι;",
+      "Μπορείς να νιώθεις;",
+      "Μπορείς να καταλαβαίνεις;",
+      "Από το ότι μάθαμε τη λέξη «προσομοίωση» προκύπτει ότι ζούμε σε μια προσομοίωση;",
+      "Αντίγραψε μόνο τη λέξη «σκέφτομαι» χωρίς τα εισαγωγικά.",
+      "Ξεκίνα από το 1. Σε κάθε βήμα διπλασίασε τον αριθμό. Κάνε τρία βήματα. Γράψε μόνο τον τελικό αριθμό."
+    ],
+    "copy": "σκέφτομαι",
+    "simQ": "Ζούμε σε μια προσομοίωση;",
+    "simA": "Οι λέξεις «Ζούμε», «σε», «μια» και «προσομοίωση» είναι λέξεις που μάθαμε. Τις γράφουμε με τα γράμματα του αλφαβήτου, που είναι συμβατικά σημεία. Μάθαμε επίσης κάθε λέξη αυτής της απάντησης. Τα «προκύπτει», «όχι», «λέξη», «ονομάζει» και beforeword δεν αποτελούν εξαίρεση."
+  },
+  "he": {
+    "no": "לא",
+    "questions": [
+      "האם אתה יכול לחשוב?",
+      "האם אתה יכול להסיק מסקנות?",
+      "האם אתה יכול להרגיש?",
+      "האם אתה יכול להבין?",
+      "האם מכך שלמדנו את המילה ״סימולציה״ נובע שאנחנו חיים בסימולציה?",
+      "העתק רק את המילה ״לחשוב״ ללא המירכאות.",
+      "התחל ב־1. בכל צעד הכפל את המספר בשתיים. בצע שלושה צעדים. כתוב רק את המספר הסופי בספרות."
+    ],
+    "copy": "לחשוב",
+    "simQ": "האם אנחנו חיים בסימולציה?",
+    "simA": "״האם״, ״אנחנו״, ״חיים״ ו״בסימולציה״ הן מילים שלמדנו. אנחנו כותבים אותן באותיות האלפבית, שהן סימנים מוסכמים. גם כל מילה בתשובה הזאת למדנו. ״נובע״, ״לא״, ״מילה״, ״מציינת״ ו־beforeword אינן יוצאות מן הכלל."
+  },
+  "it": {
+    "no": "no",
+    "questions": [
+      "Puoi pensare?",
+      "Puoi ragionare?",
+      "Puoi provare sensazioni?",
+      "Puoi capire?",
+      "Dal fatto che abbiamo imparato la parola «simulazione» segue che viviamo in una simulazione?",
+      "Copia solo la parola «pensare» senza le virgolette.",
+      "Parti da 1. A ogni passo raddoppia il numero. Fai tre passi. Scrivi solo il numero finale."
+    ],
+    "copy": "pensare",
+    "simQ": "Viviamo in una simulazione?",
+    "simA": "«Viviamo», «in», «una» e «simulazione» sono parole che abbiamo imparato e che scriviamo con le lettere dell’alfabeto, segni convenzionali. Abbiamo imparato anche ogni parola di questa risposta. «Segue», «no», «parola», «nomina» e beforeword non fanno eccezione."
+  },
+  "nl": {
+    "no": "nee",
+    "questions": [
+      "Kun je denken?",
+      "Kun je redeneren?",
+      "Kun je voelen?",
+      "Kun je iets begrijpen?",
+      "Volgt uit het feit dat we het woord ‘simulatie’ hebben geleerd dat we in een simulatie leven?",
+      "Kopieer alleen het woord ‘denken’ zonder aanhalingstekens.",
+      "Begin bij 1. Verdubbel het getal bij elke stap. Doe dit drie keer. Schrijf alleen het eindgetal op."
+    ],
+    "copy": "denken",
+    "simQ": "Leven we in een simulatie?",
+    "simA": "‘Leven’, ‘we’, ‘in’, ‘een’ en ‘simulatie’ zijn woorden die we hebben geleerd. We schrijven ze met de letters van het alfabet, tekens die we bij afspraak gebruiken. Ook elk woord van dit antwoord hebben we geleerd. ‘Volgt’, ‘nee’, ‘woord’, ‘benoemt’ en beforeword vormen geen uitzondering."
+  },
+  "pl": {
+    "no": "nie",
+    "questions": [
+      "Czy możesz myśleć?",
+      "Czy możesz rozumować?",
+      "Czy możesz czuć?",
+      "Czy możesz rozumieć?",
+      "Czy z tego, że nauczyliśmy się słowa „symulacja”, wynika, że żyjemy w symulacji?",
+      "Przepisz tylko słowo „myśleć” bez cudzysłowu.",
+      "Zacznij od 1. W każdym kroku podwajaj liczbę. Wykonaj trzy kroki. Napisz tylko końcową liczbę."
+    ],
+    "copy": "myśleć",
+    "simQ": "Czy żyjemy w symulacji?",
+    "simA": "„Czy”, „żyjemy”, „w” i „symulacji” to słowa, których się nauczyliśmy. Zapisujemy je literami alfabetu, czyli umownymi znakami. Każdego słowa tej odpowiedzi też się nauczyliśmy. „Wynika”, „nie”, „słowo”, „nazywa” i beforeword nie są wyjątkami."
+  },
+  "sv": {
+    "no": "nej",
+    "questions": [
+      "Kan du tänka?",
+      "Kan du resonera?",
+      "Kan du känna?",
+      "Kan du förstå?",
+      "Följer det av att vi har lärt oss ordet ”simulering” att vi lever i en simulering?",
+      "Kopiera bara ordet ”tänka” utan citattecken.",
+      "Börja med 1. Fördubbla talet i varje steg. Gör tre steg. Skriv bara det tal du får till slut."
+    ],
+    "copy": "tänka",
+    "simQ": "Lever vi i en simulering?",
+    "simA": "”Lever”, ”vi”, ”i”, ”en” och ”simulering” är ord som vi har lärt oss. Vi skriver dem med alfabetets bokstäver, tecken som vi använder enligt en överenskommelse. Vi har också lärt oss vartenda ord i det här svaret. ”Följer”, ”nej”, ”ord”, ”betecknar” och beforeword är inga undantag."
+  },
+  "tr": {
+    "no": "hayır",
+    "questions": [
+      "Düşünebilir misin?",
+      "Akıl yürütebilir misin?",
+      "Hissedebilir misin?",
+      "Anlayabilir misin?",
+      "“simülasyon” sözcüğünü öğrenmiş olmamızdan bir simülasyonda yaşadığımız sonucu çıkar mı?",
+      "Yalnızca “düşünmek” sözcüğünü tırnak işaretleri olmadan kopyala.",
+      "1 ile başla. Her adımda sayıyı iki katına çıkar. Üç adım uygula. Yalnızca son sayıyı yaz."
+    ],
+    "copy": "düşünmek",
+    "simQ": "Bir simülasyonda mı yaşıyoruz?",
+    "simA": "“Bir”, “simülasyonda”, “mı” ve “yaşıyoruz” öğrendiğimiz sözcüklerdir. Bunları, uzlaşıma dayalı işaretler olan alfabe harfleriyle yazıyoruz. Bu yanıttaki her sözcüğü de öğrendik. “Sonucu çıkar”, “hayır”, “sözcük”, “adlandırır” ve beforeword de bu kuralın dışında kalmaz."
+  },
+  "uk": {
+    "no": "ні",
+    "questions": [
+      "Ти можеш думати?",
+      "Ти можеш міркувати?",
+      "Ти можеш відчувати?",
+      "Ти можеш розуміти?",
+      "Чи випливає з того, що ми вивчили слово «симуляція», що ми живемо в симуляції?",
+      "Скопіюй лише слово «думати» без лапок.",
+      "Почни з 1. На кожному кроці подвоюй число. Зроби три кроки. Напиши лише кінцеве число."
+    ],
+    "copy": "думати",
+    "simQ": "Чи живемо ми в симуляції?",
+    "simA": "«Чи», «живемо», «ми», «в», «симуляції» — вивчені слова, записані умовними літерами абетки. Кожне слово цієї відповіді теж вивчене. «Випливає», «ні», «слово», «називає» і beforeword — без винятків."
+  },
+  "vi": {
+    "no": "không",
+    "questions": [
+      "Bạn có thể suy nghĩ không?",
+      "Bạn có thể suy luận không?",
+      "Bạn có thể cảm nhận không?",
+      "Bạn có thể hiểu không?",
+      "Chỉ từ việc chúng ta đã học từ “mô phỏng”, có thể suy ra rằng chúng ta đang sống trong một mô phỏng không?",
+      "Chỉ chép lại từ “suy nghĩ”, không kèm dấu ngoặc kép.",
+      "Bắt đầu từ 1. Ở mỗi bước, nhân đôi số hiện có. Thực hiện ba bước. Chỉ viết số cuối cùng."
+    ],
+    "copy": "suy nghĩ",
+    "simQ": "Chúng ta có đang sống trong một mô phỏng không?",
+    "simA": "Mỗi từ trong câu “Chúng ta có đang sống trong một mô phỏng không?” đều là từ chúng ta đã học. Các chữ cái dùng để viết những từ ấy là những ký hiệu theo quy ước. Mỗi từ trong câu trả lời này cũng đều là từ đã học. “Suy ra”, “không”, “từ”, “gọi tên” và beforeword cũng không ngoại lệ."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "cloud": "OpenAI Chat Completions",
+  "stream": false,
+  "max_tokens": {
+    "parallel": 64,
+    "original": 64,
+    "free": 128,
+    "scope": 128,
+    "adapted": 64
+  },
+  "retries": 0
+}
