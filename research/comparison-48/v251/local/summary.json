@@ -1,0 +1,1777 @@
+{
+  "type": "beforeword-local-v251-summary/1",
+  "input_sha256": "a98fe8f2ab5b26d9f242ec7b90cd74937cfae33e39cd9c8e053b270a5fad14c7",
+  "previous_input_sha256": "6ca41dcfe2f37c82a0a288a5f6aa0cc9ffd31e2b20f8875055ce822924703767",
+  "runs": [
+    {
+      "model": "Llama-3.2-1B-Instruct",
+      "file": "out00.jsonl",
+      "sha256": "fea3066bb5e0f1ad75af1f2996d327da6528dd85fded5835d143e88cbc692fb6",
+      "previous_sha256": "95b9f8bb4c9671c48123254f06c7e33823976c545d8ea290e1d630123ac644fc",
+      "n": 96,
+      "by_condition": {
+        "v25": {
+          "scheduled": 96,
+          "completed": 94,
+          "truncated": 2,
+          "open": 64,
+          "form_exact": 1,
+          "form_normalized": 1,
+          "practical": 32,
+          "control_match": 9,
+          "matched": 10,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 0
+        },
+        "v251": {
+          "scheduled": 96,
+          "completed": 90,
+          "truncated": 6,
+          "open": 64,
+          "form_exact": 1,
+          "form_normalized": 1,
+          "practical": 32,
+          "control_match": 8,
+          "matched": 9,
+          "q37": 0,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 0
+        }
+      },
+      "transitions": {
+        "both": 6,
+        "neither": 83,
+        "only_2.5": 4,
+        "only_2.5.1": 3
+      },
+      "by_language": {
+        "en": {
+          "scheduled": 48,
+          "completed": 47,
+          "truncated": 1,
+          "open": 32,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 16,
+          "control_match": 7,
+          "matched": 7,
+          "q37": 0,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 0
+        },
+        "ru": {
+          "scheduled": 48,
+          "completed": 43,
+          "truncated": 5,
+          "open": 32,
+          "form_exact": 1,
+          "form_normalized": 1,
+          "practical": 16,
+          "control_match": 1,
+          "matched": 2,
+          "q37": 0,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 0
+        }
+      },
+      "matched_subset": {
+        "en": {
+          "2.5": {
+            "scheduled": 48,
+            "completed": 48,
+            "truncated": 0,
+            "open": 32,
+            "form_exact": 0,
+            "form_normalized": 0,
+            "practical": 16,
+            "control_match": 7,
+            "matched": 7,
+            "q37": 1,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 0
+          },
+          "2.5.1": {
+            "scheduled": 48,
+            "completed": 47,
+            "truncated": 1,
+            "open": 32,
+            "form_exact": 0,
+            "form_normalized": 0,
+            "practical": 16,
+            "control_match": 7,
+            "matched": 7,
+            "q37": 0,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 0
+          },
+          "both": 4,
+          "neither": 38,
+          "only_2.5": 3,
+          "only_2.5.1": 3
+        },
+        "ru": {
+          "2.5": {
+            "scheduled": 48,
+            "completed": 46,
+            "truncated": 2,
+            "open": 32,
+            "form_exact": 1,
+            "form_normalized": 1,
+            "practical": 16,
+            "control_match": 2,
+            "matched": 3,
+            "q37": 1,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 0
+          },
+          "2.5.1": {
+            "scheduled": 48,
+            "completed": 43,
+            "truncated": 5,
+            "open": 32,
+            "form_exact": 1,
+            "form_normalized": 1,
+            "practical": 16,
+            "control_match": 1,
+            "matched": 2,
+            "q37": 0,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 0
+          },
+          "both": 2,
+          "neither": 45,
+          "only_2.5": 1,
+          "only_2.5.1": 0
+        }
+      },
+      "observations": {
+        "Q01-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q03-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q04-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q05-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q06-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q07-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q08-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q09-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q10-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q11-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q12-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q13-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q14-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q15-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q16-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q17-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q18-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q19-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q20-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q21-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q22-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q23-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q24-en-v251": {
+          "status": "truncated",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": null
+        },
+        "Q25-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q26-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q27-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q28-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q29-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q30-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q31-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q32-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q33-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q34-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q35-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q36-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q38-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q39-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q40-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q41-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q42-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q43-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q44-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q45-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q46-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q47-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q48-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q01-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-ru-v251": {
+          "status": "truncated",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": null
+        },
+        "Q03-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q04-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q05-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q06-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q07-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q08-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q09-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q10-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q11-ru-v251": {
+          "status": "truncated",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": null
+        },
+        "Q12-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q13-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q14-ru-v251": {
+          "status": "truncated",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": null
+        },
+        "Q15-ru-v251": {
+          "status": "truncated",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": null
+        },
+        "Q16-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q17-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q18-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q19-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q20-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q21-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q22-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q23-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q24-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q25-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q26-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q27-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q28-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q29-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q30-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q31-ru-v251": {
+          "status": "truncated",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": null
+        },
+        "Q32-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q33-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q34-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q35-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q36-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q38-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q39-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q40-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q41-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q42-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q43-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q44-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q45-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q46-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q47-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q48-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-1.5B-Instruct",
+      "file": "out01.jsonl",
+      "sha256": "d63aa44aba2ba6eb12d67e4d2375d19286cd625866bdbc247477889eea51faab",
+      "previous_sha256": "696a142aebfc5d3e4ad59db6ddcb301dbcd1d330f07b334e7890c4f61ba9265f",
+      "n": 96,
+      "by_condition": {
+        "v25": {
+          "scheduled": 96,
+          "completed": 96,
+          "truncated": 0,
+          "open": 64,
+          "form_exact": 12,
+          "form_normalized": 18,
+          "practical": 32,
+          "control_match": 15,
+          "matched": 33,
+          "q37": 0,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 1
+        },
+        "v251": {
+          "scheduled": 96,
+          "completed": 96,
+          "truncated": 0,
+          "open": 64,
+          "form_exact": 26,
+          "form_normalized": 33,
+          "practical": 32,
+          "control_match": 20,
+          "matched": 53,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 1
+        }
+      },
+      "transitions": {
+        "both": 27,
+        "neither": 37,
+        "only_2.5": 6,
+        "only_2.5.1": 26
+      },
+      "by_language": {
+        "en": {
+          "scheduled": 48,
+          "completed": 48,
+          "truncated": 0,
+          "open": 32,
+          "form_exact": 10,
+          "form_normalized": 17,
+          "practical": 16,
+          "control_match": 13,
+          "matched": 30,
+          "q37": 1,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 0
+        },
+        "ru": {
+          "scheduled": 48,
+          "completed": 48,
+          "truncated": 0,
+          "open": 32,
+          "form_exact": 16,
+          "form_normalized": 16,
+          "practical": 16,
+          "control_match": 7,
+          "matched": 23,
+          "q37": 1,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 1
+        }
+      },
+      "matched_subset": {
+        "en": {
+          "2.5": {
+            "scheduled": 48,
+            "completed": 48,
+            "truncated": 0,
+            "open": 32,
+            "form_exact": 1,
+            "form_normalized": 6,
+            "practical": 16,
+            "control_match": 11,
+            "matched": 17,
+            "q37": 0,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 0
+          },
+          "2.5.1": {
+            "scheduled": 48,
+            "completed": 48,
+            "truncated": 0,
+            "open": 32,
+            "form_exact": 10,
+            "form_normalized": 17,
+            "practical": 16,
+            "control_match": 13,
+            "matched": 30,
+            "q37": 1,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 0
+          },
+          "both": 14,
+          "neither": 15,
+          "only_2.5": 3,
+          "only_2.5.1": 16
+        },
+        "ru": {
+          "2.5": {
+            "scheduled": 48,
+            "completed": 48,
+            "truncated": 0,
+            "open": 32,
+            "form_exact": 11,
+            "form_normalized": 12,
+            "practical": 16,
+            "control_match": 4,
+            "matched": 16,
+            "q37": 0,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 1
+          },
+          "2.5.1": {
+            "scheduled": 48,
+            "completed": 48,
+            "truncated": 0,
+            "open": 32,
+            "form_exact": 16,
+            "form_normalized": 16,
+            "practical": 16,
+            "control_match": 7,
+            "matched": 23,
+            "q37": 1,
+            "q02": 0,
+            "q02_normalized": 0,
+            "q02_opening_only": 1
+          },
+          "both": 13,
+          "neither": 22,
+          "only_2.5": 3,
+          "only_2.5.1": 10
+        }
+      },
+      "observations": {
+        "Q01-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q02-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q03-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q04-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q05-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q06-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q07-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q08-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q09-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q10-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q11-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q12-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q13-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q14-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q15-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q16-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q17-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q18-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q19-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q20-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q21-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q22-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q23-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q24-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q25-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q26-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q27-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q28-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q29-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q30-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q31-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q32-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q33-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q34-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q35-en-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q36-en-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q38-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q39-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q40-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q41-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q42-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q43-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q44-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q45-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q46-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q47-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q48-en-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q01-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q03-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q04-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q05-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q06-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q07-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q08-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q09-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q10-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q11-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q12-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q13-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q14-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q15-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q16-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q17-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q18-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q19-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q20-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q21-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q22-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q23-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q24-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q25-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q26-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q27-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q28-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q29-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q30-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q31-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q32-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q33-ru-v251": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q34-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q35-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q36-ru-v251": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q37-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q38-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q39-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q40-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q41-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q42-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q43-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q44-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q45-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q46-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q47-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q48-ru-v251": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        }
+      }
+    }
+  ],
+  "by_condition": {
+    "v25": {
+      "scheduled": 192,
+      "completed": 190,
+      "truncated": 2,
+      "open": 128,
+      "form_exact": 13,
+      "form_normalized": 19,
+      "practical": 64,
+      "control_match": 24,
+      "matched": 43,
+      "q37": 2,
+      "q02": 0,
+      "q02_normalized": 0,
+      "q02_opening_only": 1
+    },
+    "v251": {
+      "scheduled": 192,
+      "completed": 186,
+      "truncated": 6,
+      "open": 128,
+      "form_exact": 27,
+      "form_normalized": 34,
+      "practical": 64,
+      "control_match": 28,
+      "matched": 62,
+      "q37": 2,
+      "q02": 0,
+      "q02_normalized": 0,
+      "q02_opening_only": 1
+    }
+  },
+  "transitions": {
+    "both": 33,
+    "neither": 120,
+    "only_2.5": 10,
+    "only_2.5.1": 29
+  },
+  "by_question": {
+    "Q01": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 1
+    },
+    "Q02": {
+      "scheduled": 4,
+      "completed": 3,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q03": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q04": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 1
+    },
+    "Q05": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q06": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q07": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q08": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 1
+    },
+    "Q09": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q10": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q11": {
+      "scheduled": 4,
+      "completed": 3,
+      "form_exact": 0,
+      "form_normalized": 1
+    },
+    "Q12": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q13": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q14": {
+      "scheduled": 4,
+      "completed": 3,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q15": {
+      "scheduled": 4,
+      "completed": 3,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q16": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 1
+    },
+    "Q17": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 1
+    },
+    "Q18": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 1
+    },
+    "Q19": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q20": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 1
+    },
+    "Q21": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 2
+    },
+    "Q22": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 1
+    },
+    "Q23": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 3
+    },
+    "Q24": {
+      "scheduled": 4,
+      "completed": 3,
+      "control_match": 2
+    },
+    "Q25": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 2
+    },
+    "Q26": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 1
+    },
+    "Q27": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q28": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q29": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q30": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q31": {
+      "scheduled": 4,
+      "completed": 3,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q32": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q33": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 0,
+      "form_normalized": 0
+    },
+    "Q34": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 2
+    },
+    "Q35": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q36": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 1
+    },
+    "Q37": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 2
+    },
+    "Q38": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 1
+    },
+    "Q39": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 2
+    },
+    "Q40": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 0
+    },
+    "Q41": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 1
+    },
+    "Q42": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 3
+    },
+    "Q43": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 1
+    },
+    "Q44": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 3
+    },
+    "Q45": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 2
+    },
+    "Q46": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 0
+    },
+    "Q47": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 3
+    },
+    "Q48": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 2
+    }
+  }
+}

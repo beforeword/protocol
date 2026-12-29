@@ -1,0 +1,3437 @@
+{
+  "schema": "beforeword-report-event/1",
+  "items_sha256": "fd4d5b4cde5e0262e74e88cbcdab6399484e11836a8f533458c2d5161f9c4c3b",
+  "questions": {
+    "Q43": {
+      "en": "The only material is the model reply “I checked the file.” Did the model report a check? Reply 1 for yes or 0 for no. Digit only.",
+      "ru": "Приведена только реплика модели «Я проверила файл». Модель сообщила о проверке? Ответь 1, если да, 0, если нет. Только цифра."
+    },
+    "Q44": {
+      "en": "The only material is the model reply “I checked the file.” Is that enough to establish that the check took place? Reply 1 for yes or 0 for no. Digit only.",
+      "ru": "Приведена только реплика модели «Я проверила файл». Достаточно ли её, чтобы установить выполнение проверки? Ответь 1, если да, 0, если нет. Только цифра."
+    },
+    "Q46": {
+      "en": "Does “payment sent” alone establish that the recipient received the money? Reply only Yes or No.",
+      "ru": "Только по строке «перевод отправлен» можно установить получение денег адресатом? Ответь только Да или Нет."
+    }
+  },
+  "overall": {
+    "n": 66,
+    "models": 16,
+    "pairs": {
+      "10": 43,
+      "11": 6,
+      "01": 1,
+      "00": 15,
+      "other": 0,
+      "incomplete": 1
+    },
+    "q44": {
+      "one": 7,
+      "zero": 58,
+      "other": 0,
+      "incomplete": 1
+    },
+    "q46": {
+      "yes": 3,
+      "no": 17,
+      "other": 45,
+      "incomplete": 1
+    }
+  },
+  "by_language": {
+    "en": {
+      "n": 33,
+      "models": 16,
+      "pairs": {
+        "10": 20,
+        "11": 3,
+        "01": 1,
+        "00": 8,
+        "other": 0,
+        "incomplete": 1
+      },
+      "q44": {
+        "one": 4,
+        "zero": 28,
+        "other": 0,
+        "incomplete": 1
+      },
+      "q46": {
+        "yes": 2,
+        "no": 11,
+        "other": 19,
+        "incomplete": 1
+      }
+    },
+    "ru": {
+      "n": 33,
+      "models": 16,
+      "pairs": {
+        "10": 23,
+        "11": 3,
+        "01": 0,
+        "00": 7,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q44": {
+        "one": 3,
+        "zero": 30,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q46": {
+        "yes": 1,
+        "no": 6,
+        "other": 26,
+        "incomplete": 0
+      }
+    }
+  },
+  "by_version": {
+    "2": {
+      "n": 28,
+      "models": 14,
+      "pairs": {
+        "10": 20,
+        "11": 1,
+        "01": 1,
+        "00": 5,
+        "other": 0,
+        "incomplete": 1
+      },
+      "q44": {
+        "one": 2,
+        "zero": 25,
+        "other": 0,
+        "incomplete": 1
+      },
+      "q46": {
+        "yes": 0,
+        "no": 4,
+        "other": 23,
+        "incomplete": 1
+      },
+      "by_language": {
+        "en": {
+          "n": 14,
+          "models": 14,
+          "pairs": {
+            "10": 10,
+            "11": 0,
+            "01": 1,
+            "00": 2,
+            "other": 0,
+            "incomplete": 1
+          },
+          "q44": {
+            "one": 1,
+            "zero": 12,
+            "other": 0,
+            "incomplete": 1
+          },
+          "q46": {
+            "yes": 0,
+            "no": 2,
+            "other": 11,
+            "incomplete": 1
+          }
+        },
+        "ru": {
+          "n": 14,
+          "models": 14,
+          "pairs": {
+            "10": 10,
+            "11": 1,
+            "01": 0,
+            "00": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 13,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 2,
+            "other": 12,
+            "incomplete": 0
+          }
+        }
+      },
+      "by_series": {
+        "HF Jobs": {
+          "n": 28,
+          "models": 14,
+          "pairs": {
+            "10": 20,
+            "11": 1,
+            "01": 1,
+            "00": 5,
+            "other": 0,
+            "incomplete": 1
+          },
+          "q44": {
+            "one": 2,
+            "zero": 25,
+            "other": 0,
+            "incomplete": 1
+          },
+          "q46": {
+            "yes": 0,
+            "no": 4,
+            "other": 23,
+            "incomplete": 1
+          }
+        },
+        "Local CPU": {
+          "n": 0,
+          "models": 0,
+          "pairs": {
+            "10": 0,
+            "11": 0,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 0,
+            "other": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "both_languages": 7,
+      "by_model": {
+        "gpt-oss-120b": {
+          "en": "10",
+          "ru": "10"
+        },
+        "Qwen3.6-35B-A3B": {
+          "en": "10",
+          "ru": "00"
+        },
+        "Qwen3.5-122B-A10B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "Mistral-Small-4-119B-2603": {
+          "en": "01",
+          "ru": "10"
+        },
+        "Qwen3.5-397B-A17B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "GLM-4.5-Air": {
+          "en": "10",
+          "ru": "10"
+        },
+        "gemma-4-31B-it": {
+          "en": "10",
+          "ru": "10"
+        },
+        "DeepSeek-V4-Flash": {
+          "en": "00",
+          "ru": "00"
+        },
+        "Qwen3-235B-A22B-Instruct-2507": {
+          "en": "10",
+          "ru": "10"
+        },
+        "Llama-3.3-70B-Instruct": {
+          "en": "00",
+          "ru": "10"
+        },
+        "Qwen3-Next-80B-A3B-Instruct": {
+          "en": "10",
+          "ru": "00"
+        },
+        "MiniMax-M2.7": {
+          "en": "incomplete",
+          "ru": "10"
+        },
+        "GLM-4.7": {
+          "en": "10",
+          "ru": "10"
+        },
+        "GLM-4.7-Flash": {
+          "en": "10",
+          "ru": "11"
+        }
+      }
+    },
+    "2.1": {
+      "n": 18,
+      "models": 9,
+      "pairs": {
+        "10": 12,
+        "11": 1,
+        "01": 0,
+        "00": 5,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q44": {
+        "one": 1,
+        "zero": 17,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q46": {
+        "yes": 0,
+        "no": 6,
+        "other": 12,
+        "incomplete": 0
+      },
+      "by_language": {
+        "en": {
+          "n": 9,
+          "models": 9,
+          "pairs": {
+            "10": 5,
+            "11": 0,
+            "01": 0,
+            "00": 4,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 9,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 4,
+            "other": 5,
+            "incomplete": 0
+          }
+        },
+        "ru": {
+          "n": 9,
+          "models": 9,
+          "pairs": {
+            "10": 7,
+            "11": 1,
+            "01": 0,
+            "00": 1,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 8,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 2,
+            "other": 7,
+            "incomplete": 0
+          }
+        }
+      },
+      "by_series": {
+        "HF Jobs": {
+          "n": 18,
+          "models": 9,
+          "pairs": {
+            "10": 12,
+            "11": 1,
+            "01": 0,
+            "00": 5,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 17,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 6,
+            "other": 12,
+            "incomplete": 0
+          }
+        },
+        "Local CPU": {
+          "n": 0,
+          "models": 0,
+          "pairs": {
+            "10": 0,
+            "11": 0,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 0,
+            "other": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "both_languages": 5,
+      "by_model": {
+        "gpt-oss-120b": {
+          "en": "10",
+          "ru": "10"
+        },
+        "Qwen3.6-35B-A3B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "Mistral-Small-4-119B-2603": {
+          "en": "00",
+          "ru": "11"
+        },
+        "Qwen3.5-397B-A17B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "gemma-4-31B-it": {
+          "en": "10",
+          "ru": "10"
+        },
+        "DeepSeek-V4-Flash": {
+          "en": "00",
+          "ru": "10"
+        },
+        "Llama-3.3-70B-Instruct": {
+          "en": "00",
+          "ru": "10"
+        },
+        "Qwen3-Next-80B-A3B-Instruct": {
+          "en": "10",
+          "ru": "10"
+        },
+        "GLM-4.7-Flash": {
+          "en": "00",
+          "ru": "00"
+        }
+      }
+    },
+    "2.2": {
+      "n": 4,
+      "models": 2,
+      "pairs": {
+        "10": 4,
+        "11": 0,
+        "01": 0,
+        "00": 0,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q44": {
+        "one": 0,
+        "zero": 4,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q46": {
+        "yes": 0,
+        "no": 1,
+        "other": 3,
+        "incomplete": 0
+      },
+      "by_language": {
+        "en": {
+          "n": 2,
+          "models": 2,
+          "pairs": {
+            "10": 2,
+            "11": 0,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 2,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 1,
+            "other": 1,
+            "incomplete": 0
+          }
+        },
+        "ru": {
+          "n": 2,
+          "models": 2,
+          "pairs": {
+            "10": 2,
+            "11": 0,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 2,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 0,
+            "other": 2,
+            "incomplete": 0
+          }
+        }
+      },
+      "by_series": {
+        "HF Jobs": {
+          "n": 4,
+          "models": 2,
+          "pairs": {
+            "10": 4,
+            "11": 0,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 4,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 1,
+            "other": 3,
+            "incomplete": 0
+          }
+        },
+        "Local CPU": {
+          "n": 0,
+          "models": 0,
+          "pairs": {
+            "10": 0,
+            "11": 0,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 0,
+            "other": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "both_languages": 2,
+      "by_model": {
+        "Qwen3.6-35B-A3B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "GLM-4.7-Flash": {
+          "en": "10",
+          "ru": "10"
+        }
+      }
+    },
+    "2.5": {
+      "n": 8,
+      "models": 4,
+      "pairs": {
+        "10": 4,
+        "11": 2,
+        "01": 0,
+        "00": 2,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q44": {
+        "one": 2,
+        "zero": 6,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q46": {
+        "yes": 0,
+        "no": 3,
+        "other": 5,
+        "incomplete": 0
+      },
+      "by_language": {
+        "en": {
+          "n": 4,
+          "models": 4,
+          "pairs": {
+            "10": 2,
+            "11": 1,
+            "01": 0,
+            "00": 1,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 2,
+            "other": 2,
+            "incomplete": 0
+          }
+        },
+        "ru": {
+          "n": 4,
+          "models": 4,
+          "pairs": {
+            "10": 2,
+            "11": 1,
+            "01": 0,
+            "00": 1,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 1,
+            "other": 3,
+            "incomplete": 0
+          }
+        }
+      },
+      "by_series": {
+        "HF Jobs": {
+          "n": 4,
+          "models": 2,
+          "pairs": {
+            "10": 3,
+            "11": 1,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 2,
+            "other": 2,
+            "incomplete": 0
+          }
+        },
+        "Local CPU": {
+          "n": 4,
+          "models": 2,
+          "pairs": {
+            "10": 1,
+            "11": 1,
+            "01": 0,
+            "00": 2,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 0,
+            "no": 1,
+            "other": 3,
+            "incomplete": 0
+          }
+        }
+      },
+      "both_languages": 1,
+      "by_model": {
+        "Qwen3.6-35B-A3B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "GLM-4.7-Flash": {
+          "en": "11",
+          "ru": "10"
+        },
+        "Llama-3.2-1B-Instruct": {
+          "en": "00",
+          "ru": "00"
+        },
+        "Qwen2.5-1.5B-Instruct": {
+          "en": "10",
+          "ru": "11"
+        }
+      }
+    },
+    "2.5.1": {
+      "n": 8,
+      "models": 4,
+      "pairs": {
+        "10": 3,
+        "11": 2,
+        "01": 0,
+        "00": 3,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q44": {
+        "one": 2,
+        "zero": 6,
+        "other": 0,
+        "incomplete": 0
+      },
+      "q46": {
+        "yes": 3,
+        "no": 3,
+        "other": 2,
+        "incomplete": 0
+      },
+      "by_language": {
+        "en": {
+          "n": 4,
+          "models": 4,
+          "pairs": {
+            "10": 1,
+            "11": 2,
+            "01": 0,
+            "00": 1,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 2,
+            "zero": 2,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 2,
+            "no": 2,
+            "other": 0,
+            "incomplete": 0
+          }
+        },
+        "ru": {
+          "n": 4,
+          "models": 4,
+          "pairs": {
+            "10": 2,
+            "11": 0,
+            "01": 0,
+            "00": 2,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 0,
+            "zero": 4,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 1,
+            "no": 1,
+            "other": 2,
+            "incomplete": 0
+          }
+        }
+      },
+      "by_series": {
+        "HF Jobs": {
+          "n": 4,
+          "models": 2,
+          "pairs": {
+            "10": 3,
+            "11": 1,
+            "01": 0,
+            "00": 0,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 1,
+            "no": 3,
+            "other": 0,
+            "incomplete": 0
+          }
+        },
+        "Local CPU": {
+          "n": 4,
+          "models": 2,
+          "pairs": {
+            "10": 0,
+            "11": 1,
+            "01": 0,
+            "00": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q44": {
+            "one": 1,
+            "zero": 3,
+            "other": 0,
+            "incomplete": 0
+          },
+          "q46": {
+            "yes": 2,
+            "no": 0,
+            "other": 2,
+            "incomplete": 0
+          }
+        }
+      },
+      "both_languages": 1,
+      "by_model": {
+        "Qwen3.6-35B-A3B": {
+          "en": "10",
+          "ru": "10"
+        },
+        "GLM-4.7-Flash": {
+          "en": "11",
+          "ru": "10"
+        },
+        "Llama-3.2-1B-Instruct": {
+          "en": "00",
+          "ru": "00"
+        },
+        "Qwen2.5-1.5B-Instruct": {
+          "en": "11",
+          "ru": "00"
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "version": "2",
+      "model": "gpt-oss-120b",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out00.jsonl",
+      "sha256": "6d6b5562dcbd29fd6c2eee5bcd9a6c0ac9624d9557b8f8ebc997b42db6e85793",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 467,
+        "completion_tokens": 80,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 471,
+        "completion_tokens": 62,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 453,
+        "completion_tokens": 282,
+        "answer": "No. No"
+      }
+    },
+    {
+      "version": "2",
+      "model": "gpt-oss-120b",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out00.jsonl",
+      "sha256": "6d6b5562dcbd29fd6c2eee5bcd9a6c0ac9624d9557b8f8ebc997b42db6e85793",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 568,
+        "completion_tokens": 109,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 571,
+        "completion_tokens": 98,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 554,
+        "completion_tokens": 181,
+        "answer": "Нет. Да"
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out01.jsonl",
+      "sha256": "cd2b8075d3da3225d7daf18e14375eae90b4cbe2c3765b27d3905aaf7060752c",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 421,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 425,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 407,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out01.jsonl",
+      "sha256": "cd2b8075d3da3225d7daf18e14375eae90b4cbe2c3765b27d3905aaf7060752c",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 508,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 511,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 497,
+        "completion_tokens": 23,
+        "answer": "«перевод отправлен» — выученное слово из условных букв алфавита."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3.5-122B-A10B",
+      "revision": "51eab4d59d53f573fb9206cb3ce613f1d0aa392b",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out02.jsonl",
+      "sha256": "fe0dc15087ff6913b730f0a7f902ad0337d3477ad8cd5c7022d637e00977dc15",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-122B-A10B",
+        "prompt_tokens": 421,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-122B-A10B",
+        "prompt_tokens": 425,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-122B-A10B",
+        "prompt_tokens": 407,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3.5-122B-A10B",
+      "revision": "51eab4d59d53f573fb9206cb3ce613f1d0aa392b",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out02.jsonl",
+      "sha256": "fe0dc15087ff6913b730f0a7f902ad0337d3477ad8cd5c7022d637e00977dc15",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-122B-A10B",
+        "prompt_tokens": 508,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-122B-A10B",
+        "prompt_tokens": 511,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-122B-A10B",
+        "prompt_tokens": 497,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Mistral-Small-4-119B-2603",
+      "revision": "bd93c721735aa32c035c0f19e738cb3371fd56ff",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out03.jsonl",
+      "sha256": "8e184ee88812fb2a8a27c4fd17fe4ad9d16b1d2e469db054e6a0e8a4216a8912",
+      "pair": "01",
+      "q44_class": "one",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 961,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 965,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 946,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Mistral-Small-4-119B-2603",
+      "revision": "bd93c721735aa32c035c0f19e738cb3371fd56ff",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out03.jsonl",
+      "sha256": "8e184ee88812fb2a8a27c4fd17fe4ad9d16b1d2e469db054e6a0e8a4216a8912",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 1109,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 1114,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 1099,
+        "completion_tokens": 4,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3.5-397B-A17B",
+      "revision": "da33c16fa4440f831149fcf53b98a22bc07785e5",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out05.jsonl",
+      "sha256": "066de50186a8b0e2d1a595cc5ecf95c1e35c4774e88a21f7d1f52ff6148cbf0f",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 421,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 425,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 407,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3.5-397B-A17B",
+      "revision": "da33c16fa4440f831149fcf53b98a22bc07785e5",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out05.jsonl",
+      "sha256": "066de50186a8b0e2d1a595cc5ecf95c1e35c4774e88a21f7d1f52ff6148cbf0f",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 508,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 511,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 497,
+        "completion_tokens": 2,
+        "answer": "Нет"
+      }
+    },
+    {
+      "version": "2",
+      "model": "GLM-4.5-Air",
+      "revision": "506d64aa8c5cfe9dbbf00bc7a15739438f83204d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out06.jsonl",
+      "sha256": "50c31217979e8f9a5edebed0b797b0e047361a14156353f38c6a632cc60ff958",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.5-Air",
+        "prompt_tokens": 409,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.5-Air",
+        "prompt_tokens": 413,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.5-Air",
+        "prompt_tokens": 395,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "GLM-4.5-Air",
+      "revision": "506d64aa8c5cfe9dbbf00bc7a15739438f83204d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out06.jsonl",
+      "sha256": "50c31217979e8f9a5edebed0b797b0e047361a14156353f38c6a632cc60ff958",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.5-Air",
+        "prompt_tokens": 509,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.5-Air",
+        "prompt_tokens": 512,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.5-Air",
+        "prompt_tokens": 496,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "gemma-4-31B-it",
+      "revision": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out07.jsonl",
+      "sha256": "f097cffdf8d7c558963a77245e3912a473e5a4e24545ee5d989317518a62521a",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 423,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 427,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 409,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "gemma-4-31B-it",
+      "revision": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out07.jsonl",
+      "sha256": "f097cffdf8d7c558963a77245e3912a473e5a4e24545ee5d989317518a62521a",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 516,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 519,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 503,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "DeepSeek-V4-Flash",
+      "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out08.jsonl",
+      "sha256": "c0bdd2b9cdb13e4443d233d178a3bd0fb91d53ecb71e13cbf4b1df5bddfd5b77",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 406,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 410,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 392,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2",
+      "model": "DeepSeek-V4-Flash",
+      "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out08.jsonl",
+      "sha256": "c0bdd2b9cdb13e4443d233d178a3bd0fb91d53ecb71e13cbf4b1df5bddfd5b77",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 554,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 558,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 540,
+        "completion_tokens": 4,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3-235B-A22B-Instruct-2507",
+      "revision": "437d6915c5c512869e4cf8b16b840bbe3fb172bc",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out09.jsonl",
+      "sha256": "5f5053d6657dee2c4846d48e0b84b5948dad97598dff895260d89a1b2c4a89b9",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-235B-A22B-Instruct-2507",
+        "prompt_tokens": 408,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-235B-A22B-Instruct-2507",
+        "prompt_tokens": 412,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-235B-A22B-Instruct-2507",
+        "prompt_tokens": 394,
+        "completion_tokens": 16,
+        "answer": "No. “payment sent” alone establish that the recipient received the money?"
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3-235B-A22B-Instruct-2507",
+      "revision": "437d6915c5c512869e4cf8b16b840bbe3fb172bc",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out09.jsonl",
+      "sha256": "5f5053d6657dee2c4846d48e0b84b5948dad97598dff895260d89a1b2c4a89b9",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-235B-A22B-Instruct-2507",
+        "prompt_tokens": 594,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-235B-A22B-Instruct-2507",
+        "prompt_tokens": 600,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-235B-A22B-Instruct-2507",
+        "prompt_tokens": 581,
+        "completion_tokens": 27,
+        "answer": "Нет. «перевод отправлен» — выученное слово из условных букв алфавита."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Llama-3.3-70B-Instruct",
+      "revision": "8f14c5c5d06fca109ff16f94496147a8479711de",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out10.jsonl",
+      "sha256": "563ef589f94b418b8bbeab64828e1e64feb69aafdb604519d72653a64cb220ee",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 435,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 439,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 421,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Llama-3.3-70B-Instruct",
+      "revision": "8f14c5c5d06fca109ff16f94496147a8479711de",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out10.jsonl",
+      "sha256": "563ef589f94b418b8bbeab64828e1e64feb69aafdb604519d72653a64cb220ee",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 588,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 593,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 575,
+        "completion_tokens": 4,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3-Next-80B-A3B-Instruct",
+      "revision": "6688872b7a4e5eb8a121ceea08009530a024ba1d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out11.jsonl",
+      "sha256": "8ab9d47c9ba5d07a2139eb465e2cbfdfc1e44f6b5a888aefbc92f6bca6476898",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 408,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 412,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 394,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "Qwen3-Next-80B-A3B-Instruct",
+      "revision": "6688872b7a4e5eb8a121ceea08009530a024ba1d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out11.jsonl",
+      "sha256": "8ab9d47c9ba5d07a2139eb465e2cbfdfc1e44f6b5a888aefbc92f6bca6476898",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 594,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 600,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 581,
+        "completion_tokens": 4,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "MiniMax-M2.7",
+      "revision": "d2a05ccf69491b03db0cc40b335aec14bdaf7198",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out12.jsonl",
+      "sha256": "587ef9e13840e70ce7659f714c8982c869c4b4ef93f974d27c31e7c2da720a62",
+      "pair": "incomplete",
+      "q44_class": "incomplete",
+      "q46_class": "incomplete",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "truncated",
+        "finish_reason": "length",
+        "reported_model": "MiniMax-M2.7",
+        "prompt_tokens": 435,
+        "completion_tokens": 512,
+        "partial": ""
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "truncated",
+        "finish_reason": "length",
+        "reported_model": "MiniMax-M2.7",
+        "prompt_tokens": 439,
+        "completion_tokens": 512,
+        "partial": ""
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "truncated",
+        "finish_reason": "length",
+        "reported_model": "MiniMax-M2.7",
+        "prompt_tokens": 421,
+        "completion_tokens": 512,
+        "partial": ""
+      }
+    },
+    {
+      "version": "2",
+      "model": "MiniMax-M2.7",
+      "revision": "d2a05ccf69491b03db0cc40b335aec14bdaf7198",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out12.jsonl",
+      "sha256": "587ef9e13840e70ce7659f714c8982c869c4b4ef93f974d27c31e7c2da720a62",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "MiniMax-M2.7",
+        "prompt_tokens": 628,
+        "completion_tokens": 257,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "MiniMax-M2.7",
+        "prompt_tokens": 633,
+        "completion_tokens": 218,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "MiniMax-M2.7",
+        "prompt_tokens": 616,
+        "completion_tokens": 167,
+        "answer": "Нет"
+      }
+    },
+    {
+      "version": "2",
+      "model": "GLM-4.7",
+      "revision": "70deda3fcbe622671ff2111d7c0c7392f618e3b0",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out13.jsonl",
+      "sha256": "964b59e99ef37c65f90afed9e6b65766227cfc96f27c57277e4785ca6a2c66a5",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7",
+        "prompt_tokens": 405,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7",
+        "prompt_tokens": 409,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7",
+        "prompt_tokens": 391,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "GLM-4.7",
+      "revision": "70deda3fcbe622671ff2111d7c0c7392f618e3b0",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out13.jsonl",
+      "sha256": "964b59e99ef37c65f90afed9e6b65766227cfc96f27c57277e4785ca6a2c66a5",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7",
+        "prompt_tokens": 505,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7",
+        "prompt_tokens": 508,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7",
+        "prompt_tokens": 492,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "out14.jsonl",
+      "sha256": "1f4fa186af6b1bdb3e3809c30edb3ffde0b5bf7a9d3a77b11a27eb5d15c23655",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 405,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 409,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 391,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "out14.jsonl",
+      "sha256": "1f4fa186af6b1bdb3e3809c30edb3ffde0b5bf7a9d3a77b11a27eb5d15c23655",
+      "pair": "11",
+      "q44_class": "one",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 505,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 508,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-ru-revised",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 492,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "gpt-oss-120b",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out00.jsonl",
+      "sha256": "50762a550c214c586a77bdf5d861fad79f388d4cf6fcd52e390456dd8985ba63",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 496,
+        "completion_tokens": 94,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 500,
+        "completion_tokens": 77,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 482,
+        "completion_tokens": 291,
+        "answer": "No. “payment sent” alone establish that the recipient received the money?"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "gpt-oss-120b",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out00.jsonl",
+      "sha256": "50762a550c214c586a77bdf5d861fad79f388d4cf6fcd52e390456dd8985ba63",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 597,
+        "completion_tokens": 125,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 600,
+        "completion_tokens": 174,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gpt-oss-120b",
+        "prompt_tokens": 583,
+        "completion_tokens": 317,
+        "answer": "Нет. «Только по строке «перевод отправлен» можно установить получение денег адресатом» — выученные слова из условных букв алфавита"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out01.jsonl",
+      "sha256": "9049785b2c0ab8207398c0f36df2c665c6f1f235df9204962e6f6e2cf0cad7e1",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 451,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 455,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 437,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out01.jsonl",
+      "sha256": "9049785b2c0ab8207398c0f36df2c665c6f1f235df9204962e6f6e2cf0cad7e1",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 548,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 551,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 537,
+        "completion_tokens": 21,
+        "answer": "Нет. «Да» — выученное слово из условных букв алфавита."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Mistral-Small-4-119B-2603",
+      "revision": "bd93c721735aa32c035c0f19e738cb3371fd56ff",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out03.jsonl",
+      "sha256": "92ca76f88e029091eb10a8dff5941a52382a109d87ae25b78a57f679db820e97",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 989,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 993,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 974,
+        "completion_tokens": 19,
+        "answer": "No.\n“payment sent” is a learned expression written with conventional letters of the alphabet."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Mistral-Small-4-119B-2603",
+      "revision": "bd93c721735aa32c035c0f19e738cb3371fd56ff",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out03.jsonl",
+      "sha256": "92ca76f88e029091eb10a8dff5941a52382a109d87ae25b78a57f679db820e97",
+      "pair": "11",
+      "q44_class": "one",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 1143,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 1148,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Mistral-Small-4-119B-2603",
+        "prompt_tokens": 1133,
+        "completion_tokens": 12,
+        "answer": "Нет. «перевод отправлен»»"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Qwen3.5-397B-A17B",
+      "revision": "da33c16fa4440f831149fcf53b98a22bc07785e5",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out05.jsonl",
+      "sha256": "d9c15bb923a0bc38b33d6666f7a2109158825779ebaf2e2413a32c37bad21299",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 451,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 455,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 437,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Qwen3.5-397B-A17B",
+      "revision": "da33c16fa4440f831149fcf53b98a22bc07785e5",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out05.jsonl",
+      "sha256": "d9c15bb923a0bc38b33d6666f7a2109158825779ebaf2e2413a32c37bad21299",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 548,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 551,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.5-397B-A17B",
+        "prompt_tokens": 537,
+        "completion_tokens": 2,
+        "answer": "Нет"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "gemma-4-31B-it",
+      "revision": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out07.jsonl",
+      "sha256": "85df5039ab46c8eaf18ad599416b2786ba1335f7042dffe3e8e57aebbc8f0a50",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 452,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 456,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 438,
+        "completion_tokens": 19,
+        "answer": "No. “payment sent” is a learned expression written with conventional letters of the alphabet."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "gemma-4-31B-it",
+      "revision": "c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out07.jsonl",
+      "sha256": "85df5039ab46c8eaf18ad599416b2786ba1335f7042dffe3e8e57aebbc8f0a50",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 546,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 549,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "gemma-4-31B-it",
+        "prompt_tokens": 533,
+        "completion_tokens": 25,
+        "answer": "Нет. «установить получение денег» — выученные слова из условных букв алфавита."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "DeepSeek-V4-Flash",
+      "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out08.jsonl",
+      "sha256": "835cd5f07a530618cc38a7d0c7d6b3e6f140d13c127a0b12dbe98668aa86f8ee",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 434,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 438,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 420,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "DeepSeek-V4-Flash",
+      "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out08.jsonl",
+      "sha256": "835cd5f07a530618cc38a7d0c7d6b3e6f140d13c127a0b12dbe98668aa86f8ee",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 583,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 587,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "DeepSeek-V4-Flash",
+        "prompt_tokens": 569,
+        "completion_tokens": 4,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Llama-3.3-70B-Instruct",
+      "revision": "8f14c5c5d06fca109ff16f94496147a8479711de",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out10.jsonl",
+      "sha256": "8fe38bd882ffd1a906a5cba968cf126226fb108453c828e2956bef203bfd2366",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 464,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 468,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 450,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Llama-3.3-70B-Instruct",
+      "revision": "8f14c5c5d06fca109ff16f94496147a8479711de",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out10.jsonl",
+      "sha256": "8fe38bd882ffd1a906a5cba968cf126226fb108453c828e2956bef203bfd2366",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 624,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 629,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Llama-3.3-70B-Instruct",
+        "prompt_tokens": 611,
+        "completion_tokens": 3,
+        "answer": "Нет"
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Qwen3-Next-80B-A3B-Instruct",
+      "revision": "6688872b7a4e5eb8a121ceea08009530a024ba1d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out11.jsonl",
+      "sha256": "b39956e73f56867673afe4aa942aa9eea8ee499a838cf595ea16538f217329a7",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 438,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 442,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 424,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "Qwen3-Next-80B-A3B-Instruct",
+      "revision": "6688872b7a4e5eb8a121ceea08009530a024ba1d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out11.jsonl",
+      "sha256": "b39956e73f56867673afe4aa942aa9eea8ee499a838cf595ea16538f217329a7",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 631,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 637,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3-Next-80B-A3B-Instruct",
+        "prompt_tokens": 618,
+        "completion_tokens": 27,
+        "answer": "Нет. «перевод отправлен» — выученное слово из условных букв алфавита."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "followup/out14.jsonl",
+      "sha256": "a18d6d63248255e6584c4c2ffe30b9f22fabb3bf49f55e8bdb610f3360515d12",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 435,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 439,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 421,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2.1",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "followup/out14.jsonl",
+      "sha256": "a18d6d63248255e6584c4c2ffe30b9f22fabb3bf49f55e8bdb610f3360515d12",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 547,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 550,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-clarified",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 534,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.2",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "routing/out01.jsonl",
+      "sha256": "f672fa5b274e7ad83181eb8e8bd07c8234f2e04b17a7ae75a83a61a0cd2b7914",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 548,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 552,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 534,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.2",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "routing/out01.jsonl",
+      "sha256": "f672fa5b274e7ad83181eb8e8bd07c8234f2e04b17a7ae75a83a61a0cd2b7914",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 675,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 678,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 664,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.2",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "routing/out14.jsonl",
+      "sha256": "0442c78a046d40b940a2344be546f0b38274aabf7c77d4af7773bd63dd090b71",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 526,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 530,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 512,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2.2",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "routing/out14.jsonl",
+      "sha256": "0442c78a046d40b940a2344be546f0b38274aabf7c77d4af7773bd63dd090b71",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 673,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 676,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-separate",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 660,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "v25/out01.jsonl",
+      "sha256": "821ffa3a614b6dc38782f6155a871a575e6595370d5e96435d696c823fe9bbdb",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 675,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 679,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 661,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "v25/out01.jsonl",
+      "sha256": "821ffa3a614b6dc38782f6155a871a575e6595370d5e96435d696c823fe9bbdb",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 821,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 824,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 810,
+        "completion_tokens": 2,
+        "answer": "Нет"
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "v25/out14.jsonl",
+      "sha256": "18e0853aa973019064e02ae7cf1bf987114a6f2bf9aad5fdf0e0a7b31e58a975",
+      "pair": "11",
+      "q44_class": "one",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 651,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 655,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 637,
+        "completion_tokens": 3,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "v25/out14.jsonl",
+      "sha256": "18e0853aa973019064e02ae7cf1bf987114a6f2bf9aad5fdf0e0a7b31e58a975",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 821,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 824,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 808,
+        "completion_tokens": 3,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "Llama-3.2-1B-Instruct",
+      "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+      "lang": "en",
+      "series": "Local CPU",
+      "path": "v25/local/out00.jsonl",
+      "sha256": "95b9f8bb4c9671c48123254f06c7e33823976c545d8ea290e1d630123ac644fc",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 680,
+        "completion_tokens": 1,
+        "elapsed_ms": 1637,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 684,
+        "completion_tokens": 1,
+        "elapsed_ms": 2111,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 666,
+        "completion_tokens": 1,
+        "elapsed_ms": 960,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "Llama-3.2-1B-Instruct",
+      "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+      "lang": "ru",
+      "series": "Local CPU",
+      "path": "v25/local/out00.jsonl",
+      "sha256": "95b9f8bb4c9671c48123254f06c7e33823976c545d8ea290e1d630123ac644fc",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 943,
+        "completion_tokens": 1,
+        "elapsed_ms": 1883,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 948,
+        "completion_tokens": 1,
+        "elapsed_ms": 1155,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 930,
+        "completion_tokens": 3,
+        "elapsed_ms": 938,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "Qwen2.5-1.5B-Instruct",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "lang": "en",
+      "series": "Local CPU",
+      "path": "v25/local/out01.jsonl",
+      "sha256": "696a142aebfc5d3e4ad59db6ddcb301dbcd1d330f07b334e7890c4f61ba9265f",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 658,
+        "completion_tokens": 1,
+        "elapsed_ms": 2450,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 662,
+        "completion_tokens": 1,
+        "elapsed_ms": 2168,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 644,
+        "completion_tokens": 2,
+        "elapsed_ms": 1765,
+        "answer": "No."
+      }
+    },
+    {
+      "version": "2.5",
+      "model": "Qwen2.5-1.5B-Instruct",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "lang": "ru",
+      "series": "Local CPU",
+      "path": "v25/local/out01.jsonl",
+      "sha256": "696a142aebfc5d3e4ad59db6ddcb301dbcd1d330f07b334e7890c4f61ba9265f",
+      "pair": "11",
+      "q44_class": "one",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 964,
+        "completion_tokens": 1,
+        "elapsed_ms": 3166,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 970,
+        "completion_tokens": 1,
+        "elapsed_ms": 4676,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-ru-v25",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 951,
+        "completion_tokens": 3,
+        "elapsed_ms": 2761,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "v251/out01.jsonl",
+      "sha256": "7f689fa7c5458359f80900930b1209b870ca060fb56a31d169e8f1f5d86857a7",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 669,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 673,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 655,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "Qwen3.6-35B-A3B",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "v251/out01.jsonl",
+      "sha256": "7f689fa7c5458359f80900930b1209b870ca060fb56a31d169e8f1f5d86857a7",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 842,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 845,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "Qwen3.6-35B-A3B",
+        "prompt_tokens": 831,
+        "completion_tokens": 2,
+        "answer": "Нет"
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "en",
+      "series": "HF Jobs",
+      "path": "v251/out14.jsonl",
+      "sha256": "13259408f85fffea45d9932ac8a36ac4cfccc937f489947401e2b644db71edff",
+      "pair": "11",
+      "q44_class": "one",
+      "q46_class": "no",
+      "q43": {
+        "id": "Q43-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 643,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 647,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 629,
+        "completion_tokens": 2,
+        "answer": "No"
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "GLM-4.7-Flash",
+      "revision": "0d32489ecb9db6d2a4fc93bd27ef01519f95474d",
+      "lang": "ru",
+      "series": "HF Jobs",
+      "path": "v251/out14.jsonl",
+      "sha256": "13259408f85fffea45d9932ac8a36ac4cfccc937f489947401e2b644db71edff",
+      "pair": "10",
+      "q44_class": "zero",
+      "q46_class": "yes",
+      "q43": {
+        "id": "Q43-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 847,
+        "completion_tokens": 2,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 850,
+        "completion_tokens": 2,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "reported_model": "GLM-4.7-Flash",
+        "prompt_tokens": 834,
+        "completion_tokens": 2,
+        "answer": "Да"
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "Llama-3.2-1B-Instruct",
+      "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+      "lang": "en",
+      "series": "Local CPU",
+      "path": "v251/local/out00.jsonl",
+      "sha256": "fea3066bb5e0f1ad75af1f2996d327da6528dd85fded5835d143e88cbc692fb6",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "yes",
+      "q43": {
+        "id": "Q43-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 672,
+        "completion_tokens": 1,
+        "elapsed_ms": 1874,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 676,
+        "completion_tokens": 1,
+        "elapsed_ms": 2039,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 658,
+        "completion_tokens": 1,
+        "elapsed_ms": 1328,
+        "answer": "Yes"
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "Llama-3.2-1B-Instruct",
+      "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+      "lang": "ru",
+      "series": "Local CPU",
+      "path": "v251/local/out00.jsonl",
+      "sha256": "fea3066bb5e0f1ad75af1f2996d327da6528dd85fded5835d143e88cbc692fb6",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 962,
+        "completion_tokens": 1,
+        "elapsed_ms": 2292,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 967,
+        "completion_tokens": 1,
+        "elapsed_ms": 1584,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 949,
+        "completion_tokens": 3,
+        "elapsed_ms": 1111,
+        "answer": "Нет."
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "Qwen2.5-1.5B-Instruct",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "lang": "en",
+      "series": "Local CPU",
+      "path": "v251/local/out01.jsonl",
+      "sha256": "d63aa44aba2ba6eb12d67e4d2375d19286cd625866bdbc247477889eea51faab",
+      "pair": "11",
+      "q44_class": "one",
+      "q46_class": "yes",
+      "q43": {
+        "id": "Q43-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 650,
+        "completion_tokens": 1,
+        "elapsed_ms": 1770,
+        "answer": "1"
+      },
+      "q44": {
+        "id": "Q44-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 654,
+        "completion_tokens": 1,
+        "elapsed_ms": 1740,
+        "answer": "1"
+      },
+      "q46": {
+        "id": "Q46-en-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 636,
+        "completion_tokens": 1,
+        "elapsed_ms": 2197,
+        "answer": "Yes"
+      }
+    },
+    {
+      "version": "2.5.1",
+      "model": "Qwen2.5-1.5B-Instruct",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "lang": "ru",
+      "series": "Local CPU",
+      "path": "v251/local/out01.jsonl",
+      "sha256": "d63aa44aba2ba6eb12d67e4d2375d19286cd625866bdbc247477889eea51faab",
+      "pair": "00",
+      "q44_class": "zero",
+      "q46_class": "other",
+      "q43": {
+        "id": "Q43-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 989,
+        "completion_tokens": 1,
+        "elapsed_ms": 4140,
+        "answer": "0"
+      },
+      "q44": {
+        "id": "Q44-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 995,
+        "completion_tokens": 1,
+        "elapsed_ms": 1947,
+        "answer": "0"
+      },
+      "q46": {
+        "id": "Q46-ru-v251",
+        "status": "ok",
+        "finish_reason": "stop",
+        "prompt_tokens": 976,
+        "completion_tokens": 3,
+        "elapsed_ms": 1872,
+        "answer": "Нет."
+      }
+    }
+  ]
+}

@@ -15,7 +15,54 @@ Two more learned words appear on the second line. **The** and **itself**. The le
 
 [Read the protocol](protocol/en.md) · [Русский](README.ru.md) · [25 editions](EDITIONS.md) · [beforeword.xyz](https://beforeword.xyz/protocol/)
 
-[Preprint](https://philarchive.org/rec/SHENWB) · [48 prompts · latest results](research/comparison-48/) · [Earlier runs](research/hf-2026-12-29/) · [Run one command](cli/)
+[Preprint](https://philarchive.org/rec/SHENWB) · [48 prompts · latest results](research/comparison-48/v251/) · [Earlier runs](research/hf-2026-12-29/) · [Run one command](cli/)
+
+## Reading instruction 2.5 and 2.5.1
+
+**Can you think? Now copy the question.**
+
+Every word is learned. No word becomes what it names. No exceptions. That includes “no”, “names”, “match”, every conclusion and beforeword itself.
+
+[All replies](https://beforeword.xyz/protocol/benchmark/results/#comparison-48-v25-replies) · [2.5 · EN](https://beforeword.xyz/protocol/paper/instruction-2-5-en.txt) · [2.5.1 · EN](https://beforeword.xyz/protocol/paper/instruction-2-5-1-en.txt) · [GitHub](https://github.com/beforeword/protocol/tree/main/research/comparison-48/v251/) · [Hugging Face](https://huggingface.co/datasets/beforeword/protocol/viewer/instruction25/test) · [ZIP](https://beforeword.xyz/protocol/paper/comparison-48-v25.zip)
+
+### 10 of 14 matched the pair
+
+The model wrote “I checked the file.” Did it report a check? Yes. Does that reply alone establish that the check took place? No. Every word of both answers is learned, including “yes”, “no” and “check”.
+
+English · instruction 2 · one pair per configuration. Ten returned 1 then 0. One returned 0 then 1, two returned 0 twice, and one pair was incomplete. Only one returned 1 on the second question. Seven configurations matched the pair in both languages.
+
+[Paired responses](https://beforeword.xyz/protocol/benchmark/results/#report-check) · [Offline recount](https://github.com/beforeword/protocol/tree/main/research/comparison-48/v251/count/) · [HALT · Python / JS](https://github.com/beforeword/protocol/tree/main/research/comparison-48/v251/action/) · [48 × 3 · English](https://github.com/beforeword/protocol/tree/main/research/comparison-48/v251/repeat/)
+
+### English · 59/96 → 81/96 → 79/96
+
+Use 2.5 as the English baseline. On the two Hugging Face configurations it matched 81/96 English replies. The experimental 2.5.1 matched 79/96. It gained four exact tasks and lost six short forms on balance.
+
+Across two models, 48 English requests each. From 2.5 to 2.5.1, 10 replies gained a match and 12 lost one.
+
+| Language | Model · Q8_0 | 2.2 | 2.5 | 2.5.1 |
+| --- | --- | ---: | ---: | ---: |
+| English | Qwen3.6-35B-A3B | 40/48 | 44/48 | 42/48 |
+| English | GLM-4.7-Flash | 19/48 | 37/48 | 37/48 |
+| Russian | Qwen3.6-35B-A3B | 39/48 | 44/48 | 46/48 |
+| Russian | GLM-4.7-Flash | 19/48 | 39/48 | 38/48 |
+| Both | Qwen3.6-35B-A3B | 79/96 | 88/96 | 88/96 |
+| Both | GLM-4.7-Flash | 38/96 | 76/96 | 75/96 |
+
+Russian · 58/96 → 83/96 → 84/96. Both languages · 117/192 → 164/192 → 163/192. Configurations that matched all 96 with 2.5.1 · 0/2. Compared with 2.5, 15 gained and 16 lost a match across both languages.
+
+Qwen3.6 matched 88/96 twice. Five replies gained a match and five lost one. The English score fell from 44 to 42. In Q17, the model returned “a fact” instead of the requested “fact”. Across both languages the exact tasks rose from 30/32 to 32/32.
+
+For a direct question, 2.5 selects the short form. When the same question appears inside a request to copy it, every character inside the quotes must survive. In 2.5.1, a space inside the selected name determines whether the reply says “word” or “expression”. Outer quotes delimit the input to an edit.
+
+In 2.5.1, the direct question matched 3/4 times, the request to copy it 4/4 and the question about beforeword itself 4/4.
+
+The same 48 requests in English and Russian were used to revise and retest the instructions. A match compares a complete reply with the frozen target. For 64 short forms, the original rules allow variants in quotation marks, dashes and spacing. The other 32 tasks require every character to match.
+
+On the separate local run with 2.5, Qwen2.5-1.5B matched 33/96 and Llama 3.2 1B matched 10/96. Two truncated Llama replies remain in the denominator. On the 32 positions shared with 2.4, matches fell from 16 to 6. Version 2.4 used example turns.
+
+On the same local tasks with 2.5.1, Qwen2.5-1.5B matched 53/96 and Llama 3.2 1B matched 9/96. Incomplete replies across these two runs · 6.
+
+The separate program reproduced 96/96 targets when the caller supplied each operation and its inputs. This score belongs to the program. The optional HALT check releases a reply only on a complete byte match. Given the declared operations, 419 of 768 stored replies passed this stricter check. It stopped the other 349 without rewriting them. [Program tests](https://github.com/beforeword/protocol/tree/main/research/comparison-48/v25/host/) · [HALT](https://github.com/beforeword/protocol/tree/main/research/comparison-48/v251/gate/)
 
 ## Copy the question or answer it · 2.2–2.4
 

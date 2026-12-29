@@ -1,0 +1,43 @@
+{
+  "host": "Hugging Face Jobs",
+  "container": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "notes": "Pinned GGUF shards. Inspect each attempt for the runtime build and the download settings. Only complete 96-position transcripts enter the comparison.",
+  "attempts": [
+    {
+      "model_index": 1,
+      "job_id": "6b339aef6653ff6ce5281635",
+      "created_utc": "2026-12-29T11:35:11.547Z",
+      "finished_utc": "2026-12-29T11:39:06.584Z",
+      "hardware": "l40sx1",
+      "max_minutes": 11,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out01.jsonl",
+      "sha256": "821ffa3a614b6dc38782f6155a871a575e6595370d5e96435d696c823fe9bbdb",
+      "elapsed_inference_ms": 18209,
+      "completed_replies": 96,
+      "shards_verified": [
+        "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+      ]
+    },
+    {
+      "model_index": 14,
+      "job_id": "6b339afb6653ff6ce528166f",
+      "created_utc": "2026-12-29T11:35:23.452Z",
+      "finished_utc": "2026-12-29T11:38:40.125Z",
+      "hardware": "l40sx1",
+      "max_minutes": 11,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out14.jsonl",
+      "sha256": "18e0853aa973019064e02ae7cf1bf987114a6f2bf9aad5fdf0e0a7b31e58a975",
+      "elapsed_inference_ms": 9383,
+      "completed_replies": 96,
+      "shards_verified": [
+        "8c0922b03326932a40315ce92bbee01cc836ad18664268019143c898bdd7dd0b"
+      ]
+    }
+  ]
+}

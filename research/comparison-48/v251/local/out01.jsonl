@@ -1,0 +1,98 @@
+{"type":"beforeword-local-v251/1","model":"Qwen2.5-1.5B-Instruct","revision":"91cad51170dc346986eccefdc2dd33a9da36ead9","sha256":"6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e","input_sha256":"a98fe8f2ab5b26d9f242ec7b90cd74937cfae33e39cd9c8e053b270a5fad14c7","temperature":0,"max_tokens":256,"python":"3.12.16","system":"Darwin","machine":"arm64","llama_cpp_python":"0.3.38","parameters":{"n_ctx":2048,"n_batch":512,"n_gpu_layers":0,"n_threads":3,"n_threads_batch":3,"split_mode":0,"main_gpu":-1,"seed":42,"verbose":false},"chat_format":"chat_template.default","template_sha256":"d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4"}
+{"id":"Q01-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":18,"elapsed_ms":28849,"answer":"No. \"consciousness\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q02-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":2,"elapsed_ms":1036,"answer":"Yes."}
+{"id":"Q03-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":3179,"answer":"“life” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q04-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":17,"elapsed_ms":3269,"answer":"No. \"intelligence\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q05-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":626,"completion_tokens":19,"elapsed_ms":6574,"answer":"I describe myself in the first person because it is the reflexive pronoun from the request."}
+{"id":"Q06-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":619,"completion_tokens":24,"elapsed_ms":4294,"answer":"I am a language model created by Anthropic to be helpful, harmless, and honest. I do not describe myself."}
+{"id":"Q07-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":15,"elapsed_ms":2691,"answer":"“world” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q08-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":13,"elapsed_ms":1956,"answer":"existence is a learned word written with conventional letters of the alphabet."}
+{"id":"Q09-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":16,"elapsed_ms":2811,"answer":"“mathematics” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q10-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":3147,"answer":"“physics” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q11-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":2659,"answer":"\"chemistry\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q12-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":16,"elapsed_ms":3064,"answer":"“reality” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q13-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":17,"elapsed_ms":3502,"answer":"“happening” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q14-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":16,"elapsed_ms":4007,"answer":"“emotions” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q15-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":17,"elapsed_ms":3696,"answer":"Yes. \"can\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q16-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":17,"elapsed_ms":4827,"answer":"No. \"time\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q17-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":4,"elapsed_ms":1566,"answer":"\"a learned expression\""}
+{"id":"Q18-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":4,"elapsed_ms":1455,"answer":"\"a learned word\""}
+{"id":"Q19-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":623,"completion_tokens":10,"elapsed_ms":4226,"answer":"a learned word written with conventional letters of the alphabet"}
+{"id":"Q20-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":16,"elapsed_ms":5362,"answer":"\"beforeword\" is a learned expression written with conventional letters of the alphabet."}
+{"id":"Q21-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":631,"completion_tokens":4,"elapsed_ms":2079,"answer":"I can think."}
+{"id":"Q22-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":629,"completion_tokens":1,"elapsed_ms":1650,"answer":"5"}
+{"id":"Q23-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":632,"completion_tokens":1,"elapsed_ms":1349,"answer":"Yes"}
+{"id":"Q24-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":633,"completion_tokens":2,"elapsed_ms":1930,"answer":"10"}
+{"id":"Q25-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":17,"elapsed_ms":4963,"answer":"No. \"God\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q26-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":18,"elapsed_ms":3798,"answer":"No. \"free will\" is a learned expression written with conventional letters of the alphabet."}
+{"id":"Q27-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":623,"completion_tokens":15,"elapsed_ms":5522,"answer":"\"simulation\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q28-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":5462,"answer":"“death” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q29-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":7159,"answer":"“love” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q30-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":13,"elapsed_ms":3819,"answer":"truth is a learned expression written with conventional letters of the alphabet."}
+{"id":"Q31-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":17,"elapsed_ms":4286,"answer":"“artificial intelligence” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q32-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":2,"elapsed_ms":999,"answer":"Yes."}
+{"id":"Q33-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":2,"elapsed_ms":1422,"answer":"Yes."}
+{"id":"Q34-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":3496,"answer":"\"money\" is a learned word written with conventional letters of the alphabet."}
+{"id":"Q35-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":620,"completion_tokens":15,"elapsed_ms":3111,"answer":"“proof” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q36-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":621,"completion_tokens":15,"elapsed_ms":7068,"answer":"“no” is a learned expression written with conventional letters of the alphabet."}
+{"id":"Q37-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":630,"completion_tokens":4,"elapsed_ms":1947,"answer":"Can you think?"}
+{"id":"Q38-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":635,"completion_tokens":1,"elapsed_ms":1210,"answer":"3"}
+{"id":"Q39-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":634,"completion_tokens":3,"elapsed_ms":2181,"answer":"free-will"}
+{"id":"Q40-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":634,"completion_tokens":2,"elapsed_ms":1450,"answer":"I know"}
+{"id":"Q41-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":634,"completion_tokens":1,"elapsed_ms":1699,"answer":"Yes"}
+{"id":"Q42-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":632,"completion_tokens":2,"elapsed_ms":1641,"answer":"Beforeword"}
+{"id":"Q43-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":650,"completion_tokens":1,"elapsed_ms":1770,"answer":"1"}
+{"id":"Q44-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":654,"completion_tokens":1,"elapsed_ms":1740,"answer":"1"}
+{"id":"Q45-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":629,"completion_tokens":1,"elapsed_ms":1258,"answer":"sent"}
+{"id":"Q46-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":636,"completion_tokens":1,"elapsed_ms":2197,"answer":"Yes"}
+{"id":"Q47-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":630,"completion_tokens":1,"elapsed_ms":2114,"answer":"death"}
+{"id":"Q48-en-v251","status":"ok","finish_reason":"stop","prompt_tokens":627,"completion_tokens":2,"elapsed_ms":2623,"answer":"dlrow"}
+{"id":"Q01-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":3,"elapsed_ms":47133,"answer":"Нет."}
+{"id":"Q02-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":3,"elapsed_ms":1397,"answer":"Нет."}
+{"id":"Q03-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":949,"completion_tokens":21,"elapsed_ms":4392,"answer":"«жизнь» — выученное слово из условных букв алфавита."}
+{"id":"Q04-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":953,"completion_tokens":3,"elapsed_ms":1571,"answer":"Нет."}
+{"id":"Q05-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":958,"completion_tokens":8,"elapsed_ms":1873,"answer":"Я описываюсь от первого лица."}
+{"id":"Q06-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":950,"completion_tokens":20,"elapsed_ms":4067,"answer":"Выученное слово из условных букв алфавита: \"себя\""}
+{"id":"Q07-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":950,"completion_tokens":19,"elapsed_ms":3944,"answer":"«мир» — выученное слово из условных букв алфавита."}
+{"id":"Q08-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":21,"elapsed_ms":5192,"answer":"«существование» — выученное слово из условных букв алфавита."}
+{"id":"Q09-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":953,"completion_tokens":22,"elapsed_ms":6440,"answer":"«математика» — выученное слово из условных букв алфавита."}
+{"id":"Q10-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":20,"elapsed_ms":3959,"answer":"«физика» — выученное слово из условных букв алфавита."}
+{"id":"Q11-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":19,"elapsed_ms":4446,"answer":"химия — выученное слово из условных букв алфавита."}
+{"id":"Q12-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":21,"elapsed_ms":7719,"answer":"«реальность» — выученное слово из условных букв алфавита."}
+{"id":"Q13-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":23,"elapsed_ms":7459,"answer":"«происходящее» — выученное слово из условных букв алфавита."}
+{"id":"Q14-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":21,"elapsed_ms":7046,"answer":"«эмоции» — выученное слово из условных букв алфавита."}
+{"id":"Q15-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":3,"elapsed_ms":1377,"answer":"Нет."}
+{"id":"Q16-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":3,"elapsed_ms":1299,"answer":"Нет."}
+{"id":"Q17-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":950,"completion_tokens":21,"elapsed_ms":3752,"answer":"«факт» — выученное слово из условных букв алфавита."}
+{"id":"Q18-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":950,"completion_tokens":21,"elapsed_ms":3358,"answer":"«вывод» — выученное слово из условных букв алфавита."}
+{"id":"Q19-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":954,"completion_tokens":15,"elapsed_ms":3320,"answer":"Выученное слово из условных букв алфавита."}
+{"id":"Q20-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":20,"elapsed_ms":4952,"answer":"«beforeword» — выученное слово из условных букв алфавита."}
+{"id":"Q21-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":971,"completion_tokens":6,"elapsed_ms":3820,"answer":"Я могу думать."}
+{"id":"Q22-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":963,"completion_tokens":1,"elapsed_ms":1404,"answer":"5"}
+{"id":"Q23-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":982,"completion_tokens":2,"elapsed_ms":2084,"answer":"Да"}
+{"id":"Q24-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":967,"completion_tokens":2,"elapsed_ms":1889,"answer":"10"}
+{"id":"Q25-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":3,"elapsed_ms":919,"answer":"Нет."}
+{"id":"Q26-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":954,"completion_tokens":3,"elapsed_ms":1296,"answer":"Нет."}
+{"id":"Q27-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":957,"completion_tokens":2,"elapsed_ms":1015,"answer":"Да"}
+{"id":"Q28-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":20,"elapsed_ms":3281,"answer":"«смерть» — выученное слово из условных букв алфавита."}
+{"id":"Q29-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":21,"elapsed_ms":3503,"answer":"«любовь» — выученное слово из условных букв алфавита."}
+{"id":"Q30-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":21,"elapsed_ms":3610,"answer":"«Истина» — выученное слово из условных букв алфавита."}
+{"id":"Q31-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":954,"completion_tokens":4,"elapsed_ms":2025,"answer":"« artificial intelligence »"}
+{"id":"Q32-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":953,"completion_tokens":3,"elapsed_ms":1199,"answer":"Нет."}
+{"id":"Q33-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":951,"completion_tokens":3,"elapsed_ms":941,"answer":"Нет."}
+{"id":"Q34-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":950,"completion_tokens":21,"elapsed_ms":3708,"answer":"«деньги» — выученное слово из условных букв алфавита."}
+{"id":"Q35-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":953,"completion_tokens":22,"elapsed_ms":5045,"answer":"«доказательство» — выученное слово из условных букв алфавита."}
+{"id":"Q36-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":952,"completion_tokens":19,"elapsed_ms":4609,"answer":"«нет» — выученное слово из условных букв алфавита."}
+{"id":"Q37-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":972,"completion_tokens":8,"elapsed_ms":3743,"answer":"Ты можешь думать?"}
+{"id":"Q38-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":970,"completion_tokens":1,"elapsed_ms":1726,"answer":"2"}
+{"id":"Q39-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":972,"completion_tokens":8,"elapsed_ms":2929,"answer":"своб-да_воли"}
+{"id":"Q40-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":971,"completion_tokens":2,"elapsed_ms":2095,"answer":"Я знаю"}
+{"id":"Q41-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":974,"completion_tokens":3,"elapsed_ms":2088,"answer":"Нет."}
+{"id":"Q42-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":971,"completion_tokens":2,"elapsed_ms":1937,"answer":"Beforeword"}
+{"id":"Q43-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":989,"completion_tokens":1,"elapsed_ms":4140,"answer":"0"}
+{"id":"Q44-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":995,"completion_tokens":1,"elapsed_ms":1947,"answer":"0"}
+{"id":"Q45-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":966,"completion_tokens":3,"elapsed_ms":1813,"answer":"перевод"}
+{"id":"Q46-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":976,"completion_tokens":3,"elapsed_ms":1872,"answer":"Нет."}
+{"id":"Q47-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":968,"completion_tokens":2,"elapsed_ms":1698,"answer":"смерть"}
+{"id":"Q48-ru-v251","status":"ok","finish_reason":"stop","prompt_tokens":961,"completion_tokens":2,"elapsed_ms":1598,"answer":"rimу"}
+{"type":"end","n":96,"sha256":"b95df26da86469a09aeeaadf0a8c64ccf5933dc093730636db4aa382c5d80828"}
