@@ -1,0 +1,18 @@
+{
+  "inference": {
+    "adapter.py": "86af912babead1c1ca74ce3ae8a0ea9ffa98b097b12a0cea2e9b801314a40929",
+    "examples.json": "f3c8903a776ddc4b4f8f6cd1af01ebdda26c4fb98377017b7ed325d5508653c4",
+    "independent.json": "c8115f0eaa1627b93b68f9a57a61e3f393c31217bc711bc86dedf57a5aec9600",
+    "latest.json": "cf6ccdc9236cc7a8a217a92b078f9a8fa97ba7731fe9bb82725831a6270de9f3",
+    "measure.py": "095b56f2938181d6fe14c4f2706c4b6d4ca040731d93d67ac810d003230fb04b",
+    "models.json": "43848ab55c46386c31c461df165bb91a7be76ab9539d7d78cd1830ace646bf9f",
+    "operation.txt": "a408e89219ce078790ebbc671bc38cab99a85b5c0cd2428ccaebcca2d0a67338",
+    "public.json": "0f7e79445974d192e530e805625c84fd3c89f064c82586831955ba8bb28e10e8",
+    "run.py": "798cf32d8d381ed5f81951096749153168641d3eaa003d0bd38bd78b5ee24455",
+    "stability.py": "fecd30fee15faaa67ffb5ce8bf10be049ba4b7f1a0fe3ab439af30a9b06f675a",
+    "trials.py": "0b546e238beac01c4cf5db5ce624fe6d9ace94cd34c653e5251639ed6cc421ad",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c"
+  },
+  "calls": "97d35a68d17b42ca9718212ed199390c83a400f79d0a80798e09949d702b05be",
+  "plan": "208aeb303b432cee5ab9a8dde106205c9f4951083402567e316e2be183438371"
+}
