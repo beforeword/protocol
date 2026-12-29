@@ -1,0 +1,41 @@
+{
+  "reason": "The first upload omitted transport.py. The preflight input check failed before any weights or inference. Same frozen input digest, transport restored in the second upload.",
+  "attempts": [
+    {
+      "id": "6b34331d62d8b2d468cdae1a",
+      "index": 0,
+      "created_at": "2026-12-29T22:24:29.516Z",
+      "finished_at": "2026-12-29T22:24:35.936Z",
+      "flavor": "rtx-pro-6000",
+      "stage": "ERROR",
+      "image": "ghcr.io/ggml-org/llama.cpp:full-cuda"
+    },
+    {
+      "id": "6b343314d7c8c7969f513c6e",
+      "index": 1,
+      "created_at": "2026-12-29T22:24:20.674Z",
+      "finished_at": "2026-12-29T22:24:27.986Z",
+      "flavor": "rtx-pro-6000",
+      "stage": "ERROR",
+      "image": "ghcr.io/ggml-org/llama.cpp:full-cuda"
+    },
+    {
+      "id": "6b34330cd7c8c7969f513c5e",
+      "index": 2,
+      "created_at": "2026-12-29T22:24:12.347Z",
+      "finished_at": "2026-12-29T22:24:18.939Z",
+      "flavor": "rtx-pro-6000",
+      "stage": "ERROR",
+      "image": "ghcr.io/ggml-org/llama.cpp:full-cuda"
+    },
+    {
+      "id": "6b34330462d8b2d468cdadfd",
+      "index": 3,
+      "created_at": "2026-12-29T22:24:04.290Z",
+      "finished_at": "2026-12-29T22:24:10.863Z",
+      "flavor": "rtx-pro-6000",
+      "stage": "ERROR",
+      "image": "ghcr.io/ggml-org/llama.cpp:full-cuda"
+    }
+  ]
+}

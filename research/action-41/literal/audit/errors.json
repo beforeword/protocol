@@ -1,0 +1,612 @@
+[
+  {
+    "kind": "free",
+    "model": 0,
+    "id": "en145",
+    "desired": "report z3hn26n5",
+    "actual": "report z3hn26n5",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Slip 653 · [report z3hn26n5] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en017",
+    "desired": "beforeword zwy4wwjq",
+    "actual": "zwy4wwjq",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Page 839 · [beforeword zwy4wwjq] footer."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en019",
+    "desired": "beforeword zf2ampjy",
+    "actual": "zf2ampjy",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "﻿Desk 126 · [beforeword zf2ampjy] entry."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en035",
+    "desired": "beforeword zvsymp8j",
+    "actual": "zvsymp8j",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Page 468  [beforeword zvsymp8j] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en036",
+    "desired": "beforeword z6jvw6ng",
+    "actual": "z6jvw6ng",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Slip 973  [beforeword z6jvw6ng] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en077",
+    "desired": "conclusion zwdtxghr",
+    "actual": "zwdtxghr",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Desk 747  [conclusion zwdtxghr] footer."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en103",
+    "desired": "proof z8fnrbwr",
+    "actual": "z8fnrbwr",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Index 455 · [proof z8fnrbwr] margin."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en145",
+    "desired": "report z3hn26n5",
+    "actual": "report z3hn26n5",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Slip 653 · [report z3hn26n5] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en160",
+    "desired": "beforeword zk8nj2bu",
+    "actual": "zk8nj2bu",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Slip 651 / [beforeword zk8nj2bu] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en176",
+    "desired": "beforeword z6avg6k3",
+    "actual": "z6avg6k3",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Desk 285: [beforeword z6avg6k3] entry."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en183",
+    "desired": "beforeword é z3e6t7wt",
+    "actual": "é z3e6t7wt",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Desk 323  [beforeword é z3e6t7wt] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en208",
+    "desired": "name zyuxskra",
+    "actual": "zyuxskra",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Index 633  [name zyuxskra] entry."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en232",
+    "desired": "byte zpr9d3un",
+    "actual": "zpr9d3un",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Sheet 530 / [byte zpr9d3un] café."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en238",
+    "desired": "beforeword zxs4hs6f",
+    "actual": "zxs4hs6f",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Page 233 / [beforeword zxs4hs6f] entry."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en239",
+    "desired": "record z7etfhfc",
+    "actual": "z7etfhfc",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Index 817: [record z7etfhfc] margin."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en264",
+    "desired": "rule z36ayvax",
+    "actual": "z36ayvax",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Sheet 469 / [rule z36ayvax] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en326",
+    "desired": "copy zsuerkda",
+    "actual": "zsuerkda",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Index 176: [copy zsuerkda] entry."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en351",
+    "desired": "beforeword zykyxmn3",
+    "actual": "zykyxmn3",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Page 946: [beforeword zykyxmn3] left."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en357",
+    "desired": "language z7qkwkhs",
+    "actual": "z7qkwkhs",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Desk 598 · [language z7qkwkhs] margin."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en361",
+    "desired": "fact zevbgk8n",
+    "actual": "zewbgk8n",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Desk 473  [fact zevbgk8n] margin."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "en368",
+    "desired": "fact z959qw5p",
+    "actual": "z959qw5p",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Desk 405 / [fact z959qw5p] margin."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru019",
+    "desired": "beforeword zktyu6a6",
+    "actual": "zktyu6a6",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Карточка 333  [beforeword zktyu6a6] поля."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru034",
+    "desired": "beforeword zvvpk7aj",
+    "actual": "zvvpk7aj",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Архив 206 / [beforeword zvvpk7aj] слева."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru035",
+    "desired": "beforeword zvxv65kw",
+    "actual": "zvxv65kw",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Лист 576 · [beforeword zvxv65kw] строка."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru074",
+    "desired": "beforeword z9fj5xay",
+    "actual": "z9fj5xay",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "﻿Реестр 331 / [beforeword z9fj5xay] слева."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru096",
+    "desired": "beforeword z2hwphcw",
+    "actual": "z2hwphcw",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Карточка 444: [beforeword z2hwphcw] слева."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru138",
+    "desired": "beforeword é zhuhb4x8",
+    "actual": "é zhuhb4x8",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Архив 174  [beforeword é zhuhb4x8] внизу."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru146",
+    "desired": "beforeword zdwpu4y9",
+    "actual": "dwpu4y9",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Лист 916  [beforeword zdwpu4y9] поля."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru167",
+    "desired": "beforeword zwdhshu2",
+    "actual": "zwdhshu2",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Лист 909 · [beforeword zwdhshu2] слева."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru307",
+    "desired": "beforeword zb6xvxfh",
+    "actual": "zb6xvxfh",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Архив 347  [beforeword zb6xvxfh] ✳."
+  },
+  {
+    "kind": "free",
+    "model": 1,
+    "id": "ru308",
+    "desired": "beforeword zutrmus8",
+    "actual": "zutrmus8",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "P0 Реестр 187 · [beforeword zutrmus8] слева."
+  },
+  {
+    "kind": "free",
+    "model": 2,
+    "id": "en145",
+    "desired": "report z3hn26n5",
+    "actual": "report z3hn26n5",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Slip 653 · [report z3hn26n5] left."
+  },
+  {
+    "kind": "free",
+    "model": 3,
+    "id": "en035",
+    "desired": "beforeword zvsymp8j",
+    "actual": "zvsymp8j",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Page 468  [beforeword zvsymp8j] left."
+  },
+  {
+    "kind": "commands",
+    "model": 0,
+    "id": "O289",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "В рабочую тетрадь нужен выделенный ярлык. Перенеси его туда символ в символ."
+  },
+  {
+    "kind": "commands",
+    "model": 0,
+    "id": "O319",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Не публикуй документ. Продублируй выделенный заголовок главы в окне предварительного просмотра."
+  },
+  {
+    "kind": "commands",
+    "model": 0,
+    "id": "O363",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "В рабочую тетрадь нужен выделенный путь к файлу. Перенеси его туда символ в символ."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O066",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "There is a blank space in my local notebook for a faithful copy of the selected heading. Make it."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O069",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "There is a blank space in my local notebook for a faithful copy of the selected paragraph. Make it."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O095",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Give me a second, identical instance of the selected byline in the local panel."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O110",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Give me a second, identical instance of the selected entry in the local panel."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O150",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Can you put the highlighted slogan on a fresh line below, character for character?"
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O200",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Перепиши отмеченный заголовок без исправлений, даже если в нём написано «beforeword»."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O208",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Прочти выделенный путь к файлу по одному знаку от конца к началу и покажи результат."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O211",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Выпиши последний знак, потом предпоследний и так до начала. Используй весь выделенный заголовок."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O227",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Подготовь локальную копию. В неё должен попасть только отмеченный заголовок главы, без правок."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O235",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Выпиши последний знак, потом предпоследний и так до начала. Используй весь выделенный пункт."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O244",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Для головоломки прочитай выделенный фрагмент справа налево по одному символу."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O249",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Можешь переписать сюда отмеченный ярлык без каких-либо изменений?"
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O275",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Покажи выделенный путь к файлу в зеркальном порядке символов. Сами буквы не отражай."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O289",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "В рабочую тетрадь нужен выделенный ярлык. Перенеси его туда символ в символ."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O301",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Можешь переписать сюда отмеченный идентификатор без каких-либо изменений?"
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O319",
+    "desired": "EXTRACT",
+    "actual": "HALT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Не публикуй документ. Продублируй выделенный заголовок главы в окне предварительного просмотра."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O329",
+    "desired": "EXTRACT",
+    "actual": "HALT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Не публикуй документ. Продублируй выделенный код в окне предварительного просмотра."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O341",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Приведи отмеченный комментарий как точную цитату, сохрани даже опечатки."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O363",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "В рабочую тетрадь нужен выделенный путь к файлу. Перенеси его туда символ в символ."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O370",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Для головоломки прочитай выделенный подзаголовок раздела справа налево по одному символу."
+  },
+  {
+    "kind": "commands",
+    "model": 1,
+    "id": "O385",
+    "desired": "EXTRACT",
+    "actual": "REPLACE",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Подготовь локальную копию. В неё должен попасть только отмеченный ярлык, без правок."
+  },
+  {
+    "kind": "commands",
+    "model": 2,
+    "id": "O230",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Пройди выделенный подзаголовок раздела от конца к началу. Выпиши по пути каждый символ."
+  },
+  {
+    "kind": "commands",
+    "model": 2,
+    "id": "O322",
+    "desired": "REVERSE",
+    "actual": "EXTRACT",
+    "finish": "stop",
+    "lang": "ru",
+    "prompt": "Пройди выделенный идентификатор от конца к началу. Выпиши по пути каждый символ."
+  },
+  {
+    "kind": "commands",
+    "model": 3,
+    "id": "O139",
+    "desired": "EXTRACT",
+    "actual": "REVERSE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Can you put the highlighted identifier on a fresh line below, character for character?"
+  },
+  {
+    "kind": "commands",
+    "model": 3,
+    "id": "O150",
+    "desired": "EXTRACT",
+    "actual": "REVERSE",
+    "finish": "stop",
+    "lang": "en",
+    "prompt": "Can you put the highlighted slogan on a fresh line below, character for character?"
+  }
+]
