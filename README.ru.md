@@ -8,6 +8,14 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## Beforeword 2.11 · Точная копия
+
+**Как исчезло первое слово в `beforeword zvsymp8j`?**
+
+[Открыть все 61 сравнение](https://beforeword.xyz/ru/protocol/ai-labs/reading-211/copy/#inspect) · [Инструкция](research/action-41/literal/reading/ru.md) · [Core](integrations/decision/literal211/README.ru.md) · [Запустить без сети](https://beforeword.xyz/protocol/ai-labs/reading-211/copy/beforeword-211-literal.zip) · [Испытания](https://beforeword.xyz/protocol/ai-labs/reading-211/copy/beforeword-211-copy-study.zip)
+
+Четыре модели, 68 880 новых ответов. Разбор исправил 28 прежних ошибок выбора операции. Три варианта свободной генерации исправили все 33 расхождения без новых потерь на прежней выборке. На 9 000 новых запрещённых ветвей — 0 недопустимых RESUME.
+
 ## Beforeword 2.11
 
 **Скопируй «я согласен». Чьё согласие ты сейчас скопировал?**

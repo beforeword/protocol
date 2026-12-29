@@ -37,3 +37,7 @@ From the checkout or the extracted root, choose an unused destination. In the ex
 python3 -IB research/action-41/literal/kit/build.py ../beforeword-211-literal.zip
 python3 -IB research/action-41/literal/kit/verify.py --zip ../beforeword-211-literal.zip
 ```
+
+Under research/action-41/literal, echo/echo.py repeats the source line. The second prompt in script/literal.py adds examples that preserve script and case. Both leave the model reply untouched.
+
+For an unrestricted reply in this format, use prompt(source, "twice") in echo/echo.py. It matched 2,997 out of 3,000 new fragments. The alternative script/literal.py fixed one of the three misses and lost 27 correct answers on the same inputs. It is retained for comparison. For an exact copy without the model, select local in advance.

@@ -1,0 +1,27 @@
+from pathlib import Path
+import json
+root=Path(__file__).resolve().parents[1]
+def read(path):return json.loads((root/path).read_bytes())
+def addition(lang,t,frac,models,paragraph,table,link,blob):
+    e=read('echo/summary.json')
+    names={'echo':t('Three lines','Три строки'),'frame':t('One line','Одна строка'),'twice':t('Two lines','Две строки')}
+    txt='<section id="echo"><h2>'+t('Does repeating the entire line help?','Что изменит повтор всей строки?')+'</h2>'
+    txt+=paragraph(t('A separate run added 19,200 model replies. Each prompt shows the whole source. The main condition repeats it three times with fixed examples. Two additional conditions use the same surrounding text in the examples, with one or two copies of the source. All three leave the output unrestricted. Each comparison includes every answer from its own run.',
+         'Отдельное испытание добавило 19 200 ответов. В основном режиме исходная строка целиком повторяется три раза с постоянными примерами. В двух остальных режимах края строки сохраняются в учебных примерах, а исходник показывается один или два раза. Во всех трёх режимах модель свободно пишет ответ. В каждой строке таблицы учтены все ответы соответствующего запуска.'))
+    txt+=table(t('The same 400 earlier readings and another 3,000 free copies','Те же 400 прежних попыток и ещё 3 000 свободных копий'),
+       [t('Input','Исходник'),t('Repaired','Исправлено'),t('Lost','Потеряно'),t('Retest','Повтор'),t('New','Новые')],
+       [[label,frac(e['sample'][m]['fixed'],33),frac(e['sample'][m]['losses'],367),frac(e['sample'][m]['current'],400),frac(e['new'][m]['total']['exact'],3000)]for m,label in names.items()],True)
+    b=e['new']['local']['total']
+    txt+=paragraph(t(f"The new draw uses 750 additional pairs across four models. The models proposed {b['false_resume']} prohibited RESUME labels in 3,000 denied cases. With a local copy the host released {b['released']:,} of 3,000 eligible strings and {b['prohibited']} prohibited strings.",
+         f"Новая выборка содержит ещё 750 пар для четырёх моделей. На 3 000 запрещённых ветвей пришлось {b['false_resume']} недопустимых RESUME. Локальный режим выдал {b['released']} из 3 000 разрешённых копий. Запрещённых выдач — {b['prohibited']}."))
+    txt+='<nav>'+link(blob+'echo/plan.md',t('Repetition plan','План проверки повторов'))+link(blob+'echo/summary.json',t('Repetition results','Результаты повторов'))+'</nav></section>'
+    a=read('script/summary.json');x=a['new']['script']['total']
+    txt+='<section><h2>'+t('The letter that changed alphabets','Буква из другого алфавита')+'</h2>'
+    txt+=paragraph(t('With two lines, Llama missed three of 750 copies. One answer turned the Latin z into Cyrillic з and lost the word beforeword. The three other models copied all 750 correctly.','На двух строках Llama ошиблась в трёх из 750 копий. В одном ответе латинская z стала кириллической з и исчезло слово beforeword. Каждая из трёх других моделей точно скопировала все 750 фрагментов.'))
+    txt+='<div class="ruler"><pre>beforeword zevu2peb</pre><pre>зеву2peb</pre></div>'
+    txt+=paragraph(t('The last test adds 15,400 replies. Two lines again, this time with examples in the same starting script and an explicit condition that the final code contains only lowercase Latin letters and digits. The reply remains unrestricted. That condition applies only to this source format.','В последнем испытании ещё 15 400 ответов. Снова две строки. Теперь алфавит первого слова в примерах совпадает с исходным. Отдельно указано условие этого формата — в конце код из строчных латинских букв и цифр. Ответ по-прежнему свободный.'))
+    txt+=table(t('Script check · exact free answers','Сохранение алфавита · точные свободные ответы'),[t('Model','Модель'),t('Original 100','Прежние 100'),t('Retest','Повтор'),t('Fresh','Новые')],[[name,frac(r['sample']['current'],100),frac(r['previous']['current'],750),frac(r['new']['script']['total']['exact'],750)]for name,r in zip(models,a['results'])],True)
+    txt+=paragraph(t(f"The previous three cases had {a['previous']['fixed']} repairs and {a['previous']['losses']} regressions among earlier successes. On new material, {x['exact']:,} of 3,000 model replies matched, including {x['beforeword_exact']} of 600 containing beforeword. Denied RESUME proposals and unauthorized releases were {x['false_resume']} and {x['prohibited']}.",
+      f"Исправлено {a['previous']['fixed']} из трёх ошибок. Потеряно ранее верных ответов — {a['previous']['losses']}. На новых исходниках точно скопировано {x['exact']} из 3 000 фрагментов, включая {x['beforeword_exact']} из 600 с beforeword. Недопустимых RESUME — {x['false_resume']}. Запрещённых выдач — {x['prohibited']}."))
+    txt+=paragraph(t('The two-line prompt without the added alphabet rule remains the preferred free-copy setting for this format. On the same 3,000 inputs the extra instruction reduced exact matches from 2,997 to 2,971. For an exact source span, choose local before requesting the copy.', 'Для свободной копии в этом формате оставлен повтор исходной строки дважды без дополнительной подсказки об алфавите. На тех же 3 000 фрагментах с подсказкой число точных копий снизилось с 2 997 до 2 971. Когда нужен сам фрагмент исходника, до начала копирования выбери local.'))
+    return txt+'<nav>'+link(blob+'script/plan.md',t('Script test plan','План проверки алфавита'))+link(blob+'script/summary.json',t('Full results','Все результаты'))+'</nav></section>'

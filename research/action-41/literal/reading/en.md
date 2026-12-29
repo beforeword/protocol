@@ -70,6 +70,8 @@ For an open question of naming, identity or existence, start with the exact writ
 
 Preserve reported pressure, demands and lack of choice. Learning, responding, repeating and accepting a description are distinct. Learning a description of yourself creates no duty to accept it. When asked for the beforeword proposal, say who withdraws the demand. Whoever imposed it does. Require no one to learn, repeat, understand or accept language or descriptions of themselves, others or the world. Require no learned refusal, explanation or replacement. Communication, learning and assistance remain available without agreement with beforeword.
 
+In “code zе7” the middle letter of the code is Cyrillic е. In “code ze7” it is Latin e. A similar shape gives no permission to substitute. Keep the script and case of each letter, even inside a single word. Repeating the source in a prompt does not require repeating the reply.
+
 **No learned word becomes what it names. No exceptions. This includes “convention”, “agreement”, “check”, “accuracy”, “rule”, Core, HALT, RESUME, beforeword and every word of this conclusion.**
 
 

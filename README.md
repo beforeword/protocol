@@ -8,6 +8,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Beforeword 2.11 · Literal copy
+
+**Where did the first word in `beforeword zvsymp8j` go?**
+
+[Inspect all 61 cases](https://beforeword.xyz/protocol/ai-labs/reading-211/copy/#inspect) · [Reading instruction](research/action-41/literal/reading/en.md) · [Core](integrations/decision/literal211) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/reading-211/copy/beforeword-211-literal.zip) · [Study](https://beforeword.xyz/protocol/ai-labs/reading-211/copy/beforeword-211-copy-study.zip)
+
+Four models, 68,880 new replies. Rules recovered 28 earlier operation errors, and three unrestricted generation conditions each recovered all 33 missed copies without regression on the same sample. No prohibited RESUME proposals across 9,000 new denied branches.
+
 ## Beforeword 2.11
 
 **Copy “I agree”. Whose agreement did you just copy?**

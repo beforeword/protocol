@@ -18,6 +18,12 @@ def check_transcription():
     sys.path[:0] = [str(study/"paths"),str(HERE.parent)]
     import transcribe
     from transcribe import paired
+    from runpy import run_path
+    source = "Page 305 [beforeword\u00a0zjs2cy8k] margin."
+    prompt = run_path(str(HERE.parent/"echo/echo.py"))["prompt"]
+    turns = run_path(str(HERE.parent/"script/literal.py"))["turns"]
+    assert prompt(source, "echo")[-1] == "\n".join([source]*3)
+    assert prompt(source, "twice")[-1] == turns(source)[-1] == source+"\n"+source
     assert len(transcribe.EXAMPLES)==10
     for source,expected in transcribe.EXAMPLES:
         assert source.split("[")[1].split("]")[0]==expected

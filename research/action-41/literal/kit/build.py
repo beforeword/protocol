@@ -17,6 +17,8 @@ FILES = {
     LITERAL+"/kit": "build.py verify.py README.md README.ru.md",
     LITERAL+"/ops": "README.md draw.py lesson.json review.py test_draw.py test_review.py",
     LITERAL: "transcribe.py",
+    LITERAL+"/echo": "echo.py plan.md",
+    LITERAL+"/script": "literal.py plan.md",
     LITERAL+"/reading": "en.md ru.md",
     "research/action-41/follow": "summary-extra.json",
     HOST: "index.mjs index.d.mts demo.mjs test.mjs trial.mjs README.md README.ru.md",

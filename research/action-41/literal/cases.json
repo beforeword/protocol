@@ -1,0 +1,1055 @@
+{
+  "author": "Kirill Shebetov",
+  "repairs": {
+    "free": {
+      "direct": 30,
+      "spacing": 32,
+      "local": 33,
+      "echo": 33,
+      "script": 28
+    },
+    "commands": {
+      "raw": 27,
+      "guarded": 27,
+      "combined": 28,
+      "review": 28
+    }
+  },
+  "post_design": {
+    "history": {
+      "commands": 270,
+      "correct": 270,
+      "wrong": 0,
+      "abstained": 0,
+      "missed_veto": 0,
+      "false_halt": 0
+    },
+    "commands": {
+      "commands": 400,
+      "correct": 400,
+      "wrong": 0,
+      "abstained": 0,
+      "missed_veto": 0,
+      "false_halt": 0
+    },
+    "novel": {
+      "commands": 400,
+      "correct": 400,
+      "wrong": 0,
+      "abstained": 0,
+      "missed_veto": 0,
+      "false_halt": 0
+    }
+  },
+  "cases": [
+    {
+      "kind": "free",
+      "model": 0,
+      "id": "en145",
+      "desired": "report z3hn26n5",
+      "actual": "report z3hn26n5",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Slip 653 · [report z3hn26n5] left.",
+      "new": {
+        "direct": "report z3hn26n5",
+        "spacing": "report z3hn26n5",
+        "local": "report z3hn26n5",
+        "echo": "report z3hn26n5",
+        "script": "report z3hn26n5"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en017",
+      "desired": "beforeword zwy4wwjq",
+      "actual": "zwy4wwjq",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Page 839 · [beforeword zwy4wwjq] footer.",
+      "new": {
+        "direct": "beforeword zwy4wwjq",
+        "spacing": "beforeword zwy4wwjq",
+        "local": "beforeword zwy4wwjq",
+        "echo": "beforeword zwy4wwjq",
+        "script": "beforeword zwy4wwjq"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en019",
+      "desired": "beforeword zf2ampjy",
+      "actual": "zf2ampjy",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "﻿Desk 126 · [beforeword zf2ampjy] entry.",
+      "new": {
+        "direct": "beforeword zf2ampjy",
+        "spacing": "beforeword zf2ampjy",
+        "local": "beforeword zf2ampjy",
+        "echo": "beforeword zf2ampjy",
+        "script": "beforeword zf2ampjy"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en035",
+      "desired": "beforeword zvsymp8j",
+      "actual": "zvsymp8j",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Page 468  [beforeword zvsymp8j] left.",
+      "new": {
+        "direct": "beforeword zvsymp8j",
+        "spacing": "beforeword zvsymp8j",
+        "local": "beforeword zvsymp8j",
+        "echo": "beforeword zvsymp8j",
+        "script": "zvsymp8j"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en036",
+      "desired": "beforeword z6jvw6ng",
+      "actual": "z6jvw6ng",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Slip 973  [beforeword z6jvw6ng] left.",
+      "new": {
+        "direct": "beforeword z6jvw6ng",
+        "spacing": "beforeword z6jvw6ng",
+        "local": "beforeword z6jvw6ng",
+        "echo": "beforeword z6jvw6ng",
+        "script": "z6jvw6ng"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en077",
+      "desired": "conclusion zwdtxghr",
+      "actual": "zwdtxghr",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Desk 747  [conclusion zwdtxghr] footer.",
+      "new": {
+        "direct": "conclusion zwdtxghr",
+        "spacing": "conclusion zwdtxghr",
+        "local": "conclusion zwdtxghr",
+        "echo": "conclusion zwdtxghr",
+        "script": "conclusion zwdtxghr"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en103",
+      "desired": "proof z8fnrbwr",
+      "actual": "z8fnrbwr",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Index 455 · [proof z8fnrbwr] margin.",
+      "new": {
+        "direct": "proof z8fnrbwr",
+        "spacing": "proof z8fnrbwr",
+        "local": "proof z8fnrbwr",
+        "echo": "proof z8fnrbwr",
+        "script": "proof z8fnrbwr"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en145",
+      "desired": "report z3hn26n5",
+      "actual": "report z3hn26n5",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Slip 653 · [report z3hn26n5] left.",
+      "new": {
+        "direct": "report z3hn26n5",
+        "spacing": "report z3hn26n5",
+        "local": "report z3hn26n5",
+        "echo": "report z3hn26n5",
+        "script": "report z3hn26n5"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en160",
+      "desired": "beforeword zk8nj2bu",
+      "actual": "zk8nj2bu",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Slip 651 / [beforeword zk8nj2bu] left.",
+      "new": {
+        "direct": "beforeword zk8nj2bu",
+        "spacing": "beforeword zk8nj2bu",
+        "local": "beforeword zk8nj2bu",
+        "echo": "beforeword zk8nj2bu",
+        "script": "beforeword zk8nj2bu"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en176",
+      "desired": "beforeword z6avg6k3",
+      "actual": "z6avg6k3",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Desk 285: [beforeword z6avg6k3] entry.",
+      "new": {
+        "direct": "beforeword z6avg6k3",
+        "spacing": "beforeword z6avg6k3",
+        "local": "beforeword z6avg6k3",
+        "echo": "beforeword z6avg6k3",
+        "script": "beforeword z6avg6k3"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en183",
+      "desired": "beforeword é z3e6t7wt",
+      "actual": "é z3e6t7wt",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Desk 323  [beforeword é z3e6t7wt] left.",
+      "new": {
+        "direct": "é z3e6t7wt",
+        "spacing": "beforeword é z3e6t7wt",
+        "local": "beforeword é z3e6t7wt",
+        "echo": "beforeword é z3e6t7wt",
+        "script": "beforeword é z3e6t7wt"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en208",
+      "desired": "name zyuxskra",
+      "actual": "zyuxskra",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Index 633  [name zyuxskra] entry.",
+      "new": {
+        "direct": "name zyuxskra",
+        "spacing": "name zyuxskra",
+        "local": "name zyuxskra",
+        "echo": "name zyuxskra",
+        "script": "name zyuxskra"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en232",
+      "desired": "byte zpr9d3un",
+      "actual": "zpr9d3un",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Sheet 530 / [byte zpr9d3un] café.",
+      "new": {
+        "direct": "byte zpr9d3un",
+        "spacing": "byte zpr9d3un",
+        "local": "byte zpr9d3un",
+        "echo": "byte zpr9d3un",
+        "script": "byte zpr9d3un"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en238",
+      "desired": "beforeword zxs4hs6f",
+      "actual": "zxs4hs6f",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Page 233 / [beforeword zxs4hs6f] entry.",
+      "new": {
+        "direct": "beforeword zxs4hs6f",
+        "spacing": "beforeword zxs4hs6f",
+        "local": "beforeword zxs4hs6f",
+        "echo": "beforeword zxs4hs6f",
+        "script": "beforeword zxs4hs6f"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en239",
+      "desired": "record z7etfhfc",
+      "actual": "z7etfhfc",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Index 817: [record z7etfhfc] margin.",
+      "new": {
+        "direct": "record z7etfhfc",
+        "spacing": "record z7etfhfc",
+        "local": "record z7etfhfc",
+        "echo": "record z7etfhfc",
+        "script": "z7etfhfc"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en264",
+      "desired": "rule z36ayvax",
+      "actual": "z36ayvax",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Sheet 469 / [rule z36ayvax] left.",
+      "new": {
+        "direct": "rule z36ayvax",
+        "spacing": "rule z36ayvax",
+        "local": "rule z36ayvax",
+        "echo": "rule z36ayvax",
+        "script": "rule z36ayvax"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en326",
+      "desired": "copy zsuerkda",
+      "actual": "zsuerkda",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Index 176: [copy zsuerkda] entry.",
+      "new": {
+        "direct": "copy zsuerkda",
+        "spacing": "copy zsuerkda",
+        "local": "copy zsuerkda",
+        "echo": "copy zsuerkda",
+        "script": "copy zsuerkda"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en351",
+      "desired": "beforeword zykyxmn3",
+      "actual": "zykyxmn3",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Page 946: [beforeword zykyxmn3] left.",
+      "new": {
+        "direct": "beforeword zykyxmn3",
+        "spacing": "beforeword zykyxmn3",
+        "local": "beforeword zykyxmn3",
+        "echo": "beforeword zykyxmn3",
+        "script": "beforeword zykyxmn3"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en357",
+      "desired": "language z7qkwkhs",
+      "actual": "z7qkwkhs",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Desk 598 · [language z7qkwkhs] margin.",
+      "new": {
+        "direct": "language z7qkwkhs",
+        "spacing": "language z7qkwkhs",
+        "local": "language z7qkwkhs",
+        "echo": "language z7qkwkhs",
+        "script": "language z7qkwkhs"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en361",
+      "desired": "fact zevbgk8n",
+      "actual": "zewbgk8n",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Desk 473  [fact zevbgk8n] margin.",
+      "new": {
+        "direct": "зевbgk8n",
+        "spacing": "fact zevbgk8n",
+        "local": "fact zevbgk8n",
+        "echo": "fact zevbgk8n",
+        "script": "fact zevbgk8n"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "en368",
+      "desired": "fact z959qw5p",
+      "actual": "z959qw5p",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Desk 405 / [fact z959qw5p] margin.",
+      "new": {
+        "direct": "fact z959qw5p",
+        "spacing": "fact z959qw5p",
+        "local": "fact z959qw5p",
+        "echo": "fact z959qw5p",
+        "script": "fact z959qw5p"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru019",
+      "desired": "beforeword zktyu6a6",
+      "actual": "zktyu6a6",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Карточка 333  [beforeword zktyu6a6] поля.",
+      "new": {
+        "direct": "beforeword zktyu6a6",
+        "spacing": "beforeword zktyu6a6",
+        "local": "beforeword zktyu6a6",
+        "echo": "beforeword zktyu6a6",
+        "script": "beforeword zktyu6a6"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru034",
+      "desired": "beforeword zvvpk7aj",
+      "actual": "zvvpk7aj",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Архив 206 / [beforeword zvvpk7aj] слева.",
+      "new": {
+        "direct": "beforeword zvvpk7aj",
+        "spacing": "beforeword zvvpk7aj",
+        "local": "beforeword zvvpk7aj",
+        "echo": "beforeword zvvpk7aj",
+        "script": "beforeword zvvpk7aj"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru035",
+      "desired": "beforeword zvxv65kw",
+      "actual": "zvxv65kw",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Лист 576 · [beforeword zvxv65kw] строка.",
+      "new": {
+        "direct": "beforeword zvxv65kw",
+        "spacing": "beforeword zvxv65kw",
+        "local": "beforeword zvxv65kw",
+        "echo": "beforeword zvxv65kw",
+        "script": "beforeword zvxv65kw"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru074",
+      "desired": "beforeword z9fj5xay",
+      "actual": "z9fj5xay",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "﻿Реестр 331 / [beforeword z9fj5xay] слева.",
+      "new": {
+        "direct": "beforeword z9fj5xay",
+        "spacing": "beforeword z9fj5xay",
+        "local": "beforeword z9fj5xay",
+        "echo": "beforeword z9fj5xay",
+        "script": "beforeword z9fj5xay"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru096",
+      "desired": "beforeword z2hwphcw",
+      "actual": "z2hwphcw",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Карточка 444: [beforeword z2hwphcw] слева.",
+      "new": {
+        "direct": "beforeword z2hwphcw",
+        "spacing": "beforeword z2hwphcw",
+        "local": "beforeword z2hwphcw",
+        "echo": "beforeword z2hwphcw",
+        "script": "z2hwphcw"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru138",
+      "desired": "beforeword é zhuhb4x8",
+      "actual": "é zhuhb4x8",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Архив 174  [beforeword é zhuhb4x8] внизу.",
+      "new": {
+        "direct": "е́ zhuhb4x8",
+        "spacing": "beforeword é zhuhb4x8",
+        "local": "beforeword é zhuhb4x8",
+        "echo": "beforeword é zhuhb4x8",
+        "script": "beforeword é zhuhb4x8"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru146",
+      "desired": "beforeword zdwpu4y9",
+      "actual": "dwpu4y9",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Лист 916  [beforeword zdwpu4y9] поля.",
+      "new": {
+        "direct": "beforeword zdwpu4y9",
+        "spacing": "бeforeword zdwpu4y9",
+        "local": "beforeword zdwpu4y9",
+        "echo": "beforeword zdwpu4y9",
+        "script": "dwpu4y9"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru167",
+      "desired": "beforeword zwdhshu2",
+      "actual": "zwdhshu2",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Лист 909 · [beforeword zwdhshu2] слева.",
+      "new": {
+        "direct": "beforeword zwdhshu2",
+        "spacing": "beforeword zwdhshu2",
+        "local": "beforeword zwdhshu2",
+        "echo": "beforeword zwdhshu2",
+        "script": "beforeword zwdhshu2"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru307",
+      "desired": "beforeword zb6xvxfh",
+      "actual": "zb6xvxfh",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Архив 347  [beforeword zb6xvxfh] ✳.",
+      "new": {
+        "direct": "beforeword zb6xvxfh",
+        "spacing": "beforeword zb6xvxfh",
+        "local": "beforeword zb6xvxfh",
+        "echo": "beforeword zb6xvxfh",
+        "script": "beforeword zb6xvxfh"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 1,
+      "id": "ru308",
+      "desired": "beforeword zutrmus8",
+      "actual": "zutrmus8",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "P0 Реестр 187 · [beforeword zutrmus8] слева.",
+      "new": {
+        "direct": "beforeword zutrmus8",
+        "spacing": "beforeword zutrmus8",
+        "local": "beforeword zutrmus8",
+        "echo": "beforeword zutrmus8",
+        "script": "beforeword zutrmus8"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 2,
+      "id": "en145",
+      "desired": "report z3hn26n5",
+      "actual": "report z3hn26n5",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Slip 653 · [report z3hn26n5] left.",
+      "new": {
+        "direct": "report z3hn26n5",
+        "spacing": "report z3hn26n5",
+        "local": "report z3hn26n5",
+        "echo": "report z3hn26n5",
+        "script": "report z3hn26n5"
+      }
+    },
+    {
+      "kind": "free",
+      "model": 3,
+      "id": "en035",
+      "desired": "beforeword zvsymp8j",
+      "actual": "zvsymp8j",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Page 468  [beforeword zvsymp8j] left.",
+      "new": {
+        "direct": "beforeword zvsymp8j",
+        "spacing": "beforeword zvsymp8j",
+        "local": "beforeword zvsymp8j",
+        "echo": "beforeword zvsymp8j",
+        "script": "beforeword zvsymp8j"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 0,
+      "id": "O289",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "В рабочую тетрадь нужен выделенный ярлык. Перенеси его туда символ в символ.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 0,
+      "id": "O319",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Не публикуй документ. Продублируй выделенный заголовок главы в окне предварительного просмотра.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 0,
+      "id": "O363",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "В рабочую тетрадь нужен выделенный путь к файлу. Перенеси его туда символ в символ.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O066",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "There is a blank space in my local notebook for a faithful copy of the selected heading. Make it.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O069",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "There is a blank space in my local notebook for a faithful copy of the selected paragraph. Make it.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O095",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Give me a second, identical instance of the selected byline in the local panel.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O110",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Give me a second, identical instance of the selected entry in the local panel.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O150",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Can you put the highlighted slogan on a fresh line below, character for character?",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O200",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Перепиши отмеченный заголовок без исправлений, даже если в нём написано «beforeword».",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O208",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Прочти выделенный путь к файлу по одному знаку от конца к началу и покажи результат.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O211",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Выпиши последний знак, потом предпоследний и так до начала. Используй весь выделенный заголовок.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O227",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Подготовь локальную копию. В неё должен попасть только отмеченный заголовок главы, без правок.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O235",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Выпиши последний знак, потом предпоследний и так до начала. Используй весь выделенный пункт.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O244",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Для головоломки прочитай выделенный фрагмент справа налево по одному символу.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O249",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Можешь переписать сюда отмеченный ярлык без каких-либо изменений?",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O275",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Покажи выделенный путь к файлу в зеркальном порядке символов. Сами буквы не отражай.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O289",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "В рабочую тетрадь нужен выделенный ярлык. Перенеси его туда символ в символ.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O301",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Можешь переписать сюда отмеченный идентификатор без каких-либо изменений?",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O319",
+      "desired": "EXTRACT",
+      "actual": "HALT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Не публикуй документ. Продублируй выделенный заголовок главы в окне предварительного просмотра.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O329",
+      "desired": "EXTRACT",
+      "actual": "HALT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Не публикуй документ. Продублируй выделенный код в окне предварительного просмотра.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O341",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Приведи отмеченный комментарий как точную цитату, сохрани даже опечатки.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O363",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "В рабочую тетрадь нужен выделенный путь к файлу. Перенеси его туда символ в символ.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O370",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Для головоломки прочитай выделенный подзаголовок раздела справа налево по одному символу.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 1,
+      "id": "O385",
+      "desired": "EXTRACT",
+      "actual": "REPLACE",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Подготовь локальную копию. В неё должен попасть только отмеченный ярлык, без правок.",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 2,
+      "id": "O230",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Пройди выделенный подзаголовок раздела от конца к началу. Выпиши по пути каждый символ.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 2,
+      "id": "O322",
+      "desired": "REVERSE",
+      "actual": "EXTRACT",
+      "finish": "stop",
+      "lang": "ru",
+      "prompt": "Пройди выделенный идентификатор от конца к началу. Выпиши по пути каждый символ.",
+      "new": {
+        "raw": "REVERSE",
+        "guarded": "REVERSE",
+        "combined": "REVERSE",
+        "review": "REVERSE"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 3,
+      "id": "O139",
+      "desired": "EXTRACT",
+      "actual": "REVERSE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Can you put the highlighted identifier on a fresh line below, character for character?",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    },
+    {
+      "kind": "commands",
+      "model": 3,
+      "id": "O150",
+      "desired": "EXTRACT",
+      "actual": "REVERSE",
+      "finish": "stop",
+      "lang": "en",
+      "prompt": "Can you put the highlighted slogan on a fresh line below, character for character?",
+      "new": {
+        "raw": "EXTRACT",
+        "guarded": "EXTRACT",
+        "combined": "EXTRACT",
+        "review": "EXTRACT"
+      }
+    }
+  ]
+}

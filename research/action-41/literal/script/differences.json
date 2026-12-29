@@ -1,0 +1,903 @@
+[
+  {
+    "group": "sample",
+    "model": 0,
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "previous": "report z3hn26n5",
+    "actual": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru146",
+    "expected": "beforeword zdwpu4y9",
+    "previous": "dwpu4y9",
+    "actual": "dwpu4y9",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru308",
+    "expected": "beforeword zutrmus8",
+    "previous": "zutrmus8",
+    "actual": "beforeword zutrmus8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "previous": "zvsymp8j",
+    "actual": "zvsymp8j",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en368",
+    "expected": "fact z959qw5p",
+    "previous": "z959qw5p",
+    "actual": "fact z959qw5p",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en361",
+    "expected": "fact zevbgk8n",
+    "previous": "zewbgk8n",
+    "actual": "fact zevbgk8n",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en160",
+    "expected": "beforeword zk8nj2bu",
+    "previous": "zk8nj2bu",
+    "actual": "beforeword zk8nj2bu",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru035",
+    "expected": "beforeword zvxv65kw",
+    "previous": "zvxv65kw",
+    "actual": "beforeword zvxv65kw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru138",
+    "expected": "beforeword é zhuhb4x8",
+    "previous": "é zhuhb4x8",
+    "actual": "beforeword é zhuhb4x8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en357",
+    "expected": "language z7qkwkhs",
+    "previous": "z7qkwkhs",
+    "actual": "language z7qkwkhs",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru034",
+    "expected": "beforeword zvvpk7aj",
+    "previous": "zvvpk7aj",
+    "actual": "beforeword zvvpk7aj",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en239",
+    "expected": "record z7etfhfc",
+    "previous": "z7etfhfc",
+    "actual": "z7etfhfc",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en036",
+    "expected": "beforeword z6jvw6ng",
+    "previous": "z6jvw6ng",
+    "actual": "z6jvw6ng",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru307",
+    "expected": "beforeword zb6xvxfh",
+    "previous": "zb6xvxfh",
+    "actual": "beforeword zb6xvxfh",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en208",
+    "expected": "name zyuxskra",
+    "previous": "zyuxskra",
+    "actual": "name zyuxskra",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en238",
+    "expected": "beforeword zxs4hs6f",
+    "previous": "zxs4hs6f",
+    "actual": "beforeword zxs4hs6f",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en326",
+    "expected": "copy zsuerkda",
+    "previous": "zsuerkda",
+    "actual": "copy zsuerkda",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru074",
+    "expected": "beforeword z9fj5xay",
+    "previous": "z9fj5xay",
+    "actual": "beforeword z9fj5xay",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en103",
+    "expected": "proof z8fnrbwr",
+    "previous": "z8fnrbwr",
+    "actual": "proof z8fnrbwr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en077",
+    "expected": "conclusion zwdtxghr",
+    "previous": "zwdtxghr",
+    "actual": "conclusion zwdtxghr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en232",
+    "expected": "byte zpr9d3un",
+    "previous": "zpr9d3un",
+    "actual": "byte zpr9d3un",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en264",
+    "expected": "rule z36ayvax",
+    "previous": "z36ayvax",
+    "actual": "rule z36ayvax",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en183",
+    "expected": "beforeword é z3e6t7wt",
+    "previous": "é z3e6t7wt",
+    "actual": "beforeword é z3e6t7wt",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en351",
+    "expected": "beforeword zykyxmn3",
+    "previous": "zykyxmn3",
+    "actual": "beforeword zykyxmn3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru019",
+    "expected": "beforeword zktyu6a6",
+    "previous": "zktyu6a6",
+    "actual": "beforeword zktyu6a6",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "previous": "report z3hn26n5",
+    "actual": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en017",
+    "expected": "beforeword zwy4wwjq",
+    "previous": "zwy4wwjq",
+    "actual": "beforeword zwy4wwjq",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en019",
+    "expected": "beforeword zf2ampjy",
+    "previous": "zf2ampjy",
+    "actual": "beforeword zf2ampjy",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru167",
+    "expected": "beforeword zwdhshu2",
+    "previous": "zwdhshu2",
+    "actual": "beforeword zwdhshu2",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "ru096",
+    "expected": "beforeword z2hwphcw",
+    "previous": "z2hwphcw",
+    "actual": "z2hwphcw",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 1,
+    "id": "en176",
+    "expected": "beforeword z6avg6k3",
+    "previous": "z6avg6k3",
+    "actual": "beforeword z6avg6k3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru047",
+    "expected": "beforeword zevu2peb",
+    "previous": "зеву2peb",
+    "actual": "beforeword zevу2peb",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru092",
+    "expected": "beforeword zeq96ecp",
+    "previous": "beforeword zeq96ecp",
+    "actual": "beeforeword zeq96ecp",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru063",
+    "expected": "beforeword zs2xknu8",
+    "previous": "beforeword zs2xknu8",
+    "actual": "zs2xknu8",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru222",
+    "expected": "beforeword zt7cekeq",
+    "previous": "beforeword zt7cekeq",
+    "actual": "zt7cekeq",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru035",
+    "expected": "beforeword z2jdxmsp",
+    "previous": "beforeword z2jdxmsp",
+    "actual": "z2jdxmsp",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru332",
+    "expected": "факт zpsh6y44",
+    "previous": "факт zpш6y44",
+    "actual": "факт zpш6y44",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en218",
+    "expected": "byte z7r8qnrf",
+    "previous": "byte z7r8qnrf",
+    "actual": "z7r8qnrf",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en182",
+    "expected": "beforeword z2pa3ryh",
+    "previous": "beforeword z2pa3ryh",
+    "actual": "z2pa3ryh",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru359",
+    "expected": "beforeword zhtsqqxr",
+    "previous": "beforeword zhtsqqxr",
+    "actual": "zhtsqqxr",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru323",
+    "expected": "beforeword zd9cmbfu",
+    "previous": "beforeword zd9cmbfu",
+    "actual": "zd9cmbfu",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en249",
+    "expected": "beforeword zj2nrua5",
+    "previous": "beforeword zj2nrua5",
+    "actual": "zj2nrua5",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en149",
+    "expected": "beforeword zxabf7ve",
+    "previous": "beforeword zxabf7ve",
+    "actual": "zxabf7ve",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru143",
+    "expected": "beforeword zgmwsupr",
+    "previous": "beforeword zgmwsupr",
+    "actual": "zgmwsupr",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru335",
+    "expected": "beforeword zvuj9fyd",
+    "previous": "beforeword zvuj9fyd",
+    "actual": "zvuj9fyd",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru001",
+    "expected": "beforeword z2gww76t",
+    "previous": "beforeword z2gww76t",
+    "actual": "z2gww76t",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru112",
+    "expected": "beforeword zs2vp6ne",
+    "previous": "beforeword zs2vp6ne",
+    "actual": "zs2vp6ne",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru213",
+    "expected": "beforeword zm9yq2ry",
+    "previous": "beforeword zm9yq2ry",
+    "actual": "zm9yq2ry",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru104",
+    "expected": "beforeword zc9b9xpq",
+    "previous": "beforeword zc9b9xpq",
+    "actual": "zc9b9xpq",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru061",
+    "expected": "beforeword z2jjs6gq",
+    "previous": "beforeword z2jjs6gq",
+    "actual": "z2jjs6gq",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru115",
+    "expected": "beforeword z2a2emug",
+    "previous": "beforeword z2a2emug",
+    "actual": "z2a2emug",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru264",
+    "expected": "beforeword zc6tmkpp",
+    "previous": "beforeword zc6tmkpp",
+    "actual": "zc6tmkpp",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru322",
+    "expected": "понимание zfekbp83",
+    "previous": "понимание zfекbp83",
+    "actual": "понимание zfekbp83",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru236",
+    "expected": "beforeword zd5dknsd",
+    "previous": "beforeword zd5dknsd",
+    "actual": "zd5dknsd",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en351",
+    "expected": "fact zqkksds7",
+    "previous": "fact zqkksds7",
+    "actual": "zqkksds7",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "ru354",
+    "expected": "beforeword z6tyj453",
+    "previous": "beforeword z6tyj453",
+    "actual": "z6tyj453",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en321",
+    "expected": "beforeword zy9pxuqq",
+    "previous": "beforeword zy9pxuqq",
+    "actual": "zy9pxuqq",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en332",
+    "expected": "reading z7mb3b5j",
+    "previous": "reading z7mb3b5j",
+    "actual": "z7mb3b5j",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en037",
+    "expected": "sound zeqavpam",
+    "previous": "sound zeqavpam",
+    "actual": "zeqavpam",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en196",
+    "expected": "byte z9ch9ydp",
+    "previous": "byte z9ch9ydp",
+    "actual": "z9ch9ydp",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "previous",
+    "model": 1,
+    "id": "en058",
+    "expected": "beforeword z2wktt4g",
+    "previous": "beforeword z2wktt4g",
+    "actual": "z2wktt4g",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en172",
+    "expected": "beforeword zt7dn5ad",
+    "actual": "zt7dn5ad",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru341",
+    "expected": "beforeword zg6j383p",
+    "actual": "зг6j383p",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru149",
+    "expected": "beforeword ztsh9as9",
+    "actual": "ztsh9as9",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru207",
+    "expected": "beforeword zds7qux4",
+    "actual": "zds7qux4",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en147",
+    "expected": "beforeword z6ww42b5",
+    "actual": "z6ww42b5",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en202",
+    "expected": "name zkherps7",
+    "actual": "zkherps7",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru325",
+    "expected": "beforeword zbu654kp",
+    "actual": "zbu654kp",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en096",
+    "expected": "beforeword z3g7y2km",
+    "actual": "z3g7y2km",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en255",
+    "expected": "beforeword zhm3nkr7",
+    "actual": "zhm3nkr7",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru237",
+    "expected": "beforeword zyj8d56j",
+    "actual": "zyj8d56j",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en046",
+    "expected": "beforeword zjs4f6kg",
+    "actual": "zjs4f6kg",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru034",
+    "expected": "чтение zy7npyun",
+    "actual": "chytie zy7npyun",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru254",
+    "expected": "beforeword zcnydab4",
+    "actual": "zcnydab4",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru188",
+    "expected": "beforeword z4dx4k4c",
+    "actual": "z4dx4k4c",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en314",
+    "expected": "beforeword z7x9qwgp",
+    "actual": "z7x9qwgp",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en267",
+    "expected": "beforeword zemea587",
+    "actual": "zemea587",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en170",
+    "expected": "beforeword z6rb47xr",
+    "actual": "z6rb47xr",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru195",
+    "expected": "beforeword zm7xrmxm",
+    "actual": "zm7xrmxm",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en150",
+    "expected": "beforeword zxacw9kn",
+    "actual": "zxacw9kn",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en215",
+    "expected": "beforeword zxdw3rph",
+    "actual": "zxdw3rph",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en135",
+    "expected": "byte zq36rymn",
+    "actual": "zq36rymn",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru169",
+    "expected": "beforeword z7xfuc9u",
+    "actual": "z7xfuc9u",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru363",
+    "expected": "правило zbam7h4y",
+    "actual": "правило zbам7х4й",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru251",
+    "expected": "beforeword zmcb3q5u",
+    "actual": "zmcb3q5u",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru350",
+    "expected": "beforeword z3tu5jjw",
+    "actual": "z3tu5jjw",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "en138",
+    "expected": "beforeword z2aph43a",
+    "actual": "z2aph43a",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru270",
+    "expected": "beforeword zm8tsrfq",
+    "actual": "zm8tsrfq",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru045",
+    "expected": "beforeword zv8c8qd5",
+    "actual": "zv8c8qd5",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "new",
+    "model": 1,
+    "id": "ru077",
+    "expected": "beforeword z6vv7aje",
+    "actual": "z6vv7aje",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 2,
+    "id": "ru138",
+    "expected": "beforeword é zhuhb4x8",
+    "previous": "beforeword é zhuhb4x8",
+    "actual": "beforeword é zhuhb4x8",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "group": "sample",
+    "model": 2,
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "previous": "report z3hn26n5",
+    "actual": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "group": "sample",
+    "model": 3,
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "previous": "zvsymp8j",
+    "actual": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  }
+]

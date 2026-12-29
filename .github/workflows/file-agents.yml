@@ -114,3 +114,20 @@ jobs:
           python3 -IB research/action-41/kit/build.py "$RUNNER_TEMP/beforeword-211.zip"
           unzip -q "$RUNNER_TEMP/beforeword-211.zip" -d "$RUNNER_TEMP"
           python3 -IB "$RUNNER_TEMP/beforeword-2.11/research/action-41/kit/verify.py"
+      - name: Verify all literal replies and reproduce the unrestricted copying comparison
+        run: |
+          set -euo pipefail
+          p=research/action-41/literal
+          python3 -IB "$p/audit/recount.py" --check
+          python3 -IB "$p/score.py"
+          python3 -IB "$p/check_targets.py"
+          python3 -IB "$p/persistent.py"
+          python3 -IB "$p/echo/score_echo.py"
+          python3 -IB "$p/script/score_script.py"
+          python3 -IB "$p/cases.py"
+          python3 -IB "$p/web/build.py" "$RUNNER_TEMP/copy-211"
+          python3 -IB "$p/ops/test_draw.py"
+          python3 -IB "$p/ops/test_review.py"
+          python3 -IB "$p/kit/build.py" "$RUNNER_TEMP/beforeword-211-literal.zip"
+          unzip -q "$RUNNER_TEMP/beforeword-211-literal.zip" -d "$RUNNER_TEMP"
+          python3 -IB "$RUNNER_TEMP/beforeword-211-literal/$p/kit/verify.py" --literal-only --zip "$RUNNER_TEMP/beforeword-211-literal.zip"

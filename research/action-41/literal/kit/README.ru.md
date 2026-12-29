@@ -37,3 +37,7 @@ node integrations/decision/literal211/trial.mjs --synthetic
 python3 -IB research/action-41/literal/kit/build.py ../beforeword-211-literal.zip
 python3 -IB research/action-41/literal/kit/verify.py --zip ../beforeword-211-literal.zip
 ```
+
+В research/action-41/literal находятся два воспроизводимых варианта запроса. В echo/echo.py исходная строка повторяется, а в script/literal.py дополнительно заданы примеры сохранения алфавита и регистра. Оба варианта оставляют ответ модели без исправлений.
+
+Для свободной копии в этом формате выбрана функция prompt(source, "twice") в echo/echo.py. На новых фрагментах совпали 2 997 из 3 000 ответов. Альтернативный запрос в script/literal.py исправил одну из трёх ошибок и потерял 27 верных ответов на тех же фрагментах. Он оставлен для сравнения. Когда требуется точная копия без участия модели, заранее выбери local.
