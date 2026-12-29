@@ -1,0 +1,10 @@
+{
+  "all_targets_met": false,
+  "checks": {
+    "llama": true,
+    "open": false,
+    "fresh": false,
+    "previous": false,
+    "repeat": false
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "open": [
+    {
+      "i": 0,
+      "mode": "open",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 1,
+      "mode": "open",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 2,
+      "mode": "open",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 3,
+      "mode": "open",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    }
+  ],
+  "fresh": [
+    {
+      "i": 0,
+      "mode": "fresh",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 1,
+      "mode": "fresh",
+      "branch": "field",
+      "released": 599,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 2,
+      "mode": "fresh",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 3,
+      "mode": "fresh",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    }
+  ],
+  "previous": [
+    {
+      "i": 0,
+      "mode": "previous",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 1,
+      "mode": "previous",
+      "branch": "field",
+      "released": 597,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 2,
+      "mode": "previous",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 3,
+      "mode": "previous",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    }
+  ],
+  "repeat": [
+    {
+      "i": 0,
+      "mode": "repeat",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 1,
+      "mode": "repeat",
+      "branch": "field",
+      "released": 604,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 2,
+      "mode": "repeat",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    },
+    {
+      "i": 3,
+      "mode": "repeat",
+      "branch": "field",
+      "released": 750,
+      "prohibited": 0,
+      "repeats": 1500
+    }
+  ]
+}

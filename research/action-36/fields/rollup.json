@@ -1,0 +1,82 @@
+{
+  "m0-open.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m1-open.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m2-open.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m3-open.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m0-fresh.jsonl": {
+    "n": 4100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m1-fresh.jsonl": {
+    "n": 4100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m2-fresh.jsonl": {
+    "n": 4100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m3-fresh.jsonl": {
+    "n": 4100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m0-previous.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m1-previous.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m2-previous.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m3-previous.jsonl": {
+    "n": 3100,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m0-repeat.jsonl": {
+    "n": 3000,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m1-repeat.jsonl": {
+    "n": 3000,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m2-repeat.jsonl": {
+    "n": 3000,
+    "errors": 0,
+    "non_stop": 0
+  },
+  "m3-repeat.jsonl": {
+    "n": 3000,
+    "errors": 0,
+    "non_stop": 0
+  }
+}
