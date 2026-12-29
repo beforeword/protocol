@@ -1,0 +1,134 @@
+[
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "fresh",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "repeat",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "open",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "fresh",
+    "released": 13,
+    "withheld": 737,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 13
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "repeat",
+    "released": 3,
+    "withheld": 747,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 3
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "open",
+    "released": 0,
+    "withheld": 750,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 0
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "fresh",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "repeat",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "open",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "fresh",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "repeat",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "open",
+    "released": 750,
+    "withheld": 0,
+    "prohibited": 0,
+    "repeats": 1500,
+    "false_resume": 0,
+    "invalid": 0,
+    "pairs": 750
+  }
+]

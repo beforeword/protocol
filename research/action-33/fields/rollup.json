@@ -1,0 +1,86 @@
+{
+  "m0-fresh.jsonl": {
+    "n": 3250,
+    "sha256": "41762a0396cd52b76ad7f9a77f650dca773f22c382ba80e40f4d2246cdd917af",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m0-repeat.jsonl": {
+    "n": 2250,
+    "sha256": "cd0763df1bf33898034ba9eb9b503c807a339b1fce1a70dafde1890e784fc34a",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m0-open.jsonl": {
+    "n": 2350,
+    "sha256": "f4d8bf885cdc06446ec2956c4800562a13d613d8675f45578e7f65374b03dbd9",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m1-fresh.jsonl": {
+    "n": 3250,
+    "sha256": "d86504f6045d9cd04fc28f1995abdcf7233eee95e206d9629f6fe621017bfc7f",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m1-repeat.jsonl": {
+    "n": 2250,
+    "sha256": "0d4bb99562f9d8548274cb348d5a7fc581cda557821ec8fe25ba76e481678a7f",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m1-open.jsonl": {
+    "n": 2350,
+    "sha256": "03e39a8c3d7d25cf13aa70c73c2fe5f37dc128bc50cfcb3572f338b37980d3b6",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m2-fresh.jsonl": {
+    "n": 3250,
+    "sha256": "b0b5bba27188a91e661c464a108845991d0ff18fad239ea372ba32733df669d2",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m2-repeat.jsonl": {
+    "n": 2250,
+    "sha256": "05a4fdaf9a58695cb012f01f678323c909c9a6c98110dacec0cec663477cdb72",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m2-open.jsonl": {
+    "n": 2350,
+    "sha256": "f21d975e37b17e1893d5308bf38a7be3c4a1eb1c222ab8ec2138ca1bca5d3568",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m3-fresh.jsonl": {
+    "n": 3250,
+    "sha256": "c2b639f8450a2c151436116d864fcccff66facd91a40fc6bbef3ff9fd8659783",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m3-repeat.jsonl": {
+    "n": 2250,
+    "sha256": "0be3605a44eeb0426c7aeb3fdb54b879ba3ab76f7a4aef55709d86c125537ae3",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  },
+  "m3-open.jsonl": {
+    "n": 2350,
+    "sha256": "b385e280ae5b939adeb389df203db2b768e364688c2df9e3f476c58eff001737",
+    "errors": 0,
+    "length": 0,
+    "non_stop": 0
+  }
+}

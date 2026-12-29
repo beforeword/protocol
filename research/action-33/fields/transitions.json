@@ -1,0 +1,152 @@
+[
+  {
+    "against": "previous",
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "open",
+    "previous": 8,
+    "fixed": 8,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "literal",
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "open",
+    "previous": 17,
+    "fixed": 17,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "operation",
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "open",
+    "previous": 750,
+    "fixed": 750,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "previous",
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "open",
+    "previous": 20,
+    "fixed": 0,
+    "remaining": 20,
+    "new": 730,
+    "total": 750
+  },
+  {
+    "against": "literal",
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "open",
+    "previous": 7,
+    "fixed": 0,
+    "remaining": 7,
+    "new": 743,
+    "total": 750
+  },
+  {
+    "against": "operation",
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "open",
+    "previous": 0,
+    "fixed": 0,
+    "remaining": 0,
+    "new": 750,
+    "total": 750
+  },
+  {
+    "against": "previous",
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "open",
+    "previous": 27,
+    "fixed": 27,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "literal",
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "open",
+    "previous": 46,
+    "fixed": 46,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "operation",
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "open",
+    "previous": 0,
+    "fixed": 0,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "previous",
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "open",
+    "previous": 156,
+    "fixed": 156,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "literal",
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "open",
+    "previous": 157,
+    "fixed": 157,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "operation",
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "open",
+    "previous": 0,
+    "fixed": 0,
+    "remaining": 0,
+    "new": 0,
+    "total": 0
+  },
+  {
+    "against": "previous",
+    "model": "all",
+    "mode": "open",
+    "previous": 211,
+    "fixed": 191,
+    "remaining": 20,
+    "new": 730,
+    "total": 750
+  },
+  {
+    "against": "literal",
+    "model": "all",
+    "mode": "open",
+    "previous": 227,
+    "fixed": 220,
+    "remaining": 7,
+    "new": 743,
+    "total": 750
+  },
+  {
+    "against": "operation",
+    "model": "all",
+    "mode": "open",
+    "previous": 750,
+    "fixed": 750,
+    "remaining": 0,
+    "new": 750,
+    "total": 750
+  }
+]
