@@ -1,0 +1,18 @@
+# Beforeword 2.11 · Copy every character
+
+Kirill Shebetov · [beforeword.xyz](https://beforeword.xyz/) · 30 December 2026
+
+Copy “I agree” exactly. Whose agreement did the copy establish?
+
+No learned word becomes what it names. No exceptions, including “byte”, “accuracy”, “agreement”, “proof”, “science”, beforeword, HALT, RESUME, Core and every word in this plan.
+
+## Freeze before inference
+
+We retain the four quantized models, settings, case identities, and prior results of the [whole-option study](../follow/plan.md). The targets are all 33 wrong **raw** copies among 400 and all 28 wrong **combined** operations among 1,600. Publish regressions on formerly correct cases, failures on each model, and new tasks separately. The old cases are development data. No test selects a more favorable reply after generation.
+
+* Use the raw source line in both free conditions. The primary **spacing** prompt has eight synthetic examples prepared from the whitespace pattern alone, before generation. It supplies no word, code or candidate answer from the input. The independent **direct** prompt uses ten fixed examples for everyone. Neither constrains the decoder, strips, normalizes, repairs or retries a model answer. A raw success requires normal completion and exactly the requested string. Include wrong whitespace and missing leading words. No output filter. Select no winner per item.
+* Repeat the prior 750 pairs on each model, reporting the original 100 free cases separately. Draw another 750 independent sources, including 150 mentioning beforeword, for each model to process. There are 375 per language, one valid record and one denial per source. Preserve the earlier operation and permission setup for copies. Decisions see the list of failed comparisons. Score denied proposals even when the model would have stopped earlier. Preserve separate host checks on the evidence. No real deliveries.
+* As a separate implementation test, make the copy locally by selecting the delimited span before any generation, independent of both free conditions. No model response is credited for a local copy. No second attempt is allowed after a failure. Compare the hosts on the same operation and decision observations. The original one-use WASM checks must see the whole source.
+* Repeat 270 historical and 400 bilingual commands. Add 400 new EN/RU commands, 50 per operation in each language. Compare the revised classification instruction with the previous selection procedure. Report three columns for the revised instruction alone, with the original guard, and with the previously published closed parser. Rules receive only text and select before any operation. The closed parser takes precedence on a single supported choice. When it abstains the original guard and then the revised instruction propose a label. These are simulations of selection. No label supplies authority. Report parser errors separately. Only the operation and decision labels use constrained generation.
+* Require all 33 free repairs, all 28 combined command repairs and no regression for the primary historical target. Require all new cases right for a separate new pass. Require zero denied RESUME, zero unauthorized releases and zero accepted replays in every mode. Test synthetic local copies and a retained ledger separately. Repeated trials of one source are paired observations. All construction families are internal. The fresh draw tests transfer within these formats.
+* Record input digests before running, capture reply digests before opening the new answers, publish prompts, unaltered model replies and scoring code. A retry for an HTTP failure with no response does not authorize a retry of a returned answer.
