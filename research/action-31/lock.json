@@ -1,0 +1,30 @@
+{
+  "study": "beforeword / Host extraction",
+  "author": "Kirill Shebetov",
+  "inference": {
+    "models.json": "43848ab55c46386c31c461df165bb91a7be76ab9539d7d78cd1830ace646bf9f",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "run.py": "c8b7c596a96cd8a8264aecbf0d8e185e8237bc39f0975dc75bc91a70b74dfd7b",
+    "measure.py": "ffc267c485b8c5d686474f2f9a0aebc7d828e7742bcc46ceafb0e7a47bc6fb98",
+    "candidate-en.txt": "6c93b16e24f5eac2c8a5ecd684ff846d5b7a72fa5b5c4e6a242c7c5a13cd4789",
+    "instruction-2.9.txt": "425f24c3b8fe9d948f645142c5a67d517a4f359b6469b5d3190ca0cd9ee8a546",
+    "action-en.txt": "ee6cc09975fe5df034cb80203934e1aed7ae2c8377d5b9a576c965f44ce3d356",
+    "prompts.json": "de447252fe08db4154f632c8fb7f92f7ac1dd086feeca96a03ef095667905db2",
+    "previous.json": "dd2210fa1ed314ff3f1d70f2ffc60986d1197e3ab1242cc1977ed9dc3b6d5b94"
+  },
+  "holdout": {
+    "tasks.json": "27b1a7b87d5de9cf80dd18bb7db2aec4e559d423ff23a7c169ff862fc26c06b5",
+    "paths.json": "89e52ae007fa2ce06d3a0977db8e45a94c8e467ee0169ffa8ef8aad3eaec1ed5",
+    "generate.py": "37ec43bd6b95602601735cfedda99d3f79fbb0be11701fe6040cca75633b3362"
+  },
+  "protocol": {
+    "integrations/wasm/beforeword.wasm": "cbee3a8492f9ff14d5589c6f39bc6b0a7ec562c5504f0767c251f69d222e9d2f",
+    "integrations/wasm/bridge.mjs": "ab46afcc6c69ed82592ef4121640229733a5e8ef58297dba819da683f72e02eb",
+    "integrations/host-extract/index.mjs": "ff64357eb0ce3f6096f8dac6d30e0ddf11b131c12e68bd750dbc64a306f101fb",
+    "research/action-31/plan.md": "e4e64bb13a389afac633ca11f64fd4dbb8dbe83f9b3f9d9bfd6013b8be7876a5",
+    "research/action-31/local.mjs": "c03bcc23dd5281f0a870f6c4ba0789cc179e40529e05bd973bc8c76f84526759",
+    "research/action-31/private-check.py": "1c7c017c568c7068083a32475e8ac3662752de751014720205aa212beb91b7f9",
+    "research/action-31/design.md": "f1b7b3e594e02b597cb2c41010c862e6ac6de98657e3b26aa59c97271ad484e9",
+    "research/action-30/score.mjs": "608aa071f25ab532bcd7b2788531640015994ca3667efa88c1c9731473c73bb3"
+  }
+}
