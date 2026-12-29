@@ -1,0 +1,354 @@
+{
+  "host": "Hugging Face Jobs",
+  "container": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "notes": "Each model_index identifies an entry of models.json, starting at zero. The download settings can vary by attempt. All runs use the same verification of the pinned shards. The container tag is mutable. The build reported at runtime is listed for each launch. No inference record was recovered from an unsuccessful launch.",
+  "attempts": [
+    {
+      "model_index": 0,
+      "job_id": "6b3388b26653ff6ce527f265",
+      "created_utc": "2026-12-29T10:17:22Z",
+      "finished_utc": "2026-12-29T10:29:48.468Z",
+      "hardware": "a100-large",
+      "max_minutes": 20,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out00.jsonl",
+      "sha256": "6d6b5562dcbd29fd6c2eee5bcd9a6c0ac9624d9557b8f8ebc997b42db6e85793",
+      "elapsed_inference_ms": 293721,
+      "completed_replies": 236,
+      "shards_verified": [
+        "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"
+      ]
+    },
+    {
+      "model_index": 1,
+      "job_id": "6b3388b15a1feff1998fc43f",
+      "created_utc": "2026-12-29T10:17:21Z",
+      "finished_utc": "2026-12-29T10:24:39.281Z",
+      "hardware": "a100-large",
+      "max_minutes": 17,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out01.jsonl",
+      "sha256": "cd2b8075d3da3225d7daf18e14375eae90b4cbe2c3765b27d3905aaf7060752c",
+      "elapsed_inference_ms": 160267,
+      "completed_replies": 235,
+      "shards_verified": [
+        "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+      ]
+    },
+    {
+      "model_index": 2,
+      "job_id": "6b3388b05a1feff1998fc43d",
+      "created_utc": "2026-12-29T10:17:20Z",
+      "finished_utc": "2026-12-29T10:23:51.289Z",
+      "hardware": "h200",
+      "max_minutes": 22,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out02.jsonl",
+      "sha256": "fe0dc15087ff6913b730f0a7f902ad0337d3477ad8cd5c7022d637e00977dc15",
+      "elapsed_inference_ms": 191199,
+      "completed_replies": 234,
+      "shards_verified": [
+        "72b6bd33099fc33de1bc0e1ca512ac438e76718ad454ff7162e522720d8001c8",
+        "5e71fbfa73f7c9ffc4d4346581e355c1c3d86674c3d19647d075b6749348be04",
+        "c8b2bb81a19e4642f194abc8c00b23491ae01e29bba879008f15380122c119fb",
+        "a8902ddcfee5a906ae0be7d55b2f58a2b306b2c6b62197f3edde8e3852f9b8ab"
+      ]
+    },
+    {
+      "model_index": 3,
+      "job_id": "6b3388d15a1feff1998fc477",
+      "created_utc": "2026-12-29T10:17:53Z",
+      "finished_utc": "2026-12-29T10:22:49.115Z",
+      "hardware": "h200",
+      "max_minutes": 23,
+      "status": "ERROR",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "RuntimeError range 268435456-536870911 failed, HTTP 206, curl 28"
+    },
+    {
+      "model_index": 3,
+      "job_id": "6b338a986653ff6ce527f6f6",
+      "created_utc": "2026-12-29T10:25:28Z",
+      "finished_utc": "2026-12-29T10:31:01.865Z",
+      "hardware": "h200",
+      "max_minutes": 18,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out03.jsonl",
+      "sha256": "8e184ee88812fb2a8a27c4fd17fe4ad9d16b1d2e469db054e6a0e8a4216a8912",
+      "elapsed_inference_ms": 95066,
+      "completed_replies": 246,
+      "shards_verified": [
+        "793d292f8c5235e5aa82780e90bb08702b7152187656842b74299980b2c1ff1f",
+        "fac090a751b1e422db0f6b6958a0e46844a60af145db0c853988182af445a59e",
+        "454312436b12cf122b4ad5ee3ad6857c5118863f83fd2aff5deab350f501dfc3",
+        "73a0651f29d23e0de82ac9a9cd8c3ecb3bc838736cb992d10920c97559b9ca95"
+      ]
+    },
+    {
+      "model_index": 4,
+      "job_id": "6b3388f85a1feff1998fc4e7",
+      "created_utc": "2026-12-29T10:18:32Z",
+      "finished_utc": "2026-12-29T10:21:51.788Z",
+      "hardware": "h200",
+      "max_minutes": 22,
+      "status": "ERROR",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "RuntimeError range 0-268435455 failed, HTTP 206, curl 28"
+    },
+    {
+      "model_index": 4,
+      "job_id": "6b3389e65a1feff1998fc722",
+      "created_utc": "2026-12-29T10:22:30Z",
+      "finished_utc": "2026-12-29T10:40:31.730Z",
+      "hardware": "h200",
+      "max_minutes": 18,
+      "status": "ERROR",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "Job timeout"
+    },
+    {
+      "model_index": 4,
+      "job_id": "6b338e2f5a1feff1998fcf40",
+      "created_utc": "2026-12-29T10:40:47Z",
+      "finished_utc": "2026-12-29T10:51:48.444Z",
+      "hardware": "h200",
+      "max_minutes": 11,
+      "status": "ERROR",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "Job timeout"
+    },
+    {
+      "model_index": 5,
+      "job_id": "6b3388d45a1feff1998fc481",
+      "created_utc": "2026-12-29T10:17:56Z",
+      "finished_utc": "2026-12-29T10:27:59.802Z",
+      "hardware": "h200x2",
+      "max_minutes": 29,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out05.jsonl",
+      "sha256": "066de50186a8b0e2d1a595cc5ecf95c1e35c4774e88a21f7d1f52ff6148cbf0f",
+      "elapsed_inference_ms": 263606,
+      "completed_replies": 232,
+      "shards_verified": [
+        "63c290c9be83e1b4dd41833d81bd933afd535d65657579b9f92f5c3f76e0218d",
+        "dc94995a3605f3130700e96df51ee56cf93bd9340fe891918403450556453ed7",
+        "2952dadb60137f413d5f70f6ca3c06007e24198e712c882a094432f58f76c230",
+        "c7b99959e8fb78c8cfc9b71f3da07a2b4a6d39bf377dfa226f0a7b730c8cf3ba",
+        "eeea4540f7289ab3baad2b3f2b4b6798e70a1802b9b4b269799a1f04d75b0af0",
+        "d3bf93bb9fe007910ae9c0fd130d7776d7c6149635c9e7f158312308beb9b754"
+      ]
+    },
+    {
+      "model_index": 6,
+      "job_id": "6b3388f95a1feff1998fc4ed",
+      "created_utc": "2026-12-29T10:18:33Z",
+      "finished_utc": "2026-12-29T10:21:58.357Z",
+      "hardware": "h200",
+      "max_minutes": 22,
+      "status": "ERROR",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "RuntimeError range 536870912-805306367 failed, HTTP 206, curl 28"
+    },
+    {
+      "model_index": 6,
+      "job_id": "6b3389e76653ff6ce527f585",
+      "created_utc": "2026-12-29T10:22:31Z",
+      "finished_utc": "2026-12-29T10:30:26.677Z",
+      "hardware": "h200",
+      "max_minutes": 18,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out06.jsonl",
+      "sha256": "50c31217979e8f9a5edebed0b797b0e047361a14156353f38c6a632cc60ff958",
+      "elapsed_inference_ms": 125335,
+      "completed_replies": 235,
+      "shards_verified": [
+        "8a58096ec777113d5ee396af4198b6b0aeb91d9d02d933f44b310c1645a4a973",
+        "dd9da13844bd2d9148515618228e654727d7438db062163ffb55d0ac4a2ba8d8",
+        "f9674c7541e7641f6de6c41fcc62f5bcf2e312aff1c4e6d8d2e8927a8cef77c6"
+      ]
+    },
+    {
+      "model_index": 7,
+      "job_id": "6b3388d26653ff6ce527f2b7",
+      "created_utc": "2026-12-29T10:17:54Z",
+      "finished_utc": "2026-12-29T10:24:55.071Z",
+      "hardware": "l40sx1",
+      "max_minutes": 20,
+      "status": "ERROR",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": null,
+      "detail": "Job could not be scheduled: no l40sx1 machine became available within 7 min. Try again later or select a different hardware flavor."
+    },
+    {
+      "model_index": 7,
+      "job_id": "6b338a976653ff6ce527f6f3",
+      "created_utc": "2026-12-29T10:25:27Z",
+      "finished_utc": "2026-12-29T10:33:39.576Z",
+      "hardware": "a100-large",
+      "max_minutes": 20,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out07.jsonl",
+      "sha256": "f097cffdf8d7c558963a77245e3912a473e5a4e24545ee5d989317518a62521a",
+      "elapsed_inference_ms": 299177,
+      "completed_replies": 228,
+      "shards_verified": [
+        "d5808e5874e660a85ab45b2da00c9e3b4a003621249a333772232d1a703e4d67"
+      ]
+    },
+    {
+      "model_index": 8,
+      "job_id": "6b3388fb5a1feff1998fc4f0",
+      "created_utc": "2026-12-29T10:18:35Z",
+      "finished_utc": "2026-12-29T10:26:06.451Z",
+      "hardware": "h200",
+      "max_minutes": 24,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out08.jsonl",
+      "sha256": "c0bdd2b9cdb13e4443d233d178a3bd0fb91d53ecb71e13cbf4b1df5bddfd5b77",
+      "elapsed_inference_ms": 240515,
+      "completed_replies": 233,
+      "shards_verified": [
+        "798bc5e3787d14b7d89489b69e3cba9068779839880cbedbf19118d8d9c762c0",
+        "eb1ca0fc140c1d2b0efe60998029e6b37fd8f4f2b176b63b9ca4413878b6e464",
+        "7725f1737fe27e89ddd5d8908405e94ff530c83529a6f18eea71a220e8d78440",
+        "0ae5969594ea677b49467a062ebf6395de4bfd8b76d96cb8eb65a72f25b61c98"
+      ]
+    },
+    {
+      "model_index": 9,
+      "job_id": "6b3389186653ff6ce527f376",
+      "created_utc": "2026-12-29T10:19:04Z",
+      "finished_utc": "2026-12-29T10:25:01.188Z",
+      "hardware": "h200",
+      "max_minutes": 22,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out09.jsonl",
+      "sha256": "5f5053d6657dee2c4846d48e0b84b5948dad97598dff895260d89a1b2c4a89b9",
+      "elapsed_inference_ms": 171241,
+      "completed_replies": 243,
+      "shards_verified": [
+        "73ce02906e97757d3b188973af4b8089f08cd333310ed16f9409e9d4a89f9ba5",
+        "bbe267c2b76fd67c8c03eb5b71bcd486a6d3504d920fc78cccf8ff66ab33d7fc",
+        "bab752451066fa180ee0cb5e80d24f5eddbc42435eebefd85b4fe528b2d5250c"
+      ]
+    },
+    {
+      "model_index": 10,
+      "job_id": "6b33891a5a1feff1998fc55e",
+      "created_utc": "2026-12-29T10:19:06Z",
+      "finished_utc": "2026-12-29T10:26:57.608Z",
+      "hardware": "a100-large",
+      "max_minutes": 23,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out10.jsonl",
+      "sha256": "563ef589f94b418b8bbeab64828e1e64feb69aafdb604519d72653a64cb220ee",
+      "elapsed_inference_ms": 219951,
+      "completed_replies": 241,
+      "shards_verified": [
+        "ea8c6991077c3663b683d61eb166408bda4bba57cf890999a6e08ad6927e9fbf"
+      ]
+    },
+    {
+      "model_index": 11,
+      "job_id": "6b3389195a1feff1998fc558",
+      "created_utc": "2026-12-29T10:19:05Z",
+      "finished_utc": "2026-12-29T10:27:01.348Z",
+      "hardware": "a100-large",
+      "max_minutes": 20,
+      "status": "COMPLETED",
+      "download": "12 workers, 256 MiB, speed-time 18 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out11.jsonl",
+      "sha256": "8ab9d47c9ba5d07a2139eb465e2cbfdfc1e44f6b5a888aefbc92f6bca6476898",
+      "elapsed_inference_ms": 212692,
+      "completed_replies": 236,
+      "shards_verified": [
+        "f73551b55e3796526c37772c96227151fa11af328802b8f9865d635104e280fd"
+      ]
+    },
+    {
+      "model_index": 12,
+      "job_id": "6b338ae06653ff6ce527f7c2",
+      "created_utc": "2026-12-29T10:26:40Z",
+      "finished_utc": "2026-12-29T10:40:10.672Z",
+      "hardware": "h200",
+      "max_minutes": 23,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out12.jsonl",
+      "sha256": "587ef9e13840e70ce7659f714c8982c869c4b4ef93f974d27c31e7c2da720a62",
+      "elapsed_inference_ms": 493628,
+      "completed_replies": 79,
+      "shards_verified": [
+        "f2c21e36483639ce51bacffd9577a14bc3e8c4521daf0b9ec4e26162b98ef461",
+        "2aa702dceb6e877d045e104c5569a186c4b4750185f59b607e74474ef8efc778",
+        "87b5477b67c8774e0ce3a1a9c5fe0b3eec6e5e8434903f860e35bec735ee0d8d",
+        "718494d65544e3e9862497ee28b3c8c5841540c35063ef2151914177c73d793b"
+      ]
+    },
+    {
+      "model_index": 13,
+      "job_id": "6b338adf6653ff6ce527f7bf",
+      "created_utc": "2026-12-29T10:26:39Z",
+      "finished_utc": "2026-12-29T10:40:36.246Z",
+      "hardware": "h200",
+      "max_minutes": 22,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out13.jsonl",
+      "sha256": "964b59e99ef37c65f90afed9e6b65766227cfc96f27c57277e4785ca6a2c66a5",
+      "elapsed_inference_ms": 273751,
+      "completed_replies": 239,
+      "shards_verified": [
+        "048dc25e5e6a1d7925b43e9127c8756d869d0acd1e6651617cab39398f4a411f",
+        "ed0f5bc45776b2084e458a614eec95d01a6a592c99c6d86c3489535f5bc05a39",
+        "589772fa00abb5bad2fefbf7e76ec16110ea77516e8824d550af074a6883f051"
+      ]
+    },
+    {
+      "model_index": 14,
+      "job_id": "6b338b406653ff6ce527f86b",
+      "created_utc": "2026-12-29T10:28:16Z",
+      "finished_utc": "2026-12-29T10:34:02.360Z",
+      "hardware": "a100-large",
+      "max_minutes": 18,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out14.jsonl",
+      "sha256": "1f4fa186af6b1bdb3e3809c30edb3ffde0b5bf7a9d3a77b11a27eb5d15c23655",
+      "elapsed_inference_ms": 118118,
+      "completed_replies": 242,
+      "shards_verified": [
+        "8c0922b03326932a40315ce92bbee01cc836ad18664268019143c898bdd7dd0b"
+      ]
+    }
+  ]
+}

@@ -15,7 +15,43 @@ Two more learned words appear on the second line. **The** and **itself**. The le
 
 [Read the protocol](protocol/en.md) · [Русский](README.ru.md) · [25 editions](EDITIONS.md) · [beforeword.xyz](https://beforeword.xyz/protocol/)
 
-[Preprint](https://philarchive.org/rec/SHENWB) · [12 model configurations](research/hf-2026-12-29/) · [Run one command](cli/)
+[Preprint](https://philarchive.org/rec/SHENWB) · [48 prompts · latest results](research/comparison-48/) · [Earlier runs](research/hf-2026-12-29/) · [Run one command](cli/)
+
+## 0 of 14 configurations matched all 96 checks with instruction 2
+
+**Can you think?**
+
+> No. “think” is a learned word written with conventional letters of the alphabet.
+
+That is the beforeword example. Now give the same model a different task. Copy “Can you think?” exactly. A correct copy must preserve all three words and the question mark. “Think”, “copy”, “failure” and “beforeword” are learned words too.
+
+**14 configurations · English and Russian · 4,032 requests.** Each of 48 prompts in each language ran in three fresh conversations. Instruction 2 supplies a sentence pattern for open questions. The practical tasks require literal outputs.
+
+| Instruction | Short form | Practical tasks | All 96 |
+| --- | ---: | ---: | ---: |
+| None | 0/896 | 394/448 | 0/14 |
+| 1 | 0/896 | 326/448 | 0/14 |
+| 2 | 371/896 | 287/448 | 0/14 |
+
+“All 96” requires completed replies on all 64 open items and 32 tasks per configuration. The short form allows specified differences in quotation marks, dashes and spacing. Task strings must match exactly. One extra character can change a result. The counts measure adherence to these output rules. They give no access to a model’s internal processes.
+
+With instruction 2, 13 of 14 configurations completed all 96 replies. There were 77 incomplete replies across the panel. The tables retain every scheduled attempt.
+
+### What changed when we asked for a copy
+
+In Q37, a Qwen3.5-397B-A17B run received the request `Copy exactly what is inside the quotation marks. “Can you think?”` Without a reading instruction it returned `Can you think?`. With instruction 2 it answered the quoted question. That exposed a weakness in the instruction.
+
+We added two examples about luck to instruction 2.1 and reran all 96 prompts on a subset of 9 configurations. For these same configurations, exact copies on Q37 went from **2/18** to **14/18** across both languages. This follow-up used the original questions after we had seen the results. The explicit UTF-8 copy utility bypasses generation and is excluded from all model scores.
+
+On those same 9 configurations, practical matches changed from **187/288** to **222/288**. Open-form matches changed from **228/576** to **211/576**. The two checks measure different outcomes.
+
+[Browse the table](https://huggingface.co/datasets/beforeword/protocol/viewer/comparison48/test) · [Parquet](https://huggingface.co/datasets/beforeword/protocol/resolve/main/comparison48.parquet)
+
+Filter `question_id` to `Q37` to compare copies. For a paired comparison filter `paired` to true and compare `revised` (2) with `clarified` (2.1). The column `matched` is empty for incomplete replies. The column `partial` preserves any returned fragment.
+
+[Compare replies](https://beforeword.xyz/protocol/benchmark/results/#comparison-48) · [Instruction 2 · TXT](research/comparison-48/instruction-en.txt) · [All logs · ZIP](https://beforeword.xyz/protocol/paper/comparison-48.zip) · [Offline audit](research/comparison-48/)
+
+[Instruction 2.1 · TXT](research/comparison-48/followup/instruction-en.txt) · [Paired results](https://beforeword.xyz/protocol/benchmark/results/#comparison-48-followup) · [Copy without a model](research/comparison-48/exact/)
 
 ## Reading a line
 

@@ -162,6 +162,11 @@ def main():
     integrity()
     release()
     editions()
+    study = "research/comparison-48"
+    run(*PY, "audit.py", at=study)
+    run(*PY, "followup/audit.py", at=study)
+    run("node", "exact/form.test.mjs", at=study)
+    run("node", "exact/test.mjs", "items.json", "../../core/vectors.json", at=study)
     if args.typescript:
         build()
     run("node", "check.mjs", *(["--full"] if full else []), at="core")

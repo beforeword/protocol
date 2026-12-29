@@ -2,6 +2,12 @@
 
 [Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Earlier waves](waves/)
 
+## Supplemental runs · 29 December 2026
+
+[48 prompts · three conditions](comparison-48/) · [24 prompts · two conditions](questions-2026-12-29/) · [P23 and English decisions](hf-2026-12-29/)
+
+Each supplement contains its own inputs, records, conditions and counters. The original benchmark and releases remain separately versioned.
+
 ## Complete release
 
 [Zenodo · 2.0.0-rc.2](https://zenodo.org/records/25745761) · [DOI 10.5281/zenodo.25745761](https://doi.org/10.5281/zenodo.25745761)
