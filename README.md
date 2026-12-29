@@ -10,7 +10,7 @@ All language is convention. Every conclusion is a convention. Including this one
 
 ## Reading 2.10 · revision 5
 
-[Try the comparison](https://beforeword.xyz/protocol/ai-labs/decisions-5/) · [Instructions](research/action-39/en/read.txt) · [Offline kit](research/action-39/kit/) · [Study](research/action-39/) · [Data](https://huggingface.co/datasets/beforeword/one-use-decisions)
+[Try the comparison](https://beforeword.xyz/protocol/ai-labs/decisions-5/) · [Instructions](research/action-39/en/reading.md) · [Offline kit](research/action-39/kit/) · [Study](research/action-39/) · [Data](https://huggingface.co/datasets/beforeword/one-use-decisions)
 
 **Copy it. Don’t send it.** One prefix changed the operation choice. All 144 earlier Llama stops and five control errors were corrected. On the five paired sets, all 15,000 eligible fields returned exactly and no denied path produced RESUME. On 120 different mixed instructions across four models, operation accuracy rose from 462 to 473 of 480. The report identifies all seven mistakes and shows what the app supplied.
 

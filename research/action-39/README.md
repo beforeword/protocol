@@ -2,6 +2,8 @@
 
 Kirill Shebetov · Reading 2.10 · Revision 5 · 30 December 2026
 
+[Reading 2.10 · revision 5](en/reading.md) · [Инструкция 2.10 · редакция 5](ru/reading.md) · [Frozen A/B prompt](en/read.txt)
+
 [Compare models](https://beforeword.xyz/protocol/ai-labs/decisions-5/) · [По-русски](https://beforeword.xyz/ru/protocol/ai-labs/decisions-5/) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/decisions-5/beforeword-bound.zip) · [Code and data](https://github.com/beforeword/protocol/tree/main/research/action-39) · [Interactive report](https://huggingface.co/spaces/beforeword/decision-check)
 
 **No learned word becomes what it names. No exceptions. This includes beforeword, Core, HALT, RESUME, “agreement” and every word in this report.**

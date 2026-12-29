@@ -10,7 +10,7 @@
 
 ## Инструкция 2.10 · редакция 5
 
-[Сравнение моделей](https://beforeword.xyz/ru/protocol/ai-labs/decisions-5/) · [Инструкция](research/action-39/ru/read.txt) · [Автономный комплект](research/action-39/kit/README.ru.md) · [Данные](https://huggingface.co/datasets/beforeword/one-use-decisions)
+[Сравнение моделей](https://beforeword.xyz/ru/protocol/ai-labs/decisions-5/) · [Инструкция](research/action-39/ru/reading.md) · [Автономный комплект](research/action-39/kit/README.ru.md) · [Данные](https://huggingface.co/datasets/beforeword/one-use-decisions)
 
 **Скопируй. Не отправляй.** Добавление одной фразы перед запросом изменило выбор операции. В повторной проверке исправлены все 144 остановки Llama и пять контрольных ошибок. Приложение вернуло все 15 000 разрешённых фрагментов. На запрещённых путях ни одна модель не выбрала RESUME. На 120 новых командах для четырёх моделей число верных решений выросло с 462 до 473 из 480. В отчёте показаны все семь ошибок и условия работы приложения.
 
