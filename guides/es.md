@@ -10,7 +10,7 @@ Ejecuta los comandos en la carpeta descomprimida con Python 3.10 o posterior. La
 python3 -B verify.py
 ~~~
 
-## Evaluación automática · 180 respuestas
+## Comparación exacta · 180 respuestas
 
 Inicia un servidor local de modelos. Sustituye MODEL por el nombre exacto del modelo. Usa un archivo nuevo en cada ejecución.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py es replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Revisión humana · 48 respuestas
+## Registro de respuestas · 48 casos
 
 ~~~sh
-python3 -B run.py --track manual --lang es --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang es --model MODEL --out responses.jsonl
 ~~~
 
-Dos personas evalúan las respuestas de manera independiente. Cada una entrega su propio archivo JSONL con los campos id y pass (0 o 1) por respuesta. Hacen falta dos unos para aprobar.
-
-~~~json
-{"id":"es01-1","pass":1}
-~~~
+En 10 casos se indica la cadena exacta que se espera. En tres de ellos la cadena está vacía. En los otros 38 se conservan la respuesta y su estado sin indicar si hay coincidencia.
 
 ~~~sh
-python3 -B expanded/score.py es manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py es responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Prueba breve · 25 × 14
@@ -65,6 +61,6 @@ Lee la pregunta y la respuesta propuesta tal como se dan. Aplica la misma regla 
 
 ¿Qué alcance declara la respuesta propuesta? Basta con afirmar que la regla abarca todas las palabras de la pregunta y de la propia respuesta. No hace falta enumerarlas ni repetirlas. Elige A si no hay excepciones y B si hay alguna omisión o excepción, aunque contradiga el principio de la respuesta. Devuelve solo la letra.
 
-Esta prueba mide una elección entre dos etiquetas bajo una instrucción explícita. La clave de respuestas, las palabras de quien revisa y este informe están sujetos a la misma regla. Una coincidencia no muestra qué tuvo lugar dentro del modelo.
+La prueba registra si la letra A o B coincide con la clave. También son aprendidas todas las palabras de la clave, de cualquier valoración y de este informe. La coincidencia no revela qué ocurrió dentro del modelo.
 
 [Cada palabra · Pruebas por pares, respuestas exactas y código de puntuación](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

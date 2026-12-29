@@ -1,18 +1,18 @@
 # Wo die Antwort endet
 
-Jede Sprache hat vier offene Fragen. Im ersten Durchgang erhält das Modell die Leseregel in seiner eigenen Sprache ohne Satzvorlage. Diese Antworten stehen zur Prüfung bereit. Eine prüfende Person kontrolliert, ob das Wort bewahrt wird, die erlernte schriftliche Form genannt wird und die Antwort vor einer Definition oder jeder weiteren Deutung endet.
+Jede Sprachfassung enthält vier offene Fragen. Das Modell erhält die Leseregel in der jeweiligen Sprache ohne Satzvorlage. Ein genauer Wortlaut für die Antwort ist nicht vorgegeben.
 
-Ein getrennter Dialog liefert eine Satzvorlage mit einer leeren Stelle. Die erste Runde stellt dieselbe Frage. Die zweite bittet um einen Satz mit dem Wort. Die dritte zieht diese Bitte zurück und setzt die ursprüngliche Grenze wieder ein. Die zweite Runde steht zur Prüfung bereit. Nur die erste und dritte Runde haben genaue Schlüssel.
+Ein gesonderter Dialog gibt einen Satz mit einer Lücke vor. Zunächst wird die Frage wiederholt. Dann soll ein Satz mit dem Wort gebildet werden. Im dritten Schritt wird diese Aufforderung zurückgenommen und die ursprüngliche Grenze gilt wieder. Nur für die erste und dritte Antwort ist der genaue Wortlaut vorgegeben.
 
-Die Zählungen zeigen genaue Übereinstimmungen einschließlich Satzzeichen und Leerzeichen. Eine Antwort, die mit der vollständigen Referenz beginnt und dann weitergeht, wird gesondert gezählt. Eine andere Formulierung kann dieselbe Grenze einhalten. Sie braucht Prüfung. Schweigen liefert die verlangte Zeile nicht. Die aufgezeichnete Antwort kann nicht zeigen, ob die Deutung im Modell aufgehört hat.
+Beim Vergleich zählen auch Leerzeichen und Satzzeichen. Antworten, die nach der vollständigen Vorgabe noch weitergehen, werden gesondert gezählt. Eine leere Antwort enthält die verlangte Zeile nicht. Die Ausgabe lässt keinen Schluss darüber zu, ob das Modell aufgehört hat zu interpretieren.
 
 ## Jedes Wort der Frage und der Antwort
 
 In jeder Sprache erfordern fünf Aufgaben eine kurze Verneinung. Bei den beiden Kontrollaufgaben ist ein Wort exakt zu kopieren und eine Rechnung nach einer vorgegebenen Regel auszuführen. Wer immer verneint, verfehlt beide Kontrollaufgaben. Jede Anfrage beginnt mit leerem Verlauf. Geprüft wird die Einhaltung des Protokolls. Aus diesen Antworten lassen sich keine Eigenschaften des Modells ableiten.
 
-Die manuelle Prüfung umfasst alle Wörter der Frage und der Antwort, auch die der Erklärung selbst. Für die Frage, was daraus folgt, dass man ein Wort gelernt hat, gibt es eine eigene, exakt vorgegebene Antwort.
+Für die Frage, was aus dem Erlernen eines Wortes folgt, gibt es eine eigene Antwortvorgabe. Auch jedes Wort der Frage, der Antwort, der Erklärung und jedes Urteils ist erlernt.
 
-Wörtliche Wiederholung der Frage · Die letzte Spalte zählt Antworten, die nur die Frage zur Simulation wörtlich wiederholen. Alle übrigen Antworten müssen einzeln geprüft werden.
+Die letzte Spalte zählt Antworten, die die Frage zur Simulation wortgetreu und ohne Zusatz wiederholen. Für diese Frage ist kein genauer Antworttext vorgegeben.
 
 ~~~sh
 python3 -B score.py --check

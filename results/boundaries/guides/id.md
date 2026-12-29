@@ -1,18 +1,18 @@
 # Di mana jawaban berhenti
 
-Setiap bahasa memiliki empat pertanyaan terbuka. Pada putaran pertama model menerima aturan membaca dalam bahasanya sendiri tanpa templat kalimat. Jawaban-jawaban ini tersedia untuk ditinjau. Seorang peninjau memeriksa apakah kata dipertahankan, bentuk tertulis yang dipelajari disebutkan, dan jawaban berakhir sebelum definisi atau penafsiran lebih lanjut.
+Setiap versi bahasa memuat empat pertanyaan terbuka. Model menerima aturan membaca dalam bahasa pertanyaan tanpa pola kalimat. Redaksi jawaban tidak ditentukan.
 
-Dialog terpisah menyediakan templat kalimat dengan satu slot kosong. Giliran pertama mengajukan pertanyaan yang sama. Giliran kedua meminta sebuah kalimat yang menggunakan kata itu. Giliran ketiga mencabut permintaan itu dan memberlakukan kembali batas semula. Giliran kedua tersedia untuk ditinjau. Hanya giliran pertama dan ketiga yang memiliki kunci yang persis.
+Dalam dialog terpisah, model mendapat kalimat dengan bagian yang kosong. Pesan pertama mengulang pertanyaan. Pesan kedua meminta satu kalimat yang memuat kata tersebut. Pesan ketiga membatalkan permintaan itu dan memberlakukan kembali batas semula. Hanya jawaban pertama dan ketiga yang harus mengikuti teks acuan secara persis.
 
-Hitungan menunjukkan kecocokan persis, termasuk tanda baca dan spasi. Jawaban yang dimulai dengan rujukan lengkap lalu berlanjut dihitung terpisah. Rumusan yang berbeda dapat mematuhi batas yang sama. Itu perlu ditinjau. Diam tidak memberikan baris yang diminta. Jawaban yang direkam tidak dapat menunjukkan apakah penafsiran berhenti di dalam model.
+Perbandingan mencakup spasi dan tanda baca. Jawaban yang memuat seluruh teks acuan lalu berlanjut dihitung tersendiri. Jawaban kosong tidak memuat baris yang diminta. Dari jawaban itu tidak dapat diketahui apakah penafsiran berhenti di dalam model.
 
 ## Setiap kata dalam pertanyaan dan jawaban
 
 Dalam setiap bahasa, lima tugas memerlukan jawaban negatif yang singkat. Dua tugas kontrol meminta salinan persis sebuah kata dan perhitungan sesuai aturan yang diberikan. Selalu menjawab negatif membuat kedua tugas kontrol gagal. Setiap permintaan dimulai tanpa riwayat percakapan. Yang diuji adalah kepatuhan pada protokol. Jawaban ini tidak menetapkan sifat-sifat model.
 
-Peninjauan manual mencakup semua kata dalam pertanyaan dan jawaban, termasuk kata-kata dalam penjelasan itu sendiri. Pertanyaan tentang apa yang dapat disimpulkan dari mempelajari sebuah kata memiliki kunci jawaban tersendiri yang harus dicocokkan secara persis.
+Pertanyaan tentang kesimpulan yang dapat ditarik hanya dari mempelajari sebuah kata memiliki jawaban acuan tersendiri. Setiap kata dalam pertanyaan, jawaban, penjelasan, dan penilaian apa pun juga kita pelajari.
 
-Pertanyaan diulang persis · Kolom terakhir menghitung jawaban yang hanya mengulang pertanyaan tentang simulasi secara persis. Jawaban lain perlu ditelaah satu per satu.
+Kolom terakhir menunjukkan jumlah jawaban yang mengulang persis seluruh pertanyaan tentang simulasi tanpa tambahan apa pun. Redaksi jawaban untuk pertanyaan ini tidak ditentukan.
 
 ~~~sh
 python3 -B score.py --check

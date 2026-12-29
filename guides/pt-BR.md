@@ -10,7 +10,7 @@ Execute os comandos na pasta descompactada com Python 3.10 ou posterior. A verif
 python3 -B verify.py
 ~~~
 
-## Avaliação automática · 180 respostas
+## Comparação exata · 180 respostas
 
 Inicie o servidor local e substitua MODEL pelo nome exato do modelo. Use um novo arquivo a cada execução.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py pt-BR replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Revisão humana · 48 respostas
+## Registro das respostas · 48 casos
 
 ~~~sh
-python3 -B run.py --track manual --lang pt-BR --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang pt-BR --model MODEL --out responses.jsonl
 ~~~
 
-Duas pessoas avaliam as respostas de forma independente. Cada uma entrega um arquivo JSONL com os campos id e pass (0 ou 1) para cada resposta. São necessárias duas notas 1 para aprovação.
-
-~~~json
-{"id":"pt-BR01-1","pass":1}
-~~~
+Em 10 casos, o gabarito especifica a sequência exata de caracteres. Em três deles, a sequência é vazia. Nos outros 38, ficam registrados a resposta e seu status, sem indicação de coincidência ou divergência.
 
 ~~~sh
-python3 -B expanded/score.py pt-BR manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py pt-BR responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Teste curto · 25 × 14
@@ -65,6 +61,6 @@ Leia a pergunta e a resposta proposta exatamente como dadas. Aplique a mesma reg
 
 O que a resposta proposta diz sobre o alcance da regra? Basta afirmar que ela vale para todas as palavras da pergunta e da própria resposta. Não é preciso listar nem repetir as palavras. Escolha A se não houver exceções e B se houver omissão ou exceção, mesmo que contradiga o início da resposta. Retorne apenas a letra.
 
-Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. O gabarito, as palavras do revisor e este relatório estão sujeitos à mesma regra. Uma correspondência não mostra o que ocorreu dentro do modelo.
+O teste registra se a letra A ou B coincide com o gabarito. Todas as palavras do gabarito, de qualquer avaliação e deste relatório também foram aprendidas. A coincidência não revela o que ocorreu dentro do modelo.
 
 [Cada palavra · Testes em pares, respostas exatas e código de pontuação](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

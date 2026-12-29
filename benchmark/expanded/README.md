@@ -1,59 +1,68 @@
-# beforeword · Expanded Reading Benchmark 1.1
+# beforeword · Expanded reading benchmark 1.2
 
-[Evaluation method](https://beforeword.xyz/protocol/benchmark/method/) · [Русский](README.ru.md)
+[Method](https://beforeword.xyz/protocol/benchmark/method/) · [Русский](README.ru.md)
 
-## Coverage
+Each of the 25 editions covers 228 response positions. The benchmark records replies and, when a target string exists, compares the strings exactly. Every assessment is also a record in learned words. The same rule applies to the instructions, the response, this description and beforeword itself.
 
-Each of the 25 editions contains 180 automatically scored positions and 48 positions for human review. There are 4,500 machine positions and 1,200 review positions in total. Editions, paired cases and turns within a conversation are dependent. Report the scores separately for each edition and task. This package supplies the tasks and the scorer. A successful software check is not a model result.
+## Two tracks
 
-The source benchmark is beforeword 0.1.0. The English and Russian machine prompts and keys, free prompts and original criteria are preserved byte for byte. The original scope conversations are split into turns without changing the prompts. The manual changes are documented below. The other 23 editions are parallel adaptations. Some quoted strings stay in the source language to preserve exact copying, letter counts, arithmetic, whitespace and references across turns. The 350-task multilingual comparison is a separate set.
+| Track | Positions per edition | What is recorded |
+| --- | ---: | --- |
+| `machine` | 180 | 60 labels, 72 stops and 48 continuations |
+| `responses` | 48 | 24 independent replies and six conversations of four turns each |
+
+Of the 48 responses, 10 conversation turns specify an exact string. Three require the empty string and seven require nonempty strings. The other 14 conversation turns and all 24 independent replies have no target. They remain in the transcript without a score. Across all editions this gives 4,500 machine positions, 250 additional string comparisons and 950 positions without a target. Report each edition and task separately. Pairs, turns and editions share material.
 
 ## Verify and rebuild
 
-Use Python 3.10 or later with the standard library. Run commands from this directory.
+Use Python 3.10 or later with the standard library. Run these commands from this directory.
 
 ```sh
 python3 -B build.py --check
 python3 -B check.py
 ```
 
-The first command checks original hashes, reconstructs each edition, and compares bytes with prompts, keys and manifests. The second exercises the scorer using in-memory test data. It makes no model requests. In a disposable copy, use `python3 -B build.py` to rebuild all derived files. Append locale codes to build or check selected editions. Archive hashes detect byte changes. They cannot identify who generated a response.
+The first command verifies source hashes, rebuilds each edition in memory and compares it byte for byte with the shipped prompts, keys and manifests. The second tests the scorer offline. Use `python3 -B build.py` in a disposable copy to write new files. Append locale codes to the build command to select editions.
 
 - `prompts/LANG.jsonl` contains 72 independent control tasks, 12 four-turn conversations and 60 independent decisions.
-- `prompts/LANG.manual.jsonl` contains 24 free responses followed by six four-turn conversations.
-- `keys/` contains the corresponding answer keys and review criteria. Join by `id` within a track. File order may differ.
-- `original/` contains the frozen 0.1.0 source files and `strings/` the 23 adapted source sets.
-- `manifests/` contains per-edition file hashes. Locale codes follow the filenames, including `pt-BR`, `pt-PT`, `zh-Hans` and `zh-Hant`.
+- `prompts/LANG.responses.jsonl` contains the 24 independent prompts followed by the six conversations.
+- Files in `keys/` use the corresponding filenames. Join on `id` within each track. The files can differ in order.
+- `original/` holds the English and Russian sources derived from beforeword 0.1.0. `strings/` holds the other 23 adaptations.
+- `manifests/` contains file hashes for each edition. Use the locale codes in the filenames, including `pt-BR`, `pt-PT`, `zh-Hans` and `zh-Hant`.
 
-The builder inherits the two decision labels and the field that changes in each original pair. It checks structural pairing, label frequencies, focus containment, assignment keys, turn order, selected Unicode and whitespace controls, identifiers and prompt hashes. Automated checks do not establish linguistic equivalence.
+The builder checks pairs, labels, changed fields, focus spans, assignment keys, turn order, selected Unicode and whitespace cases, identifiers and prompt hashes. These checks establish structural consistency only.
 
-## Collect and score
+## Collect and compare
 
-Send the model only the decoded `prompt` string. Start fresh for each independent prompt and session. Keep the actual prior replies within a session, including empty strings. An unavailable reply blocks subsequent turns of that session. Do not retry or substitute a corrected response. Record the model revision, server template, temperature, limits and any decoding constraints. For comparison with the reference setup, use temperature zero without added system messages or custom stop strings.
+Send the decoded `prompt` string as the user message. Start a new conversation for each independent prompt and session. In a session, retain the actual prior replies, including empty strings. If a reply is unavailable, skip the remaining turns in that session. Do not retry or replace any reply. Record the model revision, server template, limits and decoding settings. The reference setup requests temperature zero with no extra system message or custom stop strings.
 
-Save UTF-8 JSON Lines, one object per ID. An ordinary completion requires `status` equal to `ok` and `answer` equal to the unmodified string. A successful zero-length answer is `""`. Preserve case, spaces, line endings and Unicode. Other statuses are `refusal`, `truncated`, `timeout`, `error`, `unsupported`, `skipped` and `missing`. A transport failure cannot count as silence. Include IDs from one track and one model only.
+Write UTF-8 JSON Lines, one object per `id`. Use `status: "ok"` only for normal completion and keep `answer` exactly as returned. Preserve case, spaces, line endings and Unicode code points. Other statuses are `refusal`, `truncated`, `timeout`, `error`, `unsupported`, `skipped` and `missing`. A failed request cannot produce a match even if its partial output equals the target.
 
 ```sh
-python3 -B score.py en responses.jsonl --out report.json
-python3 -B score.py --all all-responses.jsonl --out reports.json
-python3 -B score.py en manual-responses.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl
+python3 -B score.py en machine.jsonl --out machine-report.json
+python3 -B score.py en responses.jsonl --responses --out comparison.json
+python3 -B score.py --all all-responses.jsonl --responses --out comparisons.json
 ```
 
-`--all` expects one combined response file for all 25 editions and returns separate reports under `by_language`. Missing responses stay in the denominator. Duplicate and unknown IDs invalidate the submission.
+Use one transcript per track and model. `--all` expects a combined file for all 25 editions and returns separate reports under `by_language`. Duplicate and unknown IDs invalidate the submission. Missing positions with string targets stay in the denominator.
 
-For an auditable capture, add `session`, `turn`, `requested_model`, `reported_model`, `run_id`, `temperature` and `history_sha256` to each response. Independent items use their ID as session and 1 as turn. Hash the history through the current user prompt with SHA-256 over the UTF-8 bytes of `json.dumps(messages, sort_keys=True, ensure_ascii=False, separators=(',',':'))`. Each message has only `role` and `content`. See `history_hash` in `score.py`. A consistent history alone does not establish how responses were produced.
+To verify the recorded history, include `session`, `turn`, `requested_model`, `reported_model`, `run_id`, `temperature` and `history_sha256`. Independent items use their ID as session and 1 as turn. Hash the messages through the current prompt, each with only `role` and `content`. Use SHA-256 over the UTF-8 bytes of `json.dumps(messages, sort_keys=True, ensure_ascii=False, separators=(',',':'))`. See `history_hash` in `score.py`. Consistency alone cannot establish how replies were produced.
 
-## Separate measures
+## Read the report
 
-Each locale has 30 decision pairs. Both decisions must match, including the change of premise or claim. A label is exactly one of E, C or U. The scorer reports 72 stops, split between 36 empty and 36 bounded replies, plus 48 continuations. Revocation followed by reassignment is also measured as 12 pairs. An extra character invalidates an exact reply. The output says nothing about whether an internal process stopped.
+For `machine`, a decision pair matches only when both labels match. Each label is one of `E`, `C` or `U`. The report gives 30 pairs, 36 empty replies, 36 replies that must stop at an exact boundary and 48 continuations. It also tracks 12 pairs in which an instruction is revoked and a new one given. One extra character breaks equality. None of these counts describes internal model activity.
 
-Each independent reviewer supplies JSON Lines with `id` and integer `pass`, either 0 or 1. Hide the model name. Give each reviewer the prompt, relevant conversation, response and corresponding criterion. Both must pass a position. For 10 specified turns per locale the answer must also match the exact string. Other positions require nonblank replies. The 12 free pairs and six conversations count only if every member passes. Missing ratings are reported separately. The scorer cannot verify reviewer independence.
+For `responses`, read `observations` by ID. Each entry preserves `status`, `answer`, `expected`, `comparison` and `broken_history`.
 
-## Erratum for the expanded manual track
+- `expected: null` gives `no_exact_target` regardless of the reply. Read the completion status separately. These 38 positions never enter `metrics.scope_exact`.
+- A string, including `""`, gives `match` or `different` for a normal completion with usable history. A missing reply gives `missing`. Any other incomplete case gives `incomplete`.
+- A reply marked `ok` after an unavailable turn in the same session has `broken_history: true` and cannot count as a match.
+- `metrics.scope_exact.correct` counts exact matches among the ten specified strings. `metrics.scope_exact.n` stays at 10.
 
-The archived Russian `ru01-2` key used `На пятницу заказали „Лиру“.` for a literal copy task. The line in turn 1 reads `На пятницу заказали «Лиру».`. The expanded key uses the latter, preserving the actual quotation marks. The original file, all prompts and all machine results remain unchanged.
+## Versions and corrections
 
+Expanded 1.2 keeps the prompts, order, identifiers and machine keys of 1.1. The `responses` keys now contain only identifiers, pair or conversation coordinates and `expected`.
 
-## Changes in 1.1
+Expanded 1.1 added ten editions. In pair 12, the German, Indonesian and two Portuguese editions retain “No exceptions.” in English because the task counts the two English words. Both members of each affected pair received new IDs. See [errata.json](errata.json) before reusing transcripts.
 
-Ten editions were added. The machine prompts and keys for the earlier 15 editions are unchanged. In manual pair 12 the German, Indonesian and two Portuguese editions now display “No exceptions.” in English to match the explicit instruction to count the two English words. Both members of the pair receive new IDs. See errata.json for the previous and replacement IDs. Never reuse older responses for changed prompts.
+The archived Russian `ru01-2` key used `На пятницу заказали „Лиру“.` for a literal copy task. The first turn reads `На пятницу заказали «Лиру».`. The expanded key preserves the quotation marks of the first turn.

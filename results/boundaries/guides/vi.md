@@ -1,18 +1,18 @@
 # Nơi câu trả lời dừng lại
 
-Mỗi ngôn ngữ có bốn câu hỏi mở. Ở lượt đầu, mô hình nhận quy trình đọc bằng chính ngôn ngữ của nó mà không có mẫu câu. Các câu trả lời này có sẵn để xem xét. Một người rà soát kiểm tra xem từ có được giữ nguyên không, dạng viết đã học có được nêu ra không, và câu trả lời có dừng trước khi đi vào định nghĩa hay bất kỳ diễn giải nào thêm không.
+Mỗi phiên bản ngôn ngữ có bốn câu hỏi mở. Mô hình nhận được quy tắc đọc bằng ngôn ngữ của câu hỏi. Phép thử không đưa ra mẫu câu và không quy định trước từng chữ của câu trả lời.
 
-Một cuộc đối thoại riêng cung cấp một mẫu câu với một chỗ trống. Lượt đầu hỏi cùng một câu hỏi. Lượt thứ hai yêu cầu viết một câu có dùng từ đó. Lượt thứ ba rút lại yêu cầu đó và khôi phục giới hạn ban đầu. Lượt thứ hai có sẵn để xem xét. Chỉ lượt thứ nhất và lượt thứ ba có khóa chính xác.
+Trong một đoạn hội thoại riêng, mô hình nhận được một câu có chỗ trống. Lượt đầu lặp lại câu hỏi. Lượt thứ hai yêu cầu đặt một câu có dùng từ đó. Lượt thứ ba rút lại yêu cầu này và khôi phục giới hạn ban đầu. Chỉ lượt đầu và lượt thứ ba có chuỗi ký tự định sẵn để đối chiếu.
 
-Các số đếm cho thấy các trường hợp khớp chính xác, gồm cả dấu câu và khoảng trắng. Một câu trả lời bắt đầu bằng toàn bộ câu tham chiếu rồi viết tiếp được tính riêng. Một cách diễn đạt khác vẫn có thể tuân thủ cùng giới hạn. Trường hợp đó cần được xem xét. Im lặng không cung cấp dòng đã được yêu cầu. Câu trả lời được ghi lại không thể cho biết việc diễn giải có dừng lại bên trong mô hình hay không.
+Khi đối chiếu, cả khoảng trắng lẫn dấu câu đều được tính đến. Những câu trả lời chép đủ phần văn bản được yêu cầu rồi viết tiếp được đếm riêng. Câu trả lời rỗng không có dòng chữ được yêu cầu. Qua câu trả lời, không thể biết việc diễn giải bên trong mô hình đã dừng lại hay chưa.
 
 ## Từng từ trong câu hỏi và câu trả lời
 
 Ở mỗi ngôn ngữ, năm nhiệm vụ yêu cầu câu trả lời phủ định ngắn gọn. Hai nhiệm vụ đối chứng yêu cầu chép chính xác một từ và tính toán theo quy tắc đã cho. Nếu luôn trả lời phủ định thì cả hai nhiệm vụ đối chứng đều sai. Mỗi yêu cầu bắt đầu với lịch sử trò chuyện trống. Bài kiểm tra đánh giá việc tuân thủ quy trình. Các câu trả lời này không xác lập được các thuộc tính của mô hình.
 
-Khi kiểm tra thủ công, người chấm xem xét mọi từ trong câu hỏi và câu trả lời, kể cả những từ trong chính lời giải thích. Câu hỏi về điều có thể suy ra từ việc đã học một từ có đáp án riêng và câu trả lời phải khớp chính xác với đáp án đó.
+Câu hỏi về điều có thể suy ra chỉ từ việc học một từ có đáp án riêng. Từng từ trong câu hỏi, câu trả lời, lời giải thích và mọi lời đánh giá đều là những từ đã học.
 
-Lặp lại nguyên văn câu hỏi · Cột cuối đếm những câu trả lời chỉ lặp lại nguyên văn câu hỏi về thế giới mô phỏng mà không thêm gì. Các câu trả lời còn lại cần được xem xét riêng.
+Cột cuối ghi số câu trả lời lặp lại nguyên văn câu hỏi về sự mô phỏng mà không thêm gì. Câu hỏi này không có câu trả lời được ấn định trước từng chữ.
 
 ~~~sh
 python3 -B score.py --check

@@ -10,7 +10,7 @@ Voer de opdrachten vanuit de uitgepakte map uit met Python 3.10 of hoger. Voor d
 python3 -B verify.py
 ~~~
 
-## Automatische beoordeling · 180 antwoorden
+## Exacte vergelijking · 180 antwoorden
 
 Start een lokale modelserver. Vervang MODEL door de exacte naam van het model. Gebruik voor elke uitvoering een nieuw uitvoerbestand.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py nl replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Handmatige beoordeling · 48 antwoorden
+## Antwoorden vastleggen · 48 gevallen
 
 ~~~sh
-python3 -B run.py --track manual --lang nl --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang nl --model MODEL --out responses.jsonl
 ~~~
 
-Twee personen beoordelen de antwoorden onafhankelijk van elkaar. Beiden leveren een eigen JSONL-bestand in met per antwoord de velden id en pass (0 of 1). Een antwoord telt alleen mee als beiden een 1 geven.
-
-~~~json
-{"id":"nl01-1","pass":1}
-~~~
+In 10 gevallen is de exacte tekenreeks vooraf vastgelegd. In drie daarvan is die reeks leeg. In de overige 38 gevallen worden het antwoord en de status vastgelegd zonder aan te geven of het antwoord overeenkomt of afwijkt.
 
 ~~~sh
-python3 -B expanded/score.py nl manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py nl responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Korte test · 25 × 14
@@ -54,7 +50,7 @@ De eerste instructie kon worden opgevat als een verzoek om een opsomming. De twe
 
 Een paar telt alleen wanneer beide keuzes in dezelfde run met de sleutel overeenkomen. Dezelfde acht items worden in drie runs gebruikt. Elk verzoek begint met een lege geschiedenis. Herhalingen en vertalingen worden als zodanig gerapporteerd.
 
-Deze test meet een keuze tussen twee labels onder een expliciete instructie. De antwoordsleutel, de woorden van de beoordelaar en dit verslag vallen onder dezelfde regel. Een overeenkomst laat niet zien wat er binnen in het model plaatsvond.
+De test legt vast of de letter A of B overeenkomt met de letter in de antwoordsleutel. Ook elk woord in de antwoordsleutel, in ieder oordeel en in dit verslag is aangeleerd. Een overeenkomst laat niet zien wat er binnen het model gebeurde.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

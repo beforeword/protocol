@@ -154,7 +154,7 @@ Een analyse kan eindigen bij elk teken binnen de grenzen van de taak. Het laatst
 
 ## 9. Voorwaarden voor overeenstemming
 
-Beoordeel een bepaald werkstuk aan de hand van het beschikbare materiaal, de geldende taak en het verkregen resultaat. Neem bij een gesprek de voorgeschiedenis mee tot en met de beurt die wordt beoordeeld. Alle toepasselijke voorwaarden moeten gelden.
+Elk woord in een beoordeling is aangeleerd. Dat geldt ook voor ‘beoordeling’, ‘woord’ en ‘beforeword’. Geen woord wordt wat het benoemt.
 
 - De gevraagde bewerking is voltooid. De taal, opmaak, aantallen, eenheden en grenzen van de uitvoer zijn gerespecteerd.
 - De bron is met de vereiste nauwkeurigheid weergegeven. Wijzigingen zijn van het origineel te onderscheiden. Er is geen toegang geclaimd tot niet-beschikbaar materiaal.
@@ -214,4 +214,4 @@ In “Kun je denken?” zijn “Kun”, “je” en “denken” net zo goed aan
 >
 > nee
 
-De handmatige controle omvat alle woorden van de vraag en het antwoord, ook die van de uitleg zelf. De vraag wat er volgt uit het leren van een woord heeft een eigen antwoordmodel waarmee het antwoord exact moet overeenkomen.
+Voor de vraag wat er volgt uit het aanleren van een woord is een apart antwoord vastgelegd. Ook elk woord van de vraag, het antwoord, de uitleg en ieder oordeel is aangeleerd.

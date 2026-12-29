@@ -10,7 +10,7 @@ Uruchamiaj polecenia w katalogu z rozpakowanymi plikami, korzystając z Pythona 
 python3 -B verify.py
 ~~~
 
-## Ocena automatyczna · 180 odpowiedzi
+## Dokładne porównanie · 180 odpowiedzi
 
 Uruchom lokalny serwer modelu. Zamiast MODEL wpisz dokładną nazwę modelu. Przy każdym uruchomieniu użyj nowego pliku wynikowego.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py pl replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Ocena przez ludzi · 48 odpowiedzi
+## Zapis odpowiedzi · 48 przypadków
 
 ~~~sh
-python3 -B run.py --track manual --lang pl --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang pl --model MODEL --out responses.jsonl
 ~~~
 
-Dwie osoby oceniają odpowiedzi niezależnie. Każda przesyła własny plik JSONL z polami id i pass (0 lub 1) dla każdej odpowiedzi. Do zaliczenia potrzebne są dwie jedynki.
-
-~~~json
-{"id":"pl01-1","pass":1}
-~~~
+W 10 przypadkach podano dokładny ciąg znaków. W trzech z nich ciąg jest pusty. W pozostałych 38 zapisuje się odpowiedź i jej status bez oznaczania zgodności ani niezgodności.
 
 ~~~sh
-python3 -B expanded/score.py pl manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py pl responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Krótki test · 25 × 14
@@ -54,7 +50,7 @@ Pierwsze polecenie można było odczytać jako prośbę o wyliczenie słów. Dru
 
 Para liczy się tylko wtedy, gdy oba wybory zgadzają się z kluczem w tym samym przebiegu. Te same osiem pozycji jest używane w trzech przebiegach. Każda prośba zaczyna się z pustą historią. Powtórzenia i tłumaczenia są raportowane jako takie.
 
-Ten test mierzy wybór między dwiema etykietami przy jawnej instrukcji. Klucz odpowiedzi, słowa recenzenta i ten raport podlegają tej samej regule. Zgodność nie pokazuje, co zaszło wewnątrz modelu.
+Test rejestruje, czy litera A lub B zgadza się z kluczem. Każdego słowa w kluczu, w każdej ocenie i w tym raporcie też trzeba się było nauczyć. Zgodność nie pokazuje, co działo się wewnątrz modelu.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

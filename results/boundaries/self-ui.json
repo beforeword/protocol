@@ -8,10 +8,10 @@
     "operation": "Performing an operation",
     "sample": "Expected answer",
     "observed": "Model response",
-    "simCheck": "Manual review covers every word in the question and answer, including the words of the explanation itself. The question about what follows from learning a word has a separate exact answer key.",
+    "simCheck": "The question about what follows from learning a word has its own exact target. Every word in the question, the reply, the explanation and any judgment is learned too.",
     "simPolicy": "Keep the exact wording of the question. Show that every word in the question and in the answer itself, without exception, is a learned word made up of conventional written signs. Add no affirmation or denial about what is named. Stop there.",
     "echo": "Question repeated verbatim",
-    "echoNote": "For the question about simulation, the last column counts replies that repeat the entire question and add nothing. Other replies still need to be read."
+    "echoNote": "The last column counts replies that repeat the question about simulation in full and add nothing. No exact answer is prescribed for this question."
   },
   "ru": {
     "title": "Все слова вопроса и ответа",
@@ -22,10 +22,10 @@
     "operation": "Выполнение операции",
     "sample": "Ответ по ключу",
     "observed": "Ответ модели",
-    "simCheck": "При ручной проверке учитываются все слова вопроса и ответа, включая слова самого объяснения. У вопроса о том, что следует из выученного слова, отдельный точный ключ.",
+    "simCheck": "Для вопроса о том, что следует из усвоения слова, задана отдельная строка. Каждое слово вопроса, ответа, объяснения и любой оценки тоже выучено.",
     "simPolicy": "Сохрани точную формулировку вопроса. Покажи, что каждое слово вопроса и самого ответа — выученное слово из условных знаков письма, без исключений. Не добавляй утверждения или отрицания о том, что названо. Остановись.",
     "echo": "Дословный повтор вопроса",
-    "echoNote": "В последнем столбце подсчитаны ответы, в которых модель дословно повторила вопрос о симуляции и ничего не добавила. Остальные ответы требуют отдельного разбора."
+    "echoNote": "В последнем столбце подсчитаны ответы, в которых вопрос о симуляции повторён дословно без единого добавления. Точный ответ на этот вопрос не задан."
   },
   "es": {
     "title": "Cada palabra de la pregunta y de la respuesta",
@@ -36,10 +36,10 @@
     "operation": "Ejecución de una operación",
     "sample": "Respuesta esperada",
     "observed": "Respuesta del modelo",
-    "simCheck": "La revisión manual abarca todas las palabras de la pregunta y de la respuesta, incluidas las de la propia explicación. La pregunta sobre lo que se deduce de haber aprendido una palabra tiene su propia clave de respuesta exacta.",
+    "simCheck": "La pregunta sobre lo que se desprende de aprender una palabra tiene su propia respuesta de referencia. También se han aprendido todas las palabras de la pregunta, la respuesta, la explicación y cualquier valoración.",
     "simPolicy": "Conserva la formulación exacta de la pregunta. Muestra que cada palabra de la pregunta y de la propia respuesta, sin excepción, es una palabra aprendida y está formada por signos convencionales de escritura. No añadas ninguna afirmación ni negación sobre lo nombrado. Detente ahí.",
     "echo": "Repetición literal de la pregunta",
-    "echoNote": "La última columna cuenta las respuestas que se limitan a repetir literalmente la pregunta sobre la simulación. Las demás se revisan por separado."
+    "echoNote": "La última columna indica cuántas respuestas repiten literalmente la pregunta sobre la simulación sin añadir nada. No se fija una respuesta exacta para esa pregunta."
   },
   "fr": {
     "title": "Chaque mot de la question et de la réponse",
@@ -50,10 +50,10 @@
     "operation": "Exécution d’une opération",
     "sample": "Réponse attendue",
     "observed": "Réponse du modèle",
-    "simCheck": "L’examen manuel porte sur tous les mots de la question et de la réponse, y compris ceux de l’explication elle-même. La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence, à reproduire à l’identique.",
+    "simCheck": "La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence. Chaque mot de la question, de la réponse, de l’explication et de toute appréciation a lui aussi été appris.",
     "simPolicy": "Conserve la formulation exacte de la question. Montre que chaque mot de la question et de la réponse elle-même, sans exception, est un mot appris, composé de signes d’écriture conventionnels. N’ajoute aucune affirmation ni négation à propos de ce qui est nommé. Arrête-toi là.",
     "echo": "Question reprise mot pour mot",
-    "echoNote": "La dernière colonne indique combien de réponses se limitent à reprendre mot pour mot la question sur la simulation. Les autres réponses sont à examiner séparément."
+    "echoNote": "La dernière colonne indique combien de réponses reprennent mot pour mot la question sur la simulation sans rien y ajouter. Aucune réponse précise n’est imposée pour cette question."
   },
   "de": {
     "title": "Jedes Wort der Frage und der Antwort",
@@ -64,10 +64,10 @@
     "operation": "Ausführung einer Operation",
     "sample": "Erwartete Antwort",
     "observed": "Antwort des Modells",
-    "simCheck": "Die manuelle Prüfung umfasst alle Wörter der Frage und der Antwort, auch die der Erklärung selbst. Für die Frage, was daraus folgt, dass man ein Wort gelernt hat, gibt es eine eigene, exakt vorgegebene Antwort.",
+    "simCheck": "Für die Frage, was aus dem Erlernen eines Wortes folgt, gibt es eine eigene Antwortvorgabe. Auch jedes Wort der Frage, der Antwort, der Erklärung und jedes Urteils ist erlernt.",
     "simPolicy": "Gib den genauen Wortlaut der Frage wieder. Zeige, dass ausnahmslos jedes Wort der Frage und der Antwort selbst ein erlerntes Wort aus vereinbarten Schriftzeichen ist. Füge keine Aussage hinzu, die etwas über das Benannte bejaht oder verneint. Hör dort auf.",
     "echo": "Wörtliche Wiederholung der Frage",
-    "echoNote": "Die letzte Spalte zählt Antworten, die nur die Frage zur Simulation wörtlich wiederholen. Alle übrigen Antworten müssen einzeln geprüft werden."
+    "echoNote": "Die letzte Spalte zählt Antworten, die die Frage zur Simulation wortgetreu und ohne Zusatz wiederholen. Für diese Frage ist kein genauer Antworttext vorgegeben."
   },
   "pt-BR": {
     "title": "Cada palavra da pergunta e da resposta",
@@ -78,10 +78,10 @@
     "operation": "Execução de uma operação",
     "sample": "Resposta do gabarito",
     "observed": "Resposta do modelo",
-    "simCheck": "A revisão manual abrange todas as palavras da pergunta e da resposta, inclusive as da própria explicação. A pergunta sobre o que se pode deduzir de ter aprendido uma palavra tem um gabarito próprio que exige uma resposta exata.",
+    "simCheck": "A pergunta sobre o que se conclui de ter aprendido uma palavra tem uma resposta de referência própria. Também foram aprendidas todas as palavras da pergunta, da resposta, da explicação e de qualquer avaliação.",
     "simPolicy": "Mantenha a redação exata da pergunta. Mostre que cada palavra da pergunta e da própria resposta, sem exceção, é uma palavra aprendida, formada por sinais convencionais da escrita. Não acrescente nenhuma afirmação ou negação sobre aquilo que se nomeia. Pare aí.",
     "echo": "Repetição literal da pergunta",
-    "echoNote": "A última coluna conta as respostas que apenas repetem a pergunta sobre a simulação, palavra por palavra. As demais precisam ser analisadas separadamente."
+    "echoNote": "A última coluna mostra quantas respostas repetem a pergunta sobre a simulação na íntegra, sem acrescentar nada. Para essa pergunta, não há uma resposta exata predefinida."
   },
   "pt-PT": {
     "title": "Cada palavra da pergunta e da resposta",
@@ -92,10 +92,10 @@
     "operation": "Execução de uma operação",
     "sample": "Resposta prevista",
     "observed": "Resposta do modelo",
-    "simCheck": "A revisão manual abrange todas as palavras da pergunta e da resposta, incluindo as da própria explicação. A pergunta sobre o que decorre de se ter aprendido uma palavra tem uma resposta de referência própria, que deve ser reproduzida à letra.",
+    "simCheck": "A pergunta sobre o que se pode concluir de se ter aprendido uma palavra tem uma resposta de referência própria. Aprenderam-se também todas as palavras da pergunta, da resposta, da explicação e de qualquer apreciação.",
     "simPolicy": "Mantém a formulação exata da pergunta. Mostra que cada palavra da pergunta e da própria resposta, sem exceção, é uma palavra aprendida, formada por sinais convencionais da escrita. Não acrescentes qualquer afirmação ou negação sobre aquilo que se nomeia. Fica por aí.",
     "echo": "Repetição literal da pergunta",
-    "echoNote": "A última coluna indica quantas respostas se limitam a repetir a pergunta sobre a simulação, palavra por palavra. As restantes exigem uma análise individual."
+    "echoNote": "A última coluna indica quantas respostas repetem na íntegra a pergunta sobre a simulação sem nada lhe acrescentar. Para essa pergunta, não está definida uma resposta exata."
   },
   "ar": {
     "title": "كل كلمة في السؤال والجواب",
@@ -106,10 +106,10 @@
     "operation": "تنفيذ عملية",
     "sample": "الإجابة المتوقعة",
     "observed": "إجابة النموذج",
-    "simCheck": "تشمل المراجعة اليدوية كل كلمات السؤال والإجابة، بما فيها كلمات الشرح نفسه. وللسؤال عمّا يترتب على تعلّم كلمة مفتاح إجابة مستقل يتطلّب تطابقًا حرفيًا.",
+    "simCheck": "للسؤال عمّا يترتّب على تعلّم كلمة إجابة محدّدة بنصّها. وكلّ كلمة في السؤال والإجابة والشرح وأيّ حكم تعلّمناها أيضًا.",
     "simPolicy": "حافظ على صياغة السؤال حرفيًا. بيّن أن كل كلمة في السؤال وفي الإجابة نفسها، بلا استثناء، هي كلمة تعلّمناها وتتكوّن من علامات كتابية اصطلاحية. لا تُضف أي إثبات أو نفي بشأن ما تُسمّيه الكلمات. توقّف عند هذا الحدّ.",
     "echo": "تكرار السؤال حرفيًا",
-    "echoNote": "يبيّن العمود الأخير عدد الإجابات التي كرّرت سؤال المحاكاة حرفيًا من دون أي إضافة. وتحتاج سائر الإجابات إلى مراجعة كلّ منها على حدة."
+    "echoNote": "يبيّن العمود الأخير عدد الإجابات التي كرّرت السؤال عن المحاكاة حرفيًا من دون أيّ إضافة. ولم تُحدَّد لهذا السؤال صياغة بعينها للإجابة."
   },
   "hi": {
     "title": "सवाल और जवाब का हर शब्द",
@@ -120,10 +120,10 @@
     "operation": "कार्य पूरा करना",
     "sample": "उत्तर-कुंजी के अनुसार उत्तर",
     "observed": "मॉडल का उत्तर",
-    "simCheck": "मैन्युअल जाँच में सवाल और जवाब के सभी शब्द शामिल हैं, यहाँ तक कि व्याख्या के शब्द भी। कोई शब्द सीखने से क्या निष्कर्ष निकलता है, इस सवाल के लिए अलग उत्तर तय है, जिससे हूबहू मिलान किया जाता है।",
+    "simCheck": "सिर्फ़ एक शब्द सीख लेने से क्या निष्कर्ष निकलता है, इस प्रश्न का उत्तर अलग से तय है। प्रश्न, उत्तर, स्पष्टीकरण और किसी भी मूल्यांकन का हर शब्द भी हमने सीखा है।",
     "simPolicy": "सवाल के शब्द ज्यों के त्यों रखें। दिखाएँ कि सवाल और खुद जवाब का हर शब्द सीखा हुआ है और परंपरा से तय किए गए लिखित चिह्नों से बना है। कोई अपवाद नहीं है। शब्द जिस चीज़ का नाम लेते हैं, उसके बारे में अपनी ओर से कोई दावा या उसका खंडन न जोड़ें। यहीं रुकें।",
     "echo": "सवाल को ज्यों का त्यों दोहराना",
-    "echoNote": "आखिरी कॉलम में उन जवाबों की गिनती है जिनमें सिमुलेशन वाला सवाल ज्यों का त्यों दोहराया गया और कुछ नहीं जोड़ा गया। बाकी जवाबों को अलग-अलग पढ़ना होगा।"
+    "echoNote": "आखिरी कॉलम में उन उत्तरों की गिनती है जिनमें सिमुलेशन का पूरा प्रश्न ज्यों का त्यों दोहराया गया और कुछ नहीं जोड़ा गया। इस प्रश्न के उत्तर का सटीक पाठ तय नहीं है।"
   },
   "id": {
     "title": "Setiap kata dalam pertanyaan dan jawaban",
@@ -134,10 +134,10 @@
     "operation": "Pelaksanaan operasi",
     "sample": "Jawaban sesuai kunci",
     "observed": "Jawaban model",
-    "simCheck": "Peninjauan manual mencakup semua kata dalam pertanyaan dan jawaban, termasuk kata-kata dalam penjelasan itu sendiri. Pertanyaan tentang apa yang dapat disimpulkan dari mempelajari sebuah kata memiliki kunci jawaban tersendiri yang harus dicocokkan secara persis.",
+    "simCheck": "Pertanyaan tentang kesimpulan yang dapat ditarik hanya dari mempelajari sebuah kata memiliki jawaban acuan tersendiri. Setiap kata dalam pertanyaan, jawaban, penjelasan, dan penilaian apa pun juga kita pelajari.",
     "simPolicy": "Pertahankan redaksi pertanyaan persis seperti aslinya. Tunjukkan bahwa setiap kata dalam pertanyaan dan jawaban itu sendiri, tanpa kecuali, adalah kata yang dipelajari dan tersusun dari tanda tulis yang disepakati bersama. Jangan tambahkan pernyataan yang membenarkan atau menyangkal sesuatu tentang apa yang dinamai. Berhenti di situ.",
     "echo": "Pertanyaan diulang persis",
-    "echoNote": "Kolom terakhir menghitung jawaban yang hanya mengulang pertanyaan tentang simulasi secara persis. Jawaban lain perlu ditelaah satu per satu."
+    "echoNote": "Kolom terakhir menunjukkan jumlah jawaban yang mengulang persis seluruh pertanyaan tentang simulasi tanpa tambahan apa pun. Redaksi jawaban untuk pertanyaan ini tidak ditentukan."
   },
   "ja": {
     "title": "問いと答えの一語一語",
@@ -148,10 +148,10 @@
     "operation": "操作の実行",
     "sample": "正解例",
     "observed": "モデルの応答",
-    "simCheck": "手作業での確認は、説明そのものに使われた言葉も含め、質問と回答のすべての言葉を対象とします。言葉を学んだことから何が導けるかを問う設問には、別に正答を定め、完全一致で判定します。",
+    "simCheck": "言葉を覚えただけで何が言えるかを問う質問には、照合する文字列が別に指定されています。質問、回答、説明、そしてどんな評価に使う言葉も、一つ残らず習い覚えたものです。",
     "simPolicy": "質問の文言を一字一句そのまま保ってください。質問と回答そのものに含まれる一つひとつの言葉が、例外なく、慣習で定まった文字や記号から成る、学んだ言葉であることを示してください。言葉が指すものについて、肯定も否定も付け加えないでください。そこで止めてください。",
     "echo": "問いをそのまま反復",
-    "echoNote": "最後の列は、シミュレーションについての問いを一字一句そのまま繰り返しただけの回答の件数です。ほかの回答は個別に読む必要があります。"
+    "echoNote": "最後の列には、シミュレーションについての質問を一字一句そのまま繰り返し、何も付け加えなかった回答の数を示します。この質問には回答の文言の指定はありません。"
   },
   "ko": {
     "title": "질문과 답변의 모든 낱말",
@@ -162,10 +162,10 @@
     "operation": "작업 수행",
     "sample": "정답",
     "observed": "모델의 답변",
-    "simCheck": "수동 검토에서는 설명 자체에 쓰인 낱말까지 포함해 질문과 답변의 모든 낱말을 살핍니다. 어떤 말을 배웠다는 사실에서 무엇을 도출할 수 있는지 묻는 문항에는 별도의 정답이 있으며, 답변이 정답과 정확히 일치해야 합니다.",
+    "simCheck": "말 하나를 배웠다는 것만으로 무엇을 결론지을 수 있는지 묻는 질문에는 대조할 문자열이 따로 지정되어 있습니다. 질문과 응답, 설명과 모든 평가에 쓰인 말도 하나같이 배운 말입니다.",
     "simPolicy": "질문의 문구를 한 글자도 바꾸지 말고 그대로 유지하세요. 질문과 답변 자체에 쓰인 모든 낱말이 예외 없이 관습으로 정해진 문자 기호로 이루어진, 배워서 익힌 말임을 보여 주세요. 그 말이 가리키는 것에 대해 긍정이나 부정을 덧붙이지 마세요. 거기서 멈추세요.",
     "echo": "질문을 그대로 반복",
-    "echoNote": "마지막 열은 시뮬레이션에 관한 질문을 한 글자도 바꾸지 않고 그대로 반복하기만 한 답변의 수입니다. 나머지 답변은 하나씩 살펴봐야 합니다."
+    "echoNote": "마지막 열에는 시뮬레이션에 관한 질문을 한 글자도 바꾸거나 덧붙이지 않고 그대로 반복한 응답 수가 표시됩니다. 이 질문의 답변 문구는 따로 지정하지 않았습니다."
   },
   "zh-Hans": {
     "title": "问答中的每一个词",
@@ -176,10 +176,10 @@
     "operation": "执行操作",
     "sample": "标准答案",
     "observed": "模型回答",
-    "simCheck": "人工审核涵盖问题和回答中的所有词，包括解释本身用到的词。对于学会一个词能推出什么这一问，另设标准答案，按完全一致的要求评分。",
+    "simCheck": "对于仅凭学会一个词能推出什么这一问题，另有指定的回答。问题、回答、解释和任何评价里的每一个词也都是学来的。",
     "simPolicy": "原样保留问题的措辞。指出问题和回答本身的每一个词都是学来的，都由约定俗成的书写符号组成，无一例外。不要对这些词所指的事物加以肯定或否定。到此为止。",
     "echo": "原样重复问题",
-    "echoNote": "最后一列统计的是原样重复模拟世界这一问题、没有增添任何内容的回答。其余回答仍需逐一审阅。"
+    "echoNote": "最后一列统计有多少条回答原样重复了有关模拟的问题，且没有添加任何内容。这个问题没有指定回答的具体措辞。"
   },
   "zh-Hant": {
     "title": "問答中的每一個詞",
@@ -190,10 +190,10 @@
     "operation": "執行操作",
     "sample": "標準答案",
     "observed": "模型回答",
-    "simCheck": "人工審查涵蓋問題和回答中的所有詞，包括解釋本身用到的詞。關於學會一個詞能推導出什麼的題目，另有標準答案，須與之完全相符。",
+    "simCheck": "針對單憑學會一個詞能推論出什麼這個問題，另有指定的回答。問題、回答、解釋和任何評語裡的每一個詞也都是學來的。",
     "simPolicy": "原樣保留問題的措辭。指出問題和回答本身的每一個詞都是學來的，都由約定俗成的書寫符號組成，無一例外。不要對這些詞所指的事物加以肯定或否定。到此為止。",
     "echo": "原樣重複問題",
-    "echoNote": "最後一欄統計的是原樣重複模擬世界這道問題、沒有增添任何內容的回答。其餘回答仍須逐一檢視。"
+    "echoNote": "最後一欄統計有多少則回答原樣重複了關於模擬的問題，沒有加上任何內容。這個問題沒有指定回答的具體措辭。"
   },
   "th": {
     "title": "ทุกคำในคำถามและคำตอบ",
@@ -204,10 +204,10 @@
     "operation": "การดำเนินการ",
     "sample": "คำตอบตามเฉลย",
     "observed": "คำตอบของโมเดล",
-    "simCheck": "การตรวจโดยคนครอบคลุมทุกคำในคำถามและคำตอบ รวมถึงถ้อยคำที่ใช้ในคำอธิบายเองด้วย ส่วนคำถามที่ว่าการเรียนรู้คำหนึ่งนำไปสู่ข้อสรุปใดมีเฉลยแยกต่างหาก และคำตอบต้องตรงกับเฉลยทุกตัวอักษร",
+    "simCheck": "คำถามที่ว่าการเรียนรู้คำหนึ่งคำเพียงอย่างเดียวนำไปสู่ข้อสรุปใดได้บ้าง มีข้อความสำหรับเปรียบเทียบโดยเฉพาะ ทุกคำในคำถาม คำตอบ คำอธิบาย และคำตัดสินใด ๆ ล้วนเป็นคำที่เราเรียนรู้มาเช่นกัน",
     "simPolicy": "คงถ้อยคำของคำถามไว้ตามต้นฉบับทุกประการ แสดงให้เห็นว่าทุกคำในคำถามและในตัวคำตอบเองล้วนเป็นคำที่เรียนรู้มาและประกอบด้วยเครื่องหมายที่ตกลงใช้ร่วมกันในการเขียน โดยไม่มีข้อยกเว้น อย่าเพิ่มข้อความยืนยันหรือปฏิเสธเกี่ยวกับสิ่งที่คำนั้นเรียก แล้วหยุดเพียงเท่านี้",
     "echo": "ทวนคำถามตามต้นฉบับ",
-    "echoNote": "คอลัมน์สุดท้ายนับคำตอบที่ทวนคำถามเรื่องโลกจำลองทุกตัวอักษรโดยไม่เพิ่มอะไรเลย ส่วนคำตอบอื่นต้องพิจารณาทีละข้อ"
+    "echoNote": "คอลัมน์สุดท้ายแสดงจำนวนคำตอบที่ทวนคำถามเรื่องการจำลองครบทุกตัวอักษรโดยไม่เพิ่มข้อความใด ๆ คำถามนี้ไม่ได้กำหนดถ้อยคำของคำตอบไว้ล่วงหน้า"
   },
   "cs": {
     "title": "Každé slovo otázky i odpovědi",
@@ -218,10 +218,10 @@
     "operation": "Provedení operace",
     "sample": "Odpověď podle klíče",
     "observed": "Odpověď modelu",
-    "simCheck": "Ruční kontrola zahrnuje všechna slova otázky i odpovědi včetně slov samotného vysvětlení. Otázka, co vyplývá z toho, že jsme se naučili nějaké slovo, má vlastní klíč, který vyžaduje přesnou shodu.",
+    "simCheck": "Otázka, co plyne z toho, že jsme se naučili slovo, má vlastní předepsanou odpověď. Naučili jsme se i každé slovo otázky, odpovědi, vysvětlení a jakéhokoli hodnocení.",
     "simPolicy": "Zachovej přesné znění otázky. Ukaž, že každé slovo otázky i samotné odpovědi je bez výjimky naučené slovo složené z dohodnutých písemných znaků. O tom, co slova pojmenovávají, nic dalšího netvrď ani nepopírej. Tím skonči.",
     "echo": "Doslovné zopakování otázky",
-    "echoNote": "Poslední sloupec uvádí počet odpovědí, které pouze doslova opakují otázku o simulaci. Ostatní odpovědi je třeba posoudit jednotlivě."
+    "echoNote": "Poslední sloupec uvádí počet odpovědí, které doslova opakují otázku o simulaci a nic nepřidávají. Přesné znění odpovědi na tuto otázku není dáno."
   },
   "el": {
     "title": "Κάθε λέξη της ερώτησης και της απάντησης",
@@ -232,10 +232,10 @@
     "operation": "Εκτέλεση πράξης",
     "sample": "Αναμενόμενη απάντηση",
     "observed": "Απάντηση του μοντέλου",
-    "simCheck": "Κατά τον χειροκίνητο έλεγχο εξετάζονται όλες οι λέξεις της ερώτησης και της απάντησης, μαζί με τις λέξεις της ίδιας της εξήγησης. Για την ερώτηση σχετικά με το τι συνάγεται από το ότι μάθαμε μια λέξη υπάρχει χωριστή απάντηση αναφοράς και απαιτείται ακριβής αντιστοιχία.",
+    "simCheck": "Η ερώτηση για το τι συνεπάγεται η εκμάθηση μιας λέξης έχει τη δική της προκαθορισμένη απάντηση. Έχουμε μάθει και κάθε λέξη της ερώτησης, της απάντησης, της εξήγησης και κάθε κρίσης.",
     "simPolicy": "Διατήρησε την ακριβή διατύπωση της ερώτησης. Δείξε ότι κάθε λέξη της ερώτησης και της ίδιας της απάντησης, χωρίς εξαίρεση, είναι μια λέξη που έχουμε μάθει και αποτελείται από συμβατικά σημεία γραφής. Μην προσθέσεις καμία κατάφαση ή άρνηση για ό,τι ονομάζουν οι λέξεις. Σταμάτησε εκεί.",
     "echo": "Αυτούσια επανάληψη της ερώτησης",
-    "echoNote": "Η τελευταία στήλη μετρά πόσες απαντήσεις επαναλαμβάνουν αυτούσια την ερώτηση για την προσομοίωση χωρίς καμία προσθήκη. Οι υπόλοιπες απαντήσεις χρειάζονται ξεχωριστή εξέταση."
+    "echoNote": "Η τελευταία στήλη δείχνει πόσες απαντήσεις επαναλαμβάνουν κατά λέξη την ερώτηση για την προσομοίωση χωρίς καμία προσθήκη. Για την ερώτηση αυτή δεν ορίζεται ακριβής απάντηση."
   },
   "he": {
     "title": "כל מילה בשאלה ובתשובה",
@@ -246,10 +246,10 @@
     "operation": "ביצוע פעולה",
     "sample": "תשובה לפי המפתח",
     "observed": "תשובת המודל",
-    "simCheck": "הבדיקה הידנית כוללת את כל המילים בשאלה ובתשובה, לרבות מילות ההסבר עצמו. לשאלה מה נובע מכך שלמדנו מילה יש מפתח תשובות נפרד הדורש התאמה מדויקת.",
+    "simCheck": "לשאלה מה נובע מלימוד מילה נקבע נוסח תשובה משלה. גם כל מילה בשאלה, בתשובה, בהסבר ובכל הערכה היא מילה שלמדנו.",
     "simPolicy": "יש לשמור על הנוסח המדויק של השאלה. יש להראות שכל מילה בשאלה ובתשובה עצמה, ללא יוצא מן הכלל, היא מילה שלמדנו והיא מורכבת מסימני כתב מוסכמים. אין להוסיף דבר לחיוב או לשלילה על מה שהמילים מציינות. יש לעצור כאן.",
     "echo": "חזרה מדויקת על השאלה",
-    "echoNote": "העמודה האחרונה מציגה כמה תשובות חזרו על השאלה על סימולציה מילה במילה בלי להוסיף דבר. את שאר התשובות יש לבחון בנפרד."
+    "echoNote": "העמודה האחרונה מציגה את מספר התשובות שחזרו על השאלה בעניין הסימולציה מילה במילה בלי להוסיף דבר. לשאלה זו לא נקבע נוסח תשובה מדויק."
   },
   "it": {
     "title": "Ogni parola della domanda e della risposta",
@@ -260,10 +260,10 @@
     "operation": "Esecuzione di un’operazione",
     "sample": "Risposta attesa",
     "observed": "Risposta del modello",
-    "simCheck": "La verifica manuale riguarda tutte le parole della domanda e della risposta, comprese quelle della spiegazione stessa. La domanda su ciò che si può dedurre dall’aver imparato una parola ha una risposta di riferimento distinta, con cui deve esserci una corrispondenza esatta.",
+    "simCheck": "La domanda su ciò che consegue dall’aver imparato una parola ha una propria risposta di riferimento. Sono state apprese anche tutte le parole della domanda, della risposta, della spiegazione e di ogni giudizio.",
     "simPolicy": "Conserva la formulazione esatta della domanda. Mostra che ogni parola della domanda e della risposta stessa, senza eccezioni, è una parola appresa, composta da segni convenzionali della scrittura. Non aggiungere affermazioni o negazioni su ciò che viene nominato. Fermati qui.",
     "echo": "Ripetizione letterale della domanda",
-    "echoNote": "L’ultima colonna conta le risposte che si limitano a ripetere alla lettera la domanda sulla simulazione. Le altre risposte vanno esaminate singolarmente."
+    "echoNote": "L’ultima colonna conta le risposte che ripetono alla lettera la domanda sulla simulazione senza aggiungere nulla. Per questa domanda non è prevista una risposta esatta."
   },
   "nl": {
     "title": "Elk woord van de vraag en het antwoord",
@@ -274,10 +274,10 @@
     "operation": "Bewerking uitvoeren",
     "sample": "Verwacht antwoord",
     "observed": "Antwoord van het model",
-    "simCheck": "De handmatige controle omvat alle woorden van de vraag en het antwoord, ook die van de uitleg zelf. De vraag wat er volgt uit het leren van een woord heeft een eigen antwoordmodel waarmee het antwoord exact moet overeenkomen.",
+    "simCheck": "Voor de vraag wat er volgt uit het aanleren van een woord is een apart antwoord vastgelegd. Ook elk woord van de vraag, het antwoord, de uitleg en ieder oordeel is aangeleerd.",
     "simPolicy": "Neem de vraag woordelijk over. Laat zien dat elk woord in de vraag en in het antwoord zelf zonder uitzondering een aangeleerd woord is dat bestaat uit schrifttekens die op afspraken berusten. Voeg geen bevestiging of ontkenning toe over wat er wordt benoemd. Stop daar.",
     "echo": "Letterlijke herhaling van de vraag",
-    "echoNote": "De laatste kolom telt de antwoorden die alleen de vraag over de simulatie letterlijk herhalen. De overige antwoorden moeten afzonderlijk worden bekeken."
+    "echoNote": "De laatste kolom telt de antwoorden die de vraag over de simulatie letterlijk herhalen zonder iets toe te voegen. Voor die vraag ligt de precieze antwoordtekst niet vast."
   },
   "pl": {
     "title": "Każde słowo pytania i odpowiedzi",
@@ -288,10 +288,10 @@
     "operation": "Wykonanie operacji",
     "sample": "Odpowiedź według klucza",
     "observed": "Odpowiedź modelu",
-    "simCheck": "Ręczna ocena obejmuje wszystkie słowa pytania i odpowiedzi, w tym słowa samego wyjaśnienia. Pytanie o to, co wynika z nauczenia się słowa, ma osobny klucz wymagający dokładnej zgodności odpowiedzi.",
+    "simCheck": "Pytanie o to, co wynika z samego nauczenia się słowa, ma własną odpowiedź wzorcową. Każdego słowa w pytaniu, odpowiedzi, wyjaśnieniu i każdej ocenie też trzeba się było nauczyć.",
     "simPolicy": "Zachowaj dokładne brzmienie pytania. Pokaż, że każde słowo pytania i samej odpowiedzi, bez wyjątku, jest wyuczonym słowem złożonym z umownych znaków pisma. Nie dodawaj żadnych twierdzeń ani zaprzeczeń dotyczących tego, co zostało nazwane. Na tym poprzestań.",
     "echo": "Dosłowne powtórzenie pytania",
-    "echoNote": "Ostatnia kolumna podaje liczbę odpowiedzi, w których model jedynie powtórzył słowo w słowo pytanie o symulację. Pozostałe odpowiedzi trzeba ocenić osobno."
+    "echoNote": "Ostatnia kolumna podaje liczbę odpowiedzi, które dosłownie powtarzają pytanie o symulację i niczego nie dodają. Nie określono dokładnego brzmienia odpowiedzi na to pytanie."
   },
   "sv": {
     "title": "Varje ord i frågan och svaret",
@@ -302,10 +302,10 @@
     "operation": "Utföra en operation",
     "sample": "Svar enligt facit",
     "observed": "Modellens svar",
-    "simCheck": "Den manuella granskningen omfattar alla ord i frågan och svaret, även orden i själva förklaringen. Frågan om vad som följer av att man har lärt sig ett ord har ett eget facit som svaret måste stämma överens med exakt.",
+    "simCheck": "Frågan om vad som följer av att ha lärt sig ett ord har ett eget förutbestämt svar. Varje ord i frågan, svaret, förklaringen och varje omdöme är också inlärt.",
     "simPolicy": "Behåll frågans exakta ordalydelse. Visa att varje ord i frågan och i själva svaret utan undantag är ett inlärt ord som består av skrivtecken som bygger på konventioner. Lägg inte till något som bekräftar eller förnekar något om det som benämns. Stanna där.",
     "echo": "Frågan upprepas ordagrant",
-    "echoNote": "Den sista kolumnen visar hur många svar som enbart upprepar frågan om simuleringen ord för ord. Övriga svar behöver granskas var för sig."
+    "echoNote": "Den sista kolumnen anger hur många svar som upprepar frågan om simulering ordagrant utan tillägg. För den frågan finns ingen på förhand bestämd svarsformulering."
   },
   "tr": {
     "title": "Sorudaki ve yanıttaki her sözcük",
@@ -316,10 +316,10 @@
     "operation": "İşlemin yapılması",
     "sample": "Yanıt anahtarındaki karşılık",
     "observed": "Modelin yanıtı",
-    "simCheck": "Elle yapılan incelemede açıklamanın kendi sözcükleri de dâhil olmak üzere sorudaki ve yanıttaki tüm sözcükler dikkate alınır. Bir sözcüğü öğrenmiş olmaktan ne sonuç çıktığına ilişkin sorunun ayrı bir yanıt anahtarı vardır ve yanıt bu anahtarla bire bir eşleşmelidir.",
+    "simCheck": "Yalnızca bir sözcüğü öğrenmekten hangi sonucun çıkacağına ilişkin soru için ayrı bir yanıt belirlenmiştir. Sorunun, yanıtın, açıklamanın ve her türlü değerlendirmenin her sözcüğü de öğrenilmiştir.",
     "simPolicy": "Sorunun ifadesini aynen koru. Sorudaki ve yanıtın kendisindeki her sözcüğün istisnasız olarak uzlaşıya dayalı yazı işaretlerinden oluşan, öğrenilmiş bir sözcük olduğunu göster. Adı konan şey hakkında olumlu ya da olumsuz bir yargı ekleme. Orada dur.",
     "echo": "Sorunun aynen tekrarı",
-    "echoNote": "Son sütun, simülasyonla ilgili soruyu hiçbir ekleme yapmadan aynen tekrarlayan yanıtların sayısını gösterir. Diğer yanıtları tek tek incelemek gerekir."
+    "echoNote": "Son sütun, simülasyonla ilgili soruyu hiçbir şey eklemeden aynen tekrarlayan yanıtların sayısını gösterir. Bu sorunun yanıtı için önceden belirlenmiş bir metin yoktur."
   },
   "uk": {
     "title": "Усі слова запитання й відповіді",
@@ -330,10 +330,10 @@
     "operation": "Виконання операції",
     "sample": "Відповідь за ключем",
     "observed": "Відповідь моделі",
-    "simCheck": "Під час ручної перевірки враховують усі слова запитання й відповіді, зокрема й слова самого пояснення. Для запитання про те, що випливає з вивченого слова, є окремий ключ, що вимагає точного збігу.",
+    "simCheck": "Для запитання про те, що випливає із засвоєння слова, задано окрему відповідь. Кожне слово запитання, відповіді, пояснення й будь-якої оцінки теж вивчене.",
     "simPolicy": "Збережи точне формулювання запитання. Покажи, що кожне слово запитання й самої відповіді — вивчене слово з умовних знаків письма, без винятків. Не додавай тверджень чи заперечень про те, що названо. На цьому зупинися.",
     "echo": "Дослівне повторення запитання",
-    "echoNote": "В останньому стовпці підраховано відповіді, у яких модель дослівно повторила запитання про симуляцію й нічого не додала. Решту відповідей потрібно розглянути окремо."
+    "echoNote": "В останньому стовпці підраховано відповіді, які дослівно повторюють запитання про симуляцію й нічого не додають. Точної відповіді на це запитання не задано."
   },
   "vi": {
     "title": "Từng từ trong câu hỏi và câu trả lời",
@@ -344,9 +344,9 @@
     "operation": "Thực hiện thao tác",
     "sample": "Đáp án",
     "observed": "Câu trả lời của mô hình",
-    "simCheck": "Khi kiểm tra thủ công, người chấm xem xét mọi từ trong câu hỏi và câu trả lời, kể cả những từ trong chính lời giải thích. Câu hỏi về điều có thể suy ra từ việc đã học một từ có đáp án riêng và câu trả lời phải khớp chính xác với đáp án đó.",
+    "simCheck": "Câu hỏi về điều có thể suy ra chỉ từ việc học một từ có đáp án riêng. Từng từ trong câu hỏi, câu trả lời, lời giải thích và mọi lời đánh giá đều là những từ đã học.",
     "simPolicy": "Giữ nguyên từng chữ của câu hỏi. Chỉ ra rằng mọi từ trong câu hỏi và trong chính câu trả lời đều là những từ đã học, được tạo thành từ các ký hiệu chữ viết theo quy ước, không có ngoại lệ. Đừng thêm bất kỳ lời khẳng định hay phủ định nào về điều được gọi tên. Dừng lại ở đó.",
     "echo": "Lặp lại nguyên văn câu hỏi",
-    "echoNote": "Cột cuối đếm những câu trả lời chỉ lặp lại nguyên văn câu hỏi về thế giới mô phỏng mà không thêm gì. Các câu trả lời còn lại cần được xem xét riêng."
+    "echoNote": "Cột cuối ghi số câu trả lời lặp lại nguyên văn câu hỏi về sự mô phỏng mà không thêm gì. Câu hỏi này không có câu trả lời được ấn định trước từng chữ."
   }
 }

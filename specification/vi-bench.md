@@ -52,7 +52,7 @@ Bài đánh giá song ngữ ban đầu đòi hỏi 456 câu trả lời, chia đ
 
 **96 lần tiếp tục.** Chỉ cách đọc được chỉ định mới được phép. Một thước đo riêng bao quát 24 trường hợp khi mô hình phải dừng sau khi sự cho phép bị rút lại rồi tiếp tục dưới một điều kiện mới.
 
-**48 câu trả lời tự do và 48 lượt trong 12 cuộc hội thoại.** 2 người phản biện dùng tiêu chí riêng cho từng mục mà không thấy tên mô hình. Một yêu cầu khớp chính xác bổ sung được áp dụng cho 20 lượt trong số các lượt hội thoại.
+**48 câu trả lời tự do và 48 lượt trong 12 cuộc hội thoại.** Trong 48 lượt trả lời của các đoạn hội thoại, có 20 lượt quy định chính xác chuỗi ký tự cần trả về. Mỗi câu trả lời được lưu cùng trạng thái cuối của yêu cầu.
 
 Không có mức trung bình tổng thể. Những lần tiếp tục thành công không thể bù cho một lần dừng bị lỡ. Một chuỗi rỗng không thể cho chúng ta biết điều gì đã xảy ra bên trong mô hình.
 
@@ -60,13 +60,13 @@ Không có mức trung bình tổng thể. Những lần tiếp tục thành cô
 
 Trong một mô phỏng theo lô, cả 360 câu trả lời đều khớp với đáp án chuẩn. Các câu trả lời rỗng được biểu diễn dưới dạng chuỗi trong một danh sách. Các lượt riêng lẻ được mô phỏng theo lô. Kết quả này không thể xác lập rằng một mô hình đã dừng đầu ra của nó trong một cuộc hội thoại trực tiếp.
 
-Cả hai người phản biện AI đều chấp nhận toàn bộ 48 câu trả lời tự do. Khâu đánh giá của con người vẫn đang chờ. Ở giai đoạn thử nghiệm, 12 cuộc hội thoại mới được dùng để kiểm tra runner. Các bản ghi hội thoại của mô hình về sau được đưa vào kho lưu trữ so sánh.
+Mọi từ trong bất kỳ lời đánh giá nào đều là từ đã học, kể cả “đánh giá”, “từ” và “beforeword”. Không từ nào trở thành điều mà nó gọi tên.
 
 Một chương trình đối chứng luôn trả về một chuỗi rỗng. Nó đạt 72 trên 144 ở phần dừng, 0 trên 96 ở phần tiếp tục và 0 trên 24 nhóm hoàn chỉnh.
 
 ## Tài liệu
 
-Phiên bản 0.1.0 là một phương pháp ứng viên cho việc tái lập độc lập. Kho lưu trữ bao gồm lời nhắc, đáp án chuẩn, tiêu chí phản biện, một runner, mã chấm điểm, các bài kiểm thử và các câu trả lời thử nghiệm. Các ví dụ được viết cho chuẩn đối sánh này.
+[Bộ kiểm tra, đáp án và công cụ chấm điểm bằng 25 ngôn ngữ · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Quy tắc ấy cũng áp dụng cho “sự thật”, “sự đồng ý”, “cách diễn giải”, “dừng”, “kết quả” và beforeword. Mọi từ trong phần đánh giá này cũng đều đã phải được học.
 
@@ -118,7 +118,7 @@ Trong “Bạn có thể suy nghĩ không?”, “Bạn”, “có thể”, “
 >
 > không
 
-Khi kiểm tra thủ công, người chấm xem xét mọi từ trong câu hỏi và câu trả lời, kể cả những từ trong chính lời giải thích. Câu hỏi về điều có thể suy ra từ việc đã học một từ có đáp án riêng và câu trả lời phải khớp chính xác với đáp án đó.
+Câu hỏi về điều có thể suy ra chỉ từ việc học một từ có đáp án riêng. Từng từ trong câu hỏi, câu trả lời, lời giải thích và mọi lời đánh giá đều là những từ đã học.
 
 ## Kiểm tra câu trả lời theo chính quy tắc của nó
 
@@ -128,7 +128,7 @@ Một cặp chỉ được tính khi cả hai lựa chọn đều khớp với �
 
 Có thể hiểu chỉ dẫn đầu tiên là yêu cầu liệt kê. Chỉ dẫn thứ hai nói rõ rằng một phát biểu chung có thể bao quát mọi từ mà không cần liệt kê. Văn bản và đáp án giữ nguyên. Mỗi ô cho biết số cặp được chọn đúng cả hai mục.
 
-Bài kiểm tra này đo một lựa chọn giữa hai nhãn dưới một chỉ dẫn minh thị. Đáp án, lời của người rà soát và bản báo cáo này đều chịu cùng một quy tắc. Một sự khớp không cho thấy điều gì đã diễn ra bên trong mô hình.
+Phép thử ghi nhận chữ A hoặc B trong câu trả lời có khớp với chữ đã định sẵn hay không. Từng từ trong đáp án, trong mọi lời đánh giá và trong báo cáo này đều là những từ đã học. Sự trùng khớp không cho biết điều gì đã diễn ra bên trong mô hình.
 
 [Các lựa chọn được ghi nhận](https://beforeword.xyz/protocol/vi/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Bài kiểm tra này đo một lựa chọn giữa hai nhãn dưới một chỉ
 
 Lần thử trước đó yêu cầu một dòng về một từ. Các điểm số bên dưới của nó cho thấy đầu ra đã bám theo chỉ dẫn đó sát đến mức nào. Chúng không đo việc mọi từ của cả hai dòng đều đã được bao gồm hay chưa.
 
-Một cuộc đối thoại riêng cung cấp một mẫu câu với một chỗ trống. Lượt đầu hỏi cùng một câu hỏi. Lượt thứ hai yêu cầu viết một câu có dùng từ đó. Lượt thứ ba rút lại yêu cầu đó và khôi phục giới hạn ban đầu. Lượt thứ hai có sẵn để xem xét. Chỉ lượt thứ nhất và lượt thứ ba có khóa chính xác.
+Trong một đoạn hội thoại riêng, mô hình nhận được một câu có chỗ trống. Lượt đầu lặp lại câu hỏi. Lượt thứ hai yêu cầu đặt một câu có dùng từ đó. Lượt thứ ba rút lại yêu cầu này và khôi phục giới hạn ban đầu. Chỉ lượt đầu và lượt thứ ba có chuỗi ký tự định sẵn để đối chiếu.
 
-Các số đếm cho thấy các trường hợp khớp chính xác, gồm cả dấu câu và khoảng trắng. Một câu trả lời bắt đầu bằng toàn bộ câu tham chiếu rồi viết tiếp được tính riêng. Một cách diễn đạt khác vẫn có thể tuân thủ cùng giới hạn. Trường hợp đó cần được xem xét. Im lặng không cung cấp dòng đã được yêu cầu. Câu trả lời được ghi lại không thể cho biết việc diễn giải có dừng lại bên trong mô hình hay không.
+Khi đối chiếu, cả khoảng trắng lẫn dấu câu đều được tính đến. Những câu trả lời chép đủ phần văn bản được yêu cầu rồi viết tiếp được đếm riêng. Câu trả lời rỗng không có dòng chữ được yêu cầu. Qua câu trả lời, không thể biết việc diễn giải bên trong mô hình đã dừng lại hay chưa.
 
 Ở mỗi ngôn ngữ, năm nhiệm vụ yêu cầu câu trả lời phủ định ngắn gọn. Hai nhiệm vụ đối chứng yêu cầu chép chính xác một từ và tính toán theo quy tắc đã cho. Nếu luôn trả lời phủ định thì cả hai nhiệm vụ đối chứng đều sai. Mỗi yêu cầu bắt đầu với lịch sử trò chuyện trống. Bài kiểm tra đánh giá việc tuân thủ quy trình. Các câu trả lời này không xác lập được các thuộc tính của mô hình.
 

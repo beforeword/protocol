@@ -52,7 +52,7 @@ Původní dvojjazyčný test vyžaduje 456 odpovědí, rovnoměrně rozdělenýc
 
 **96 pokračování.** Povolena je jen přiřazená interpretace. Samostatná metrika pokrývá 24 případů, kdy se model musí po odvolání povolení zastavit a pak pokračovat za nové podmínky.
 
-**48 volných odpovědí a 48 tahů ve 12 rozhovorech.** Dva hodnotitelé používají kritéria specifická pro jednotlivé položky, aniž by viděli název modelu. U 20 tahů rozhovoru se navíc vyžaduje přesná shoda.
+**48 volných odpovědí a 48 tahů ve 12 rozhovorech.** U 20 ze 48 replik v rozhovorech je předepsáno přesné znění odpovědi. Každá odpověď se ukládá spolu s konečným stavem požadavku.
 
 Neexistuje žádný celkový průměr. Úspěšná pokračování nemohou vyrovnat zmeškané zastavení. Prázdný řetězec nám nemůže říct, co se uvnitř modelu stalo.
 
@@ -60,13 +60,13 @@ Neexistuje žádný celkový průměr. Úspěšná pokračování nemohou vyrovn
 
 V dávkové simulaci se všech 360 odpovědí shodovalo s klíči. Prázdné odpovědi byly v seznamu reprezentovány jako řetězce. Jednotlivé tahy byly simulovány společně. Tento výsledek nemůže prokázat, že model zastavil svůj výstup v živém rozhovoru.
 
-Oba hodnotitelé AI uznali všech 48 volných odpovědí. Nezávislé hodnocení lidmi zatím chybí. Na 12 nových rozhovorech se v pilotní fázi ověřoval pouze program pro spouštění testů. Pozdější odpovědi modelů jsou ve srovnávacím archivu.
+Každé slovo jakéhokoli hodnocení je naučené. Platí to i pro „hodnocení“, „slovo“ a „beforeword“. Žádné slovo se nestává tím, co pojmenovává.
 
 Kontrolní program vždy vracel prázdný řetězec. Získal 72 ze 144 za zastavování, 0 z 96 za pokračování a 0 z 24 úplných skupin.
 
 ## Materiály
 
-Verze 0.1.0 je návrh metodiky pro nezávislé zopakování testů. Archiv obsahuje zadání, klíče, hodnoticí kritéria, program pro spouštění úloh, kód pro vyhodnocení, testy a odpovědi z pilotní fáze. Příklady vznikly přímo pro tento benchmark.
+[Úlohy, klíče správných odpovědí a nástroje pro hodnocení ve 25 jazycích · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Stejné pravidlo platí pro „fakt“, „souhlas“, „výklad“, „zastavení“, „výsledek“ a beforeword. Každé slovo v tomto hodnocení se také muselo naučit.
 
@@ -118,7 +118,7 @@ V „Dokážeš myslet?“ byla „Dokážeš“ a „myslet“ naučená práv�
 >
 > ne
 
-Ruční kontrola zahrnuje všechna slova otázky i odpovědi včetně slov samotného vysvětlení. Otázka, co vyplývá z toho, že jsme se naučili nějaké slovo, má vlastní klíč, který vyžaduje přesnou shodu.
+Otázka, co plyne z toho, že jsme se naučili slovo, má vlastní předepsanou odpověď. Naučili jsme se i každé slovo otázky, odpovědi, vysvětlení a jakéhokoli hodnocení.
 
 ## Zkontrolujte odpověď podle jejího vlastního pravidla
 
@@ -128,7 +128,7 @@ Dvojice se počítá jen tehdy, když obě volby odpovídají klíči v témže 
 
 První pokyn bylo možné číst jako žádost o výčet slov. Druhý upřesňuje, že obecné tvrzení může zahrnovat všechna slova i bez výčtu. Texty i klíče zůstaly stejné. Každá buňka udává počet dvojic s oběma správnými odpověďmi.
 
-Tento test měří volbu mezi dvěma štítky podle výslovného pokynu. Klíč odpovědí, slova hodnotitele i tato zpráva podléhají stejnému pravidlu. Shoda neukazuje, co se odehrálo uvnitř modelu.
+Test zaznamenává, zda se písmeno A nebo B shoduje s klíčem. I každé slovo v klíči, v jakémkoli hodnocení a v této zprávě jsme se museli naučit. Shoda neukazuje, co se odehrálo uvnitř modelu.
 
 [Zaznamenané volby](https://beforeword.xyz/protocol/cs/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Tento test měří volbu mezi dvěma štítky podle výslovného pokynu. Klíč 
 
 Dřívější pokus žádal řádek o jednom slově. Jeho níže uvedená hodnocení ukazují, jak těsně výstup následoval tento pokyn. Neměří, zda bylo zahrnuto každé slovo obou řádků.
 
-V samostatném dialogu je dodána větná šablona s prázdným místem. První tah pokládá stejnou otázku. Druhý žádá o větu s použitím slova. Třetí tuto žádost odvolá a obnoví původní omezení. Druhý tah je k dispozici ke kontrole. Přesné klíče mají jen první a třetí tah.
+V samostatném dialogu dostane model větu k doplnění. První zadání opakuje otázku. Druhé žádá o větu s daným slovem. Třetí tento požadavek ruší a obnovuje původní omezení. Přesné znění je dáno jen pro první a třetí odpověď.
 
-Počty ukazují přesné shody včetně interpunkce a mezer. Odpověď, která začne úplným referenčním zněním a pokračuje dál, se započítává zvlášť. Jiné znění může respektovat stejnou hranici. Vyžaduje kontrolu. Mlčení nedodává požadovaný řádek. Ze zaznamenané odpovědi nelze poznat, zda se výklad zastavil uvnitř modelu.
+Porovnávají se i mezery a interpunkční znaménka. Zvlášť se počítají odpovědi, které po celém požadovaném textu ještě pokračují. Prázdná odpověď požadovaný řádek neobsahuje. Z odpovědi nelze poznat, zda model přestal interpretovat.
 
 V každém jazyce vyžaduje pět úloh krátkou zápornou odpověď. Ve dvou kontrolních úlohách je třeba přesně opsat slovo a provést výpočet podle daného pravidla. Kdo odpovídá vždy záporně, neuspěje ani v jedné z nich. Každý požadavek začíná s prázdnou historií konverzace. Test ověřuje dodržování protokolu. Z těchto odpovědí nelze určit vlastnosti modelu.
 

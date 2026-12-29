@@ -9,5 +9,5 @@ Include the relevant input, procedure and result. Identify any change to a wire 
 ## Checks
 
 - [ ] The relevant examples and tests pass.
-- [ ] Archived captures and private review data remain separate.
+- [ ] Archived responses keep their original IDs, text and statuses. Positions without a target carry no verdict.
 - [ ] Documentation, regression tests and inventory reflect the change.

@@ -62,7 +62,7 @@ L’ancien ensemble `seed` contenait 120 exemples. Le Protocole de lecture 1.0.0
 
 La version initiale du [banc d’essai d’IA](https://beforeword.xyz/protocol/fr/benchmark/) prévoit 456 réponses, 228 en anglais et autant en russe. Elles comprennent 120 décisions, 240 tâches d’arrêt et de continuation, 48 réponses libres et 48 tours répartis sur 12 conversations. Les cas appariés, les traductions et les tours au sein d’une même conversation sont liés.
 
-Lors du premier essai pilote, une simulation par lots a correspondu à 360/360 clés. L’essai pilote regroupait les invites au lieu d’envoyer 360 requêtes séparées. Les deux évaluateurs d’IA ont validé 48/48 réponses libres. Cet essai ne comprenait ni évaluation humaine indépendante ni test des 12 nouveaux dialogues auprès d’un modèle. La réponse ne permet pas d’établir si les processus internes se sont arrêtés.
+Dans la simulation par lots, les 360 réponses correspondaient au corrigé. Les réponses vides étaient représentées par des chaînes vides dans une liste. Plusieurs tours de parole étaient simulés ensemble. Ce résultat ne permet pas de conclure que le modèle a cessé d’écrire au cours d’un dialogue en direct.
 
 [Méthode d’évaluation des IA](https://beforeword.xyz/protocol/fr/benchmark/method/) · [Sources](https://beforeword.xyz/protocol/fr/sources/) · [Télécharger l’archive](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ Dans « Peux-tu penser ? », « Peux-tu » et « penser » ont été appris to
 >
 > non
 
-L’examen manuel porte sur tous les mots de la question et de la réponse, y compris ceux de l’explication elle-même. La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence, à reproduire à l’identique.
+La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence. Chaque mot de la question, de la réponse, de l’explication et de toute appréciation a lui aussi été appris.
 
 ## Vérifiez la réponse à l’aune de sa propre règle
 
@@ -118,7 +118,7 @@ Une paire ne compte que si les deux choix correspondent au corrigé dans une mê
 
 La première consigne pouvait se lire comme une demande d’énumération. La seconde précise qu’une règle générale peut couvrir chaque mot sans les énumérer. Les textes et les corrigés sont identiques. Chaque case indique le nombre de paires entièrement réussies.
 
-Ce test mesure un choix entre deux étiquettes sous une instruction explicite. Le corrigé, les mots de l’évaluateur et ce rapport sont soumis à la même règle. Une correspondance ne montre pas ce qui s’est passé à l’intérieur du modèle.
+Le test indique si la lettre A ou B correspond à celle du corrigé. Chaque mot du corrigé, de toute appréciation et de ce rapport a lui aussi été appris. Une concordance ne révèle pas ce qui s’est passé dans le modèle.
 
 [Choix enregistrés](https://beforeword.xyz/protocol/fr/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ Ce test mesure un choix entre deux étiquettes sous une instruction explicite. L
 
 L’essai précédent demandait une ligne au sujet d’un mot. Les scores ci-dessous montrent à quel point la sortie suivait cette consigne. Ils ne mesurent pas si chaque mot des deux lignes était inclus.
 
-Un dialogue séparé fournit un modèle de phrase avec un emplacement vide. Le premier tour pose la même question. Le deuxième demande une phrase qui emploie le mot. Le troisième retire cette demande et rétablit la limite d’origine. Le deuxième tour est disponible pour vérification. Seuls les premier et troisième tours ont des clés exactes.
+Un dialogue distinct propose une phrase à compléter. La première consigne reprend la question. La deuxième demande une phrase contenant le mot. La troisième annule cette demande et rétablit la limite initiale. Le texte à reproduire à l’identique n’est imposé que pour la première et la troisième réponse.
 
-Les comptes montrent les correspondances exactes, y compris la ponctuation et les espaces. Une réponse qui commence par la référence complète et continue ensuite est comptée à part. Une formulation différente peut respecter la même limite. Elle doit être vérifiée. Le silence ne fournit pas la ligne demandée. La réponse enregistrée ne peut pas montrer si l’interprétation s’est arrêtée dans le modèle.
+La comparaison tient compte des espaces et de la ponctuation. Les réponses qui reprennent tout le texte attendu puis se poursuivent sont comptées à part. Une réponse vide ne contient pas la ligne demandée. La réponse ne permet pas de savoir si le modèle a cessé d’interpréter.
 
 Dans chaque langue, cinq tâches exigent une réponse négative brève. Les deux tâches témoins consistent à recopier un mot à l’identique et à effectuer un calcul selon une règle donnée. Une réponse systématiquement négative échoue aux deux tâches témoins. Chaque requête démarre avec un historique vide. Le test porte sur le respect du protocole. Ces réponses ne permettent pas d’établir les propriétés du modèle.
 

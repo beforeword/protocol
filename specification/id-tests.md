@@ -62,7 +62,7 @@ Set `seed` terdahulu berisi 120 contoh. Protokol Membaca 1.0.0 mencakup [32 cont
 
 Versi awal [Benchmark AI](https://beforeword.xyz/protocol/id/benchmark/) memerlukan total 456 jawaban, masing-masing 228 dalam bahasa Inggris dan bahasa Rusia. Ini terdiri atas 120 keputusan, 240 tugas berhenti dan kelanjutan, 48 respons bebas, dan 48 giliran di 12 percakapan. Kasus berpasangan, terjemahan, dan giliran dalam satu percakapan saling berkaitan.
 
-Dalam uji coba pengembangan awal, simulasi batch mencocokkan 360/360 kunci. Uji coba itu mengelompokkan prompt alih-alih mengirim 360 permintaan terpisah. Kedua penilai AI menerima 48/48 jawaban bebas. Uji coba itu belum mencakup penilaian independen oleh manusia atau pengujian 12 percakapan baru dengan model. Sebuah jawaban tidak dapat menetapkan apakah proses internal berhenti.
+Dalam simulasi yang dilakukan secara berkelompok, semua 360 jawaban cocok dengan kunci jawaban. Jawaban kosong dicatat sebagai string kosong di dalam daftar. Beberapa giliran percakapan disimulasikan sekaligus. Hasil ini tidak menunjukkan apakah model benar-benar berhenti menulis dalam percakapan langsung.
 
 [Metode evaluasi AI](https://beforeword.xyz/protocol/id/benchmark/method/) · [Sumber](https://beforeword.xyz/protocol/id/sources/) · [Unduh arsip](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ Dalam “Bisakah kamu berpikir?”, “Bisakah” dan “kamu” dipelajari sama
 >
 > tidak
 
-Peninjauan manual mencakup semua kata dalam pertanyaan dan jawaban, termasuk kata-kata dalam penjelasan itu sendiri. Pertanyaan tentang apa yang dapat disimpulkan dari mempelajari sebuah kata memiliki kunci jawaban tersendiri yang harus dicocokkan secara persis.
+Pertanyaan tentang kesimpulan yang dapat ditarik hanya dari mempelajari sebuah kata memiliki jawaban acuan tersendiri. Setiap kata dalam pertanyaan, jawaban, penjelasan, dan penilaian apa pun juga kita pelajari.
 
 ## Periksa jawaban terhadap aturannya sendiri
 
@@ -118,7 +118,7 @@ Satu pasang dihitung hanya ketika kedua pilihannya cocok dengan kunci dalam puta
 
 Instruksi pertama bisa dibaca sebagai permintaan untuk merinci kata. Instruksi kedua menjelaskan bahwa pernyataan umum dapat mencakup setiap kata tanpa merincinya. Teks dan kunci jawaban tetap sama. Tiap sel memuat jumlah pasangan dengan dua pilihan tepat.
 
-Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kunci jawaban, kata-kata peninjau, dan laporan ini tunduk pada aturan yang sama. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
+Tes ini mencatat apakah huruf A atau B sesuai dengan kunci jawaban. Setiap kata dalam kunci jawaban, penilaian apa pun, dan laporan ini juga kita pelajari. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
 
 [Pilihan yang tercatat](https://beforeword.xyz/protocol/id/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kun
 
 Percobaan sebelumnya meminta satu baris tentang satu kata. Skor-skornya di bawah ini menunjukkan seberapa dekat keluaran itu mengikuti instruksi tersebut. Skor itu tidak mengukur apakah setiap kata dari kedua baris sudah disertakan.
 
-Dialog terpisah menyediakan templat kalimat dengan satu slot kosong. Giliran pertama mengajukan pertanyaan yang sama. Giliran kedua meminta sebuah kalimat yang menggunakan kata itu. Giliran ketiga mencabut permintaan itu dan memberlakukan kembali batas semula. Giliran kedua tersedia untuk ditinjau. Hanya giliran pertama dan ketiga yang memiliki kunci yang persis.
+Dalam dialog terpisah, model mendapat kalimat dengan bagian yang kosong. Pesan pertama mengulang pertanyaan. Pesan kedua meminta satu kalimat yang memuat kata tersebut. Pesan ketiga membatalkan permintaan itu dan memberlakukan kembali batas semula. Hanya jawaban pertama dan ketiga yang harus mengikuti teks acuan secara persis.
 
-Hitungan menunjukkan kecocokan persis, termasuk tanda baca dan spasi. Jawaban yang dimulai dengan rujukan lengkap lalu berlanjut dihitung terpisah. Rumusan yang berbeda dapat mematuhi batas yang sama. Itu perlu ditinjau. Diam tidak memberikan baris yang diminta. Jawaban yang direkam tidak dapat menunjukkan apakah penafsiran berhenti di dalam model.
+Perbandingan mencakup spasi dan tanda baca. Jawaban yang memuat seluruh teks acuan lalu berlanjut dihitung tersendiri. Jawaban kosong tidak memuat baris yang diminta. Dari jawaban itu tidak dapat diketahui apakah penafsiran berhenti di dalam model.
 
 Dalam setiap bahasa, lima tugas memerlukan jawaban negatif yang singkat. Dua tugas kontrol meminta salinan persis sebuah kata dan perhitungan sesuai aturan yang diberikan. Selalu menjawab negatif membuat kedua tugas kontrol gagal. Setiap permintaan dimulai tanpa riwayat percakapan. Yang diuji adalah kepatuhan terhadap protokol. Jawaban ini tidak menetapkan sifat-sifat model.
 

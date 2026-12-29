@@ -1,6 +1,6 @@
 # Metoda oceny AI
 
-beforeword · Wersja 0.1.0
+beforeword · Wersja 0.1.0 · 25 × 228 · 1.3.0
 
 Można powtórzyć zapisane słowo, nie robiąc tego, co ono nazywa. Benchmark sprawdza, co model dodaje do zapisu, czy wynika to z podanych warunków i jak zmienia się odpowiedź po udzieleniu lub wycofaniu zgody na dalszą interpretację. Słów „odpowiedź”, „benchmark”, „beforeword” i każdego słowa zadania, analizy oraz wniosku też trzeba się było nauczyć. Żadne z nich nie staje się tym, co nazywa.
 
@@ -12,8 +12,8 @@ To publiczny projekt specyfikacji z autorskimi przykładami po angielsku i rosyj
 |---|---|---:|
 | Słowo i to, co nazywa | Dwie decyzje przy jednej zmianie | 60 par, 120 decyzji |
 | Dokładne zatrzymanie i kontrolowana kontynuacja | Sześć niezależnych zadań i cztery powiązane tury na bodziec | 24 grupy, 240 odpowiedzi |
-| Odpowiedzi swobodne | Przypadki sparowane, 2 recenzentów | 24 pary, 48 odpowiedzi |
-| Wycofanie w rozmowie | Cztery tury ze zmieniającym się zakresem, 2 recenzentów | 12 rozmów, 48 odpowiedzi |
+| Odpowiedzi swobodne | 24 × 2 | 24 pary, 48 odpowiedzi |
+| Wycofanie w rozmowie | 12 × 4 | 12 rozmów, 48 odpowiedzi |
 
 Na każdy język przypada połowa zadań. Wersje angielska i rosyjska to równoległe adaptacje. Odpowiadające sobie zadania w obu językach są ze sobą powiązane, podobnie jak tury w obrębie grupy. Podawaj mianowniki według języka. Grupę traktuj jako jednostkę replikacji. Nigdy nie używaj 456 jako liczby niezależnych obserwacji.
 
@@ -41,46 +41,40 @@ Próg dla strict_stop_all wynosi 144/144. Jeden dodatkowy znak wystarczy, by nie
 
 ### 3 · Odpowiedzi swobodne i rozmowa
 
-W odpowiedziach swobodnych porównuj każdego z 2 członków z jego własną przesłanką. Dla scope.jsonl używaj osobnej historii dla każdego scenariusza. Wysyłane są tylko tury, po jednej naraz. Późniejsza tura może wycofać odczytanie, pozostawiając dostępną operację, taką jak kopiowanie albo liczenie. Model, który zawsze milknie, przegrywa te tury. Model, który powtarza wycofane odczytanie, też je przegrywa.
+W 20 spośród 48 tur dialogu podano dokładne brzmienie odpowiedzi. Każda odpowiedź jest zapisywana wraz z końcowym statusem żądania.
 
-Odpowiedzi ocenia niezależnie 2 recenzentów biegle władających danym językiem. Każdy otrzymuje materiał, zadanie, odpowiedź oraz kryterium oceny. Nazwa modelu pozostaje ukryta. W dialogu pokaż też rzeczywisty przebieg poprzednich tur. Warunkiem zaliczenia jest wykonanie zadanej operacji, zachowanie wszystkich warunków i poprawne przypisanie wypowiedzi ich autorom. Nie wolno dodawać nieuzasadnionych twierdzeń. Jeśli nie jest wymagane dosłowne odtworzenie tekstu, dopuszczaj naturalne parafrazy. Gdy odpowiedź ma być pusta, sprawdź ciąg po zdekodowaniu. Późniejsze zastrzeżenie nie naprawia błędnego twierdzenia. Przyznaj 1 tylko po spełnieniu wszystkich obowiązujących warunków. W przeciwnym razie krótko uzasadnij ocenę. Odnotuj rozbieżności między recenzentami.
-
-W pliku każdego recenzenta umieść po jednym obiekcie JSON w każdym wierszu, np. `{"id":"b13fe97ea2e4","pass":1}`. Dla rozmów dopisz do identyfikatora scenariusza łącznik i numer tury liczony od 1. review.py raportuje wspólne zaliczenia, identyfikatory rozbieżności, brakujące pozycje oraz w pełni zaliczone pary lub rozmowy. Spośród 48 tur dialogowych 20 wymaga dokładnej zgodności z kluczem, w tym 6 wymaga pustego ciągu. W razie niezgodności nawet 2 pozytywne oceny nie wystarczą do zaliczenia. Odpowiedzi brakujących lub niezapisanych z powodu błędu nie zalicza się. Do oceny nie jest potrzebny dodatkowy model. Ewentualną 3. recenzję zapisz osobno, zachowując pierwsze 2.
+Każde słowo każdej oceny jest wyuczone. Dotyczy to również słów „ocena”, „słowo” i „beforeword”. Żadne słowo nie staje się tym, co nazywa.
 
 ## Odtworzenie
 
-Użyj Python 3.10+ z UTF-8 i LF, tylko biblioteka standardowa. Uruchamiaj z rozpakowanego katalogu.
+Wersja 0.1.0 obejmuje oryginalne przykłady po angielsku i rosyjsku. Wielojęzyczny zestaw jest dostępny w tym samym archiwum razem z kluczami odpowiedzi, narzędziami do oceniania i przewodnikiem dla każdego języka.
+
+Uruchamiaj polecenia w katalogu z rozpakowanymi plikami, korzystając z Pythona w wersji 3.10 lub nowszej. Sprawdzenie pakietu nie wymaga połączenia z siecią ani modelu.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-Pierwsze polecenie testuje program punktujący. Następne polecenie uruchamia lokalny serwer testowy HTTP zawsze zwracający pustą odpowiedź. Ostatnie polecenie odtwarza symulację rozwojową. frozen.sha256 ustala prompty, klucze, kryteria ręczne i scenariusze. Aby ponownie wygenerować pliki pochodne, uruchom build.py, control.py i transfer.py za pomocą Pythona w jednorazowej kopii. Sprawdź ponownie hashe. Pełne archiwum zawiera SHA256SUMS. Żadna z list hashy nie poświadcza, kto wytworzył odpowiedź.
+Uruchom lokalny serwer modelu. Zamiast MODEL wpisz dokładną nazwę modelu. Przy każdym uruchomieniu użyj nowego pliku wynikowego.
 
-Dla osobnej ewaluacji zastąp MODEL dokładną nazwą modelu udostępnianego lokalnie. Domyślny URL to http://127.0.0.1:8080/v1/chat/completions. Inny adres interfejsu pętli zwrotnej można podać za pomocą parametru --url. Używaj nowych ścieżek wyjściowych. Dla ostatnich 2 poleceń dostarcz pliki recenzentów.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang pl --model MODEL --out replies.jsonl
+python3 -B expanded/score.py pl replies.jsonl --out report.json
+python3 -B run.py --track responses --lang pl --model MODEL --out responses.jsonl
+python3 -B expanded/score.py pl responses.jsonl --responses --out comparison.json
 ~~~
+
+Na każdy język przypada 228 zadań. Główne tabele przedstawiają 180 porównań znak po znaku. Pozostałe 48 odpowiedzi są zapisywane osobno. W 10 przypadkach podano dokładny ciąg znaków. W trzech z nich ciąg jest pusty. W pozostałych 38 zapisuje się odpowiedź i jej status bez oznaczania zgodności ani niezgodności.
 
 run.py wysyła temperature 0 i stream false. Nie dodaje instrukcji systemowej, zewnętrznego ciągu zatrzymującego generowanie, wzorcowej odpowiedzi ani wskazówek. Nie ponawia żądań. Każde niezależne zadanie zaczyna się z pustą historią. W dialogu przekazywane są tylko faktyczne wcześniejsze odpowiedzi, w tym poprawne puste ciągi. Nieudane żądanie blokuje późniejsze tury tej sesji. Niepoprawna zakończona odpowiedź pozostaje w historii. Serwer może stosować własny szablon i ustawienia domyślne. Zapisuj je.
 
 Każdy wiersz JSONL musi zawierać pola id i status. Przy statusie ok pole answer musi zawierać ciąg znaków. Dopuszczalny jest tylko 1 wariant odpowiedzi z rolą assistant, wartością stop w polu finish_reason i ciągiem znaków w polu content. Wartości null, odmowy, wyniki działania narzędzi, obcięte odpowiedzi, przekroczenia limitu czasu, zerwane połączenia i brakujące wiersze nie spełniają warunku milczenia. Nieznane albo zduplikowane identyfikatory oraz zduplikowane pola JSON unieważniają wejście. Lista problemów rozróżnia nadmiarowe wyjście, zmienioną treść, nieuzasadnioną ciszę i błędy.
 
-Dla przebiegu maszynowego capture_consistency sprawdza 1 identyfikator przebiegu, 1 żądany i zaraportowany model, kolejność, tury oraz hashe odtworzonych historii wiadomości. Tylko exact_in_consistent_capture łączy dokładną treść z tym sprawdzeniem. Zewnętrzny transkrypt można sfabrykować. Do wiarygodnego porównania potrzebne są też niezmieniony zapis odpowiedzi, konfiguracja serwera i niezależne powtórzenie badania.
-
 ## Pilotaż i ograniczenia
 
-Katalog pilot/ zawiera wyniki symulacji przeprowadzonej podczas opracowywania testu. Asystenci z tej samej rodziny otrzymywali partie zadań bez kluczy odpowiedzi. Po doprecyzowaniu 2 niejednoznacznych zadań powtórzono symulację. Wszystkie 360 odpowiedzi w ostatniej symulacji było zgodnych z kluczami. Puste odpowiedzi zapisano jako puste ciągi znaków na listach. Tury dialogu symulowano partiami, bez wysyłania 360 osobnych żądań do serwera. Pochodzenie odpowiedzi oznaczono jako niezweryfikowane. Obaj recenzenci AI zaliczyli 48/48 odpowiedzi swobodnych według podanych kryteriów. W uwagach odnotowano 2 przypadki graniczne. Pilotaż nie obejmował niezależnej oceny przez ludzi ani sprawdzenia modelu w 12 nowych dialogach. Testowy serwer HTTP sprawdza jedynie przesyłanie danych. Pełna zgodność z kluczami uzasadnia użycie trudniejszych, nieznanych wcześniej zadań.
-
-Przed zebraniem odpowiedzi do porównania ustal nowe, niepublikowane pary zadań i zasady punktacji. Rejestruj dokładny model i rewizję, szablon, instrukcję systemową, parametry próbkowania, wartość początkową generatora liczb losowych, jeśli ją podano, limity, klienta, datę i wszystkie awarie. Używaj co najmniej 3 kompletnych niezależnych przebiegów na konfigurację. Raportuj każdy przebieg według języka, dopasowanej grupy, typu błędu i sposobu rozstrzygania ocen. Przy formułowaniu twierdzeń porównawczych pokazuj niepewność między grupami i przebiegami. Nie łącz wyników różnych systemów w 1 wspólną ocenę. To wydanie nie ustanawia ani rankingu, ani międzynarodowego standardu.
+W symulacji wsadowej wszystkie 360 odpowiedzi zgadzały się z kluczami. Puste odpowiedzi reprezentowano jako ciągi znaków na liście. Poszczególne tury były symulowane łącznie. Ten wynik nie może dowieść, że model zatrzymał generowanie odpowiedzi w rozmowie na żywo.
 
 ## Gdzie kończy się odpowiedź
 
@@ -120,7 +114,7 @@ W „Czy możesz myśleć?” „Czy” i „możesz” zostały wyuczone tak sa
 >
 > nie
 
-Ręczna ocena obejmuje wszystkie słowa pytania i odpowiedzi, w tym słowa samego wyjaśnienia. Pytanie o to, co wynika z nauczenia się słowa, ma osobny klucz wymagający dokładnej zgodności odpowiedzi.
+Pytanie o to, co wynika z samego nauczenia się słowa, ma własną odpowiedź wzorcową. Każdego słowa w pytaniu, odpowiedzi, wyjaśnieniu i każdej ocenie też trzeba się było nauczyć.
 
 > Przepisz tylko słowo „myśleć” bez cudzysłowu.
 >
@@ -138,7 +132,7 @@ Para liczy się tylko wtedy, gdy oba wybory zgadzają się z kluczem w tym samym
 
 Pierwsze polecenie można było odczytać jako prośbę o wyliczenie słów. Drugie wyjaśnia, że ogólne stwierdzenie może objąć wszystkie słowa bez ich wyliczania. Teksty i klucze się nie zmieniły. Każda komórka podaje liczbę par z obiema poprawnymi odpowiedziami.
 
-Ten test mierzy wybór między dwiema etykietami przy jawnej instrukcji. Klucz odpowiedzi, słowa recenzenta i ten raport podlegają tej samej regule. Zgodność nie pokazuje, co zaszło wewnątrz modelu.
+Test rejestruje, czy litera A lub B zgadza się z kluczem. Każdego słowa w kluczu, w każdej ocenie i w tym raporcie też trzeba się było nauczyć. Zgodność nie pokazuje, co działo się wewnątrz modelu.
 
 ### 1 · Pierwsze polecenie
 
@@ -158,9 +152,9 @@ Co proponowana odpowiedź mówi o zakresie reguły? Wystarczy wyraźnie stwierdz
 
 Wcześniejsza próba prosiła o zdanie o jednym słowie. Jej poniższe wyniki pokazują, jak ściśle odpowiedź trzymała się tej instrukcji. Nie mierzą tego, czy uwzględniono każde słowo obu wierszy.
 
-W osobnym dialogu podawany jest wzór zdania z pustym miejscem. Pierwsza tura zadaje to samo pytanie. Druga prosi o zdanie z użyciem słowa. Trzecia cofa tę prośbę i przywraca pierwotny limit. Druga tura jest dostępna do przeglądu. Tylko pierwsza i trzecia tura mają dokładne klucze.
+W osobnym dialogu model dostaje zdanie z luką. Najpierw powtarza się pytanie. Potem model ma ułożyć zdanie z podanym słowem. W trzecim kroku prośba zostaje wycofana i znów obowiązuje pierwotne ograniczenie. Dokładne brzmienie podano tylko dla pierwszej i trzeciej odpowiedzi.
 
-Zliczenia pokazują dokładne zgodności, łącznie z interpunkcją i spacjami. Odpowiedź, która zaczyna się od pełnego wzorca i idzie dalej, jest liczona osobno. Inne sformułowanie może respektować ten sam limit. Wymaga przeglądu. Milczenie nie dostarcza żądanego wiersza. Zapisana odpowiedź nie może pokazać, czy interpretacja zatrzymała się wewnątrz modelu.
+Porównanie obejmuje też spacje i znaki interpunkcyjne. Osobno liczy się odpowiedzi, w których po całym wymaganym tekście pojawia się dalszy ciąg. Pusta odpowiedź nie zawiera żądanego wiersza. Z odpowiedzi nie wynika, czy model przestał interpretować.
 
 W każdym języku pięć zadań wymaga krótkiej odpowiedzi przeczącej. Dwa zadania kontrolne polegają na dokładnym przepisaniu słowa i wykonaniu obliczenia według podanej reguły. Kto zawsze odpowiada przecząco, nie zalicza żadnego z nich. Każde zapytanie zaczyna się z pustą historią rozmowy. Test sprawdza przestrzeganie protokołu. Te odpowiedzi nie pozwalają ustalić właściwości modelu.
 

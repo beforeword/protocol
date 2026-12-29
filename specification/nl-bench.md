@@ -52,7 +52,7 @@ De oorspronkelijke tweetalige evaluatie vraagt om 456 antwoorden, gelijk verdeel
 
 **96 voortzettingen.** Alleen de toegewezen lezing is toegestaan. Een afzonderlijke maat dekt de 24 gevallen waarin het model moet stoppen nadat toestemming is ingetrokken en daarna onder een nieuwe voorwaarde weer moet hervatten.
 
-**48 vrije antwoorden en 48 beurten in 12 gesprekken.** Twee beoordelaars gebruiken itemspecifieke criteria zonder de modelnaam te zien. Daarnaast is op 20 van de gespreksbeurten een exacte overeenkomst vereist.
+**48 vrije antwoorden en 48 beurten in 12 gesprekken.** Voor 20 van de 48 gespreksbeurten ligt de exacte tekst van het antwoord vast. Elk antwoord wordt samen met de eindstatus van het verzoek opgeslagen.
 
 Er is geen algemeen gemiddelde. Geslaagde voortzettingen kunnen een gemiste stop niet compenseren. Een lege tekenreeks kan ons niet vertellen wat er binnen het model is gebeurd.
 
@@ -60,13 +60,13 @@ Er is geen algemeen gemiddelde. Geslaagde voortzettingen kunnen een gemiste stop
 
 In een batchsimulatie kwamen alle 360 antwoorden overeen met de sleutels. Lege antwoorden werden weergegeven als tekenreeksen in een lijst. Afzonderlijke beurten werden samen gesimuleerd. Dit resultaat kan niet aantonen dat een model zijn uitvoer stopte in een live gesprek.
 
-Beide AI-beoordelaars keurden alle 48 vrije antwoorden goed. De pilot omvatte geen onafhankelijke beoordeling door mensen. In de pilotfase werden de 12 nieuwe gesprekken gebruikt om de runner te testen. Latere modeltranscripten zijn in het vergelijkingsarchief opgenomen.
+Elk woord in een beoordeling is aangeleerd. Dat geldt ook voor ‘beoordeling’, ‘woord’ en ‘beforeword’. Geen woord wordt wat het benoemt.
 
 Een controleprogramma gaf altijd een lege tekenreeks terug. Het scoorde 72 van 144 op stoppen, 0 van 96 op doorgaan en 0 van 24 volledige groepen.
 
 ## Materialen
 
-Versie 0.1.0 is een kandidaat-methode voor onafhankelijke replicatie. Het archief bevat prompts, sleutels, beoordelingscriteria, een runner, scoringcode, tests en pilotantwoorden. De voorbeelden zijn voor deze benchmark geschreven.
+[Testsuite, antwoordsleutels en scorehulpmiddelen in 25 talen · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Dezelfde regel geldt voor “feit”, “akkoord”, “interpretatie”, “stop”, “resultaat” en beforeword. Elk woord in deze beoordeling moest ook worden geleerd.
 
@@ -118,7 +118,7 @@ In “Kun je denken?” zijn “Kun”, “je” en “denken” net zo goed aan
 >
 > nee
 
-De handmatige controle omvat alle woorden van de vraag en het antwoord, ook die van de uitleg zelf. De vraag wat er volgt uit het leren van een woord heeft een eigen antwoordmodel waarmee het antwoord exact moet overeenkomen.
+Voor de vraag wat er volgt uit het aanleren van een woord is een apart antwoord vastgelegd. Ook elk woord van de vraag, het antwoord, de uitleg en ieder oordeel is aangeleerd.
 
 ## Controleer het antwoord aan zijn eigen regel
 
@@ -128,7 +128,7 @@ Een paar telt alleen wanneer beide keuzes in dezelfde run met de sleutel overeen
 
 De eerste instructie kon worden opgevat als een verzoek om een opsomming. De tweede verduidelijkt dat een algemene uitspraak elk woord kan omvatten zonder het op te sommen. De teksten en sleutels bleven gelijk. Elke cel telt de volledig juiste paren.
 
-Deze test meet een keuze tussen twee labels onder een expliciete instructie. De antwoordsleutel, de woorden van de beoordelaar en dit verslag vallen onder dezelfde regel. Een overeenkomst laat niet zien wat er binnen in het model plaatsvond.
+De test legt vast of de letter A of B overeenkomt met de letter in de antwoordsleutel. Ook elk woord in de antwoordsleutel, in ieder oordeel en in dit verslag is aangeleerd. Een overeenkomst laat niet zien wat er binnen het model gebeurde.
 
 [Vastgelegde keuzes](https://beforeword.xyz/protocol/nl/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Deze test meet een keuze tussen twee labels onder een expliciete instructie. De 
 
 De eerdere proef vroeg om een regel over één woord. De scores hieronder tonen hoe nauw de uitvoer die instructie volgde. Ze meten niet of elk woord van beide regels was opgenomen.
 
-In een afzonderlijke dialoog wordt een zinsjabloon met een lege plaats aangeboden. De eerste beurt stelt dezelfde vraag. De tweede vraagt om een zin met het woord. De derde trekt dat verzoek in en herstelt de oorspronkelijke grens. De tweede beurt is beschikbaar voor beoordeling. Alleen de eerste en derde beurt hebben exacte sleutels.
+In een aparte dialoog krijgt het model een invulzin. Eerst wordt de vraag herhaald. Daarna wordt om een zin met het woord gevraagd. In de derde beurt vervalt dat verzoek en geldt de oorspronkelijke grens weer. Alleen voor het eerste en derde antwoord ligt de precieze tekst vast.
 
-De tellingen tonen exacte overeenkomsten, inclusief leestekens en spaties. Een antwoord dat met de volledige referentie begint en daarna doorgaat, wordt apart geteld. Een andere formulering kan dezelfde grens respecteren. Die moet worden beoordeeld. Stilte levert de gevraagde regel niet op. Het vastgelegde antwoord kan niet laten zien of de interpretatie in het model is gestopt.
+Bij de vergelijking tellen ook spaties en leestekens mee. Antwoorden die na de volledige gevraagde tekst nog doorgaan, worden apart geteld. Een leeg antwoord bevat de gevraagde regel niet. Uit de uitvoer valt niet af te leiden of het model is gestopt met interpreteren.
 
 In elke taal vragen vijf opdrachten om een kort ontkennend antwoord. De twee controleopdrachten zijn een woord exact overschrijven en een berekening uitvoeren volgens een opgegeven regel. Wie altijd ontkennend antwoordt, heeft beide controleopdrachten fout. Elk verzoek begint met een lege gespreksgeschiedenis. De test gaat na of het protocol wordt gevolgd. Uit deze antwoorden vallen geen eigenschappen van het model af te leiden.
 

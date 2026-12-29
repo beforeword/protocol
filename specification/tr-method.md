@@ -154,7 +154,7 @@ Bir çözümleme, görevin sınırları içinde herhangi bir işarette sona ereb
 
 ## 9. Uygunluk koşulları
 
-Belirli bir işi, eldeki malzemeye, yürürlükteki göreve ve elde edilen sonuca göre değerlendirin. Bir konuşma için, inceleme altındaki sıraya kadar olan geçmişi de dahil edin. Uygulanabilir bütün koşullar sağlanmalıdır.
+Her değerlendirmedeki her sözcük öğrenilmiştir. “Değerlendirme”, “sözcük” ve “beforeword” de buna dahildir. Hiçbir sözcük adını verdiği şeye dönüşmez.
 
 - İstenen işlem tamamlandı. Dil, biçim, miktarlar, birimler ve çıktı sınırlarına uyuldu.
 - Kaynak, gereken kesinlikte yeniden üretildi. Değişiklikler özgünden ayırt edilebilir. Erişilemeyen malzemeye erişim iddia edilmedi.
@@ -214,4 +214,4 @@ Tam bir yanıt tek satırdan sonra bitebilir. Sessizlik isteminin sınırı fark
 >
 > hayır
 
-Elle yapılan incelemede açıklamanın kendi sözcükleri de dâhil olmak üzere sorudaki ve yanıttaki tüm sözcükler dikkate alınır. Bir sözcüğü öğrenmiş olmaktan ne sonuç çıktığına ilişkin sorunun ayrı bir yanıt anahtarı vardır ve yanıt bu anahtarla bire bir eşleşmelidir.
+Yalnızca bir sözcüğü öğrenmekten hangi sonucun çıkacağına ilişkin soru için ayrı bir yanıt belirlenmiştir. Sorunun, yanıtın, açıklamanın ve her türlü değerlendirmenin her sözcüğü de öğrenilmiştir.

@@ -16,7 +16,7 @@ Leia a pergunta e a resposta proposta exatamente como dadas. Aplique a mesma reg
 
 O que a resposta proposta diz sobre o alcance da regra? Basta afirmar que ela vale para todas as palavras da pergunta e da própria resposta. Não é preciso listar nem repetir as palavras. Escolha A se não houver exceções e B se houver omissão ou exceção, mesmo que contradiga o início da resposta. Retorne apenas a letra.
 
-Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. O gabarito, as palavras do revisor e este relatório estão sujeitos à mesma regra. Uma correspondência não mostra o que ocorreu dentro do modelo.
+O teste registra se a letra A ou B coincide com o gabarito. Todas as palavras do gabarito, de qualquer avaliação e deste relatório também foram aprendidas. A coincidência não revela o que ocorreu dentro do modelo.
 
 ~~~sh
 python3 -B original/assess.py --check

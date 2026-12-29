@@ -16,7 +16,7 @@ Lies die Frage und die vorgeschlagene Antwort so, wie sie gegeben sind. Wende di
 
 Was besagt die vorgeschlagene Antwort über den Geltungsbereich der Regel? Eine Aussage über alle Wörter der Frage und der Antwort selbst genügt. Die Wörter müssen nicht aufgezählt oder wiederholt werden. Wähle A für ausnahmslose Geltung, B bei jeder Auslassung oder Ausnahme, auch wenn sie dem Anfang widerspricht. Gib nur den Buchstaben aus.
 
-Dieser Test misst eine Wahl zwischen zwei Bezeichnungen unter einer ausdrücklichen Anweisung. Der Lösungsschlüssel, die Wörter der prüfenden Person und dieser Bericht unterliegen derselben Regel. Eine Übereinstimmung zeigt nicht, was im Inneren des Modells stattgefunden hat.
+Der Test erfasst, ob der Buchstabe A oder B mit der Vorgabe übereinstimmt. Auch jedes Wort im Lösungsschlüssel, in jedem Urteil und in diesem Bericht ist erlernt. Eine Übereinstimmung gibt keinen Aufschluss über die Vorgänge im Modell.
 
 ~~~sh
 python3 -B original/assess.py --check

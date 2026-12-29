@@ -51,24 +51,41 @@ def integrity():
         total += len(names)
 
 
+def release():
+    citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    version = re.search(r'^version: "([^"]+)"$', citation, re.MULTILINE)
+    check(version, "Missing release version in CITATION.cff")
+    version = version[1]
+    for name in ("README.md", "README.ru.md"):
+        check(f"**{version}**" in (ROOT / name).read_text(encoding="utf-8"),
+              f"{name} and CITATION.cff disagree")
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    check(f"## {version} · " in changelog, "Missing release notes")
+    if os.getenv("GITHUB_REF_TYPE") == "tag":
+        check(os.getenv("GITHUB_REF_NAME") == version, "Tag and CITATION.cff disagree")
+    print(f"  OK release {version}")
+
+
 def editions():
     langs = json.loads((ROOT / "benchmark/manifest.json").read_bytes())["languages"]
     check(len(set(langs)) == len(langs) == 25, "Edition set changed")
     for lang in langs:
-        paths = [f"{folder}/{lang}.md" for folder in ("guides", "protocol", "benchmark/guides")]
+        paths = [f"{folder}/{lang}.md" for folder in (
+            "guides", "protocol", "benchmark/guides", "results/boundaries/guides", "results/all-words/guides")]
         paths += [f"specification/{lang}-{part}.md" for part in
                   "method spec core cases tests data guard bench benchspec sources".split()]
         for name in paths:
             check((ROOT / name).read_text(encoding="utf-8").strip(), f"Empty {name}")
     for path in ROOT.rglob("*.md"):
-        if set(path.relative_to(ROOT).parts) & {
-                ".git", "node_modules", "target", "local", "reports", "review-work", ".venv"}:
+        rel = path.relative_to(ROOT)
+        if rel.parts[0].endswith("-work") or set(rel.parts) & {
+                ".git", "node_modules", "target", "local", "reports", ".venv"}:
             continue
         for href in re.findall(r"\]\(([^)\s]+)\)", path.read_text(encoding="utf-8")):
             if not href.startswith(("#", "http:", "https:", "mailto:")):
                 dest = (path.parent / href.split("#")[0]).resolve()
                 check(dest.is_relative_to(ROOT) and dest.exists(), f"Broken: {path} -> {href}")
-    print("  OK 25 editions, both guide sets and local Markdown links", flush=True)
+    print("  OK 25 editions, four guide sets and local Markdown links", flush=True)
 
 
 def build():
@@ -88,11 +105,37 @@ def build():
     print("  OK JavaScript and declarations match the TypeScript build")
 
 
+def response_replay():
+    """Check the captured response denominators against the public benchmark definition."""
+    data = json.loads((ROOT / "benchmark/manifest.json").read_bytes())
+    folder = ROOT / "results/comparison"
+    versions = json.loads((folder / "versions.json").read_bytes())
+    check(versions["replay_full"] == data["full"]["version"], "Response replay version differs")
+    profiles = data["full"]["profiles"]["responses"]
+    positions = profiles["free"] + profiles["scope"]
+    check(positions == profiles["exact_string"] + profiles["no_exact_target"] == 48,
+          "Response position count differs")
+    reports = json.loads((folder / "responses.json").read_bytes())
+    coverage = json.loads((folder / "coverage.json").read_bytes())
+    check(reports.keys() == coverage.keys() == {"gpt", "mini"}, "Missing response configuration")
+    for tag, report in reports.items():
+        check(set(report["by_language"]) == set(data["languages"]), f"Response editions differ: {tag}")
+        for lang, counts in report["by_language"].items():
+            check(counts["exact_string"] == profiles["exact_string"]
+                  and counts["no_exact_target"] == profiles["no_exact_target"]
+                  and counts["match"] + counts["different"] + counts["incomplete"] == counts["exact_string"],
+                  f"Target comparison differs: {tag} {lang}")
+        check(sum(coverage[tag]["responses"].values()) == data["full"]["responses"]
+              == positions * len(data["languages"]), f"Response coverage differs: {tag}")
+    print("  OK response targets and capture coverage in all 25 editions")
+
+
 def research():
     for directory, script in [("datasets/signs", "validate.py"), ("datasets/signs", "check-signs.py"),
                               ("research/waves", "verify.py"), ("benchmark", "verify.py"),
-                              ("results/comparison", "aggregate.py"), ("research/review", "test_review.py")]:
+                              ("results/comparison", "aggregate.py")]:
         run(*PY, script, at=directory)
+    response_replay()
     run(*PY, "score.py", "--check", at="results/boundaries")
     run(*PY, "tools/score_words.py", "--check")
     for phase in ("original", "clarified"):
@@ -117,6 +160,7 @@ def main():
     os.environ["CARGO_NET_OFFLINE"] = "true"
     full = args.suite == "full"
     integrity()
+    release()
     editions()
     if args.typescript:
         build()

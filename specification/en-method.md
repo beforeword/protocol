@@ -154,7 +154,7 @@ An analysis can end at any sign within the limits of the task. The last word rem
 
 ## 9. Conditions for conformance
 
-Assess a particular piece of work against the available material, the task in force and the result obtained. For a conversation, include the history up to the turn under review. All applicable conditions must hold.
+Every word of any evaluation is learned. That includes “evaluation”, “word” and “beforeword”. No word becomes what it names.
 
 - The requested operation was completed. The language, format, quantities, units and output boundaries were respected.
 - The source was reproduced to the required precision. Changes are distinguishable from the original. No access to unavailable material was claimed.
@@ -214,4 +214,4 @@ In “Can you think?”, we learned “Can” and “you” just as we learned �
 >
 > no
 
-Manual review covers every word in the question and answer, including the words of the explanation itself. The question about what follows from learning a word has a separate exact answer key.
+The question about what follows from learning a word has its own exact target. Every word in the question, the reply, the explanation and any judgment is learned too.

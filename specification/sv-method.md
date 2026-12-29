@@ -154,7 +154,7 @@ En analys kan sluta vid vilket tecken som helst inom uppgiftens gränser. Det si
 
 ## 9. Villkor för överensstämmelse
 
-Bedöm ett visst arbete mot det tillgängliga materialet, den gällande uppgiften och det resultat som erhölls. För ett samtal, ta med historiken fram till den tur som granskas. Alla tillämpliga villkor måste vara uppfyllda.
+Varje ord i varje bedömning är inlärt. Det gäller även ”bedömning”, ”ord” och ”beforeword”. Inget ord blir det som det benämner.
 
 - Den begärda operationen slutfördes. Språket, formatet, mängderna, enheterna och utmatningens gränser respekterades.
 - Källan återgavs med den precision som krävdes. Ändringar går att skilja från originalet. Ingen åtkomst till otillgängligt material påstods.
@@ -214,4 +214,4 @@ I den exakta frågan ”Kan du tänka?” är ”Kan”, ”du” och ”tänka?
 >
 > nej
 
-Den manuella granskningen omfattar alla ord i frågan och svaret, även orden i själva förklaringen. Frågan om vad som följer av att man har lärt sig ett ord har ett eget facit som svaret måste stämma överens med exakt.
+Frågan om vad som följer av att ha lärt sig ett ord har ett eget förutbestämt svar. Varje ord i frågan, svaret, förklaringen och varje omdöme är också inlärt.

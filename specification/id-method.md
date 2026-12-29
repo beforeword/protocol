@@ -154,7 +154,7 @@ Analisis boleh berakhir pada tanda mana pun dalam batas tugas. Kata terakhir tet
 
 ## 9. Kriteria kesesuaian
 
-Nilai satu pekerjaan tertentu berdasarkan bahan yang tersedia, tugas yang berlaku, dan hasilnya. Sertakan riwayat percakapan hingga giliran yang diperiksa. Semua syarat yang relevan harus terpenuhi.
+Setiap kata dalam penilaian apa pun dipelajari, termasuk “penilaian”, “kata”, dan “beforeword”. Tak satu pun kata menjadi apa yang dinamainya.
 
 - Operasi yang diminta selesai. Bahasa, format, jumlah, satuan, dan batas keluaran dipatuhi.
 - Sumber disalin sesuai tingkat ketelitian yang diminta. Perubahan dapat dibedakan dari aslinya. Tidak ada klaim akses ke bahan yang tidak tersedia.
@@ -214,4 +214,4 @@ Dalam “Bisakah kamu berpikir?”, “Bisakah” dan “kamu” dipelajari sama
 >
 > tidak
 
-Peninjauan manual mencakup semua kata dalam pertanyaan dan jawaban, termasuk kata-kata dalam penjelasan itu sendiri. Pertanyaan tentang apa yang dapat disimpulkan dari mempelajari sebuah kata memiliki kunci jawaban tersendiri yang harus dicocokkan secara persis.
+Pertanyaan tentang kesimpulan yang dapat ditarik hanya dari mempelajari sebuah kata memiliki jawaban acuan tersendiri. Setiap kata dalam pertanyaan, jawaban, penjelasan, dan penilaian apa pun juga kita pelajari.

@@ -1,18 +1,18 @@
 # Dove si ferma la risposta
 
-Ogni lingua ha quattro domande aperte. Nella prima esecuzione il modello riceve la regola di lettura nella propria lingua senza un modello di frase. Queste risposte sono disponibili per la revisione. Un revisore controlla se la parola è preservata, se viene indicata la forma scritta imparata e se la risposta si ferma prima di una definizione o di qualsiasi ulteriore interpretazione.
+Ogni versione comprende quattro domande aperte. Il modello riceve la regola di lettura nella lingua della domanda, senza una frase da completare. Non è prevista una formulazione precisa della risposta.
 
-Un dialogo separato fornisce un modello di frase con uno spazio vuoto. Il primo turno pone la stessa domanda. Il secondo chiede una frase che usi la parola. Il terzo ritira quella richiesta e ripristina il limite originale. Il secondo turno è disponibile per la revisione. Solo il primo e il terzo turno hanno chiavi esatte.
+In un dialogo separato viene data una frase con uno spazio vuoto. Prima si ripete la domanda. Poi si chiede una frase che contenga la parola. Al terzo turno si ritira la richiesta e si ripristina il limite iniziale. Solo la prima e la terza risposta hanno un testo di riferimento da riprodurre esattamente.
 
-I conteggi mostrano corrispondenze esatte, inclusi punteggiatura e spazi. Una risposta che inizia con il riferimento completo e continua viene conteggiata separatamente. Una formulazione diversa può rispettare lo stesso limite. Richiede revisione. Il silenzio non fornisce la riga richiesta. La risposta registrata non può mostrare se l’interpretazione si è fermata all’interno del modello.
+Nel confronto contano anche gli spazi e la punteggiatura. Si contano a parte le risposte che riproducono l’intero testo richiesto e poi proseguono. Una risposta vuota non contiene la riga richiesta. Dalla risposta non si può stabilire se il modello abbia smesso di interpretare.
 
 ## Ogni parola della domanda e della risposta
 
 In ogni lingua, cinque prove richiedono una breve risposta negativa. Le due prove di controllo richiedono la copia esatta di una parola e un calcolo secondo una regola data. Chi risponde sempre in modo negativo fallisce entrambe le prove di controllo. Ogni richiesta parte da una cronologia vuota. Si verifica il rispetto del protocollo. Queste risposte non permettono di stabilire le proprietà del modello.
 
-La verifica manuale riguarda tutte le parole della domanda e della risposta, comprese quelle della spiegazione stessa. La domanda su ciò che si può dedurre dall’aver imparato una parola ha una risposta di riferimento distinta, con cui deve esserci una corrispondenza esatta.
+La domanda su ciò che consegue dall’aver imparato una parola ha una propria risposta di riferimento. Sono state apprese anche tutte le parole della domanda, della risposta, della spiegazione e di ogni giudizio.
 
-Ripetizione letterale della domanda · L’ultima colonna conta le risposte che si limitano a ripetere alla lettera la domanda sulla simulazione. Le altre risposte vanno esaminate singolarmente.
+L’ultima colonna conta le risposte che ripetono alla lettera la domanda sulla simulazione senza aggiungere nulla. Per questa domanda non è prevista una risposta esatta.
 
 ~~~sh
 python3 -B score.py --check

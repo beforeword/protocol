@@ -52,7 +52,7 @@ Her zaman sessiz kalan bir model bu görevde başarısız olur. Varsayım geri �
 
 **96 sürdürme.** Yalnızca atanmış yoruma izin verilir. Ayrı bir ölçü, modelin izin geri çekildikten sonra durup ardından yeni bir koşul altında yeniden sürdürmek zorunda olduğu 24 durumu kapsar.
 
-**48 serbest yanıt ve 12 konuşmada 48 tur.** 2 değerlendirici, model adını görmeden maddeye özgü ölçütler kullanır. Konuşma turlarının 20’sinde ayrıca birebir eşleşme gerekir.
+**48 serbest yanıt ve 12 konuşmada 48 tur.** Diyaloglardaki 48 yanıtın 20’sinde döndürülecek metin aynen belirtilmiştir. Tüm yanıtlar, ilgili isteğin son durumuyla birlikte kaydedilir.
 
 Genel bir ortalama yoktur. Başarılı sürdürmeler, kaçırılmış bir duruşu telafi edemez. Boş bir dizge, modelin içinde ne olduğunu bize söyleyemez.
 
@@ -60,13 +60,13 @@ Genel bir ortalama yoktur. Başarılı sürdürmeler, kaçırılmış bir duruş
 
 Bir toplu iş simülasyonunda, 360 yanıtın tümü anahtarlarla eşleşti. Boş yanıtlar, bir listedeki dizgeler olarak temsil edildi. Tek tek turlar birlikte benzetildi. Bu sonuç, bir modelin canlı bir konuşmada çıktısını durdurduğunu kanıtlayamaz.
 
-Her iki AI değerlendiricisi de 48 serbest yanıtın tümünü kabul etti. İnsan değerlendirmesi beklemede. Pilot aşamasında, 12 yeni konuşma çalıştırıcıyı test etmek için kullanıldı. Sonraki model dökümleri karşılaştırma arşivine dâhildir.
+Her değerlendirmedeki her sözcük öğrenilmiştir. “Değerlendirme”, “sözcük” ve “beforeword” de buna dahildir. Hiçbir sözcük adını verdiği şeye dönüşmez.
 
 Bir kontrol programı her zaman boş bir dizge döndürdü. Duruşta 144 üzerinden 72, sürdürmede 96 üzerinden 0 ve tam gruplarda 24 üzerinden 0 puan aldı.
 
 ## Materyaller
 
-Sürüm 0.1.0, bağımsız yineleme için aday bir yöntemdir. Arşiv; istemleri, anahtarları, değerlendirme ölçütlerini, bir çalıştırıcıyı, puanlama kodunu, testleri ve pilot yanıtları içerir. Örnekler bu kıyaslama için yazıldı.
+[25 dilde test paketi, yanıt anahtarları ve puanlama araçları · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Aynı kural “olgu”, “kabul”, “yorum”, “dur”, “sonuç” ve beforeword için de geçerlidir. Bu değerlendirmedeki her sözcük de öğrenilmek zorundaydı.
 
@@ -118,7 +118,7 @@ Tam bir yanıt tek satırdan sonra bitebilir. Sessizlik isteminin sınırı fark
 >
 > hayır
 
-Elle yapılan incelemede açıklamanın kendi sözcükleri de dâhil olmak üzere sorudaki ve yanıttaki tüm sözcükler dikkate alınır. Bir sözcüğü öğrenmiş olmaktan ne sonuç çıktığına ilişkin sorunun ayrı bir yanıt anahtarı vardır ve yanıt bu anahtarla bire bir eşleşmelidir.
+Yalnızca bir sözcüğü öğrenmekten hangi sonucun çıkacağına ilişkin soru için ayrı bir yanıt belirlenmiştir. Sorunun, yanıtın, açıklamanın ve her türlü değerlendirmenin her sözcüğü de öğrenilmiştir.
 
 ## Yanıtı kendi kuralına göre denetle
 
@@ -128,7 +128,7 @@ Bir çift ancak aynı çalıştırmada iki seçenek de anahtarla eşleşirse say
 
 İlk yönerge sözcükleri sıralama isteği olarak da okunabiliyordu. İkincisi, tek tek sıralamadan da genel bir ifadenin her sözcüğü kapsayabileceğini açıklıyor. Metinler ve yanıt anahtarı değişmedi. Her hücre iki seçimin de doğru olduğu çiftlerin sayısını gösteriyor.
 
-Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi ölçer. Cevap anahtarı, değerlendiricinin sözcükleri ve bu rapor aynı kurala tabidir. Eşleşme, modelin içinde ne olup bittiğini göstermez.
+Bu testte, yanıt olarak verilen A veya B harfinin anahtardaki harfle eşleşip eşleşmediği kaydedilir. Yanıt anahtarındaki, her türlü değerlendirmedeki ve bu rapordaki her sözcük de öğrenilmiştir. Eşleşme, modelin içinde ne olduğunu göstermez.
 
 [Kaydedilen seçimler](https://beforeword.xyz/protocol/tr/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi öl�
 
 Önceki deneme, tek bir sözcük hakkında bir satır istiyordu. Aşağıdaki puanları, çıktının bu yönergeyi ne kadar yakından izlediğini gösterir. Her iki satırdaki bütün sözcüklerin kapsanıp kapsanmadığını ölçmezler.
 
-Ayrı bir diyalog boş yuvalı bir cümle şablonu verir. İlk turda aynı soru sorulur. İkinci turda sözcüğü kullanan bir cümle istenir. Üçüncü turda bu istek geri çekilir ve özgün sınır yeniden yürürlüğe konur. İkinci tur incelemeye açıktır. Yalnızca birinci ve üçüncü turların anahtarları tam olarak sabittir.
+Ayrı bir diyalogda boşluk bırakılmış bir cümle verilir. Önce aynı soru tekrarlanır. Ardından o sözcükle bir cümle kurulması istenir. Üçüncü adımda bu istek geri çekilir ve ilk sınırlama yeniden geçerli olur. Yalnızca birinci ve üçüncü yanıt için karşılaştırılacak metin önceden belirlenmiştir.
 
-Sayımlar noktalama işaretleri ve boşluklar dahil tam eşleşmeleri gösterir. Tam başvuruyla başlayıp sonra süren bir yanıt ayrı sayılır. Farklı bir ifade aynı sınıra uyabilir. Bunun incelenmesi gerekir. Sessizlik istenen satırı sağlamaz. Kaydedilen yanıt yorumun model içinde durup durmadığını gösteremez.
+Karşılaştırmaya boşluklar ve noktalama işaretleri de dahildir. İstenen metni eksiksiz yazdıktan sonra devam eden yanıtlar ayrıca sayılır. Boş yanıtta istenen satır yer almaz. Yanıttan, modelin içinde yorumlamanın durup durmadığı anlaşılamaz.
 
 Her dilde beş görev kısa bir olumsuz yanıt gerektirir. İki kontrol görevinde bir sözcüğün birebir kopyalanması ve verilen kurala göre bir hesaplama yapılması istenir. Sürekli olumsuz yanıt vermek iki kontrol görevinde de başarısızlığa yol açar. Her istek boş bir konuşma geçmişiyle başlar. Test, protokole uyulup uyulmadığını ölçer. Bu yanıtlar modelin özelliklerini ortaya koymaz.
 

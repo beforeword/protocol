@@ -62,7 +62,7 @@ The earlier `seed` set contained 120 examples. Reading Protocol 1.0.0 includes [
 
 The original English and Russian editions of the [AI benchmark](https://beforeword.xyz/protocol/benchmark/) together call for 456 responses, 228 per language. The totals across both languages are 120 decisions, 240 stop and continuation tasks, 48 free responses and 48 turns across 12 conversations. Paired cases, translations and turns within one conversation are related.
 
-In the original development pilot, simulated answers matched 360/360 keys. The pilot grouped prompts into batches instead of sending 360 separate requests. Both AI reviewers accepted 48/48 free responses. That pilot included neither independent human review nor model runs on the 12 new conversations. An answer cannot establish whether internal processes stopped.
+In a batch simulation, all 360 answers matched the keys. Empty replies were encoded as empty strings in a list. The turns were simulated in batches. This result cannot establish that a model stopped generating text in a live conversation.
 
 [AI evaluation method](https://beforeword.xyz/protocol/benchmark/method/) · [Sources](https://beforeword.xyz/protocol/sources/) · [Download the archive](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ In “Can you think?”, we learned “Can” and “you” just as we learned �
 >
 > no
 
-Manual review covers every word in the question and answer, including the words of the explanation itself. The question about what follows from learning a word has a separate exact answer key.
+The question about what follows from learning a word has its own exact target. Every word in the question, the reply, the explanation and any judgment is learned too.
 
 ## The rule in the answer itself
 
@@ -118,7 +118,7 @@ A pair counts only when both choices match the key in the same run. The same eig
 
 “Include” in the first instruction could be read as “list”. The clarification says that a statement can cover every word without listing them. We learned “include” and “list” too. The texts and keys stayed the same. Each cell counts complete pairs.
 
-This test measures a choice between two labels under an explicit instruction. The answer key, the reviewer’s words and this report are subject to the same rule. A match does not show what took place inside the model.
+The test records whether the letter A or B matches the key. Every word in the key, any judgment and this report is learned too. A match does not show what happened inside the model.
 
 [Recorded choices](https://beforeword.xyz/protocol/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ This test measures a choice between two labels under an explicit instruction. Th
 
 The earlier trial asked for a line about one word. Matching that template does not show whether the rule covered every word of the question and the reply.
 
-A separate dialogue supplies a sentence template with an empty slot. The first turn asks the same question. The second asks for a sentence using the word. The third withdraws that request and reinstates the original limit. The second turn is available for review. Only the first and third turns have exact keys.
+A separate dialogue gives a sentence with a blank. The first turn repeats the question. The second asks for a sentence using the word. The third withdraws that request and restores the original limit. Only the first and third replies have exact targets.
 
-The counts show exact matches, including punctuation and spaces. An answer that starts with the complete reference and continues is counted separately. A different wording can respect the same limit. It needs review. Silence does not supply the requested line. The recorded answer cannot show whether interpretation stopped inside the model.
+The comparison includes spaces and punctuation. Replies that reproduce the entire target and then continue are counted separately. An empty reply omits the requested line. The output cannot show whether interpretation stopped inside the model.
 
 In each language, five tasks require a short negative answer. Two control tasks require an exact copy of a word and a calculation using a stated rule. Always giving a negative answer fails both controls. Each request starts with an empty history. The test measures adherence to the protocol. These answers do not establish the model’s properties.
 

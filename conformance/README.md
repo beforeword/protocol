@@ -7,7 +7,7 @@ python3 -I -B tools/verify.py --suite quick
 python3 -I -B tools/verify.py
 ~~~
 
-The quick suite checks the release inventory, seven component inventories, the 25 editions, local Markdown links, JavaScript vectors, the operation gate, reversible changes, host behavior, examples and the independent Python fixture calculation. The full suite adds the original tests, Python oracles, Rust tests, cross-language comparison, structural data, archived studies, the review workflow and score recalculation. A nonzero exit indicates failure. No model or external source is queried.
+The quick suite checks the release inventory, seven component inventories, the 25 editions, local Markdown links, JavaScript vectors, the operation gate, reversible changes, host behavior, examples and the independent Python fixture calculation. The full suite adds the original tests, Python oracles, Rust tests, cross-language comparison, structural data, archived studies, response status counts and exact string comparisons. A nonzero exit indicates failure. No model or external source is queried.
 
 ## Compare the implementations
 
@@ -45,6 +45,6 @@ The compiler version is pinned in [package-lock.json](../core/package-lock.json)
 
 ## Scope
 
-The [release inventory](../SHA256SUMS) covers the tracked project files except itself and GitHub automation and templates. Component manifests describe the original packages. A matching digest shows consistency with that manifest. It does not identify who produced a file. Original source articles, private review assignments and model weights are outside the release.
+The [release inventory](../SHA256SUMS) covers the tracked project files except itself and GitHub automation and templates. Component manifests describe the original packages. A matching digest shows consistency with that manifest. It does not identify who produced a file. Original source articles and model weights are outside the release.
 
 A passing run covers the stated cases. It cannot certify consent, a translation, an internal state or a final meaning. “Pass”, “certify”, “meaning” and every word of this report are learned too.

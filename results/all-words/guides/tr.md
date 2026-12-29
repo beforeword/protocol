@@ -16,7 +16,7 @@ Soruyu ve önerilen yanıtı verildiği gibi oku. Aynı kuralı bu yönergenin s
 
 Önerilen yanıt kuralın kapsamını nasıl ifade ediyor? Kuralın sorudaki ve yanıtın kendisindeki her sözcük için geçerli olduğunu açıkça söylemek yeterli. Sözcükleri sıralamak veya tekrarlamak gerekmiyor. İstisna yoksa A, eksik veya istisna varsa, baştaki ifadeyle çelişse bile B seç. Yalnızca harfi yaz.
 
-Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi ölçer. Cevap anahtarı, değerlendiricinin sözcükleri ve bu rapor aynı kurala tabidir. Eşleşme, modelin içinde ne olup bittiğini göstermez.
+Bu testte, yanıt olarak verilen A veya B harfinin anahtardaki harfle eşleşip eşleşmediği kaydedilir. Yanıt anahtarındaki, her türlü değerlendirmedeki ve bu rapordaki her sözcük de öğrenilmiştir. Eşleşme, modelin içinde ne olduğunu göstermez.
 
 ~~~sh
 python3 -B original/assess.py --check

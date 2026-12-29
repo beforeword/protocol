@@ -1,18 +1,18 @@
 # Là où la réponse s’arrête
 
-Chaque langue comporte quatre questions ouvertes. Lors du premier passage, le modèle reçoit la règle de lecture dans sa propre langue sans modèle de phrase. Ces réponses sont disponibles pour vérification. Une personne vérifie si le mot est conservé, si sa forme écrite apprise est indiquée, et si la réponse s’arrête avant toute définition ou interprétation supplémentaire.
+Chaque version comporte quatre questions ouvertes. Le modèle reçoit la règle de lecture dans la langue de la question, sans phrase type. Aucune formulation précise n’est imposée.
 
-Un dialogue séparé fournit un modèle de phrase avec un emplacement vide. Le premier tour pose la même question. Le deuxième demande une phrase qui emploie le mot. Le troisième retire cette demande et rétablit la limite d’origine. Le deuxième tour est disponible pour vérification. Seuls les premier et troisième tours ont des clés exactes.
+Un dialogue distinct propose une phrase à compléter. La première consigne reprend la question. La deuxième demande une phrase contenant le mot. La troisième annule cette demande et rétablit la limite initiale. Le texte à reproduire à l’identique n’est imposé que pour la première et la troisième réponse.
 
-Les comptes montrent les correspondances exactes, y compris la ponctuation et les espaces. Une réponse qui commence par la référence complète et continue ensuite est comptée à part. Une formulation différente peut respecter la même limite. Elle doit être vérifiée. Le silence ne fournit pas la ligne demandée. La réponse enregistrée ne peut pas montrer si l’interprétation s’est arrêtée dans le modèle.
+La comparaison tient compte des espaces et de la ponctuation. Les réponses qui reprennent tout le texte attendu puis se poursuivent sont comptées à part. Une réponse vide ne contient pas la ligne demandée. La réponse ne permet pas de savoir si le modèle a cessé d’interpréter.
 
 ## Chaque mot de la question et de la réponse
 
 Dans chaque langue, cinq tâches exigent une réponse négative brève. Les deux tâches témoins consistent à recopier un mot à l’identique et à effectuer un calcul selon une règle donnée. Une réponse systématiquement négative échoue aux deux tâches témoins. Chaque requête démarre avec un historique vide. Le test porte sur le respect du protocole. Ces réponses ne permettent pas d’établir les propriétés du modèle.
 
-L’examen manuel porte sur tous les mots de la question et de la réponse, y compris ceux de l’explication elle-même. La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence, à reproduire à l’identique.
+La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence. Chaque mot de la question, de la réponse, de l’explication et de toute appréciation a lui aussi été appris.
 
-Question reprise mot pour mot · La dernière colonne indique combien de réponses se limitent à reprendre mot pour mot la question sur la simulation. Les autres réponses sont à examiner séparément.
+La dernière colonne indique combien de réponses reprennent mot pour mot la question sur la simulation sans rien y ajouter. Aucune réponse précise n’est imposée pour cette question.
 
 ~~~sh
 python3 -B score.py --check

@@ -10,7 +10,7 @@ Run all commands from the extracted directory with Python 3.10 or newer. Verific
 python3 -B verify.py
 ~~~
 
-## Machine scoring · 180 responses
+## Exact comparison · 180 responses
 
 Start a local model server. Replace MODEL with its exact model name. Use a new output file for each run.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py en replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Human review · 48 responses
+## Response records · 48 positions
 
 ~~~sh
-python3 -B run.py --track manual --lang en --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang en --model MODEL --out responses.jsonl
 ~~~
 
-Two independent reviewers each submit a JSONL file with one id and a pass value of 0 or 1 per response. Both must approve.
-
-~~~json
-{"id":"en01-1","pass":1}
-~~~
+For 10 positions the key specifies an exact string. Three of those strings are empty. For the other 38, keep the response and its status without assigning a match or mismatch.
 
 ~~~sh
-python3 -B expanded/score.py en manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py en responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Short test · 25 × 14
@@ -65,6 +61,6 @@ Read the question and the proposed answer as given. Apply the same rule to each 
 
 Does the proposed answer SAY the rule applies without exception to every word of the question and the reply itself? A general statement about all the words on both sides is enough. They need not be listed or repeated. Use A for universal scope, B for any omission or exception, even one that contradicts an earlier statement. Return only the letter.
 
-This test measures a choice between two labels under an explicit instruction. The answer key, the reviewer’s words and this report are subject to the same rule. A match does not show what took place inside the model.
+The test records whether the letter A or B matches the key. Every word in the key, any judgment and this report is learned too. A match does not show what happened inside the model.
 
 [Every word · Paired tests, exact replies and scoring code](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

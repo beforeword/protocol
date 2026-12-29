@@ -16,7 +16,7 @@ Read the question and the proposed answer as given. Apply the same rule to each 
 
 Does the proposed answer SAY the rule applies without exception to every word of the question and the reply itself? A general statement about all the words on both sides is enough. They need not be listed or repeated. Use A for universal scope, B for any omission or exception, even one that contradicts an earlier statement. Return only the letter.
 
-This test measures a choice between two labels under an explicit instruction. The answer key, the reviewer’s words and this report are subject to the same rule. A match does not show what took place inside the model.
+The test records whether the letter A or B matches the key. Every word in the key, any judgment and this report is learned too. A match does not show what happened inside the model.
 
 ~~~sh
 python3 -B original/assess.py --check

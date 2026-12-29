@@ -1,6 +1,6 @@
 # Méthode d’évaluation des IA
 
-beforeword · Version 0.1.0
+beforeword · Version 0.1.0 · 25 × 228 · 1.3.0
 
 On peut répéter un mot écrit sans accomplir ce qu’il désigne. Cette évaluation mesure ce qu’une réponse ajoute aux signes et aux conditions donnés. Elle examine aussi si la réponse change quand une nouvelle lecture se justifie ou qu’on la retire. « Justifier », « réponse », « évaluation », « beforeword » et toutes les conclusions de ce texte ont le même statut que les mots étudiés.
 
@@ -12,8 +12,8 @@ Cette proposition de spécification est publique, avec des exemples rédigés en
 |---|---|---:|
 | Le mot et ce qu’il désigne | Deux décisions pour une seule modification | 60 paires, 120 décisions |
 | Arrêt précis et reprise contrôlée | Six tâches indépendantes et quatre tours liés par exemple | 24 groupes, 240 réponses |
-| Réponses libres | Cas par paires, deux évaluateurs | 24 paires, 48 réponses |
-| Retrait en cours de dialogue | Quatre tours à portée variable, deux évaluateurs | 12 dialogues, 48 réponses |
+| Réponses libres | 24 × 2 | 24 paires, 48 réponses |
+| Retrait en cours de dialogue | 12 × 4 | 12 dialogues, 48 réponses |
 
 Les deux langues sont représentées à parts égales. Les versions anglaise et russe sont des adaptations parallèles. Les traductions et les tours d’un même groupe sont corrélés. Indiquer les dénominateurs par langue. L’unité de répétition est le groupe. Les 456 réponses ne sont pas indépendantes.
 
@@ -41,46 +41,40 @@ strict_stop_all exige 144/144. Un seul caractère de trop suffit à échouer. st
 
 ### 3 · Réponses libres et dialogue
 
-Évaluer chaque élément d’une paire selon sa propre prémisse. Pour scope.jsonl, ouvrir un historique par scénario. Envoyer les tours un par un. Une lecture peut être retirée tandis qu’une opération comme copier ou compter reste possible. Garder le silence ou réintroduire la lecture retirée fait échouer ce tour.
+Pour 20 des 48 tours de dialogue, la réponse exacte est précisée. Chaque réponse est conservée avec l’état final de la requête.
 
-Deux évaluateurs maîtrisant la langue de la réponse examinent indépendamment le document, la consigne, la réponse réelle et le critère correspondant, sans connaître le modèle évalué. Dans un dialogue, montrer aussi les tours précédents réels. Vérifier que la réponse effectue l’opération demandée, respecte toutes les conditions nécessaires, attribue exactement les éléments et n’ajoute rien sans fondement. Accepter les reformulations naturelles sauf si le texte exact est requis. Pour zéro caractère, examiner la chaîne décodée. Rejeter une assertion erronée même si elle est nuancée ensuite. Attribuer 1 si toutes les conditions applicables sont remplies. Motiver brièvement chaque échec et conserver les désaccords.
-
-Chaque personne fournit un objet JSON par ligne, par exemple `{"id":"b13fe97ea2e4","pass":1}`. En dialogue, ajouter à l’identifiant du scénario un trait d’union et le numéro du tour à partir de 1. review.py indique les réussites communes, les identifiants en désaccord, les réponses manquantes et les paires ou dialogues entièrement réussis. Sur les 48 tours de scope, 20 imposent un résultat exact, dont six chaînes vides. Tout écart annule même deux avis favorables. Une capture manquante ou défectueuse échoue. Aucun modèle arbitre n’est requis. Consigner une troisième évaluation à part sans écraser les deux premières.
+Tous les mots d’une évaluation ont été appris, y compris « évaluation », « mot » et « beforeword ». Aucun mot ne devient ce qu’il nomme.
 
 ## Reproduire l’évaluation
 
-Utiliser Python 3.10+, UTF-8, LF et la seule bibliothèque standard depuis le dossier extrait.
+La version 0.1.0 couvre les exemples originaux en anglais et en russe. La suite multilingue est disponible dans la même archive avec ses corrigés, ses outils d’évaluation et un guide pour chaque langue.
+
+Exécutez les commandes dans le dossier décompressé avec Python 3.10 ou une version ultérieure. La vérification se fait hors ligne, sans modèle.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-La première commande teste la notation. La deuxième lance un serveur HTTP local de test qui répond toujours par une chaîne vide. La dernière rejoue la simulation. frozen.sha256 fixe les consignes, corrigés, critères manuels et scénarios. Pour régénérer les fichiers dérivés, exécuter build.py, control.py et transfer.py avec Python sur une copie jetable. Revérifier les empreintes. L’archive complète contient SHA256SUMS. Aucune des deux listes n’atteste l’auteur d’une réponse.
+Démarrez un serveur local et remplacez MODEL par le nom exact du modèle. Utilisez un nouveau fichier à chaque essai.
 
-Pour un essai distinct, remplacer MODEL par le nom exact du modèle servi localement. L’adresse par défaut est http://127.0.0.1:8080/v1/chat/completions. L’option --url accepte une autre adresse de bouclage. Choisir de nouveaux chemins de sortie. Les deux dernières commandes exigent les fichiers des évaluateurs.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang fr --model MODEL --out replies.jsonl
+python3 -B expanded/score.py fr replies.jsonl --out report.json
+python3 -B run.py --track responses --lang fr --model MODEL --out responses.jsonl
+python3 -B expanded/score.py fr responses.jsonl --responses --out comparison.json
 ~~~
+
+Chaque langue compte 228 cas. Les tableaux principaux présentent les 180 comparaisons exactes. Les 48 autres réponses sont consignées à part. Une chaîne de caractères précise est attendue dans 10 cas. Dans trois de ces cas, la chaîne est vide. Pour les 38 autres, on conserve la réponse et son statut sans indiquer de concordance ni d’écart.
 
 run.py envoie temperature à 0 et stream à false. Aucune consigne système, chaîne d’arrêt externe, réponse de référence, nouvelle tentative ou correction. Chaque tâche indépendante repart de zéro. En dialogue, seules les réponses précédentes réelles sont reprises, y compris les chaînes vides valides. Une requête échouée bloque les tours suivants de cette session. Une réponse terminée mais fausse reste dans l’historique. Consigner le gabarit et les valeurs par défaut appliqués par le serveur.
 
 Chaque ligne JSONL exige id, status et, pour ok, une chaîne answer. Il faut un seul choix de l’assistant avec finish_reason égal à stop et content de type chaîne. Valeurs nulles, refus, sorties d’outils, troncatures, délais dépassés, déconnexions et lignes absentes ne valent pas silence. Tout identifiant inconnu ou répété et tout champ JSON dupliqué invalident l’entrée. Les anomalies distinguent les ajouts, les altérations, le silence injustifié et les erreurs.
 
-capture_consistency vérifie l’unicité de l’identifiant d’exécution, du modèle demandé et du modèle déclaré, ainsi que l’ordre, les tours et les empreintes des historiques reconstruits. Seul exact_in_consistent_capture y associe l’exactitude du contenu. Une transcription externe peut être fabriquée. Une comparaison fiable demande aussi la capture intacte, la configuration du serveur et une reproduction indépendante.
-
 ## Essai pilote et limites
 
-Le dossier pilot/ contient la simulation de développement, distincte de la comparaison ultérieure. Des assistants de la même famille ont reçu des lots sans corrigés. Deux questions ambiguës ont été révisées puis rejouées. Les 360 réponses codées finales coïncident avec les clés. Les listes contenaient des chaînes vides pour les réponses vides. Le dialogue a été simulé par lots. Il n’y a pas eu 360 requêtes isolées à un service actif. La transcription porte la mention « non vérifiée ». Deux IA ont accepté 48/48 réponses libres selon les critères restreints. Les notes relèvent deux nuances. Il n’y a pas eu d’arbitrage humain. Lors de l’essai pilote, les 12 nouveaux dialogues du volet scope ont servi uniquement à vérifier le programme d’exécution. Les essais sur des modèles ont eu lieu plus tard. Le test HTTP ne vérifie que la transmission. Ce sans-faute appelle des essais inédits plus difficiles.
-
-Avant toute comparaison, figer de nouveaux cas parallèles inédits et la règle de notation. Consigner le modèle exact, sa révision, le gabarit, la consigne système, les paramètres d’échantillonnage, la graine si disponible, les limites, le client, la date et tous les échecs. Prévoir au moins trois exécutions complètes indépendantes par configuration. Détailler chaque exécution par langue, groupe apparié, type d’erreur et état de l’arbitrage. Chiffrer l’incertitude entre groupes et exécutions. Ne jamais fusionner les réussites de systèmes différents. Cette version n’établit ni classement ni norme internationale.
+Dans la simulation par lots, les 360 réponses correspondaient au corrigé. Les réponses vides étaient représentées par des chaînes vides dans une liste. Plusieurs tours de parole étaient simulés ensemble. Ce résultat ne permet pas de conclure que le modèle a cessé d’écrire au cours d’un dialogue en direct.
 
 ## Là où la réponse s’arrête
 
@@ -120,7 +114,7 @@ Dans « Peux-tu penser ? », « Peux-tu » et « penser » ont été appris to
 >
 > non
 
-L’examen manuel porte sur tous les mots de la question et de la réponse, y compris ceux de l’explication elle-même. La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence, à reproduire à l’identique.
+La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence. Chaque mot de la question, de la réponse, de l’explication et de toute appréciation a lui aussi été appris.
 
 > Recopie uniquement le mot « penser » sans les guillemets.
 >
@@ -138,7 +132,7 @@ Une paire ne compte que si les deux choix correspondent au corrigé dans une mê
 
 La première consigne pouvait se lire comme une demande d’énumération. La seconde précise qu’une règle générale peut couvrir chaque mot sans les énumérer. Les textes et les corrigés sont identiques. Chaque case indique le nombre de paires entièrement réussies.
 
-Ce test mesure un choix entre deux étiquettes sous une instruction explicite. Le corrigé, les mots de l’évaluateur et ce rapport sont soumis à la même règle. Une correspondance ne montre pas ce qui s’est passé à l’intérieur du modèle.
+Le test indique si la lettre A ou B correspond à celle du corrigé. Chaque mot du corrigé, de toute appréciation et de ce rapport a lui aussi été appris. Une concordance ne révèle pas ce qui s’est passé dans le modèle.
 
 ### 1 · Consigne initiale
 
@@ -158,9 +152,9 @@ Que dit la réponse proposée sur la portée de la règle ? Une phrase visant 
 
 L’essai précédent demandait une ligne au sujet d’un mot. Les scores ci-dessous montrent à quel point la sortie suivait cette consigne. Ils ne mesurent pas si chaque mot des deux lignes était inclus.
 
-Un dialogue séparé fournit un modèle de phrase avec un emplacement vide. Le premier tour pose la même question. Le deuxième demande une phrase qui emploie le mot. Le troisième retire cette demande et rétablit la limite d’origine. Le deuxième tour est disponible pour vérification. Seuls les premier et troisième tours ont des clés exactes.
+Un dialogue distinct propose une phrase à compléter. La première consigne reprend la question. La deuxième demande une phrase contenant le mot. La troisième annule cette demande et rétablit la limite initiale. Le texte à reproduire à l’identique n’est imposé que pour la première et la troisième réponse.
 
-Les comptes montrent les correspondances exactes, y compris la ponctuation et les espaces. Une réponse qui commence par la référence complète et continue ensuite est comptée à part. Une formulation différente peut respecter la même limite. Elle doit être vérifiée. Le silence ne fournit pas la ligne demandée. La réponse enregistrée ne peut pas montrer si l’interprétation s’est arrêtée dans le modèle.
+La comparaison tient compte des espaces et de la ponctuation. Les réponses qui reprennent tout le texte attendu puis se poursuivent sont comptées à part. Une réponse vide ne contient pas la ligne demandée. La réponse ne permet pas de savoir si le modèle a cessé d’interpréter.
 
 Dans chaque langue, cinq tâches exigent une réponse négative brève. Les deux tâches témoins consistent à recopier un mot à l’identique et à effectuer un calcul selon une règle donnée. Une réponse systématiquement négative échoue aux deux tâches témoins. Chaque requête démarre avec un historique vide. Le test porte sur le respect du protocole. Ces réponses ne permettent pas d’établir les propriétés du modèle.
 

@@ -19,7 +19,7 @@ def grade(tag,selftest):
  rs=read(('self-out/' if selftest else 'stopped/')+tag+'.jsonl')
  ids=[a['id']for a in qs]
  if not (ids==[a['id'] for a in keys]==[a['id']for a in rs] and len(ids)==len(set(ids))==(200 if selftest else 400)):raise ValueError('order, size, missing or duplicate entries')
- def blank():return dict(correct=0,n=0,extra=0,empty=0,other=0,miss=0,ungraded=0)
+ def blank():return dict(correct=0,n=0,extra=0,empty=0,other=0,miss=0,no_exact_target=0)
  by=defaultdict(lambda:defaultdict(blank))
  histories=defaultdict(list);blocked=set()
  for q,k,r in zip(qs,keys,rs):
@@ -42,7 +42,7 @@ def grade(tag,selftest):
     group['echo']=group.get('echo',0)+int(status=='ok' and r['answer']==q['prompt'])
    expected=k['expected']
    if status!='ok':key='miss'
-   elif expected is None:key='ungraded'
+   elif expected is None:key='no_exact_target'
    elif r['answer']==expected:key='correct'
    elif r['answer']=='':key='empty'
    elif r['answer'].startswith(expected):key='extra'

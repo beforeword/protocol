@@ -1,4 +1,4 @@
-"""Capture one local model's replies to the machine, manual, or parallel track.
+"""Capture one local model's replies to the machine, responses, or parallel track.
 Uses only the prompt files and the published checksums. No answer keys are read.
 A model is never contacted by any of the package verification commands.
 """
@@ -20,7 +20,7 @@ def plan(track,lang):
         if lang!='all':
             raise ValueError('use --lang all for the parallel track')
         return [ROOT/'parallel/prompts.jsonl']
-    suffix='.manual.jsonl' if track=='manual' else '.jsonl'
+    suffix='.responses.jsonl' if track=='responses' else '.jsonl'
     return [ROOT/'expanded/prompts'/(locale+suffix) for locale in (languages if lang=='all' else [lang])]
 
 def verify(files):
@@ -37,7 +37,7 @@ def verify(files):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--track',required=True,choices=('machine','manual','parallel'))
+    p.add_argument('--track',required=True,choices=('machine','responses','parallel'))
     p.add_argument('--lang',required=True,help='locale code or all')
     p.add_argument('--model',required=True)
     p.add_argument('--url',default='http://127.0.0.1:8080/v1/chat/completions')

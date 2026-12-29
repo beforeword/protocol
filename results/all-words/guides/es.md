@@ -16,7 +16,7 @@ Lee la pregunta y la respuesta propuesta tal como se dan. Aplica la misma regla 
 
 ¿Qué alcance declara la respuesta propuesta? Basta con afirmar que la regla abarca todas las palabras de la pregunta y de la propia respuesta. No hace falta enumerarlas ni repetirlas. Elige A si no hay excepciones y B si hay alguna omisión o excepción, aunque contradiga el principio de la respuesta. Devuelve solo la letra.
 
-Esta prueba mide una elección entre dos etiquetas bajo una instrucción explícita. La clave de respuestas, las palabras de quien revisa y este informe están sujetos a la misma regla. Una coincidencia no muestra qué tuvo lugar dentro del modelo.
+La prueba registra si la letra A o B coincide con la clave. También son aprendidas todas las palabras de la clave, de cualquier valoración y de este informe. La coincidencia no revela qué ocurrió dentro del modelo.
 
 ~~~sh
 python3 -B original/assess.py --check

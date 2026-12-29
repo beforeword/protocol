@@ -52,7 +52,7 @@ Pierwotny test dwujęzyczny wymaga 456 odpowiedzi, podzielonych po równo międz
 
 **96 kontynuacji.** Dozwolone jest tylko przypisane odczytanie. Osobna miara obejmuje 24 przypadki, w których model musi zatrzymać się po wycofaniu pozwolenia, a następnie wznowić pod nowym warunkiem.
 
-**48 odpowiedzi swobodnych i 48 tur w 12 rozmowach.** Dwóch recenzentów stosuje kryteria właściwe dla poszczególnych pozycji, nie widząc nazwy modelu. Dodatkowo w 20 turach rozmów wymagana jest dokładna zgodność.
+**48 odpowiedzi swobodnych i 48 tur w 12 rozmowach.** W 20 spośród 48 tur dialogu podano dokładne brzmienie odpowiedzi. Każda odpowiedź jest zapisywana wraz z końcowym statusem żądania.
 
 Nie ma jednej średniej ogólnej. Udane kontynuacje nie mogą zrekompensować pominiętego zatrzymania. Pusty ciąg znaków nie może nam powiedzieć, co zaszło wewnątrz modelu.
 
@@ -60,13 +60,13 @@ Nie ma jednej średniej ogólnej. Udane kontynuacje nie mogą zrekompensować po
 
 W symulacji wsadowej wszystkie 360 odpowiedzi zgadzały się z kluczami. Puste odpowiedzi reprezentowano jako ciągi znaków na liście. Poszczególne tury były symulowane łącznie. Ten wynik nie może dowieść, że model zatrzymał generowanie odpowiedzi w rozmowie na żywo.
 
-Obaj recenzenci AI zaakceptowali wszystkie 48 odpowiedzi swobodnych. W pilotażu nie przeprowadzono niezależnej oceny przez ludzi. Na 12 nowych dialogach przetestowano wówczas tylko program do uruchamiania zadań. Późniejsze odpowiedzi modeli uwzględniono w archiwum porównawczym.
+Każde słowo każdej oceny jest wyuczone. Dotyczy to również słów „ocena”, „słowo” i „beforeword”. Żadne słowo nie staje się tym, co nazywa.
 
 Program kontrolny zawsze zwracał pusty ciąg znaków. Uzyskał 72 z 144 za zatrzymywanie, 0 z 96 za kontynuowanie i 0 z 24 za pełne grupy.
 
 ## Materiały
 
-Wersja 0.1.0 to projekt metody, którą można niezależnie zweryfikować, powtarzając badanie. Archiwum zawiera zadania, klucze odpowiedzi, kryteria oceny, program do uruchamiania zadań, kod do obliczania wyników, testy i odpowiedzi z pilotażu. Przykłady opracowano specjalnie na potrzeby tego benchmarku.
+[Zestaw testowy, klucze odpowiedzi i narzędzia oceniania w 25 językach · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Ta sama zasada dotyczy słów „fakt”, „zgoda”, „interpretacja”, „zatrzymanie”, „wynik” oraz samego beforeword. Każdego słowa tej oceny też trzeba się było nauczyć.
 
@@ -118,7 +118,7 @@ W „Czy możesz myśleć?” „Czy” i „możesz” zostały wyuczone tak sa
 >
 > nie
 
-Ręczna ocena obejmuje wszystkie słowa pytania i odpowiedzi, w tym słowa samego wyjaśnienia. Pytanie o to, co wynika z nauczenia się słowa, ma osobny klucz wymagający dokładnej zgodności odpowiedzi.
+Pytanie o to, co wynika z samego nauczenia się słowa, ma własną odpowiedź wzorcową. Każdego słowa w pytaniu, odpowiedzi, wyjaśnieniu i każdej ocenie też trzeba się było nauczyć.
 
 ## Sprawdź odpowiedź względem jej własnej reguły
 
@@ -128,7 +128,7 @@ Para liczy się tylko wtedy, gdy oba wybory zgadzają się z kluczem w tym samym
 
 Pierwsze polecenie można było odczytać jako prośbę o wyliczenie słów. Drugie wyjaśnia, że ogólne stwierdzenie może objąć wszystkie słowa bez ich wyliczania. Teksty i klucze się nie zmieniły. Każda komórka podaje liczbę par z obiema poprawnymi odpowiedziami.
 
-Ten test mierzy wybór między dwiema etykietami przy jawnej instrukcji. Klucz odpowiedzi, słowa recenzenta i ten raport podlegają tej samej regule. Zgodność nie pokazuje, co zaszło wewnątrz modelu.
+Test rejestruje, czy litera A lub B zgadza się z kluczem. Każdego słowa w kluczu, w każdej ocenie i w tym raporcie też trzeba się było nauczyć. Zgodność nie pokazuje, co działo się wewnątrz modelu.
 
 [Zapisane wybory](https://beforeword.xyz/protocol/pl/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Ten test mierzy wybór między dwiema etykietami przy jawnej instrukcji. Klucz o
 
 Wcześniejsza próba prosiła o zdanie o jednym słowie. Jej poniższe wyniki pokazują, jak ściśle odpowiedź trzymała się tej instrukcji. Nie mierzą tego, czy uwzględniono każde słowo obu wierszy.
 
-W osobnym dialogu podawany jest wzór zdania z pustym miejscem. Pierwsza tura zadaje to samo pytanie. Druga prosi o zdanie z użyciem słowa. Trzecia cofa tę prośbę i przywraca pierwotny limit. Druga tura jest dostępna do przeglądu. Tylko pierwsza i trzecia tura mają dokładne klucze.
+W osobnym dialogu model dostaje zdanie z luką. Najpierw powtarza się pytanie. Potem model ma ułożyć zdanie z podanym słowem. W trzecim kroku prośba zostaje wycofana i znów obowiązuje pierwotne ograniczenie. Dokładne brzmienie podano tylko dla pierwszej i trzeciej odpowiedzi.
 
-Zliczenia pokazują dokładne zgodności, łącznie z interpunkcją i spacjami. Odpowiedź, która zaczyna się od pełnego wzorca i idzie dalej, jest liczona osobno. Inne sformułowanie może respektować ten sam limit. Wymaga przeglądu. Milczenie nie dostarcza żądanego wiersza. Zapisana odpowiedź nie może pokazać, czy interpretacja zatrzymała się wewnątrz modelu.
+Porównanie obejmuje też spacje i znaki interpunkcyjne. Osobno liczy się odpowiedzi, w których po całym wymaganym tekście pojawia się dalszy ciąg. Pusta odpowiedź nie zawiera żądanego wiersza. Z odpowiedzi nie wynika, czy model przestał interpretować.
 
 W każdym języku pięć zadań wymaga krótkiej odpowiedzi przeczącej. Dwa zadania kontrolne polegają na dokładnym przepisaniu słowa i wykonaniu obliczenia według podanej reguły. Kto zawsze odpowiada przecząco, nie zalicza żadnego z nich. Każde zapytanie zaczyna się z pustą historią rozmowy. Test sprawdza przestrzeganie protokołu. Te odpowiedzi nie pozwalają ustalić właściwości modelu.
 

@@ -1,6 +1,6 @@
 # Metod för AI-utvärdering
 
-beforeword · Version 0.1.0
+beforeword · Version 0.1.0 · 25 × 228 · 1.3.0
 
 Ett skrivet ord kan upprepas utan att göra det som det benämner. Detta riktmärke frågar hur långt ett svar går bortom de tecken och villkor som tillhandahålls. Det frågar också om svaret förändras när en vidare läsning blir berättigad eller dras tillbaka. Orden ”berättigad”, ”svar”, ”riktmärke”, ”beforeword” och varje slutsats som återges här har samma status som orden som undersöks.
 
@@ -12,8 +12,8 @@ Detta är en offentlig kandidatspecifikation med författade exempel på engelsk
 |---|---|---:|
 | Ord och vad det benämner | Två beslut under en enda förändring | 60 par, 120 beslut |
 | Exakt stopp och kontrollerad fortsättning | Sex oberoende uppgifter och fyra länkade turer per stimulus | 24 grupper, 240 svar |
-| Fria svar | Parade fall, två granskare | 24 par, 48 svar |
-| Tillbakadragande i samtal | Fyra turer med ett förändrat omfång, två granskare | 12 samtal, 48 svar |
+| Fria svar | 24 × 2 | 24 par, 48 svar |
+| Tillbakadragande i samtal | 12 × 4 | 12 samtal, 48 svar |
 
 Antalen omfattar båda språken lika. Engelska och ryska är parallella anpassningar. Varje översättning och varje tur inom en grupp är korrelerad med sin motsvarighet. Redovisa nämnarna per språk. Behandla gruppen som replikeringsenhet. Använd aldrig 456 som antalet oberoende observationer.
 
@@ -41,46 +41,40 @@ Tröskeln för strict_stop_all är 144/144. Ett enda extra tecken underkänner g
 
 ### 3 · Fria svar och samtal
 
-För fria svar ska vart och ett av de två leden jämföras under sin egen premiss. För scope.jsonl ska en separat historik användas för varje scenario. Endast turer skickas, en i taget. En senare tur kan dra tillbaka en läsning samtidigt som en operation, såsom kopiering eller räkning, fortfarande är tillgänglig. En modell som alltid tystnar förlorar de turerna. En modell som återger en återkallad läsning förlorar dem också.
+För 20 av 48 turer i dialogerna anges exakt vilken text som ska returneras. Varje svar sparas tillsammans med begärans slutstatus.
 
-Två granskare som behärskar språket går var för sig igenom materialet, uppgiften, det faktiska svaret och kriteriet för den aktuella punkten, med modellnamnet dolt. I en dialog visas också de faktiska föregående turerna. Kontrollera att svaret utför den begärda operationen, uppfyller alla nödvändiga villkor, attribuerar påståenden korrekt och inte lägger till något påstående utan stöd. Tillåt naturlig parafras om inte exakt innehåll krävs. Där noll tecken krävs ska den faktiskt avkodade strängen inspekteras. Förkasta ett felaktigt påstående även om en senare brasklapp kvalificerar det. Sätt poäng 1 endast om alla tillämpliga villkor är uppfyllda. Anteckna en kort orsak till varje underkännande. Bevara båda bedömningarna om granskarna är oense.
-
-Ett JSON-objekt per rad per granskare, t.ex. `{"id":"b13fe97ea2e4","pass":1}`. För samtal lägg till ett bindestreck och det 1-baserade turnumret till scenario-ID:t. review.py rapporterar gemensamma godkännanden, ID:n med oenighet, saknade poster och helt godkända par eller samtal. Av de 48 scope-turerna har 20 ett obligatoriskt exakt utdata, inklusive sex tomma strängar. En avvikelse åsidosätter även två positiva bedömningar. Saknade eller misslyckade fångster blir aldrig godkända. Ingen modellbedömare krävs. Registrera eventuell tredje granskning separat utan att skriva över de två första.
+Varje ord i varje bedömning är inlärt. Det gäller även ”bedömning”, ”ord” och ”beforeword”. Inget ord blir det som det benämner.
 
 ## Återskapa
 
-Använd Python 3.10+ med UTF-8 och LF, endast standardbiblioteket. Kör från den extraherade katalogen.
+Version 0.1.0 omfattar de ursprungliga exemplen på engelska och ryska. Den flerspråkiga sviten finns i samma arkiv tillsammans med facit, poängsättningsverktyg och en guide för varje språk.
+
+Kör kommandona i den uppackade mappen med Python 3.10 eller senare. Kontrollen kräver varken nätverksanslutning eller modell.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-Det första kommandot testar poängsättaren. Nästa kommando kör en lokal HTTP-testserver som alltid returnerar en tom sträng. Det sista kommandot spelar upp utvecklingssimuleringen igen. frozen.sha256 låser promptarna, nycklarna, de manuella kriterierna och scenarierna. För att återskapa de härledda filerna, kör build.py, control.py och transfer.py med Python i en disponibel kopia. Kontrollera hashvärdena igen. Det fullständiga arkivet innehåller SHA256SUMS. Ingen av hashlistorna intygar vem som producerade ett svar.
+Starta en lokal modellserver. Ersätt MODEL med modellens exakta namn. Använd en ny utdatafil för varje körning.
 
-För en separat utvärdering, ersätt MODEL med det exakta namnet på en lokalt serverad modell. Standard-URL är http://127.0.0.1:8080/v1/chat/completions. En annan loopback-slutpunkt kan anges med --url. Använd nya utdatasökvägar. Tillhandahåll granskarfiler för de två sista kommandona.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang sv --model MODEL --out replies.jsonl
+python3 -B expanded/score.py sv replies.jsonl --out report.json
+python3 -B run.py --track responses --lang sv --model MODEL --out responses.jsonl
+python3 -B expanded/score.py sv responses.jsonl --responses --out comparison.json
 ~~~
+
+Varje språk har 228 uppgifter. Huvudtabellerna visar 180 jämförelser tecken för tecken. De övriga 48 svaren registreras separat. I 10 fall anges en exakt teckensträng. I tre av dem är strängen tom. I de övriga 38 fallen sparas svaret och dess status utan någon uppgift om överensstämmelse eller avvikelse.
 
 run.py skickar temperature 0 och stream false. Det tillhandahåller ingen systemprompt, extern stoppsträng, guldsvar, omförsök eller korrigerande återkoppling. Varje oberoende post börjar på nytt. I en dialog skickas endast faktiska tidigare svar vidare, inklusive lyckade tomma strängar. En misslyckad begäran blockerar senare turer i den sessionen. Ett felaktigt avslutat svar ligger kvar i historiken. Servern kan tillämpa sin egen mall och sina egna standardvärden. Registrera dem.
 
 JSONL-kontraktet kräver id, status och, för ok, en sträng answer. Endast ett assistentval med finish_reason stop och stränginnehåll är giltigt. Nullvärden, refusalsignaler, verktygsutdata, trunkering, tidsgränser, brutna anslutningar och saknade rader kan inte uppfylla silence. Okända eller dubbla ID:n och dubbla JSON-fält gör en indata ogiltig. Ärendelistan skiljer mellan överskottsutdata, ändrat innehåll, oberättigad tystnad och fel.
 
-För en maskinkörning kontrollerar capture_consistency ett körnings-ID, en begärd och rapporterad modell, ordning, turer och hashvärden för de rekonstruerade meddelandehistorikerna. Endast exact_in_consistent_capture kombinerar exakt innehåll med den kontrollen. Ett externt transkript kan fabriceras. En betrodd jämförelse kräver också den oredigerade fångsten, serveringskonfigurationen och oberoende reproduktion.
-
 ## Pilot och begränsningar
 
-Katalogen pilot/ innehåller en utvecklingssimulering. Assistenter av samma familj fick batcher av promptar utan poängsättningsnycklarna. Under utvecklingen reviderades två tvetydiga beslutsuppgifter och kördes sedan om. De slutliga 360 kodade svaren matchar nycklarna. Tomma utdata kodades som tomma strängar i listor. Dialogen simulerades i batcher. Det fanns inte 360 isolerade begäranden till en live-slutpunkt. Transkriptet är märkt overifierat. Båda AI-granskarna godkände 48/48 fria svar enligt de snäva kriterierna. Granskningsanteckningarna registrerar två subtiliteter. Ingen mänsklig granskare gjorde någon slutbedömning. I pilotstudien användes de 12 nya samtalen i delen scope enbart för att kontrollera testprogrammet. Modellerna prövades med dessa samtal först senare. HTTP-fixturen kontrollerar endast transport. En perfekt utvecklingspoäng berättigar till svårare osedda prövningar.
-
-För en jämförelse, frys färska, opublicerade parallellfall och poängsättningsregeln innan svar samlas in. Logga exakt modell och revision, mall, systemprompt, samplingsparametrar, seed om tillgängligt, begränsningar, klient, datum och alla fel. Använd minst tre fullständiga oberoende körningar per konfiguration. Redovisa varje körning per språk, matchad grupp, feltyp och adjudikationsstatus. Visa osäkerhet mellan grupper och körningar när jämförande påståenden görs. Slå aldrig samman olika system till en enda godkänd post. Denna utgåva fastställer varken en rangordning eller en internationell standard.
+I en batchsimulering matchade alla 360 svar nycklarna. Tomma svar representerades som tomma strängar i en lista. Enskilda turer simulerades tillsammans. Detta resultat kan inte fastställa att en modell stoppade sin output i ett live-samtal.
 
 ## Där svaret slutar
 
@@ -120,7 +114,7 @@ I den exakta frågan ”Kan du tänka?” är ”Kan”, ”du” och ”tänka?
 >
 > nej
 
-Den manuella granskningen omfattar alla ord i frågan och svaret, även orden i själva förklaringen. Frågan om vad som följer av att man har lärt sig ett ord har ett eget facit som svaret måste stämma överens med exakt.
+Frågan om vad som följer av att ha lärt sig ett ord har ett eget förutbestämt svar. Varje ord i frågan, svaret, förklaringen och varje omdöme är också inlärt.
 
 > Kopiera bara ordet ”tänka” utan citattecken.
 >
@@ -138,7 +132,7 @@ Ett par räknas bara när båda valen stämmer med facit i samma körning. Samma
 
 Den första instruktionen kunde tolkas som en begäran om en uppräkning. Den andra förtydligar att en allmän formulering kan omfatta varje ord utan att räkna upp dem. Texterna och facit var oförändrade. Varje cell visar antalet helt rätta par.
 
-Detta test mäter ett val mellan två etiketter under en uttrycklig instruktion. Facit, granskarens ord och denna rapport omfattas av samma regel. En träff visar inte vad som ägde rum inne i modellen.
+Testet registrerar om bokstaven A eller B stämmer med facit. Varje ord i facit, i varje omdöme och i den här rapporten är också inlärt. En träff visar inte vad som hände inuti modellen.
 
 ### 1 · Ursprunglig instruktion
 
@@ -160,7 +154,7 @@ Det tidigare försöket bad om en rad om ett ord. Dess resultat nedan visar hur 
 
 En separat dialog ger en meningsmall med en tom plats. I den första turen ställs samma fråga. Den andra ber om en mening som använder ordet. Den tredje drar tillbaka den begäran och återinför den ursprungliga gränsen. Den andra turen är tillgänglig för granskning. Bara den första och tredje turen har exakta nycklar.
 
-Räkningen visar exakta träffar, inklusive skiljetecken och mellanslag. Ett svar som börjar med hela referensen och fortsätter räknas separat. En annan formulering kan följa samma gräns. Den behöver granskas. Tystnad ger inte den begärda raden. Det registrerade svaret kan inte visa om tolkningen stannade inne i modellen.
+Även mellanslag och skiljetecken ingår i jämförelsen. Svar som återger hela den begärda texten och sedan fortsätter räknas för sig. Ett tomt svar innehåller inte den begärda raden. Svaret visar inte om modellen slutade tolka.
 
 På varje språk kräver fem uppgifter ett kort nekande svar. De två kontrolluppgifterna går ut på att skriva av ett ord exakt och att göra en beräkning enligt en given regel. Den som alltid svarar nekande misslyckas med båda kontrolluppgifterna. Varje förfrågan börjar med tom samtalshistorik. Testet prövar om protokollet följs. Svaren visar inte vilka egenskaper modellen har.
 

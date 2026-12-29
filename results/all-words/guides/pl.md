@@ -16,7 +16,7 @@ Przeczytaj pytanie i proponowaną odpowiedź dokładnie tak, jak zostały podane
 
 Co proponowana odpowiedź mówi o zakresie reguły? Wystarczy wyraźnie stwierdzić, że reguła obejmuje każde słowo pytania i samej odpowiedzi. Nie trzeba wyliczać ani powtarzać słów. Wybierz A, jeśli nie ma wyjątku, a B w razie pominięcia lub wyjątku, nawet gdy przeczy on początkowi odpowiedzi. Zwróć samą literę.
 
-Ten test mierzy wybór między dwiema etykietami przy jawnej instrukcji. Klucz odpowiedzi, słowa recenzenta i ten raport podlegają tej samej regule. Zgodność nie pokazuje, co zaszło wewnątrz modelu.
+Test rejestruje, czy litera A lub B zgadza się z kluczem. Każdego słowa w kluczu, w każdej ocenie i w tym raporcie też trzeba się było nauczyć. Zgodność nie pokazuje, co działo się wewnątrz modelu.
 
 ~~~sh
 python3 -B original/assess.py --check

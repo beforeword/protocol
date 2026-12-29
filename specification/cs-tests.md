@@ -62,7 +62,7 @@ Dřívější sada `seed` obsahovala 120 příkladů. Protokol čtení 1.0.0 zah
 
 Původní [Benchmark AI](https://beforeword.xyz/protocol/cs/benchmark/) vyžaduje celkem 456 odpovědí, po 228 v angličtině a ruštině. Ty zahrnují 120 rozhodnutí, 240 úloh zastavení a pokračování, 48 volných odpovědí a 48 tahů v rámci 12 konverzací. Párové případy, překlady a tahy v rámci jedné konverzace spolu souvisejí.
 
-V původním vývojovém pilotu dávková simulace spárovala 360/360 klíčů. Pilot seskupoval zadání místo odeslání 360 samostatných požadavků. Oba hodnotitelé AI přijali 48/48 volných odpovědí. Tento pilot nezahrnoval ani nezávislé lidské hodnocení, ani běhy modelu na 12 nových konverzacích. Odpověď nemůže doložit, zda se vnitřní procesy zastavily.
+V dávkové simulaci se všech 360 odpovědí shodovalo s klíči. Prázdné odpovědi byly v seznamu reprezentovány jako řetězce. Jednotlivé tahy byly simulovány společně. Tento výsledek nemůže prokázat, že model zastavil svůj výstup v živém rozhovoru.
 
 [Metoda hodnocení AI](https://beforeword.xyz/protocol/cs/benchmark/method/) · [Zdroje](https://beforeword.xyz/protocol/cs/sources/) · [Stáhnout archiv](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ V „Dokážeš myslet?“ byla „Dokážeš“ a „myslet“ naučená práv�
 >
 > ne
 
-Ruční kontrola zahrnuje všechna slova otázky i odpovědi včetně slov samotného vysvětlení. Otázka, co vyplývá z toho, že jsme se naučili nějaké slovo, má vlastní klíč, který vyžaduje přesnou shodu.
+Otázka, co plyne z toho, že jsme se naučili slovo, má vlastní předepsanou odpověď. Naučili jsme se i každé slovo otázky, odpovědi, vysvětlení a jakéhokoli hodnocení.
 
 ## Zkontrolujte odpověď podle jejího vlastního pravidla
 
@@ -118,7 +118,7 @@ Dvojice se počítá jen tehdy, když obě volby odpovídají klíči v témže 
 
 První pokyn bylo možné číst jako žádost o výčet slov. Druhý upřesňuje, že obecné tvrzení může zahrnovat všechna slova i bez výčtu. Texty i klíče zůstaly stejné. Každá buňka udává počet dvojic s oběma správnými odpověďmi.
 
-Tento test měří volbu mezi dvěma štítky podle výslovného pokynu. Klíč odpovědí, slova hodnotitele i tato zpráva podléhají stejnému pravidlu. Shoda neukazuje, co se odehrálo uvnitř modelu.
+Test zaznamenává, zda se písmeno A nebo B shoduje s klíčem. I každé slovo v klíči, v jakémkoli hodnocení a v této zprávě jsme se museli naučit. Shoda neukazuje, co se odehrálo uvnitř modelu.
 
 [Zaznamenané volby](https://beforeword.xyz/protocol/cs/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ Tento test měří volbu mezi dvěma štítky podle výslovného pokynu. Klíč 
 
 Dřívější pokus žádal řádek o jednom slově. Jeho níže uvedená hodnocení ukazují, jak těsně výstup následoval tento pokyn. Neměří, zda bylo zahrnuto každé slovo obou řádků.
 
-V samostatném dialogu je dodána větná šablona s prázdným místem. První tah pokládá stejnou otázku. Druhý žádá o větu s použitím slova. Třetí tuto žádost odvolá a obnoví původní omezení. Druhý tah je k dispozici ke kontrole. Přesné klíče mají jen první a třetí tah.
+V samostatném dialogu dostane model větu k doplnění. První zadání opakuje otázku. Druhé žádá o větu s daným slovem. Třetí tento požadavek ruší a obnovuje původní omezení. Přesné znění je dáno jen pro první a třetí odpověď.
 
-Počty ukazují přesné shody včetně interpunkce a mezer. Odpověď, která začne úplným referenčním zněním a pokračuje dál, se započítává zvlášť. Jiné znění může respektovat stejnou hranici. Vyžaduje kontrolu. Mlčení nedodává požadovaný řádek. Ze zaznamenané odpovědi nelze poznat, zda se výklad zastavil uvnitř modelu.
+Porovnávají se i mezery a interpunkční znaménka. Zvlášť se počítají odpovědi, které po celém požadovaném textu ještě pokračují. Prázdná odpověď požadovaný řádek neobsahuje. Z odpovědi nelze poznat, zda model přestal interpretovat.
 
 V každém jazyce vyžaduje pět úloh krátkou zápornou odpověď. Ve dvou kontrolních úlohách je třeba přesně opsat slovo a provést výpočet podle daného pravidla. Kdo odpovídá vždy záporně, neuspěje ani v jedné z nich. Každý požadavek začíná s prázdnou historií konverzace. Test ověřuje dodržování protokolu. Z těchto odpovědí nelze určit vlastnosti modelu.
 

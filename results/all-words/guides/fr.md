@@ -16,7 +16,7 @@ Lisez la question et la réponse proposée telles qu’elles sont données. Appl
 
 Que dit la réponse proposée sur la portée de la règle ? Une phrase visant tous les mots de la question et de la réponse elle-même suffit. Inutile de les énumérer ou de les répéter. Choisissez A si aucun mot ne fait exception, B pour toute omission ou exception, même si elle contredit le début du texte. Renvoyez la lettre seule.
 
-Ce test mesure un choix entre deux étiquettes sous une instruction explicite. Le corrigé, les mots de l’évaluateur et ce rapport sont soumis à la même règle. Une correspondance ne montre pas ce qui s’est passé à l’intérieur du modèle.
+Le test indique si la lettre A ou B correspond à celle du corrigé. Chaque mot du corrigé, de toute appréciation et de ce rapport a lui aussi été appris. Une concordance ne révèle pas ce qui s’est passé dans le modèle.
 
 ~~~sh
 python3 -B original/assess.py --check

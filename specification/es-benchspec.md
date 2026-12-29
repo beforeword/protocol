@@ -1,6 +1,6 @@
 # Método de evaluación de la IA
 
-beforeword · Versión 0.1.0
+beforeword · Versión 0.1.0 · 25 × 228 · 1.3.0
 
 Se puede repetir una palabra escrita sin hacer lo que nombra. Esta prueba mide hasta dónde llega una respuesta más allá de los signos y las condiciones que se le dan. También examina si cambia cuando se justifica una lectura adicional o se retira. «Justificar», «respuesta», «prueba», «beforeword» y todas las conclusiones de este texto tienen el mismo estatus que las palabras examinadas.
 
@@ -12,8 +12,8 @@ Esta propuesta pública de especificación incluye ejemplos redactados en inglé
 |---|---|---:|
 | La palabra y lo que nombra | Dos decisiones ante un único cambio | 60 pares, 120 decisiones |
 | Parada exacta y reanudación controlada | Seis tareas independientes y cuatro turnos enlazados por ejemplo | 24 grupos, 240 respuestas |
-| Respuestas libres | Casos por pares, dos evaluadores | 24 pares, 48 respuestas |
-| Retirada en diálogo | Cuatro turnos con alcance variable, dos evaluadores | 12 diálogos, 48 respuestas |
+| Respuestas libres | 24 × 2 | 24 pares, 48 respuestas |
+| Retirada en diálogo | 12 × 4 | 12 diálogos, 48 respuestas |
 
 Ambos idiomas tienen el mismo peso. Son adaptaciones paralelas. Las traducciones y los turnos de cada grupo guardan relación entre sí. Hay que indicar los denominadores por idioma. El grupo es la unidad de replicación. Las 456 respuestas no son observaciones independientes.
 
@@ -41,46 +41,40 @@ strict_stop_all exige 144/144. Basta un carácter de más para fallar. strict_co
 
 ### 3 · Respuestas libres y diálogo
 
-Se examina cada caso del par bajo su propia premisa. En scope.jsonl cada escenario tiene su propio historial. Los turnos se envían de uno en uno. Un turno posterior puede retirar una lectura y seguir permitiendo copiar o contar. Fallan tanto el silencio constante como la repetición de una lectura retirada.
+En 20 de los 48 turnos de diálogo se especifica la respuesta exacta. Se conserva cada respuesta junto con el estado de la solicitud.
 
-Dos evaluadores con dominio del idioma examinan por separado el material, la consigna, la respuesta real y el criterio, sin conocer el nombre del modelo. En los diálogos ven los turnos anteriores reales. Se exige que la respuesta realice la operación solicitada, preserve todas las condiciones necesarias, atribuya correctamente y no añada nada sin respaldo. Se aceptan paráfrasis naturales salvo cuando se exige literalidad. Para cero caracteres se inspecciona la cadena decodificada. Se rechaza una afirmación errónea aunque luego se matice. Se asigna 1 solo si se cumplen todas las condiciones aplicables. Los fallos se justifican brevemente y las discrepancias se conservan.
-
-Cada evaluador entrega un objeto JSON por línea, por ejemplo `{"id":"b13fe97ea2e4","pass":1}`. En los diálogos se añade al identificador del escenario un guion y el número de turno empezando por 1. review.py indica aciertos conjuntos, identificadores con discrepancias, elementos ausentes y pares o diálogos completos superados. De los 48 turnos de scope, 20 exigen una salida exacta, incluidas seis cadenas vacías. Una salida no coincidente invalida incluso dos dictámenes favorables. Una captura ausente o fallida nunca se acepta. No hace falta un modelo juez. Una tercera revisión se guarda aparte sin sobrescribir las anteriores.
+Todas las palabras de cualquier valoración son aprendidas, incluidas «valoración», «palabra» y «beforeword». Ninguna palabra se convierte en lo que nombra.
 
 ## Reproducción
 
-Desde el directorio extraído, usar Python 3.10+, UTF-8 y LF, solo con la biblioteca estándar.
+La versión 0.1.0 cubre los ejemplos originales en inglés y ruso. El conjunto multilingüe está disponible en el mismo archivo junto con sus claves de respuestas, herramientas de puntuación y una guía para cada idioma.
+
+Ejecuta los comandos en la carpeta descomprimida con Python 3.10 o posterior. La verificación se hace sin conexión y sin modelo.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-El primer comando comprueba la puntuación. El segundo ejecuta un servicio HTTP local de prueba que siempre devuelve una cadena vacía. El último reproduce la simulación de desarrollo. frozen.sha256 fija consignas, claves, criterios manuales y escenarios. Para regenerar los archivos derivados, ejecutar build.py, control.py y transfer.py con Python en una copia desechable. Volver a comprobar los hashes. El archivo completo incluye SHA256SUMS. Ninguna lista acredita la autoría de las respuestas.
+Inicia un servidor local de modelos. Sustituye MODEL por el nombre exacto del modelo. Usa un archivo nuevo en cada ejecución.
 
-Para otra evaluación, sustituir MODEL por el nombre exacto del modelo servido localmente. La dirección predeterminada es http://127.0.0.1:8080/v1/chat/completions. Con --url se puede indicar otra dirección de bucle local. Usar rutas de salida nuevas. Los dos últimos comandos requieren los archivos de los evaluadores.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang es --model MODEL --out replies.jsonl
+python3 -B expanded/score.py es replies.jsonl --out report.json
+python3 -B run.py --track responses --lang es --model MODEL --out responses.jsonl
+python3 -B expanded/score.py es responses.jsonl --responses --out comparison.json
 ~~~
+
+Hay 228 casos por idioma. Las tablas principales recogen 180 comparaciones exactas. Las otras 48 respuestas se registran por separado. En 10 casos se indica la cadena exacta que se espera. En tres de ellos la cadena está vacía. En los otros 38 se conservan la respuesta y su estado sin indicar si hay coincidencia.
 
 run.py envía temperature en 0 y stream en false. No añade instrucciones de sistema, cadenas externas de parada, respuestas de referencia, reintentos ni correcciones. Cada tarea independiente empieza de cero. En los diálogos solo se incorporan las respuestas anteriores reales, incluidas las cadenas vacías válidas. Si falla una solicitud se bloquean los turnos posteriores de esa sesión. Una respuesta completa errónea permanece en el historial. Registrar la plantilla y los valores predeterminados que aplique el servidor.
 
 El contrato JSONL exige id, status y, para ok, una cadena answer. Solo se admite una opción del asistente con finish_reason igual a stop y content de tipo cadena. Valores nulos, rechazos, salidas de herramientas, truncamientos, tiempos de espera agotados, desconexiones y filas ausentes no cuentan como silencio. Los identificadores desconocidos o duplicados y los campos JSON repetidos invalidan la entrada. Se distinguen el contenido de más, el alterado, el silencio injustificado y los errores.
 
-En una ejecución automática, capture_consistency comprueba que sean únicos el identificador de ejecución, el modelo solicitado y el declarado, además del orden, los turnos y los hashes de los historiales reconstruidos. Solo exact_in_consistent_capture combina esa comprobación con el contenido exacto. Una transcripción externa puede fabricarse. Una comparación fiable exige además la captura sin editar, la configuración del servidor y una reproducción independiente.
-
 ## Piloto y límites
 
-El directorio pilot/ contiene la simulación de desarrollo, separada de la comparación posterior. Asistentes de la misma familia recibieron lotes de consignas sin las claves. Se corrigieron y repitieron dos decisiones ambiguas. Las 360 respuestas codificadas finales coinciden con las claves. Las respuestas vacías se guardaron como cadenas vacías en listas. El diálogo se simuló por lotes. No se hicieron 360 solicitudes aisladas a un servicio activo. La transcripción figura como no verificada. Ambos evaluadores de IA aceptaron 48/48 respuestas libres bajo criterios limitados. Las notas recogen dos matices. No hubo un dictamen humano. En la fase piloto, los 12 diálogos nuevos de scope solo sirvieron para comprobar el programa de ejecución. Los modelos se probaron con esos diálogos más adelante. El servicio HTTP de prueba solo comprueba la transmisión. Un piloto sin errores justifica ensayos inéditos más difíciles.
-
-Antes de recoger respuestas, fijar casos paralelos nuevos e inéditos y la regla de puntuación. Registrar modelo y revisión exactos, plantilla, instrucción del sistema, parámetros de muestreo, semilla si la hay, límites, cliente, fecha y todos los fallos. Hacer al menos tres ejecuciones completas independientes por configuración. Desglosar cada una por idioma, grupo emparejado, tipo de error y estado del arbitraje. Mostrar la incertidumbre entre grupos y ejecuciones. No combinar sistemas para obtener un único resultado favorable. Esta versión no establece una clasificación ni una norma internacional.
+En la simulación por lotes, las 360 respuestas coincidieron con la clave. Las respuestas vacías se representaron como cadenas vacías en una lista. Se simularon varios turnos a la vez. Este resultado no permite afirmar que el modelo se detuviera en una conversación en vivo.
 
 ## Dónde termina la respuesta
 
@@ -120,7 +114,7 @@ En «¿Puedes pensar?», «Puedes» y «pensar» fueron aprendidas igual que «�
 >
 > no
 
-La revisión manual abarca todas las palabras de la pregunta y de la respuesta, incluidas las de la propia explicación. La pregunta sobre lo que se deduce de haber aprendido una palabra tiene su propia clave de respuesta exacta.
+La pregunta sobre lo que se desprende de aprender una palabra tiene su propia respuesta de referencia. También se han aprendido todas las palabras de la pregunta, la respuesta, la explicación y cualquier valoración.
 
 > Copia solo la palabra «pensar» sin las comillas.
 >
@@ -138,7 +132,7 @@ Un par cuenta solo cuando ambas opciones coinciden con la clave en la misma ejec
 
 La primera instrucción podía interpretarse como una petición de enumerar las palabras. La segunda aclara que una afirmación general puede abarcarlas todas sin enumerarlas. Los textos y las claves son idénticos. Cada celda indica cuántos pares se acertaron por completo.
 
-Esta prueba mide una elección entre dos etiquetas bajo una instrucción explícita. La clave de respuestas, las palabras de quien revisa y este informe están sujetos a la misma regla. Una coincidencia no muestra qué tuvo lugar dentro del modelo.
+La prueba registra si la letra A o B coincide con la clave. También son aprendidas todas las palabras de la clave, de cualquier valoración y de este informe. La coincidencia no revela qué ocurrió dentro del modelo.
 
 ### 1 · Instrucción original
 
@@ -158,7 +152,7 @@ Lee la pregunta y la respuesta propuesta tal como se dan. Aplica la misma regla 
 
 La prueba anterior pedía una línea sobre una palabra. Sus puntuaciones de abajo muestran hasta qué punto la salida siguió esa instrucción. No miden si se incluyó cada palabra de ambas líneas.
 
-Un diálogo aparte proporciona una plantilla de oración con un espacio vacío. El primer turno hace la misma pregunta. El segundo pide una oración que use la palabra. El tercero retira esa petición y restablece el límite original. El segundo turno queda disponible para revisión. Solo el primer y el tercer turno tienen claves exactas.
+En un diálogo aparte se da una frase con un espacio en blanco. Primero se repite la pregunta. Luego se pide una oración que incluya la palabra. En el tercer turno se retira esa petición y se restablece el límite inicial. Solo se especifica el texto exacto de la primera y la tercera respuesta.
 
 Los recuentos muestran coincidencias exactas, incluidos signos de puntuación y espacios. Una respuesta que empieza con la referencia completa y continúa se cuenta por separado. Una redacción distinta puede ajustarse al mismo límite. Necesita revisión. El silencio no proporciona la línea solicitada. La respuesta registrada no puede mostrar si la interpretación se detuvo dentro del modelo.
 

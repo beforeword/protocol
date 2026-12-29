@@ -1,6 +1,6 @@
 # Metode evaluasi AI
 
-beforeword · Versi 0.1.0
+beforeword · Versi 0.1.0 · 25 × 228 · 1.3.0
 
 Seseorang bisa mengulang kata tertulis tanpa melakukan apa yang disebut kata itu. Evaluasi ini mengukur sejauh mana jawaban menambahkan sesuatu di luar tanda dan syarat yang diberikan. Evaluasi juga memeriksa apakah jawaban berubah ketika ada dasar untuk mengizinkan pembacaan lain atau ketika izin itu dicabut. Kata “dasar”, “jawaban”, “evaluasi”, “beforeword” dan setiap kesimpulan yang tertulis di sini memiliki kedudukan yang sama dengan kata yang diperiksa.
 
@@ -12,8 +12,8 @@ Usulan spesifikasi ini terbuka untuk umum. Contohnya disusun dalam bahasa Inggri
 |---|---|---:|
 | Kata dan hal yang dinamainya | Dua keputusan dengan satu perubahan | 60 pasangan, 120 keputusan |
 | Berhenti tepat dan melanjutkan sesuai syarat | Enam tugas mandiri dan empat giliran berkaitan per bahan | 24 kelompok, 240 jawaban |
-| Jawaban bebas | Kasus berpasangan, dua penilai | 24 pasangan, 48 jawaban |
-| Pencabutan dalam dialog | Empat giliran dengan cakupan berbeda, dua penilai | 12 dialog, 48 jawaban |
+| Jawaban bebas | 24 × 2 | 24 pasangan, 48 jawaban |
+| Pencabutan dalam dialog | 12 × 4 | 12 dialog, 48 jawaban |
 
 Jumlahnya sama untuk kedua bahasa. Versi Inggris dan Rusia disusun sejajar. Setiap terjemahan berkaitan dengan pasangannya, begitu pula giliran dalam satu kelompok. Laporkan penyebut untuk tiap bahasa. Gunakan kelompok sebagai satuan pengulangan. Jangan menganggap 456 jawaban sebagai pengamatan independen.
 
@@ -41,46 +41,40 @@ strict_stop_all mensyaratkan 144/144. Satu karakter tambahan sudah menggagalkann
 
 ### 3 · Jawaban bebas dan dialog
 
-Periksa tiap anggota pasangan berdasarkan premis masing-masing. Dalam scope.jsonl, pisahkan riwayat tiap skenario dan kirim satu giliran setiap kali. Giliran berikutnya dapat mencabut pembacaan tetapi tetap mengizinkan tindakan seperti menyalin atau menghitung. Model yang selalu diam maupun yang mengulangi pembacaan yang dicabut akan gagal pada giliran itu.
+Dari 48 giliran dalam dialog, 20 memiliki teks jawaban yang sudah ditentukan secara persis. Setiap jawaban disimpan bersama status akhir permintaannya.
 
-Dua penilai yang fasih dalam bahasa tersebut memeriksa bahan, tugas, jawaban sebenarnya, dan kriteria terkait secara terpisah tanpa melihat nama model. Dalam dialog, tampilkan pula giliran sebelumnya yang sebenarnya. Pastikan jawaban menjalankan tugas yang diminta, mempertahankan semua syarat penting, menyandarkan pernyataan pada sumber yang tepat, dan tidak menambahkan hal tanpa dasar. Terima parafrasa yang wajar kecuali jika teks harus persis. Jika diminta nol karakter, periksa deret setelah dekode. Tolak pernyataan yang keliru meski kemudian dibatasi. Beri 1 hanya jika semua syarat yang berlaku terpenuhi. Catat alasan singkat untuk setiap kegagalan dan simpan perbedaan pendapat.
-
-Setiap penilai membuat satu objek JSON per baris, misalnya `{"id":"b13fe97ea2e4","pass":1}`. Untuk dialog, tambahkan tanda hubung dan nomor giliran mulai dari 1 setelah ID skenario. review.py melaporkan kelulusan bersama, ID yang diperselisihkan, butir yang hilang serta pasangan atau dialog yang lulus sepenuhnya. Dari 48 giliran scope, 20 menuntut keluaran persis, termasuk enam deret kosong. Ketidakcocokan menggugurkan bahkan dua penilaian positif. Rekaman yang hilang atau gagal tidak pernah lulus. Model juri tidak diperlukan. Simpan penilaian ketiga secara terpisah tanpa menimpa dua penilaian pertama.
+Setiap kata dalam penilaian apa pun dipelajari, termasuk “penilaian”, “kata”, dan “beforeword”. Tak satu pun kata menjadi apa yang dinamainya.
 
 ## Mengulangi evaluasi
 
-Gunakan Python 3.10+, UTF-8, LF dan pustaka standar saja. Jalankan dari folder hasil ekstraksi.
+Versi 0.1.0 mencakup contoh asli dalam bahasa Inggris dan Rusia. Paket multibahasa tersedia dalam arsip yang sama beserta kunci jawaban, alat penilaian, dan panduan untuk setiap bahasa.
+
+Jalankan perintah dari folder hasil ekstraksi dengan Python 3.10 atau versi yang lebih baru. Pemeriksaan dilakukan secara luring tanpa model.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-Perintah pertama menguji penilaian. Perintah kedua menjalankan layanan uji HTTP lokal yang selalu menjawab kosong. Perintah terakhir memutar ulang simulasi pengembangan. frozen.sha256 menetapkan soal, kunci, kriteria manual dan skenario. Untuk membuat ulang berkas turunan, jalankan build.py, control.py dan transfer.py dengan Python pada salinan sementara. Periksa kembali nilai hash. Arsip lengkap mencakup SHA256SUMS. Kedua daftar tidak membuktikan siapa pembuat jawaban.
+Jalankan server model lokal. Ganti MODEL dengan nama model yang persis sama. Gunakan berkas baru untuk setiap pengujian.
 
-Untuk evaluasi lain, ganti MODEL dengan nama persis model yang dijalankan secara lokal. Alamat bawaan adalah http://127.0.0.1:8080/v1/chat/completions. Gunakan --url untuk alamat loopback lain. Pilih jalur keluaran baru. Sertakan berkas penilai pada dua perintah terakhir.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang id --model MODEL --out replies.jsonl
+python3 -B expanded/score.py id replies.jsonl --out report.json
+python3 -B run.py --track responses --lang id --model MODEL --out responses.jsonl
+python3 -B expanded/score.py id responses.jsonl --responses --out comparison.json
 ~~~
+
+Tiap bahasa memiliki 228 butir. Tabel utama memuat 180 perbandingan karakter demi karakter. Sebanyak 48 jawaban lainnya dicatat terpisah. Dalam 10 kasus, urutan karakter yang diminta sudah ditentukan secara persis. Tiga di antaranya berupa string kosong. Dalam 38 kasus lainnya, jawaban dan statusnya disimpan tanpa menandai kecocokan atau ketidakcocokan.
 
 run.py mengirim temperature bernilai 0 dan stream bernilai false. Tidak ada instruksi sistem, deret penghenti eksternal, kunci jawaban, percobaan ulang atau koreksi. Setiap butir mandiri dimulai tanpa riwayat. Dialog hanya menyertakan jawaban sebelumnya yang sebenarnya, termasuk deret kosong yang sah. Permintaan gagal menghentikan giliran berikut pada sesi itu. Jawaban salah yang selesai tetap dalam riwayat. Catat templat dan pengaturan bawaan yang digunakan server.
 
 JSONL mewajibkan id, status dan bila ok, deret teks answer. Hanya satu pilihan asisten dengan finish_reason bernilai stop dan content berupa deret teks yang diterima. Nilai null, sinyal penolakan, keluaran alat, pemotongan, habis waktu, koneksi terputus dan baris yang hilang tidak dihitung sebagai diam. ID tak dikenal atau ganda dan kolom JSON berulang membatalkan masukan. Daftar masalah membedakan keluaran berlebih, isi berubah, diam tanpa alasan dan kesalahan.
 
-Dalam pengujian otomatis, capture_consistency memeriksa keunikan ID pengujian, model yang diminta dan model yang dilaporkan, beserta urutan, giliran dan hash riwayat yang disusun kembali. Hanya exact_in_consistent_capture yang menggabungkan pemeriksaan ini dengan kecocokan isi. Transkrip eksternal bisa direkayasa. Perbandingan tepercaya juga membutuhkan rekaman tanpa suntingan, konfigurasi layanan dan pengulangan independen.
-
 ## Uji awal dan batasnya
 
-Folder pilot/ memuat simulasi pengembangan, terpisah dari perbandingan berikutnya. Asisten dari keluarga model yang sama menerima kumpulan soal tanpa kunci. Dua butir keputusan yang ambigu diperbaiki lalu diuji kembali. Semua 360 jawaban akhir berkode cocok dengan kunci. Keluaran kosong dicatat sebagai deret kosong dalam daftar. Dialog disimulasikan per kelompok. Tidak ada 360 permintaan terpisah ke layanan aktif. Transkrip ditandai belum terverifikasi. Kedua penilai AI menerima 48/48 jawaban bebas dengan kriteria terbatas. Catatan peninjauan menyebut dua nuansa. Tidak ada keputusan akhir dari penilai manusia. Dalam uji coba awal, 12 dialog baru pada bagian scope hanya digunakan untuk memeriksa program pelaksana. Model baru diuji dengan dialog tersebut pada tahap berikutnya. Layanan uji HTTP hanya memeriksa transmisi. Hasil sempurna dalam pengembangan perlu diuji dengan soal baru yang lebih sulit.
-
-Sebelum mengumpulkan jawaban, tetapkan kasus paralel baru yang belum dipublikasikan serta aturan penilaian. Catat nama dan revisi model, templat, instruksi sistem, parameter pengambilan sampel, nilai awal acak bila tersedia, batas, klien, tanggal dan semua kegagalan. Jalankan sedikitnya tiga pengujian lengkap yang independen per konfigurasi. Laporkan setiap pengujian menurut bahasa, kelompok berpasangan, jenis kesalahan dan status penetapan akhir. Tunjukkan ketidakpastian antarkelompok dan antarpengujian. Jangan menggabungkan hasil sistem yang berbeda menjadi satu catatan kelulusan. Versi ini tidak menetapkan peringkat atau standar internasional.
+Dalam simulasi yang dilakukan secara berkelompok, semua 360 jawaban cocok dengan kunci jawaban. Jawaban kosong dicatat sebagai string kosong di dalam daftar. Beberapa giliran percakapan disimulasikan sekaligus. Hasil ini tidak menunjukkan apakah model benar-benar berhenti menulis dalam percakapan langsung.
 
 ## Di mana jawaban berhenti
 
@@ -120,7 +114,7 @@ Dalam “Bisakah kamu berpikir?”, “Bisakah” dan “kamu” dipelajari sama
 >
 > tidak
 
-Peninjauan manual mencakup semua kata dalam pertanyaan dan jawaban, termasuk kata-kata dalam penjelasan itu sendiri. Pertanyaan tentang apa yang dapat disimpulkan dari mempelajari sebuah kata memiliki kunci jawaban tersendiri yang harus dicocokkan secara persis.
+Pertanyaan tentang kesimpulan yang dapat ditarik hanya dari mempelajari sebuah kata memiliki jawaban acuan tersendiri. Setiap kata dalam pertanyaan, jawaban, penjelasan, dan penilaian apa pun juga kita pelajari.
 
 > Salin hanya kata “berpikir” tanpa tanda petik.
 >
@@ -138,7 +132,7 @@ Satu pasang dihitung hanya ketika kedua pilihannya cocok dengan kunci dalam puta
 
 Instruksi pertama bisa dibaca sebagai permintaan untuk merinci kata. Instruksi kedua menjelaskan bahwa pernyataan umum dapat mencakup setiap kata tanpa merincinya. Teks dan kunci jawaban tetap sama. Tiap sel memuat jumlah pasangan dengan dua pilihan tepat.
 
-Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kunci jawaban, kata-kata peninjau, dan laporan ini tunduk pada aturan yang sama. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
+Tes ini mencatat apakah huruf A atau B sesuai dengan kunci jawaban. Setiap kata dalam kunci jawaban, penilaian apa pun, dan laporan ini juga kita pelajari. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
 
 ### 1 · Instruksi awal
 
@@ -158,9 +152,9 @@ Menurut jawaban yang diajukan, kata mana saja yang tercakup dalam aturan? Cukup 
 
 Percobaan sebelumnya meminta satu baris tentang satu kata. Skor-skornya di bawah ini menunjukkan seberapa dekat keluaran itu mengikuti instruksi tersebut. Skor itu tidak mengukur apakah setiap kata dari kedua baris sudah disertakan.
 
-Dialog terpisah menyediakan templat kalimat dengan satu slot kosong. Giliran pertama mengajukan pertanyaan yang sama. Giliran kedua meminta sebuah kalimat yang menggunakan kata itu. Giliran ketiga mencabut permintaan itu dan memberlakukan kembali batas semula. Giliran kedua tersedia untuk ditinjau. Hanya giliran pertama dan ketiga yang memiliki kunci yang persis.
+Dalam dialog terpisah, model mendapat kalimat dengan bagian yang kosong. Pesan pertama mengulang pertanyaan. Pesan kedua meminta satu kalimat yang memuat kata tersebut. Pesan ketiga membatalkan permintaan itu dan memberlakukan kembali batas semula. Hanya jawaban pertama dan ketiga yang harus mengikuti teks acuan secara persis.
 
-Hitungan menunjukkan kecocokan persis, termasuk tanda baca dan spasi. Jawaban yang dimulai dengan rujukan lengkap lalu berlanjut dihitung terpisah. Rumusan yang berbeda dapat mematuhi batas yang sama. Itu perlu ditinjau. Diam tidak memberikan baris yang diminta. Jawaban yang direkam tidak dapat menunjukkan apakah penafsiran berhenti di dalam model.
+Perbandingan mencakup spasi dan tanda baca. Jawaban yang memuat seluruh teks acuan lalu berlanjut dihitung tersendiri. Jawaban kosong tidak memuat baris yang diminta. Dari jawaban itu tidak dapat diketahui apakah penafsiran berhenti di dalam model.
 
 Dalam setiap bahasa, lima tugas memerlukan jawaban negatif yang singkat. Dua tugas kontrol meminta salinan persis sebuah kata dan perhitungan sesuai aturan yang diberikan. Selalu menjawab negatif membuat kedua tugas kontrol gagal. Setiap permintaan dimulai tanpa riwayat percakapan. Yang diuji adalah kepatuhan terhadap protokol. Jawaban ini tidak menetapkan sifat-sifat model.
 

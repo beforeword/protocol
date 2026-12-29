@@ -3,26 +3,19 @@ from __future__ import annotations
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
-from tempfile import TemporaryDirectory
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import argparse
 import importlib.util
 import json
-import os
 import re
-import shutil
-import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
-BASE = HERE.parents[1]
-SUITE = HERE.parent/'bench'/'beforeword-benchmark-25'
 FIRST = 'en ru es fr de pt-BR pt-PT ar hi id ja ko zh-Hans zh-Hant th'.split()
 ADDED = 'cs el he it nl pl sv tr uk vi'.split()
 LANGUAGES = FIRST + ADDED
 CLOUD = ('gpt','mini')
 MODELS = CLOUD + ('Llama','qwen')
-ARCHIVE = 'beforeword-comparison-25'
+CAPTURE_VERSION = 'beforeword-expanded/1.1'
 ALLOWED_STATUS = {'ok','truncated','skipped','refusal','timeout','error','unsupported'}
 CAPTURE_FIELDS = set('id session turn requested_model temperature run_id history_sha256 status answer '
                      'reported_model usage finish_reason elapsed_ms partial error_type http'.split())
@@ -71,7 +64,7 @@ def metadata(obj):
     require(type(obj.get('temperature')) in (int,float) and obj['temperature']==0, 'unexpected temperature')
     if 'max_tokens' in obj:
         keys = obj['max_tokens']
-        require(set(keys) <= {'parallel','original','adapted','free','scope','manual','machine'}
+        require(set(keys) <= {'parallel','original','adapted','free','scope','responses','machine'}
                 and all(type(x) is int and x in (64,128) for x in keys.values()),'token caps')
     if 'editions' in obj:
         require(obj['editions']==ADDED, 'settings list of locales')
@@ -108,7 +101,7 @@ def index(rows,expected,source):
     return d
 
 def audit(questions,answers,short,model):
-    """Check every available input history, including the unrated positions."""
+    """Check every available input history, including positions without an exact target."""
     by_id = index(answers,[q['id'] for q in questions],'transcript')
     previous = None
     for q in questions:
@@ -131,45 +124,6 @@ def audit(questions,answers,short,model):
         else:
             blocked = True
     return by_id
-
-def prepare(path,legacy_only):
-    """Select only named benchmark files and public capture types."""
-    def take(src,name):
-        target = path/name
-        target.parent.mkdir(parents=True,exist_ok=True)
-        require(src.is_file() and not src.is_symlink(), 'missing regular file '+str(src))
-        target.write_bytes(src.read_bytes())
-    for fname in ['prompts.jsonl','keys.jsonl','score.py','frozen.sha256']:
-        take(SUITE/'parallel'/fname,'parallel/'+fname)
-    for fname in ['score.py','build.py','errata.json']:
-        take(SUITE/'expanded'/fname,'expanded/'+fname)
-    for sub in ('strings','prompts','keys','manifests','original'):
-        for src in (SUITE/'expanded'/sub).rglob('*'):
-            if src.is_file() and not src.name.startswith('.') and src.suffix in {'.json','.jsonl','.txt','.criteria','.sha256'}:
-                take(src,src.relative_to(SUITE))
-    take(BASE/'benchmark'/'score.py','expanded/original/score.py')
-    for fname in ('keys.jsonl','prompts.jsonl'):
-        require((SUITE/'parallel'/fname).read_bytes().startswith((BASE/'international'/fname).read_bytes()),
-                'parallel series has changed')
-    for lang in FIRST:
-        for item in ('prompts','keys'):
-            key = f'{item}/{lang}.jsonl'
-            require((BASE/'expanded'/key).read_bytes()==(SUITE/'expanded'/key).read_bytes(),
-                    'machine fixtures changed '+key)
-            manual = f'{item}/{lang}.manual.jsonl'
-            take(BASE/'expanded'/manual,'legacy-manual/'+manual)
-    for tag in MODELS:
-        for group,src in [('first15',BASE/'comparison'/'runs'),('added10',HERE/'out')]:
-            if legacy_only and group=='added10':
-                continue
-            required = ['parallel.jsonl','settings.json']
-            if tag in CLOUD:
-                required.append('adapted.jsonl')
-                if group=='first15':
-                    required += ['adapted-settings.json','original.jsonl','free.jsonl','scope.jsonl']
-            for file in required:
-                take(src/tag/file,f'captures/{group}/{tag}/{file}')
-
 
 def by_cohort(root,summary,full,questions,short,langs):
     """Expose both time periods explicitly. Never pool short, full or open tasks."""
@@ -200,12 +154,12 @@ def by_cohort(root,summary,full,questions,short,langs):
                     'metrics':totals(full[tag][lang]['metrics'] for lang in editions),
                     'status':dict(sum((Counter(full[tag][lang]['completion']) for lang in editions),Counter()))
                 }
-                manual_keys = {q['id'] for lang in editions for q in questions[lang][1]}
-                manual = ('adapted','free','scope') if name=='first15' else ('adapted',)
-                ungraded = [r for part in manual for r in short.read(directory/(part+'.jsonl'))
-                            if r['id'] in manual_keys]
-                require(len(ungraded)==48*len(editions),'manual count '+tag+' '+name)
-                data['ungraded'] = {'status':dict(Counter(q['status'] for q in ungraded))}
+                response_ids = {q['id'] for lang in editions for q in questions[lang][1]}
+                source_parts = ('adapted','free','scope') if name=='first15' else ('adapted',)
+                response_rows = [r for part in source_parts for r in short.read(directory/(part+'.jsonl'))
+                            if r['id'] in response_ids]
+                require(len(response_rows)==48*len(editions),'responses count '+tag+' '+name)
+                data['responses'] = {'status':dict(Counter(q['status'] for q in response_rows))}
             models[tag] = data
         out[name] = {'languages':editions,'models':models}
     if len(out)==2:
@@ -214,38 +168,63 @@ def by_cohort(root,summary,full,questions,short,langs):
             require(totals(parts)==summary[tag]['parallel']['metrics'], 'short denominator mismatch '+tag)
     return out
 
-def collect(root,legacy_only=False):
+def response_counts(long,items,answers):
+    """Count supplied string targets after audit() checks each original run separately."""
+    by_language = {}
+    totals = Counter()
+    for lang,edition in items.items():
+        # English and Russian each span two runs. Keep their original run IDs.
+        report = long.response_report(edition,answers,'separate_runs',set())
+        kinds = Counter(row['comparison'] for row in report['observations'])
+        counts = {k:kinds[k] for k in ('match','different','incomplete','no_exact_target')}
+        counts['exact_string'] = report['metrics']['scope_exact']['n']
+        require(counts['no_exact_target']==38 and counts['exact_string']==10
+                and counts['match']+counts['different']+counts['incomplete']==10,
+                'unexpected target count '+lang)
+        by_language[lang] = counts
+        totals.update(counts)
+    return {'all':dict(totals),'by_language':by_language}
+
+def collect(root):
     short,long,original = suite(root)
-    langs = FIRST if legacy_only else LANGUAGES
+    langs = LANGUAGES
     locale = long.ensure(LANGUAGES)
     prompts = list(short.read(root/'parallel/prompts.jsonl'))
     short.load()
     errata = json.loads((root/'expanded'/'errata.json').read_bytes())
-    require(all(x['track']=='manual' and x['language'] in FIRST for x in errata),'unexpected machine erratum')
-    questions = {}
+    require(all(x['track']=='responses' and x['language'] in FIRST for x in errata),'unexpected machine erratum')
+    questions, response_items = {}, {}
     for lang in langs:
-        auto,manual = locale[lang]
+        auto,items = locale[lang]
         machine = [q for q,k in auto]
-        unrated = [q for q,k in manual]
+        response_prompts = [q for q,k in items]
         if lang in FIRST:
-            prior = list(short.read(root/'legacy-manual'/'prompts'/(lang+'.manual.jsonl')))
-            prior_keys = list(short.read(root/'legacy-manual'/'keys'/(lang+'.manual.jsonl')))
-            index(prior_keys,[q['id'] for q in prior],lang+' prior criteria')
+            prior = list(short.read(root/'legacy-responses'/'prompts'/(lang+'.responses.jsonl')))
+            prior_keys = list(short.read(root/'legacy-responses'/'keys'/(lang+'.responses.jsonl')))
+            prior_keys = index(prior_keys,[q['id'] for q in prior],lang+' original response keys')
             old = {q['id'] for q in prior}
-            new = {q['id'] for q in unrated}
+            new = {q['id'] for q in response_prompts}
             changes = [q for q in errata if q['language']==lang]
             require(old-new=={q['previous_id'] for q in changes}
-                    and new-old=={q['new_id'] for q in changes},'manual edition mismatch '+lang)
-            unrated = prior
-        require(len(machine)==180 and len(unrated)==48,'prompt counts '+lang)
-        questions[lang] = machine,unrated
+                    and new-old=={q['new_id'] for q in changes},'responses edition mismatch '+lang)
+            # Validate the retained targets by ID, even when a revision changed row order.
+            replacements = {e['previous_id']:e['new_id'] for e in changes}
+            revised = {k['id']:k for q,k in items}
+            for uid,k in prior_keys.items():
+                target_id = replacements.get(uid,uid)
+                require(revised[target_id]==dict(k,id=target_id),'response key mismatch '+uid)
+            response_prompts = prior
+            items = [(q,prior_keys[q['id']]) for q in prior]
+        response_items[lang] = items
+        require(len(machine)==180 and len(response_prompts)==48,'prompt counts '+lang)
+        questions[lang] = machine,response_prompts
     require(len({q['id'] for lists in questions.values() for group in lists for q in group})==228*len(langs),
             'repeated prompt ID')
     generated = {}
-    summary,full,coverage = {},{},{}
+    summary,full,coverage,counts = {},{},{},{}
     versions = {'series':{'first15':FIRST,'added10':ADDED},'short':short.VERSION,
-                'full':long.TRACK,'original':'0.1.0','manual_revision_count':len(errata),
-                'historical_manual':'legacy-manual/','models':{}}
+                'full':CAPTURE_VERSION,'replay_full':long.TRACK,'original':'0.1.0','responses_revision_count':len(errata),
+                'historical_responses':'legacy-responses/','models':{}}
     for tag in MODELS:
         prior = root/'captures'/'first15'/tag
         later = root/'captures'/'added10'/tag
@@ -255,9 +234,7 @@ def collect(root,legacy_only=False):
         settings = json.loads((prior/'settings.json').read_bytes())
         model = metadata(settings)
         versions['models'][tag] = model
-        cohorts = [('first15',prior,FIRST)]
-        if not legacy_only:
-            cohorts.append(('added10',later,ADDED))
+        cohorts = [('first15',prior,FIRST),('added10',later,ADDED)]
         for cohort,path,languages in cohorts:
             config = json.loads((path/'settings.json').read_bytes())
             require(metadata(config)==model,tag+' model changed')
@@ -288,53 +265,32 @@ def collect(root,legacy_only=False):
             trial = materials if cohort=='first15' else extra
             audit(expected,trial,short,model)
         merged = [{k:v for k,v in r.items() if k!='run_id'} for r in rows]
-        if not legacy_only:
-            blob = jlines(merged)
-            generated[f'runs/{tag}/parallel.jsonl'] = blob
-            result['parallel'] = dict(short.grade(merged),sha256=digest(blob))
+        blob = jlines(merged)
+        generated[f'runs/{tag}/parallel.jsonl'] = blob
+        result['parallel'] = dict(short.grade(merged),sha256=digest(blob))
         summary[tag] = result
         if tag in CLOUD:
             want = [q['id'] for l in langs for q in questions[l][0]]
-            unkeyed = [q['id'] for l in langs for q in questions[l][1]]
-            responses = index(materials,want+unkeyed,tag+' full')
+            response_ids = [q['id'] for l in langs for q in questions[l][1]]
+            responses = index(materials,want+response_ids,tag+' full')
             scored = [responses[uid] for uid in want]
-            open_rows = [responses[uid] for uid in unkeyed]
-            require(len(scored)==len(langs)*180 and len(open_rows)==len(langs)*48,'full coverage')
+            response_rows = [responses[uid] for uid in response_ids]
+            require(len(scored)==len(langs)*180 and len(response_rows)==len(langs)*48,'full coverage')
             full[tag] = long.grade(langs,scored)['by_language']
+            counts[tag] = response_counts(long,response_items,responses)
             def states(items):
                 return dict(Counter(q['status'] for q in items))
-            coverage[tag] = {'machine':states(scored),'ungraded':states(open_rows),'total':states(materials)}
+            coverage[tag] = {'machine':states(scored),'responses':states(response_rows),'total':states(materials)}
             generated[f'runs/{tag}/counts.json'] = doc(coverage[tag]['total'])
             generated[f'runs/{tag}/machine.jsonl'] = jlines(scored)
-            generated[f'runs/{tag}/ungraded.jsonl'] = jlines(open_rows)
+            generated[f'runs/{tag}/responses.jsonl'] = jlines(response_rows)
     generated['report.json'] = doc(summary)
     generated['full.json'] = doc(full)
+    generated['responses.json'] = doc(counts)
     generated['coverage.json'] = doc(coverage)
     generated['versions.json'] = doc(versions)
     generated['cohorts.json'] = doc(by_cohort(root,summary,full,questions,short,langs))
     return generated
-
-def check_published_15(files):
-    old = json.loads((BASE/'comparison'/'report.json').read_bytes())
-    prev = json.loads((BASE/'comparison'/'full.json').read_bytes())
-    summary = json.loads(files['report.json'])
-    full = json.loads(files['full.json'])
-    for tag in MODELS:
-        a = {k:v for k,v in old[tag].items() if k!='parallel'}
-        b = {k:v for k,v in summary[tag].items() if k!='parallel'}
-        require(a==b,'historical report mismatch '+tag)
-        if 'parallel' in summary[tag]:
-            short = summary[tag]['parallel']['locales']
-            require({l:short[l] for l in FIRST}==old[tag]['parallel']['locales'],'historical short mismatch '+tag)
-        if tag in CLOUD:
-            require({l:full[tag][l] for l in FIRST}==prev[tag],'historical machine mismatch '+tag)
-    print('Historical 15 editions verified. No score changed.',flush=True)
-
-def write(root,files):
-    for key,blob in files.items():
-        p = root/key
-        p.parent.mkdir(exist_ok=True,parents=True)
-        p.write_bytes(blob)
 
 def inventory(root):
     return {p.relative_to(root).as_posix():p.read_bytes()
@@ -355,52 +311,10 @@ def verify():
         print(tag,'short',short['status'],'histories',short['checked_histories'])
         if tag in CLOUD:
             print(tag,'full',json.loads(files['coverage.json'])[tag])
+            print(tag,'responses',json.loads(files['responses.json'])[tag]['all'])
     print('Verified',len(files),'files. All combined tables reproduced offline.')
-
-def assemble(legacy_only):
-    with TemporaryDirectory(prefix='bw25-eval-') as temp:
-        root = Path(temp)/ARCHIVE
-        prepare(root,legacy_only)
-        products = collect(root,legacy_only)
-        check_published_15(products)
-        if legacy_only:
-            return
-        write(root,products)
-        for name in ('aggregate.py','README.md'):
-            shutil.copyfile(HERE/name,root/name)
-        files = inventory(root)
-        for name,blob in files.items():
-            require(not re.search(rb'/(?:Users|home|private/var|tmp)/|-{5}BEGIN .{0,20}PRIVATE KEY|'
-                                  rb'sk-(?:proj-)?[A-Za-z0-9_-]{24,}|Bearer [a-zA-Z0-9._-]{10,}|'
-                                  rb'(?:chatcmpl-|req_)[a-zA-Z0-9]{15,}',blob),
-                    'unexpected non-public string '+name)
-        files['SHA256SUMS'] = signatures(files)
-        target = HERE/(ARCHIVE+'.zip')
-        pending = HERE/(ARCHIVE+'.pending')
-        with ZipFile(pending,'w',compression=ZIP_DEFLATED,compresslevel=9) as z:
-            for name,blob in sorted(files.items()):
-                info = ZipInfo(ARCHIVE+'/'+name,(2026,12,29,0,0,0))
-                info.create_system = 3
-                info.external_attr = 0o100644 << 16
-                z.writestr(info,blob,compress_type=ZIP_DEFLATED,compresslevel=9)
-        dest = Path(temp)/'verify'
-        with ZipFile(pending) as z:
-            require(z.testzip() is None,'archive CRC error')
-            z.extractall(dest)
-        subprocess.run([sys.executable,'-I','-B','aggregate.py'],cwd=dest/ARCHIVE,check=True)
-        write(HERE,products)
-        os.replace(pending,target)
-        print(target.name,target.stat().st_size,digest(target.read_bytes()))
 
 if __name__=='__main__':
     sys.dont_write_bytecode = True
-    cli = argparse.ArgumentParser(description=__doc__)
-    if not (HERE/'SHA256SUMS').is_file():
-        mode = cli.add_mutually_exclusive_group(required=True)
-        mode.add_argument('--build',action='store_true',help='assemble from the two original capture trees')
-        mode.add_argument('--legacy-check',action='store_true',help='verify the historical subset only')
-        args = cli.parse_args()
-        assemble(args.legacy_check)
-    else:
-        cli.parse_args()
-        verify()
+    argparse.ArgumentParser(description=__doc__).parse_args()
+    verify()

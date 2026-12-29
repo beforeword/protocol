@@ -14,4 +14,4 @@ Use invented text or a public fixture ID. For offsets, include bytes and units.
 
 ## Expected and observed results
 
-Give the first mismatch, the relevant rule and the command output. Identify a new run separately from a rescore. Exclude private replies, credentials and assignment keys.
+Give the first mismatch, the relevant rule and the command output. Identify a new run separately from a rescore. Exclude private replies, credentials and personal paths.

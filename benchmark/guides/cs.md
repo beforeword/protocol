@@ -10,7 +10,7 @@ Příkazy spouštějte ve složce s rozbalenými soubory pomocí Pythonu 3.10 ne
 python3 -B verify.py
 ~~~
 
-## Automatické hodnocení · 180 odpovědí
+## Přesné porovnání · 180 odpovědí
 
 Spusťte místní server s modelem. Místo MODEL zadejte přesný název modelu. Pro každý běh použijte nový výstupní soubor.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py cs replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Ruční hodnocení · 48 odpovědí
+## Záznam odpovědí · 48 případů
 
 ~~~sh
-python3 -B run.py --track manual --lang cs --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang cs --model MODEL --out responses.jsonl
 ~~~
 
-Dva lidé hodnotí odpovědi nezávisle na sobě. Každý odevzdá soubor JSONL s poli id a pass (0 nebo 1) pro každou odpověď. K úspěchu je třeba získat dvě jedničky.
-
-~~~json
-{"id":"cs01-1","pass":1}
-~~~
+V 10 případech je zadán přesný řetězec znaků. Ve třech z nich je řetězec prázdný. Ve zbývajících 38 případech se ukládá odpověď a její stav bez údaje o shodě či neshodě.
 
 ~~~sh
-python3 -B expanded/score.py cs manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py cs responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Krátký test · 25 × 14
@@ -54,7 +50,7 @@ První pokyn bylo možné číst jako žádost o výčet slov. Druhý upřesňuj
 
 Dvojice se počítá jen tehdy, když obě volby odpovídají klíči v témže běhu. Týchž osm položek se používá ve třech bězích. Každý požadavek začíná s prázdnou historií. Opakování a překlady se vykazují jako takové.
 
-Tento test měří volbu mezi dvěma štítky podle výslovného pokynu. Klíč odpovědí, slova hodnotitele i tato zpráva podléhají stejnému pravidlu. Shoda neukazuje, co se odehrálo uvnitř modelu.
+Test zaznamenává, zda se písmeno A nebo B shoduje s klíčem. I každé slovo v klíči, v jakémkoli hodnocení a v této zprávě jsme se museli naučit. Shoda neukazuje, co se odehrálo uvnitř modelu.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

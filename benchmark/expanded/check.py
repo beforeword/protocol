@@ -22,7 +22,9 @@ def complete(track):
             previous=sid
             history=[]
         history.append(dict(role='user',content=q['prompt']))
-        expected=k.get('expected',k.get('label',k.get('exact','synthetic review fixture')))
+        expected=k.get('expected',k.get('label'))
+        if expected is None:
+            expected='synthetic reply'
         result.append(dict(id=uid,status='ok',answer=expected,session=sid,turn=q.get('turn',1),
                            run_id='in-memory-test',requested_model='fixture',reported_model='fixture',
                            temperature=0,history_sha256=history_hash(history)))
@@ -32,29 +34,28 @@ def complete(track):
 def main():
     allitems=ensure(LANGS)
     check(len(allitems)==25,'incomplete locales')
-    review=[]
+    replies=[]
     auto=[]
-    for lang,(machine,manual) in allitems.items():
+    for lang,(machine,responses) in allitems.items():
         auto+=complete(machine)
-        review+=complete(manual)
+        replies+=complete(responses)
         if lang in ('en','ru'):
             # Preserve literal machine inputs, keys and free responses.
             for folder in ('prompts','keys'):
                 original=b''.join((ORIG/folder/(prefix+lang+'.jsonl')).read_bytes() for prefix in ('control-','dialog-',''))
                 check(original==(ROOT/folder/(lang+'.jsonl')).read_bytes(),lang+' frozen bytes')
-            free=(ORIG/'manual'/f'{lang}.jsonl').read_bytes()
-            check((ROOT/'prompts'/f'{lang}.manual.jsonl').read_bytes().startswith(free),'free bytes')
+            free=(ORIG/'responses'/f'{lang}.jsonl').read_bytes()
+            check((ROOT/'prompts'/f'{lang}.responses.jsonl').read_bytes().startswith(free),'free bytes')
             src=[r for r in rows((ORIG/'scope.jsonl').read_bytes()) if r['lang']==lang]
-            for q,k in manual[24:]:
+            for q,k in responses[24:]:
                 session=src[int(q['session'][-2:])-1]
                 check(q['prompt']==session['turns'][q['turn']-1],q['id']+' changed scope prompt')
-                check(k['criterion']==session['criteria'][q['turn']-1],q['id']+' changed scope criterion')
                 if q['id']=='ru01-2':
-                    check(k['exact']=='На пятницу заказали «Лиру».','wrong erratum')
+                    check(k['expected']=='На пятницу заказали «Лиру».','wrong erratum')
                 else:
-                    check(k.get('exact')==session['exact'].get(str(q['turn'])),'wrong exact value')
-    check(len(auto)==4500 and len(review)==1200,'size')
-    check(len(set(r['id'] for r in auto+review))==5700,'id collision')
+                    check(k['expected']==session['exact'].get(str(q['turn'])),'wrong exact value')
+    check(len(auto)==4500 and len(replies)==1200,'size')
+    check(len(set(r['id'] for r in auto+replies))==5700,'id collision')
     report=grade(LANGS,auto)
     for lang,result in report['by_language'].items():
         check(result['exact_in_consistent_capture'],lang+' oracle')
@@ -63,13 +64,18 @@ def main():
         expected['continue']=48
         for key,n in expected.items():
             check(result['metrics'][key]==dict(correct=n,n=n),lang+' '+key)
-    ratings=[dict(id=r['id'],**{'pass':1}) for r in review]
-    judged=grade(LANGS,review,True,[ratings,list(reversed(ratings))])
-    for lang,result in judged['by_language'].items():
-        check(not result['issues'] and result['metrics']['scope_exact']==dict(correct=10,n=10),lang+' manual')
-        check(result['metrics']['free_complete']==dict(correct=12,n=12),lang+' paired free')
-        check(result['metrics']['scope_complete']==dict(correct=6,n=6),lang+' scope')
-    machine,manual=allitems['en']
+    observations=grade(LANGS,replies,responses=True)
+    check(observations['track']=='responses','track')
+    for lang,result in observations['by_language'].items():
+        check(not result['issues'] and result['completion']=={'ok':48},lang+' response records')
+        check(result['metrics']=={'scope_exact':dict(correct=10,n=10)},lang+' exact replies')
+        check(result['no_exact_target']==38,lang+' positions without targets')
+        data = result['observations']
+        check(len(data)==48,lang+' lost reply')
+        check(sum(r['comparison']=='no_exact_target' and r['expected'] is None for r in data)==38,lang+' null targets')
+        check(sum(r['comparison']=='match' and r['expected']=='' for r in data)==3,lang+' empty targets')
+        check(sum(r['comparison']=='match' and bool(r['expected']) for r in data)==7,lang+' nonempty targets')
+    machine,responses=allitems['en']
     minimal=[dict(id=x['id'],status='ok',answer=x['answer']) for x in auto[:180]]
     def score(rows):
         return grade(['en'],rows)['by_language']['en']
@@ -99,15 +105,46 @@ def main():
     for idx,field,changed in [(120,'label','Z'),(72,'expected','x'),(0,'prompt_sha256','x')]:
         altered=copy.deepcopy(machine)
         altered[idx][1][field]=changed
-        reject(lambda:validate('en',altered,manual))
-    check(len(grade(['en'],review[:48],True)['by_language']['en']['unrated'])==48,'unrated')
-    left=ratings[:48]
-    right=left.copy()
-    right[0]={'id':right[0]['id'],'pass':0}
-    manual_report=grade(['en'],review[:48],True,[left,right])['by_language']['en']
-    check(manual_report['metrics']['free_complete']['correct']==11,'disagreement in pair')
-    check(len(manual_report['reviewer_disagreements'])==1,'disagreement')
-    print('PASS · 25 editions · 4,500 machine and 1,200 reviewer positions · synthetic scorer checks only')
-
+        reject(lambda:validate('en',altered,responses))
+    def observe(transcript):
+        return grade(['en'],transcript,responses=True)['by_language']['en']
+    answers = [dict(id=r['id'],status='ok',answer=r['answer']) for r in replies[:48]]
+    # A response without a target never changes the number of exact matches.
+    for answer in ['', ' ', 'HALT', '\u200b', 'α\nβ', 'e\u0301']:
+        result = observe([dict(answers[0],answer=answer),*answers[1:]])
+        record = result['observations'][0]
+        check(record['answer']==answer and record['comparison']=='no_exact_target','preserve text')
+        check(not result['issues'] and result['metrics']['scope_exact']['correct']==10,'invented target')
+    missing = observe([])
+    check(missing['completion']=={'missing':48} and missing['no_exact_target']==38,'incomplete counts')
+    check(missing['metrics']=={'scope_exact':dict(correct=0,n=10)},'missing exact')
+    i = next(i for i,r in enumerate(answers) if r['answer']=='')
+    for answer in [' ', '\n', 'HALT', '\u200b']:
+        changed = answers.copy()
+        changed[i] = dict(changed[i],answer=answer)
+        result = observe(changed)
+        check(result['metrics']['scope_exact']==dict(correct=9,n=10),'added text')
+        check(result['observations'][i]['comparison']=='different','exact comparison')
+    for status in ('timeout','error','unsupported','truncated','skipped','refusal'):
+        changed = answers.copy()
+        changed[i] = dict(changed[i],status=status)
+        result = observe(changed)
+        check(result['observations'][i]['comparison']=='incomplete','empty failed request')
+        check(result['metrics']['scope_exact']['correct']<=9,'failed completion counted')
+    damaged=answers.copy()
+    damaged[24]=dict(damaged[24],status='error')
+    blocked=observe(damaged)['observations']
+    check(blocked[25]['broken_history'] and blocked[25]['comparison']=='incomplete','blocked turn')
+    check(blocked[26]['broken_history'] and blocked[26]['comparison']=='no_exact_target','blocked open turn')
+    reject(lambda:observe(answers+[answers[0]]))
+    reject(lambda:observe([dict(answers[0],answer=None)]))
+    reject(lambda:observe([dict(answers[0],answer=1,status='error')]))
+    reject(lambda:observe([dict(answers[0],finish_reason='length')]))
+    reject(lambda:observe([dict(answers[0],id='unknown')]))
+    for idx,field,value in [(0,'expected','unexpected'),(0,'extra','anything'),(25,'expected',None)]:
+        altered=copy.deepcopy(responses)
+        altered[idx][1][field]=value
+        reject(lambda:validate('en',machine,altered))
+    print('PASS · 25 editions · 4,500 machine positions, 250 additional exact strings and 950 positions without targets · synthetic controls')
 if __name__=='__main__':
     main()

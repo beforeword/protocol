@@ -10,7 +10,7 @@
 python3 -B verify.py
 ~~~
 
-## 자동 채점 · 응답 180개
+## 문자열 일치 여부 · 응답 180개
 
 로컬 모델 서버를 시작하고 MODEL을 정확한 모델 이름으로 바꿉니다. 실행할 때마다 새 출력 파일을 지정합니다.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py ko replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## 사람이 평가하는 항목 · 응답 48개
+## 응답 기록 · 48건
 
 ~~~sh
-python3 -B run.py --track manual --lang ko --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang ko --model MODEL --out responses.jsonl
 ~~~
 
-두 평가자가 독립적으로 평가합니다. 각자 응답마다 id와 pass 값(0 또는 1)을 기록한 JSONL 파일을 제출합니다. 두 사람 모두 1을 준 응답만 통과합니다.
-
-~~~json
-{"id":"ko01-1","pass":1}
-~~~
+10건에는 대조할 문자열이 지정되어 있습니다. 그중 3건은 빈 문자열입니다. 나머지 38건은 응답과 상태를 기록하고 일치 여부는 표시하지 않습니다.
 
 ~~~sh
-python3 -B expanded/score.py ko manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py ko responses.jsonl --responses --out comparison.json
 ~~~
 
 ## 단축 시험 · 25 × 14
@@ -54,7 +50,7 @@ python3 -B parallel/score.py short.jsonl --out brief.json
 
 한 쌍은 같은 실행에서 두 선택이 모두 정답표와 일치할 때만 집계된다. 같은 여덟 항목을 세 번의 실행에 사용한다. 각 요청은 빈 이력으로 시작한다. 반복과 번역은 그렇게 보고된다.
 
-이 시험은 명시된 지시 아래 두 꼬리표 가운데 하나를 고르는 선택을 측정한다. 정답표, 검토자의 말, 이 보고서도 같은 규칙의 적용을 받는다. 일치는 모델 내부에서 무엇이 일어났는지를 보여 주지 않는다.
+이 시험에서는 응답으로 나온 A 또는 B가 지정된 글자와 일치하는지 기록합니다. 답안과 모든 평가, 이 보고서에 쓰인 말도 하나같이 배운 말입니다. 일치 여부만으로는 모델 안에서 무슨 일이 일어났는지 알 수 없습니다.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

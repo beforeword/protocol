@@ -62,7 +62,7 @@ Den tidigare uppsättningen `seed` innehöll 120 exempel. Läsprotokoll 1.0.0 in
 
 Det ursprungliga [AI-riktmärket](https://beforeword.xyz/protocol/sv/benchmark/) på engelska och ryska kräver totalt 456 svar, 228 per språk. Dessa omfattar 120 beslut, 240 stopp- och fortsättningsuppgifter, 48 fria svar och 48 turer i 12 samtal. Parade fall, översättningar och turer inom ett samtal är relaterade.
 
-I den ursprungliga utvecklingspiloten matchade en batchsimulering 360/360 nycklar. Piloten grupperade uppmaningar i stället för att skicka 360 separata förfrågningar. Båda AI-granskarna godkände 48/48 fria svar. Den piloten omfattade varken oberoende mänsklig granskning eller modellkörningar på de 12 nya samtalen. Ett svar kan inte fastställa om interna processer stannade.
+I en batchsimulering matchade alla 360 svar nycklarna. Tomma svar representerades som tomma strängar i en lista. Enskilda turer simulerades tillsammans. Detta resultat kan inte fastställa att en modell stoppade sin output i ett live-samtal.
 
 [Metod för AI-utvärdering](https://beforeword.xyz/protocol/sv/benchmark/method/) · [Källor](https://beforeword.xyz/protocol/sv/sources/) · [Ladda ner arkivet](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ I den exakta frågan ”Kan du tänka?” är ”Kan”, ”du” och ”tänka?
 >
 > nej
 
-Den manuella granskningen omfattar alla ord i frågan och svaret, även orden i själva förklaringen. Frågan om vad som följer av att man har lärt sig ett ord har ett eget facit som svaret måste stämma överens med exakt.
+Frågan om vad som följer av att ha lärt sig ett ord har ett eget förutbestämt svar. Varje ord i frågan, svaret, förklaringen och varje omdöme är också inlärt.
 
 ## Kontrollera svaret mot dess egen regel
 
@@ -118,7 +118,7 @@ Ett par räknas bara när båda valen stämmer med facit i samma körning. Samma
 
 Den första instruktionen kunde tolkas som en begäran om en uppräkning. Den andra förtydligar att en allmän formulering kan omfatta varje ord utan att räkna upp dem. Texterna och facit var oförändrade. Varje cell visar antalet helt rätta par.
 
-Detta test mäter ett val mellan två etiketter under en uttrycklig instruktion. Facit, granskarens ord och denna rapport omfattas av samma regel. En träff visar inte vad som ägde rum inne i modellen.
+Testet registrerar om bokstaven A eller B stämmer med facit. Varje ord i facit, i varje omdöme och i den här rapporten är också inlärt. En träff visar inte vad som hände inuti modellen.
 
 [Registrerade val](https://beforeword.xyz/protocol/sv/benchmark/results/#every-word)
 
@@ -130,7 +130,7 @@ Det tidigare försöket bad om en rad om ett ord. Dess resultat nedan visar hur 
 
 En separat dialog ger en meningsmall med en tom plats. I den första turen ställs samma fråga. Den andra ber om en mening som använder ordet. Den tredje drar tillbaka den begäran och återinför den ursprungliga gränsen. Den andra turen är tillgänglig för granskning. Bara den första och tredje turen har exakta nycklar.
 
-Räkningen visar exakta träffar, inklusive skiljetecken och mellanslag. Ett svar som börjar med hela referensen och fortsätter räknas separat. En annan formulering kan följa samma gräns. Den behöver granskas. Tystnad ger inte den begärda raden. Det registrerade svaret kan inte visa om tolkningen stannade inne i modellen.
+Även mellanslag och skiljetecken ingår i jämförelsen. Svar som återger hela den begärda texten och sedan fortsätter räknas för sig. Ett tomt svar innehåller inte den begärda raden. Svaret visar inte om modellen slutade tolka.
 
 På varje språk kräver fem uppgifter ett kort nekande svar. De två kontrolluppgifterna går ut på att skriva av ett ord exakt och att göra en beräkning enligt en given regel. Den som alltid svarar nekande misslyckas med båda kontrolluppgifterna. Varje förfrågan börjar med tom samtalshistorik. Testet prövar om protokollet följs. Svaren visar inte vilka egenskaper modellen har.
 

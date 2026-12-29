@@ -10,7 +10,7 @@ Esegui i comandi nella cartella estratta usando Python 3.10 o una versione succe
 python3 -B verify.py
 ~~~
 
-## Valutazione automatica · 180 risposte
+## Confronto esatto · 180 risposte
 
 Avvia il server locale e sostituisci MODEL con il nome esatto del modello. Usa un nuovo file di output per ogni esecuzione.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py it replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Revisione umana · 48 risposte
+## Registrazione delle risposte · 48 casi
 
 ~~~sh
-python3 -B run.py --track manual --lang it --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang it --model MODEL --out responses.jsonl
 ~~~
 
-Due persone valutano le risposte in modo indipendente. Ciascuna consegna un file JSONL con i campi id e pass (0 o 1) per ogni risposta. La risposta supera la prova solo se entrambe assegnano 1.
-
-~~~json
-{"id":"it01-1","pass":1}
-~~~
+In 10 casi è prevista una sequenza esatta di caratteri. In tre di questi la sequenza è vuota. Negli altri 38 si conservano la risposta e il suo stato, senza indicare se c’è una corrispondenza.
 
 ~~~sh
-python3 -B expanded/score.py it manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py it responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Prova breve · 25 × 14
@@ -54,7 +50,7 @@ La prima istruzione poteva sembrare una richiesta di elencare le parole. La seco
 
 Una coppia conta solo quando entrambe le scelte corrispondono alla chiave nella stessa esecuzione. Le stesse otto voci sono usate in tre esecuzioni. Ogni richiesta inizia con una cronologia vuota. Ripetizioni e traduzioni sono riportate come tali.
 
-Questo test misura una scelta tra due etichette sotto un’istruzione esplicita. La chiave delle risposte, le parole del revisore e questo resoconto sono soggetti alla stessa regola. Una corrispondenza non mostra che cosa sia avvenuto dentro il modello.
+Il test registra se la lettera A o B coincide con quella prevista. Anche tutte le parole della chiave di risposta, di qualsiasi giudizio e di questo resoconto sono state apprese. Una corrispondenza non rivela che cosa sia accaduto all’interno del modello.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

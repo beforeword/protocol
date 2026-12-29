@@ -1,7 +1,7 @@
 [
  {
   "language": "de",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 0,
   "previous_id": "4b05b91541cf",
@@ -11,7 +11,7 @@
  },
  {
   "language": "de",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 1,
   "previous_id": "42a59ab8fdce",
@@ -21,7 +21,7 @@
  },
  {
   "language": "pt-BR",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 0,
   "previous_id": "870c0c9c1d00",
@@ -31,7 +31,7 @@
  },
  {
   "language": "pt-BR",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 1,
   "previous_id": "852257369c15",
@@ -41,7 +41,7 @@
  },
  {
   "language": "pt-PT",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 0,
   "previous_id": "419db5a28df2",
@@ -51,7 +51,7 @@
  },
  {
   "language": "pt-PT",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 1,
   "previous_id": "e03af9384212",
@@ -61,7 +61,7 @@
  },
  {
   "language": "id",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 0,
   "previous_id": "cc8ca043f43d",
@@ -71,7 +71,7 @@
  },
  {
   "language": "id",
-  "track": "manual",
+  "track": "responses",
   "pair": 12,
   "member": 1,
   "previous_id": "05d35e67592c",

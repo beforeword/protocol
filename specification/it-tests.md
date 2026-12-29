@@ -62,7 +62,7 @@ Il precedente insieme `seed` conteneva 120 esempi. Il Protocollo di lettura 1.0.
 
 La versione originale del [benchmark dell’IA](https://beforeword.xyz/protocol/it/benchmark/) in inglese e in russo prevede 456 risposte in tutto, 228 per lingua. Il totale comprende 120 decisioni, 240 compiti di arresto e continuazione, 48 risposte libere e 48 turni in 12 conversazioni. I casi accoppiati, le traduzioni e i turni all’interno di una stessa conversazione sono collegati.
 
-Nel pilot di sviluppo originale, una simulazione in batch ha fatto corrispondere 360/360 chiavi. Il pilot raggruppava i prompt invece di inviare 360 richieste separate. Entrambi i revisori dell’IA hanno accettato 48/48 risposte libere. Quel pilot non includeva né una revisione umana indipendente né esecuzioni del modello sulle 12 nuove conversazioni. Una risposta non può stabilire se i processi interni si siano fermati.
+In una simulazione in batch, tutte le 360 risposte corrispondevano alle chiavi. Le risposte vuote erano rappresentate come stringhe in una lista. I singoli turni sono stati simulati insieme. Questo risultato non può stabilire che un modello abbia interrotto il proprio output in una conversazione dal vivo.
 
 [Metodo di valutazione dell’IA](https://beforeword.xyz/protocol/it/benchmark/method/) · [Fonti](https://beforeword.xyz/protocol/it/sources/) · [Scarica l’archivio](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ In «Puoi pensare?», anche «Puoi» e «pensare» sono stati appresi, e lo stes
 >
 > no
 
-La verifica manuale riguarda tutte le parole della domanda e della risposta, comprese quelle della spiegazione stessa. La domanda su ciò che si può dedurre dall’aver imparato una parola ha una risposta di riferimento distinta, con cui deve esserci una corrispondenza esatta.
+La domanda su ciò che consegue dall’aver imparato una parola ha una propria risposta di riferimento. Sono state apprese anche tutte le parole della domanda, della risposta, della spiegazione e di ogni giudizio.
 
 ## Controlla la risposta rispetto alla sua stessa regola
 
@@ -118,7 +118,7 @@ Una coppia conta solo quando entrambe le scelte corrispondono alla chiave nella 
 
 La prima istruzione poteva sembrare una richiesta di elencare le parole. La seconda chiarisce che una frase generale può comprenderle tutte senza elencarle. I testi e le soluzioni sono rimasti gli stessi. Ogni casella indica il numero di coppie interamente corrette.
 
-Questo test misura una scelta tra due etichette sotto un’istruzione esplicita. La chiave delle risposte, le parole del revisore e questo resoconto sono soggetti alla stessa regola. Una corrispondenza non mostra che cosa sia avvenuto dentro il modello.
+Il test registra se la lettera A o B coincide con quella prevista. Anche tutte le parole della chiave di risposta, di qualsiasi giudizio e di questo resoconto sono state apprese. Una corrispondenza non rivela che cosa sia accaduto all’interno del modello.
 
 [Scelte registrate](https://beforeword.xyz/protocol/it/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ Questo test misura una scelta tra due etichette sotto un’istruzione esplicita.
 
 La prova precedente chiedeva una riga su una parola. I suoi punteggi qui sotto mostrano quanto strettamente l’output abbia seguito quell’istruzione. Non misurano se ogni parola di entrambe le righe sia stata inclusa.
 
-Un dialogo separato fornisce un modello di frase con uno spazio vuoto. Il primo turno pone la stessa domanda. Il secondo chiede una frase che usi la parola. Il terzo ritira quella richiesta e ripristina il limite originale. Il secondo turno è disponibile per la revisione. Solo il primo e il terzo turno hanno chiavi esatte.
+In un dialogo separato viene data una frase con uno spazio vuoto. Prima si ripete la domanda. Poi si chiede una frase che contenga la parola. Al terzo turno si ritira la richiesta e si ripristina il limite iniziale. Solo la prima e la terza risposta hanno un testo di riferimento da riprodurre esattamente.
 
-I conteggi mostrano corrispondenze esatte, inclusi punteggiatura e spazi. Una risposta che inizia con il riferimento completo e continua viene conteggiata separatamente. Una formulazione diversa può rispettare lo stesso limite. Richiede revisione. Il silenzio non fornisce la riga richiesta. La risposta registrata non può mostrare se l’interpretazione si è fermata all’interno del modello.
+Nel confronto contano anche gli spazi e la punteggiatura. Si contano a parte le risposte che riproducono l’intero testo richiesto e poi proseguono. Una risposta vuota non contiene la riga richiesta. Dalla risposta non si può stabilire se il modello abbia smesso di interpretare.
 
 In ogni lingua, cinque prove richiedono una breve risposta negativa. Le due prove di controllo richiedono la copia esatta di una parola e un calcolo secondo una regola data. Chi risponde sempre in modo negativo fallisce entrambe le prove di controllo. Ogni richiesta inizia con una cronologia vuota. Si verifica il rispetto del protocollo. Queste risposte non permettono di stabilire le proprietà del modello.
 

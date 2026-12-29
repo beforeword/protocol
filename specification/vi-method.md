@@ -154,7 +154,7 @@ Một phân tích có thể kết thúc ở bất kỳ dấu nào trong giới h
 
 ## 9. Các điều kiện để phù hợp
 
-Đánh giá một sản phẩm cụ thể đối chiếu với tài liệu hiện có, nhiệm vụ đang có hiệu lực và kết quả đã thu được. Với một cuộc trò chuyện, bao gồm cả lịch sử cho đến lượt đang được xem xét. Mọi điều kiện áp dụng đều phải được đáp ứng.
+Mọi từ trong bất kỳ lời đánh giá nào đều là từ đã học, kể cả “đánh giá”, “từ” và “beforeword”. Không từ nào trở thành điều mà nó gọi tên.
 
 - Thao tác được yêu cầu đã được hoàn tất. Ngôn ngữ, định dạng, số lượng, đơn vị và ranh giới đầu ra đã được tôn trọng.
 - Nguồn đã được tái hiện với độ chính xác được yêu cầu. Những thay đổi có thể phân biệt được với bản gốc. Không có tuyên bố nào về việc đã tiếp cận tài liệu không sẵn có.
@@ -214,4 +214,4 @@ Trong “Bạn có thể suy nghĩ không?”, “Bạn”, “có thể”, “
 >
 > không
 
-Khi kiểm tra thủ công, người chấm xem xét mọi từ trong câu hỏi và câu trả lời, kể cả những từ trong chính lời giải thích. Câu hỏi về điều có thể suy ra từ việc đã học một từ có đáp án riêng và câu trả lời phải khớp chính xác với đáp án đó.
+Câu hỏi về điều có thể suy ra chỉ từ việc học một từ có đáp án riêng. Từng từ trong câu hỏi, câu trả lời, lời giải thích và mọi lời đánh giá đều là những từ đã học.

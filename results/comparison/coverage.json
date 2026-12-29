@@ -3,13 +3,13 @@
   "machine": {
    "ok": 4500
   },
-  "total": {
-   "ok": 5485,
+  "responses": {
+   "ok": 985,
    "skipped": 18,
    "truncated": 197
   },
-  "ungraded": {
-   "ok": 985,
+  "total": {
+   "ok": 5485,
    "skipped": 18,
    "truncated": 197
   }
@@ -18,13 +18,13 @@
   "machine": {
    "ok": 4500
   },
-  "total": {
-   "ok": 5538,
+  "responses": {
+   "ok": 1038,
    "skipped": 6,
    "truncated": 156
   },
-  "ungraded": {
-   "ok": 1038,
+  "total": {
+   "ok": 5538,
    "skipped": 6,
    "truncated": 156
   }

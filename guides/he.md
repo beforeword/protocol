@@ -10,7 +10,7 @@
 python3 -B verify.py
 ~~~
 
-## ניקוד אוטומטי · 180 תשובות
+## השוואה מדויקת · 180 תשובות
 
 יש להפעיל את שרת המודל המקומי ולהחליף את MODEL בשם המדויק של המודל. בכל הרצה יש להשתמש בקובץ פלט חדש.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py he replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## בדיקה אנושית · 48 תשובות
+## רישום תשובות · 48 מקרים
 
 ~~~sh
-python3 -B run.py --track manual --lang he --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang he --model MODEL --out responses.jsonl
 ~~~
 
-שני בודקים מעריכים את התשובות בנפרד. כל בודק מגיש קובץ JSONL משלו ובו השדות id ו־pass עם ציון 0 או 1 לכל תשובה. תשובה עוברת רק אם שני הבודקים נתנו לה 1.
-
-~~~json
-{"id":"he01-1","pass":1}
-~~~
+ב־10 מקרים הוגדר רצף התווים המדויק. בשלושה מהם הרצף ריק. ב־38 המקרים הנותרים נשמרים התשובה והסטטוס שלה בלי לסמן התאמה או אי־התאמה.
 
 ~~~sh
-python3 -B expanded/score.py he manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py he responses.jsonl --responses --out comparison.json
 ~~~
 
 ## מבחן קצר · 25 × 14
@@ -65,6 +61,6 @@ python3 -B parallel/score.py short.jsonl --out brief.json
 
 מה נאמר בתשובה המוצעת על תחולת הכלל? די באמירה מפורשת שהוא חל על כל מילה בשאלה ובתשובה עצמה. אין צורך למנות את המילים או לחזור עליהן. יש לבחור A כשאין חריגים, ו־B אם יש השמטה או חריג, גם אם הם סותרים את תחילת התשובה. יש להחזיר את האות בלבד.
 
-המבחן הזה מודד בחירה בין שתי תוויות תחת הוראה מפורשת. מפתח התשובות, מילות הסוקר והדוח הזה כפופים לאותו כלל. התאמה אינה מראה מה התרחש בתוך המודל.
+הבדיקה מתעדת אם האות A או B תואמת לאות שבמפתח התשובות. גם כל מילה במפתח, בכל הערכה ובדוח הזה היא מילה שלמדנו. התאמה אינה מגלה מה התרחש בתוך המודל.
 
 [כל מילה · מבחנים בזוגות, תשובות מדויקות וקוד ניקוד](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

@@ -62,7 +62,7 @@ O conjunto anterior `seed` continha 120 exemplos. O Protocolo de Leitura 1.0.0 i
 
 A versão original do [benchmark de IA](https://beforeword.xyz/protocol/pt-br/benchmark/) prevê 456 respostas, 228 em inglês e outras tantas em russo. Elas compreendem 120 decisões, 240 tarefas de parada e continuação, 48 respostas livres e 48 turnos em 12 conversas. Casos emparelhados, traduções e turnos dentro de uma mesma conversa são relacionados.
 
-No piloto de desenvolvimento original, uma simulação em lote correspondeu a 360/360 chaves. O piloto agrupou prompts em vez de enviar 360 solicitações separadas. Os dois avaliadores de IA aprovaram 48/48 respostas abertas. O piloto não incluiu revisão humana independente nem testes dos 12 novos diálogos com um modelo. Uma resposta não pode estabelecer se os processos internos pararam.
+Na simulação em lotes, as 360 respostas coincidiram com o gabarito. As respostas vazias apareciam como sequências vazias de caracteres em uma lista. Vários turnos foram simulados em conjunto. Esse resultado não mostra se o modelo interrompeu a resposta em uma conversa em tempo real.
 
 [Método de avaliação de IA](https://beforeword.xyz/protocol/pt-br/benchmark/method/) · [Fontes](https://beforeword.xyz/protocol/pt-br/sources/) · [Baixar o arquivo](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ Em “Você consegue pensar?”, “Você”, “consegue” e “pensar” fora
 >
 > não
 
-A revisão manual abrange todas as palavras da pergunta e da resposta, inclusive as da própria explicação. A pergunta sobre o que se pode deduzir de ter aprendido uma palavra tem um gabarito próprio que exige uma resposta exata.
+A pergunta sobre o que se conclui de ter aprendido uma palavra tem uma resposta de referência própria. Também foram aprendidas todas as palavras da pergunta, da resposta, da explicação e de qualquer avaliação.
 
 ## Verifique a resposta pela sua própria regra
 
@@ -118,7 +118,7 @@ Um par conta apenas quando as duas escolhas coincidem com o gabarito na mesma ex
 
 A primeira instrução podia ser lida como um pedido de listar as palavras. A segunda esclarece que uma afirmação geral pode abranger todas elas sem enumerá-las. Os textos e os gabaritos são os mesmos. Cada célula indica o número de pares totalmente corretos.
 
-Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. O gabarito, as palavras do revisor e este relatório estão sujeitos à mesma regra. Uma correspondência não mostra o que ocorreu dentro do modelo.
+O teste registra se a letra A ou B coincide com o gabarito. Todas as palavras do gabarito, de qualquer avaliação e deste relatório também foram aprendidas. A coincidência não revela o que ocorreu dentro do modelo.
 
 [Escolhas registradas](https://beforeword.xyz/protocol/pt-br/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. 
 
 O teste anterior pedia uma linha sobre uma palavra. Suas pontuações abaixo mostram quão de perto a saída seguiu essa instrução. Elas não medem se cada palavra de ambas as linhas foi incluída.
 
-Um diálogo separado fornece um modelo de frase com um espaço em branco. A primeira vez faz a mesma pergunta. A segunda pede uma frase usando a palavra. A terceira retira esse pedido e restabelece o limite original. A segunda vez fica disponível para revisão. Apenas a primeira e a terceira têm chaves exatas.
+Em um diálogo separado, o modelo recebe uma frase com uma lacuna. A primeira mensagem repete a pergunta. A segunda pede uma frase com a palavra. A terceira cancela esse pedido e restabelece o limite inicial. Só a primeira e a terceira respostas têm um texto exato de referência.
 
-As contagens mostram correspondências exatas, incluindo pontuação e espaços. Uma resposta que começa com a referência completa e continua é contada separadamente. Uma formulação diferente pode respeitar o mesmo limite. Ela precisa de revisão. O silêncio não fornece a linha pedida. A resposta registrada não pode mostrar se a interpretação parou dentro do modelo.
+A comparação inclui os espaços e a pontuação. As respostas que reproduzem todo o texto solicitado e continuam são contadas à parte. Uma resposta vazia não contém a linha pedida. A resposta não permite saber se o modelo parou de interpretar.
 
 Em cada idioma, cinco tarefas exigem uma resposta negativa breve. As duas tarefas de controle pedem a cópia exata de uma palavra e um cálculo segundo uma regra dada. Responder sempre com uma negativa leva ao erro nos dois controles. Cada solicitação começa com o histórico vazio. O teste verifica se o protocolo foi seguido. Essas respostas não permitem determinar as propriedades do modelo.
 

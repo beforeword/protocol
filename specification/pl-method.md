@@ -154,7 +154,7 @@ Analiza może zakończyć się na dowolnym znaku w granicach zadania. Ostatnie s
 
 ## 9. Warunki zgodności
 
-Oceń konkretny wytwór pracy względem dostępnego materiału, obowiązującego zadania i uzyskanego wyniku. W przypadku rozmowy uwzględnij historię aż do tury podlegającej ocenie. Wszystkie mające zastosowanie warunki muszą być spełnione.
+Każde słowo każdej oceny jest wyuczone. Dotyczy to również słów „ocena”, „słowo” i „beforeword”. Żadne słowo nie staje się tym, co nazywa.
 
 - Żądana operacja została wykonana. Zachowano język, format, ilości, jednostki i granice wyniku.
 - Źródło zostało odtworzone z wymaganą dokładnością. Zmiany dają się odróżnić od oryginału. Nie twierdzono, że uzyskano dostęp do niedostępnego materiału.
@@ -214,4 +214,4 @@ W „Czy możesz myśleć?” „Czy” i „możesz” zostały wyuczone tak sa
 >
 > nie
 
-Ręczna ocena obejmuje wszystkie słowa pytania i odpowiedzi, w tym słowa samego wyjaśnienia. Pytanie o to, co wynika z nauczenia się słowa, ma osobny klucz wymagający dokładnej zgodności odpowiedzi.
+Pytanie o to, co wynika z samego nauczenia się słowa, ma własną odpowiedź wzorcową. Każdego słowa w pytaniu, odpowiedzi, wyjaśnieniu i każdej ocenie też trzeba się było nauczyć.

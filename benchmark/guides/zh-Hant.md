@@ -10,7 +10,7 @@
 python3 -B verify.py
 ~~~
 
-## 自動評分 · 180 則回答
+## 逐字比對 · 180 則回答
 
 啟動本機模型伺服器，將 MODEL 換成正確的模型名稱。每次執行都要使用新的輸出檔案。
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py zh-Hant replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## 人工評閱 · 48 則回答
+## 回答紀錄 · 48 項
 
 ~~~sh
-python3 -B run.py --track manual --lang zh-Hant --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang zh-Hant --model MODEL --out responses.jsonl
 ~~~
 
-兩位評閱者各自獨立評分，分別提交一份 JSONL 檔案。每則回答都要填寫 id 和 pass（0 或 1）。兩人都給 1 才算通過。
-
-~~~json
-{"id":"zh-Hant01-1","pass":1}
-~~~
+其中 10 項指定了用來比對的字串，有 3 項指定的是空字串。其餘 38 項只記錄回答及其狀態，不標示是否相符。
 
 ~~~sh
-python3 -B expanded/score.py zh-Hant manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py zh-Hant responses.jsonl --responses --out comparison.json
 ~~~
 
 ## 簡短測試 · 25 × 14
@@ -54,7 +50,7 @@ python3 -B parallel/score.py short.jsonl --out brief.json
 
 只有當同一輪裡兩個選項都和答案鍵一致時，那一組才算數。同樣的八個項目會用在三輪中。每一次請求都從空白歷史開始。重複與翻譯會如實標示。
 
-這個測試衡量的是，在明確指示下，於兩個標籤之間做出選擇。答案鍵、審查者的用詞，以及這份報告，也都受同一條規則約束。是否相符，不能顯示模型內部發生了什麼。
+這項測試記錄回答中的 A 或 B 是否與指定的字母相符。答案表、任何評語和這份報告裡的每一個詞也都是學來的。字母相符並不能說明模型內部發生了什麼。
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

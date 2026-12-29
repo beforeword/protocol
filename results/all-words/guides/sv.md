@@ -16,7 +16,7 @@ Läs frågan och det föreslagna svaret exakt som de ges. Tillämpa samma regel 
 
 Vad säger det föreslagna svaret om regelns räckvidd? Det räcker att ange att regeln gäller varje ord i frågan och i själva svaret. Orden behöver inte räknas upp eller upprepas. Välj A om det inte finns något undantag och B vid varje utelämnande eller undantag, även om det strider mot inledningen. Svara bara med bokstaven.
 
-Detta test mäter ett val mellan två etiketter under en uttrycklig instruktion. Facit, granskarens ord och denna rapport omfattas av samma regel. En träff visar inte vad som ägde rum inne i modellen.
+Testet registrerar om bokstaven A eller B stämmer med facit. Varje ord i facit, i varje omdöme och i den här rapporten är också inlärt. En träff visar inte vad som hände inuti modellen.
 
 ~~~sh
 python3 -B original/assess.py --check

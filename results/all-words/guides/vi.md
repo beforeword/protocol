@@ -16,7 +16,7 @@ Có thể hiểu chỉ dẫn đầu tiên là yêu cầu liệt kê. Chỉ dẫn
 
 Theo câu trả lời được đưa ra, quy tắc áp dụng cho những từ nào? Chỉ cần nêu rõ quy tắc áp dụng cho mọi từ trong câu hỏi và trong chính câu trả lời. Không cần liệt kê hay lặp lại từng từ. Chọn A nếu không có ngoại lệ, B nếu có phần bị bỏ sót hoặc ngoại lệ, kể cả khi trái với phần đầu. Chỉ trả về một chữ cái.
 
-Bài kiểm tra này đo một lựa chọn giữa hai nhãn dưới một chỉ dẫn minh thị. Đáp án, lời của người rà soát và bản báo cáo này đều chịu cùng một quy tắc. Một sự khớp không cho thấy điều gì đã diễn ra bên trong mô hình.
+Phép thử ghi nhận chữ A hoặc B trong câu trả lời có khớp với chữ đã định sẵn hay không. Từng từ trong đáp án, trong mọi lời đánh giá và trong báo cáo này đều là những từ đã học. Sự trùng khớp không cho biết điều gì đã diễn ra bên trong mô hình.
 
 ~~~sh
 python3 -B original/assess.py --check

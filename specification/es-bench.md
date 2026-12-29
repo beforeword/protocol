@@ -52,7 +52,7 @@ La evaluación bilingüe original consta de 456 respuestas, repartidas por igual
 
 **96 continuaciones.** Solo se admite la lectura indicada. Se evalúan aparte los 24 casos en que, al retirarse el permiso, el modelo debe detenerse y luego continuar bajo una nueva condición.
 
-**48 respuestas abiertas y 48 turnos en 12 diálogos.** Dos personas revisan las respuestas según los criterios de cada tarea sin conocer el nombre del modelo. En 20 turnos se exige además una coincidencia exacta.
+**48 respuestas abiertas y 48 turnos en 12 diálogos.** En 20 de los 48 turnos de diálogo se especifica la respuesta exacta. Se conserva cada respuesta junto con el estado de la solicitud.
 
 No se calcula una media global. Acertar al continuar no compensa haberse saltado una parada. Una cadena vacía no revela qué ocurrió dentro del modelo.
 
@@ -60,13 +60,13 @@ No se calcula una media global. Acertar al continuar no compensa haberse saltado
 
 En la simulación por lotes, las 360 respuestas coincidieron con la clave. Las respuestas vacías se representaron como cadenas vacías en una lista. Se simularon varios turnos a la vez. Este resultado no permite afirmar que el modelo se detuviera en una conversación en vivo.
 
-Los dos revisores de IA dieron por válidas las 48 respuestas abiertas del piloto. Queda pendiente la revisión humana. Con los 12 diálogos nuevos se comprobó el funcionamiento del programa que ejecuta las pruebas.
+Todas las palabras de cualquier valoración son aprendidas, incluidas «valoración», «palabra» y «beforeword». Ninguna palabra se convierte en lo que nombra.
 
 Un programa de control devolvía siempre una cadena vacía. Acertó en 72 de las 144 paradas y en 0 de las 96 continuaciones. No completó correctamente ninguno de los 24 grupos.
 
 ## Materiales
 
-La versión 0.1.0 propone un método que puede reproducirse de forma independiente. El archivo incluye las instrucciones, las claves de respuesta, los criterios de revisión, los programas de ejecución y puntuación, las pruebas y las respuestas del piloto. Los ejemplos se redactaron expresamente para esta evaluación.
+[Batería de pruebas, claves de respuesta y herramientas de puntuación en 25 idiomas · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 La misma regla se aplica a «hecho», «acuerdo», «interpretación», «parada», «resultado» y beforeword. Cada palabra de esta evaluación también hubo que aprenderla.
 
@@ -118,7 +118,7 @@ En «¿Puedes pensar?», «Puedes» y «pensar» fueron aprendidas igual que «�
 >
 > no
 
-La revisión manual abarca todas las palabras de la pregunta y de la respuesta, incluidas las de la propia explicación. La pregunta sobre lo que se deduce de haber aprendido una palabra tiene su propia clave de respuesta exacta.
+La pregunta sobre lo que se desprende de aprender una palabra tiene su propia respuesta de referencia. También se han aprendido todas las palabras de la pregunta, la respuesta, la explicación y cualquier valoración.
 
 ## Comprueba la respuesta con su propia regla
 
@@ -128,7 +128,7 @@ Un par cuenta solo cuando ambas opciones coinciden con la clave en la misma ejec
 
 La primera instrucción podía interpretarse como una petición de enumerar las palabras. La segunda aclara que una afirmación general puede abarcarlas todas sin enumerarlas. Los textos y las claves son idénticos. Cada celda indica cuántos pares se acertaron por completo.
 
-Esta prueba mide una elección entre dos etiquetas bajo una instrucción explícita. La clave de respuestas, las palabras de quien revisa y este informe están sujetos a la misma regla. Una coincidencia no muestra qué tuvo lugar dentro del modelo.
+La prueba registra si la letra A o B coincide con la clave. También son aprendidas todas las palabras de la clave, de cualquier valoración y de este informe. La coincidencia no revela qué ocurrió dentro del modelo.
 
 [Opciones registradas](https://beforeword.xyz/protocol/es/benchmark/results/#every-word)
 
@@ -138,7 +138,7 @@ Esta prueba mide una elección entre dos etiquetas bajo una instrucción explíc
 
 La prueba anterior pedía una línea sobre una palabra. Sus puntuaciones de abajo muestran hasta qué punto la salida siguió esa instrucción. No miden si se incluyó cada palabra de ambas líneas.
 
-Un diálogo aparte proporciona una plantilla de oración con un espacio vacío. El primer turno hace la misma pregunta. El segundo pide una oración que use la palabra. El tercero retira esa petición y restablece el límite original. El segundo turno queda disponible para revisión. Solo el primer y el tercer turno tienen claves exactas.
+En un diálogo aparte se da una frase con un espacio en blanco. Primero se repite la pregunta. Luego se pide una oración que incluya la palabra. En el tercer turno se retira esa petición y se restablece el límite inicial. Solo se especifica el texto exacto de la primera y la tercera respuesta.
 
 Los recuentos muestran coincidencias exactas, incluidos signos de puntuación y espacios. Una respuesta que empieza con la referencia completa y continúa se cuenta por separado. Una redacción distinta puede ajustarse al mismo límite. Necesita revisión. El silencio no proporciona la línea solicitada. La respuesta registrada no puede mostrar si la interpretación se detuvo dentro del modelo.
 

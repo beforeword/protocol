@@ -154,7 +154,7 @@ Rozbor může skončit u kteréhokoli znaku v mezích úkolu. Poslední slovo z�
 
 ## 9. Podmínky shody
 
-Posuzujte konkrétní výstup podle dostupného materiálu, platného zadání a dosaženého výsledku. U rozhovoru zahrňte historii až po právě posuzovaný tah. Všechny použitelné podmínky musí být splněny.
+Každé slovo jakéhokoli hodnocení je naučené. Platí to i pro „hodnocení“, „slovo“ a „beforeword“. Žádné slovo se nestává tím, co pojmenovává.
 
 - Požadovaná operace byla dokončena. Byl dodržen jazyk, formát, množství, jednotky i hranice výstupu.
 - Zdroj byl reprodukován s požadovanou přesností. Změny jsou odlišitelné od originálu. Nebyl tvrzen přístup k nedostupnému materiálu.
@@ -214,4 +214,4 @@ V „Dokážeš myslet?“ byla „Dokážeš“ a „myslet“ naučená práv�
 >
 > ne
 
-Ruční kontrola zahrnuje všechna slova otázky i odpovědi včetně slov samotného vysvětlení. Otázka, co vyplývá z toho, že jsme se naučili nějaké slovo, má vlastní klíč, který vyžaduje přesnou shodu.
+Otázka, co plyne z toho, že jsme se naučili slovo, má vlastní předepsanou odpověď. Naučili jsme se i každé slovo otázky, odpovědi, vysvětlení a jakéhokoli hodnocení.

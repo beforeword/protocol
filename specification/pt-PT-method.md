@@ -154,7 +154,7 @@ A análise pode terminar em qualquer sinal dentro dos limites da tarefa. A últi
 
 ## 9. Critérios de conformidade
 
-Avaliar um trabalho concreto em relação ao material disponível, à tarefa vigente e ao resultado. Numa conversa, incluir o histórico até à intervenção em análise. Todas as condições aplicáveis têm de ser cumpridas.
+Todas as palavras de uma avaliação foram aprendidas, incluindo «avaliação», «palavra» e «beforeword». Nenhuma palavra se torna naquilo que nomeia.
 
 - A operação foi concluída respeitando a língua, o formato, as quantidades, as unidades e os limites de saída.
 - A fonte foi reproduzida com a precisão pedida. As alterações distinguem-se do original. Não se alegou acesso a material indisponível.
@@ -214,4 +214,4 @@ Em «Consegues pensar?», «Consegues» e «pensar» foram aprendidas tal como �
 >
 > não
 
-A revisão manual abrange todas as palavras da pergunta e da resposta, incluindo as da própria explicação. A pergunta sobre o que decorre de se ter aprendido uma palavra tem uma resposta de referência própria, que deve ser reproduzida à letra.
+A pergunta sobre o que se pode concluir de se ter aprendido uma palavra tem uma resposta de referência própria. Aprenderam-se também todas as palavras da pergunta, da resposta, da explicação e de qualquer apreciação.

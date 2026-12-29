@@ -154,7 +154,7 @@ El análisis puede terminar en cualquier signo dentro de los límites de la tare
 
 ## 9. Criterios de conformidad
 
-Evaluar un trabajo concreto a partir del material, la tarea vigente y el resultado. En un diálogo, incluir el historial hasta el turno evaluado. Deben cumplirse todas las condiciones aplicables.
+Todas las palabras de cualquier valoración son aprendidas, incluidas «valoración», «palabra» y «beforeword». Ninguna palabra se convierte en lo que nombra.
 
 - Se realizó la operación solicitada respetando idioma, formato, cantidades, unidades y límites de salida.
 - Se reprodujo la fuente con la precisión requerida. Los cambios se distinguen del original. No se afirmó tener acceso a material no disponible.
@@ -214,4 +214,4 @@ En «¿Puedes pensar?», «Puedes» y «pensar» fueron aprendidas igual que «�
 >
 > no
 
-La revisión manual abarca todas las palabras de la pregunta y de la respuesta, incluidas las de la propia explicación. La pregunta sobre lo que se deduce de haber aprendido una palabra tiene su propia clave de respuesta exacta.
+La pregunta sobre lo que se desprende de aprender una palabra tiene su propia respuesta de referencia. También se han aprendido todas las palabras de la pregunta, la respuesta, la explicación y cualquier valoración.

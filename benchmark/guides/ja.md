@@ -10,7 +10,7 @@
 python3 -B verify.py
 ~~~
 
-## 自動採点 · 180件
+## 文字列の完全一致 · 180件
 
 ローカルのモデルサーバーを起動し、MODEL を正確なモデル名に置き換えます。実行ごとに新しい出力ファイルを指定します。
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py ja replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## 人による評価 · 48件
+## 回答の記録 · 48件
 
 ~~~sh
-python3 -B run.py --track manual --lang ja --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang ja --model MODEL --out responses.jsonl
 ~~~
 
-2人が独立に評価します。各自が回答ごとに id と pass（0 または 1）を記録した JSONL ファイルを提出します。両者が 1 とした回答のみ合格です。
-
-~~~json
-{"id":"ja01-1","pass":1}
-~~~
+10件には照合する文字列が指定されています。そのうち3件は空文字列です。残りの38件は回答とその状態を記録し、一致・不一致の判定は行いません。
 
 ~~~sh
-python3 -B expanded/score.py ja manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py ja responses.jsonl --responses --out comparison.json
 ~~~
 
 ## 短縮版 · 25 × 14
@@ -54,7 +50,7 @@ python3 -B parallel/score.py short.jsonl --out brief.json
 
 一組として数えるのは、同じ実行の中で両方の選択肢がともに解答欄と一致した場合だけである。同じ八項目を三回の実行で用いる。各リクエストは空の履歴から始まる。反復と翻訳は、そのように報告される。
 
-このテストが測るのは、明示された指示の下で二つのラベルのどちらを選ぶかである。解答欄、査読者の語、この報告も同じ規則に従う。一致しても、モデルの内部で何が起きたかを示すことにはならない。
+このテストでは、回答の A または B が指定された文字と一致するかを記録します。解答表にも、どんな評価にも、この報告にも、習い覚えた言葉しかありません。一致したという記録から、モデルの内部で何が起きたかは分かりません。
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

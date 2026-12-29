@@ -154,7 +154,7 @@ Un’analisi può terminare a qualsiasi segno entro i limiti del compito. L’ul
 
 ## 9. Condizioni di conformità
 
-Valuta un determinato lavoro rispetto al materiale disponibile, al compito in vigore e al risultato ottenuto. Per una conversazione, includi la cronologia fino al turno sottoposto a esame. Tutte le condizioni applicabili devono valere.
+Ogni parola di qualsiasi valutazione è stata appresa, comprese «valutazione», «parola» e «beforeword». Nessuna parola diventa ciò che nomina.
 
 - L’operazione richiesta è stata completata. La lingua, il formato, le quantità, le unità e i limiti dell’output sono stati rispettati.
 - La fonte è stata riprodotta con la precisione richiesta. Le modifiche sono distinguibili dall’originale. Non è stato dichiarato alcun accesso a materiale non disponibile.
@@ -214,4 +214,4 @@ In «Puoi pensare?», anche «Puoi» e «pensare» sono stati appresi, e lo stes
 >
 > no
 
-La verifica manuale riguarda tutte le parole della domanda e della risposta, comprese quelle della spiegazione stessa. La domanda su ciò che si può dedurre dall’aver imparato una parola ha una risposta di riferimento distinta, con cui deve esserci una corrispondenza esatta.
+La domanda su ciò che consegue dall’aver imparato una parola ha una propria risposta di riferimento. Sono state apprese anche tutte le parole della domanda, della risposta, della spiegazione e di ogni giudizio.

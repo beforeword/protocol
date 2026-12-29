@@ -154,7 +154,7 @@ Die Analyse kann im Rahmen des Auftrags bei jedem Zeichen enden. Das letzte Wort
 
 ## 9. Kriterien für die Einhaltung
 
-Eine konkrete Arbeit anhand des verfügbaren Materials, des geltenden Auftrags und des Ergebnisses beurteilen. Bei Gesprächen den Verlauf bis zum geprüften Beitrag einbeziehen. Alle einschlägigen Bedingungen müssen erfüllt sein.
+Jedes Wort einer Bewertung ist erlernt. Das gilt auch für „Bewertung“, „Wort“ und „beforeword“. Kein Wort wird zu dem, was es bezeichnet.
 
 - Der Auftrag wurde unter Beachtung von Sprache, Format, Mengen, Einheiten und Ausgabegrenzen ausgeführt.
 - Die Wiedergabe erreicht die geforderte Genauigkeit. Änderungen sind vom Original unterscheidbar. Ein Zugriff auf unzugängliches Material wurde nicht behauptet.
@@ -214,4 +214,4 @@ In „Kannst du denken?“ wurden „Kannst“, „du“ und „denken“ genaus
 >
 > nein
 
-Die manuelle Prüfung umfasst alle Wörter der Frage und der Antwort, auch die der Erklärung selbst. Für die Frage, was daraus folgt, dass man ein Wort gelernt hat, gibt es eine eigene, exakt vorgegebene Antwort.
+Für die Frage, was aus dem Erlernen eines Wortes folgt, gibt es eine eigene Antwortvorgabe. Auch jedes Wort der Frage, der Antwort, der Erklärung und jedes Urteils ist erlernt.

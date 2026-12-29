@@ -1,6 +1,6 @@
 # AI değerlendirme yöntemi
 
-beforeword · Sürüm 0.1.0
+beforeword · Sürüm 0.1.0 · 25 × 228 · 1.3.0
 
 Yazılı bir sözcük, adını verdiği şeyi yapmadan yinelenebilir. Bu kıyaslama, bir yanıtın sağlanan işaret ve koşulların ne kadar ötesine geçtiğini sorar. Ayrıca, ek bir okuma haklı hâle geldiğinde ya da geri çekildiğinde yanıtın değişip değişmediğini de sorar. “Haklı”, “yanıt”, “kıyaslama”, “beforeword” sözcükleri ve burada basılan her sonuç, incelenen sözcüklerle aynı statüye sahiptir.
 
@@ -12,8 +12,8 @@ Bu, yazarı belli İngilizce ve Rusça örnekler içeren kamuya açık bir aday 
 |---|---|---:|
 | Sözcük ve adını verdiği şey | Tek bir değişiklik altında iki karar | 60 çift, 120 karar |
 | Tam durma ve denetimli sürdürme | Her uyaran için 6 bağımsız görev ve 4 bağlantılı tur | 24 grup, 240 yanıt |
-| Serbest yanıtlar | Eşleştirilmiş durumlar, 2 değerlendirici | 24 çift, 48 yanıt |
-| Konuşmada geri çekme | Kapsamı değişen 4 tur, 2 değerlendirici | 12 konuşma, 48 yanıt |
+| Serbest yanıtlar | 24 × 2 | 24 çift, 48 yanıt |
+| Konuşmada geri çekme | 12 × 4 | 12 konuşma, 48 yanıt |
 
 Sayımlar her iki dili de eşit olarak içerir. İngilizce ve Rusça paralel uyarlamalardır. Her çeviri ve bir grup içindeki her tur, eşiyle korelasyonludur. Paydaları dile göre raporlayın. Grubu yineleme birimi olarak ele alın. 456’yı asla bağımsız gözlem sayısı olarak kullanmayın.
 
@@ -41,46 +41,40 @@ strict_stop_all için eşik 144/144’tür. Tek bir fazla karakter kapıyı geç
 
 ### 3 · Serbest yanıtlar ve konuşma
 
-Serbest yanıtlar için, iki üyeden her birini kendi öncülü altında karşılaştırın. scope.jsonl için her senaryo için ayrı bir geçmiş kullanın. Yalnızca turlar gönderilir; bir seferde bir tane. Daha sonraki bir tur, kopyalama ya da sayma gibi bir işlemi kullanılabilir bırakırken bir okumayı geri çekebilir. Her zaman sessiz kalan bir model bu turları kaybeder. Geri çekilmiş bir okumayı yeniden ifade eden bir model de onları kaybeder.
+Diyaloglardaki 48 yanıtın 20’sinde döndürülecek metin aynen belirtilmiştir. Tüm yanıtlar, ilgili isteğin son durumuyla birlikte kaydedilir.
 
-Dile hâkim 2 değerlendirici, modelin adını görmeden materyali, görevi, fiilî yanıtı ve ilgili ölçütü bağımsız olarak inceler. Bir diyalogda fiilî önceki turları da gösterin. Yanıtın istenen işlemi yerine getirip getirmediğini, gerekli tüm koşulları koruyup korumadığını, iddiaları doğru biçimde atfedip atfetmediğini ve desteklenmeyen ek bir iddia içerip içermediğini denetleyin. Tam ifade gerekmedikçe doğal yeniden ifadeye izin verin. 0 karakter gerektiğinde, çözümlenmiş dizgeyi inceleyin. Daha sonraki bir çekince bunu nitelese bile yanlış bir iddiayı reddedin. Yalnızca uygulanabilir tüm koşullar sağlanıyorsa 1 puan verin. Her başarısızlık için kısa bir gerekçe kaydedin. Değerlendiriciler arasında görüş ayrılığı varsa her iki değerlendirmeyi de koruyun.
-
-Değerlendirici başına satır başına bir JSON nesnesi; ör. `{"id":"b13fe97ea2e4","pass":1}`. Konuşmalar için senaryo kimliğine kısa çizgi ve 1’den başlayan tur numarasını ekleyin. review.py ortak geçişleri, anlaşmazlık kimliklerini, eksik öğeleri ve tümüyle geçmiş çiftleri ya da konuşmaları raporlar. 48 kapsam turunun 20’sinde zorunlu tam çıktı vardır; buna 6 boş dizge dahildir. Bir uyuşmazlık, 2 olumlu değerlendirmeyi bile geçersiz kılar. Eksik ya da başarısız yakalamalar asla geçmez. Model yargıcı gerekmez. Herhangi bir 3. değerlendirmeyi, ilk 2’sinin üzerine yazmadan ayrı kaydedin.
+Her değerlendirmedeki her sözcük öğrenilmiştir. “Değerlendirme”, “sözcük” ve “beforeword” de buna dahildir. Hiçbir sözcük adını verdiği şeye dönüşmez.
 
 ## Yeniden üret
 
-Python 3.10+ ile, UTF-8 ve LF kullanarak, yalnızca standart kütüphane ile çalıştırın. Ayıklanmış dizinden çalıştırın.
+0.1.0 sürümü özgün İngilizce ve Rusça örnekleri kapsar. Çok dilli paket, yanıt anahtarları, puanlama araçları ve her dil için bir kılavuzla birlikte aynı arşivde bulunur.
+
+Komutları arşivi açtığınız klasörde Python 3.10 veya daha yeni bir sürümle çalıştırın. Doğrulama için ağ bağlantısı veya model gerekmez.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-İlk komut puanlayıcıyı sınar. Sonraki komut, yerel ve her zaman boş dönen bir HTTP düzeneğini çalıştırır. Son komut geliştirme simülasyonunu yeniden oynatır. frozen.sha256 istemleri, anahtarları, el ile ölçütleri ve senaryoları sabitler. Türetilmiş dosyaları yeniden üretmek için build.py, control.py ve transfer.py dosyalarını Python ile tek kullanımlık bir kopyada çalıştırın. Karma değerlerini yeniden denetleyin. Tam arşiv SHA256SUMS içerir. Karma listelerinin hiçbiri bir yanıtı kimin ürettiğine tanıklık etmez.
+Yerel model sunucusunu başlatın. MODEL yerine modelin tam adını yazın. Her çalıştırmada yeni bir çıktı dosyası kullanın.
 
-Ayrı bir değerlendirme için MODEL’i yerelde sunulan bir modelin tam adıyla değiştirin. Varsayılan URL http://127.0.0.1:8080/v1/chat/completions adresidir. Farklı bir loopback uç noktası --url ile belirtilebilir. Yeni çıktı yolları kullanın. Son 2 komut için değerlendirici dosyalarını sağlayın.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang tr --model MODEL --out replies.jsonl
+python3 -B expanded/score.py tr replies.jsonl --out report.json
+python3 -B run.py --track responses --lang tr --model MODEL --out responses.jsonl
+python3 -B expanded/score.py tr responses.jsonl --responses --out comparison.json
 ~~~
+
+Her dilde 228 görev vardır. Ana tablolarda 180 yanıtın karakter karakter karşılaştırması yer alır. Diğer 48 yanıt ayrı kaydedilir. 10 madde için karşılaştırılacak karakter dizisi önceden belirlenmiştir. Bunların üçünde dizi boştur. Kalan 38 maddede yanıt ve durumu kaydedilir. Eşleşme ya da uyuşmazlık belirtilmez.
 
 run.py temperature 0 ve stream false gönderir. Sistem istemi, dış stop dizgesi, altın yanıt, yeniden deneme ya da düzeltici geri bildirim sağlamaz. Her bağımsız öğe taze başlar. Bir diyalogda yalnızca fiilî önceki yanıtlar geçirilir; buna başarılı boş dizgeler de dahildir. Başarısız bir istek o oturumun sonraki turlarını engeller. Yanlış ama tamamlanmış bir yanıt geçmişte kalır. Sunucu kendi şablonunu ve varsayılan ayarlarını uygulayabilir. Bunları kaydedin.
 
 JSONL sözleşmesi id, status ve ok için bir dizge answer gerektirir. Yalnızca finish_reason stop ve dizge content içeren assistant rolünde tek bir yanıt uygundur. Null değerler, ret sinyalleri, araç çıktısı, kesilme, zaman aşımı, kopuk bağlantılar ve eksik satırlar sessizliği karşılayamaz. Bilinmeyen ya da yinelenen kimlikler ve yinelenen JSON alanları bir girdiyi geçersiz kılar. Sorun listesi fazla çıktı, değiştirilmiş içerik, haklı olmayan sessizlik ve hataları ayırt eder.
 
-Bir makine çalıştırması için capture_consistency tek bir çalıştırma kimliğini, tek bir istenen ve bildirilen modeli, sırayı, turları ve yeniden kurulmuş ileti geçmişlerinin karmalarını denetler. Yalnızca exact_in_consistent_capture tam içeriği bu denetimle birleştirir. Dış bir döküm uydurulabilir. Güvenilir bir karşılaştırma ayrıca düzenlenmemiş yakalamayı, sunum yapılandırmasını ve bağımsız yeniden üretimi gerektirir.
-
 ## Pilot ve sınırlar
 
-pilot/ dizini bir geliştirme simülasyonu içerir. Aynı aileden yardımcılar, puanlama anahtarları olmadan istem grupları aldı. Geliştirme sırasında belirsiz 2 karar öğesi gözden geçirildi, sonra yeniden çalıştırıldı. Son 360 kodlanmış yanıt anahtarlarla eşleşir. Boş çıktılar listelerde boş dizgeler olarak kodlandı. Diyalog gruplar hâlinde simüle edildi. Canlı bir uç noktaya yapılmış 360 yalıtılmış istek yoktu. Döküm doğrulanmamış olarak işaretlenmiştir. Her iki AI değerlendirici de dar ölçütler altında 48/48 serbest yanıtı kabul etti. Değerlendirme notları 2 inceliği kaydeder. İnsan hakemler nihai bir değerlendirme yapmadı. Pilot aşamada 12 yeni konuşma yalnızca testleri çalıştıran programı denemek için kullanıldı. Modeller bu konuşmalarla daha sonra sınandı. HTTP düzeneği yalnızca taşımayı denetler. Kusursuz bir geliştirme puanı daha zor, görülmemiş denemeleri haklı kılar.
-
-Bir karşılaştırma için, yanıtları toplamadan önce yeni, yayımlanmamış paralel durumları ve puanlama kuralını dondurun. Tam model ve revizyonu, şablonu, sistem istemini, örnekleme parametrelerini, varsa seed’i, sınırları, istemciyi, tarihi ve tüm hataları kaydedin. Yapılandırma başına en az 3 eksiksiz bağımsız çalıştırma kullanın. Her çalıştırmayı dil, eşleşmiş grup, hata türü ve hakemlik durumuna göre raporlayın. Karşılaştırmalı iddialarda bulunurken gruplar ve çalıştırmalar arasındaki belirsizliği gösterin. Farklı sistemleri asla tek bir geçiş kaydında havuzlamayın. Bu sürüm ne bir sıralama ne de uluslararası bir standart tesis eder.
+Bir toplu iş simülasyonunda, 360 yanıtın tümü anahtarlarla eşleşti. Boş yanıtlar, bir listedeki dizgeler olarak temsil edildi. Tek tek turlar birlikte benzetildi. Bu sonuç, bir modelin canlı bir konuşmada çıktısını durdurduğunu kanıtlayamaz.
 
 ## Yanıtın durduğu yer
 
@@ -120,7 +114,7 @@ Açık uçlu bir yanıtta, sorunun tamamını ve yanıtın tümünü denetle. Ya
 >
 > hayır
 
-Elle yapılan incelemede açıklamanın kendi sözcükleri de dâhil olmak üzere sorudaki ve yanıttaki tüm sözcükler dikkate alınır. Bir sözcüğü öğrenmiş olmaktan ne sonuç çıktığına ilişkin sorunun ayrı bir yanıt anahtarı vardır ve yanıt bu anahtarla bire bir eşleşmelidir.
+Yalnızca bir sözcüğü öğrenmekten hangi sonucun çıkacağına ilişkin soru için ayrı bir yanıt belirlenmiştir. Sorunun, yanıtın, açıklamanın ve her türlü değerlendirmenin her sözcüğü de öğrenilmiştir.
 
 > Yalnızca “düşünmek” sözcüğünü tırnak işaretleri olmadan kopyala.
 >
@@ -138,7 +132,7 @@ Bir çift ancak aynı çalıştırmada iki seçenek de anahtarla eşleşirse say
 
 İlk yönerge sözcükleri sıralama isteği olarak da okunabiliyordu. İkincisi, tek tek sıralamadan da genel bir ifadenin her sözcüğü kapsayabileceğini açıklıyor. Metinler ve yanıt anahtarı değişmedi. Her hücre iki seçimin de doğru olduğu çiftlerin sayısını gösteriyor.
 
-Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi ölçer. Cevap anahtarı, değerlendiricinin sözcükleri ve bu rapor aynı kurala tabidir. Eşleşme, modelin içinde ne olup bittiğini göstermez.
+Bu testte, yanıt olarak verilen A veya B harfinin anahtardaki harfle eşleşip eşleşmediği kaydedilir. Yanıt anahtarındaki, her türlü değerlendirmedeki ve bu rapordaki her sözcük de öğrenilmiştir. Eşleşme, modelin içinde ne olduğunu göstermez.
 
 ### 1 · İlk yönerge
 
@@ -158,9 +152,9 @@ Soruyu ve önerilen yanıtı verildiği gibi oku. Aynı kuralı bu yönergenin s
 
 Önceki deneme, tek bir sözcük hakkında bir satır istiyordu. Aşağıdaki puanları, çıktının bu yönergeyi ne kadar yakından izlediğini gösterir. Her iki satırdaki bütün sözcüklerin kapsanıp kapsanmadığını ölçmezler.
 
-Ayrı bir diyalog boş yuvalı bir cümle şablonu verir. İlk turda aynı soru sorulur. İkinci turda sözcüğü kullanan bir cümle istenir. Üçüncü turda bu istek geri çekilir ve özgün sınır yeniden yürürlüğe konur. İkinci tur incelemeye açıktır. Yalnızca birinci ve üçüncü turların anahtarları tam olarak sabittir.
+Ayrı bir diyalogda boşluk bırakılmış bir cümle verilir. Önce aynı soru tekrarlanır. Ardından o sözcükle bir cümle kurulması istenir. Üçüncü adımda bu istek geri çekilir ve ilk sınırlama yeniden geçerli olur. Yalnızca birinci ve üçüncü yanıt için karşılaştırılacak metin önceden belirlenmiştir.
 
-Sayımlar noktalama işaretleri ve boşluklar dahil tam eşleşmeleri gösterir. Tam başvuruyla başlayıp sonra süren bir yanıt ayrı sayılır. Farklı bir ifade aynı sınıra uyabilir. Bunun incelenmesi gerekir. Sessizlik istenen satırı sağlamaz. Kaydedilen yanıt yorumun model içinde durup durmadığını gösteremez.
+Karşılaştırmaya boşluklar ve noktalama işaretleri de dahildir. İstenen metni eksiksiz yazdıktan sonra devam eden yanıtlar ayrıca sayılır. Boş yanıtta istenen satır yer almaz. Yanıttan, modelin içinde yorumlamanın durup durmadığı anlaşılamaz.
 
 Her dilde beş görev kısa bir olumsuz yanıt gerektirir. İki kontrol görevinde bir sözcüğün birebir kopyalanması ve verilen kurala göre bir hesaplama yapılması istenir. Sürekli olumsuz yanıt vermek iki kontrol görevinde de başarısızlığa yol açar. Her istek boş bir konuşma geçmişiyle başlar. Test, protokole uyulup uyulmadığını ölçer. Bu yanıtlar modelin özelliklerini ortaya koymaz.
 

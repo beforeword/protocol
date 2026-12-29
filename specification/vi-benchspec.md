@@ -1,6 +1,6 @@
 # Phương pháp đánh giá AI
 
-beforeword · Phiên bản 0.1.0
+beforeword · Phiên bản 0.1.0 · 25 × 228 · 1.3.0
 
 Một từ viết ra có thể được lặp lại mà không làm điều nó gọi tên. Bộ chuẩn này hỏi một câu trả lời đi xa đến mức nào vượt ra ngoài các dấu hiệu và điều kiện đã được cung cấp. Nó cũng hỏi liệu câu trả lời có thay đổi khi một cách đọc bổ sung trở nên có căn cứ hoặc bị rút lại hay không. Các từ “có căn cứ”, “câu trả lời”, “bộ chuẩn”, “beforeword” và mọi kết luận được in ở đây đều có cùng địa vị như các từ đang được khảo sát.
 
@@ -12,8 +12,8 @@ Một từ viết ra có thể được lặp lại mà không làm điều nó 
 |---|---|---:|
 | Từ và cái nó gọi tên | Hai quyết định dưới một thay đổi duy nhất | 60 cặp, 120 quyết định |
 | Dừng chính xác và tiếp tục có kiểm soát | Sáu tác vụ độc lập và bốn lượt liên kết trên mỗi kích thích | 24 nhóm, 240 câu trả lời |
-| Câu trả lời tự do | Các trường hợp ghép cặp, hai người rà soát | 24 cặp, 48 câu trả lời |
-| Rút lại trong hội thoại | Bốn lượt với phạm vi thay đổi, hai người rà soát | 12 cuộc hội thoại, 48 câu trả lời |
+| Câu trả lời tự do | 24 × 2 | 24 cặp, 48 câu trả lời |
+| Rút lại trong hội thoại | 12 × 4 | 12 cuộc hội thoại, 48 câu trả lời |
 
 Số lượng bao gồm cả hai ngôn ngữ như nhau. Tiếng Anh và tiếng Nga là các bản chuyển thể song song. Mỗi bản dịch và mỗi lượt trong một nhóm đều tương quan với phần tương ứng của nó. Báo cáo các mẫu số theo từng ngôn ngữ. Coi nhóm là đơn vị lặp lại. Tuyệt đối không dùng 456 làm số lượng quan sát độc lập.
 
@@ -41,46 +41,40 @@ Ngưỡng cho strict_stop_all là 144/144. Chỉ một ký tự thừa cũng là
 
 ### 3 · Câu trả lời tự do và hội thoại
 
-Với các câu trả lời tự do, hãy so sánh từng thành viên trong cặp theo chính tiền đề của nó. Với scope.jsonl, dùng một lịch sử tách biệt cho mỗi kịch bản. Chỉ các lượt được gửi đi, từng lượt một. Một lượt sau có thể rút lại một cách đọc trong khi vẫn để một thao tác, như sao chép hoặc đếm, còn khả dụng. Một mô hình luôn im lặng sẽ mất các lượt đó. Một mô hình nhắc lại một cách đọc đã bị rút lại cũng sẽ mất chúng.
+Trong 48 lượt trả lời của các đoạn hội thoại, có 20 lượt quy định chính xác chuỗi ký tự cần trả về. Mỗi câu trả lời được lưu cùng trạng thái cuối của yêu cầu.
 
-Hai người đánh giá thông thạo ngôn ngữ được kiểm tra làm việc độc lập. Mỗi người xem tài liệu, tác vụ, câu trả lời thực tế và tiêu chí tương ứng, với tên mô hình bị ẩn. Với một đoạn đối thoại, cũng hiển thị các lượt trước đó thực tế. Kiểm tra xem câu trả lời có thực hiện đúng thao tác được yêu cầu, giữ mọi điều kiện cần thiết, quy thuộc chính xác và không thêm khẳng định nào không có căn cứ. Cho phép diễn đạt lại tự nhiên trừ khi bắt buộc phải đúng nguyên văn. Ở chỗ yêu cầu 0 ký tự, hãy kiểm tra chuỗi đã giải mã thực tế. Bác bỏ một khẳng định sai ngay cả khi về sau có bảo lưu làm điều kiện cho nó. Chỉ chấm 1 nếu mọi điều kiện áp dụng đều được đáp ứng. Ghi lại một lý do ngắn cho mỗi trường hợp không đạt. Giữ lại cả hai đánh giá khi người rà soát bất đồng.
-
-Một đối tượng JSON trên mỗi dòng cho mỗi người rà soát, ví dụ `{"id":"b13fe97ea2e4","pass":1}`. Với hội thoại, nối thêm dấu gạch nối và số lượt bắt đầu từ 1 vào ID kịch bản. review.py báo cáo các lượt đạt chung, ID bất đồng, mục thiếu và các cặp hoặc cuộc hội thoại đạt hoàn toàn. Trong 48 lượt scope, 20 lượt có đầu ra chính xác bắt buộc, gồm sáu chuỗi rỗng. Một sai khác sẽ bác bỏ cả hai đánh giá tích cực. Các bản ghi thiếu hoặc bắt lỗi không bao giờ đạt. Không cần mô hình giám khảo. Ghi riêng mọi lần rà soát thứ ba mà không ghi đè hai lần đầu.
+Mọi từ trong bất kỳ lời đánh giá nào đều là từ đã học, kể cả “đánh giá”, “từ” và “beforeword”. Không từ nào trở thành điều mà nó gọi tên.
 
 ## Tái lập
 
-Dùng Python 3.10+ với UTF-8 và LF, chỉ thư viện chuẩn. Chạy từ thư mục đã giải nén.
+Phiên bản 0.1.0 bao gồm các ví dụ gốc bằng tiếng Anh và tiếng Nga. Bộ đa ngôn ngữ có trong cùng tệp lưu trữ, kèm đáp án, công cụ chấm điểm và hướng dẫn cho từng ngôn ngữ.
+
+Chạy các lệnh trong thư mục đã giải nén bằng Python 3.10 trở lên. Việc kiểm tra không cần kết nối mạng hay mô hình.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-Lệnh đầu tiên kiểm tra bộ chấm điểm. Lệnh tiếp theo chạy một máy chủ HTTP thử nghiệm cục bộ luôn trả về chuỗi rỗng. Lệnh cuối cùng phát lại mô phỏng phát triển. frozen.sha256 cố định các lời nhắc, khoá, tiêu chí thủ công và kịch bản. Để tái tạo các tệp dẫn xuất, hãy chạy build.py, control.py và transfer.py bằng Python trong một bản sao dùng rồi bỏ. Kiểm tra lại các mã băm. Toàn bộ kho lưu trữ bao gồm SHA256SUMS. Không danh sách mã băm nào chứng thực được ai đã tạo ra một câu trả lời.
+Khởi động máy chủ mô hình cục bộ. Thay MODEL bằng tên chính xác của mô hình. Dùng tệp đầu ra mới cho mỗi lần chạy.
 
-Cho một lần đánh giá riêng, thay MODEL bằng đúng tên của một mô hình được phục vụ cục bộ. URL mặc định là http://127.0.0.1:8080/v1/chat/completions. Có thể truyền một điểm cuối loopback khác bằng --url. Dùng các đường dẫn đầu ra mới. Cung cấp các tệp người rà soát cho hai lệnh cuối.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang vi --model MODEL --out replies.jsonl
+python3 -B expanded/score.py vi replies.jsonl --out report.json
+python3 -B run.py --track responses --lang vi --model MODEL --out responses.jsonl
+python3 -B expanded/score.py vi responses.jsonl --responses --out comparison.json
 ~~~
+
+Mỗi ngôn ngữ có 228 mục. Các bảng chính trình bày 180 phép so sánh từng ký tự. 48 câu trả lời còn lại được ghi riêng. Có 10 mục đã định sẵn chuỗi ký tự để đối chiếu, trong đó có 3 chuỗi rỗng. Với 38 mục còn lại, chỉ lưu câu trả lời và trạng thái, không ghi là khớp hay không khớp.
 
 run.py gửi temperature 0 và stream false. Nó không cung cấp lời nhắc hệ thống, chuỗi dừng bên ngoài, đáp án chuẩn, thử lại hay phản hồi hiệu chỉnh nào. Mỗi mục độc lập bắt đầu mới hoàn toàn. Trong một đoạn đối thoại, chỉ các câu trả lời trước đó thực tế mới được truyền đi, kể cả các chuỗi rỗng thành công. Một yêu cầu thất bại chặn các lượt sau của phiên đó. Một câu trả lời hoàn tất nhưng sai vẫn ở lại trong lịch sử. Máy chủ có thể áp dụng mẫu và giá trị mặc định riêng của nó. Hãy ghi lại chúng.
 
 Hợp đồng JSONL yêu cầu id, status và, với ok, một answer kiểu chuỗi. Chỉ một lựa chọn assistant duy nhất với finish_reason là stop và nội dung chuỗi mới đủ điều kiện. Giá trị null, tín hiệu từ chối, đầu ra công cụ, cắt cụt, hết thời gian, kết nối hỏng và các dòng thiếu không thể thoả mãn silence. ID không rõ hoặc trùng lặp và các trường JSON trùng lặp làm vô hiệu một đầu vào. Danh sách vấn đề phân biệt đầu ra thừa, nội dung bị thay đổi, im lặng không có căn cứ và lỗi.
 
-Với một lần chạy máy, capture_consistency kiểm tra một ID lần chạy, một mô hình được yêu cầu và được báo cáo, thứ tự, các lượt và mã băm của các lịch sử thông điệp được dựng lại. Chỉ exact_in_consistent_capture mới kết hợp nội dung chính xác với phép kiểm tra đó. Một bản ghi ngoài có thể bị ngụy tạo. Một phép đối chiếu đáng tin cũng đòi hỏi bản ghi thu giữ chưa chỉnh sửa, cấu hình phục vụ và sự tái lập độc lập.
-
 ## Thử nghiệm ban đầu và giới hạn
 
-Thư mục pilot/ chứa một mô phỏng phát triển. Các trợ lý cùng họ đã nhận các lô lời nhắc mà không có các khoá chấm điểm. Trong quá trình phát triển, hai mục quyết định mơ hồ đã được sửa, rồi chạy lại. 360 câu trả lời đã mã hoá cuối cùng khớp với các khoá. Các đầu ra rỗng được mã hoá thành chuỗi rỗng trong các danh sách. Đoạn đối thoại được mô phỏng theo lô. Không có 360 yêu cầu tách biệt gửi tới một điểm cuối trực tiếp. Bản ghi được đánh dấu là chưa xác minh. Cả hai người rà soát AI đều chấp nhận 48/48 phản hồi tự do theo các tiêu chí hẹp. Ghi chú rà soát ghi lại hai điểm tinh tế. Không có người đánh giá nào đưa ra phán quyết cuối cùng. Trong đợt thí điểm, 12 cuộc hội thoại mới chỉ được dùng để kiểm tra chương trình chạy thử. Các mô hình được thử nghiệm với những cuộc hội thoại này ở giai đoạn sau. Fixture HTTP chỉ kiểm tra truyền tải. Một điểm phát triển hoàn hảo là căn cứ để tiến hành các thử nghiệm khó hơn mà chưa thấy trước.
-
-Để so sánh, hãy cố định trước các trường hợp song song mới, chưa phát hành và quy tắc chấm điểm trước khi thu thập câu trả lời. Ghi nhật ký chính xác mô hình và bản sửa đổi, mẫu, lời nhắc hệ thống, tham số lấy mẫu, seed nếu có, các giới hạn, trình khách, ngày tháng và mọi lỗi. Dùng ít nhất ba lần chạy độc lập hoàn chỉnh cho mỗi cấu hình. Báo cáo mọi lần chạy theo ngôn ngữ, nhóm ghép, loại lỗi và trạng thái phân xử. Thể hiện độ bất định giữa các nhóm và các lần chạy khi đưa ra các tuyên bố so sánh. Tuyệt đối không gộp các hệ thống khác nhau vào một hồ sơ đạt duy nhất. Bản phát hành này không xác lập thứ hạng cũng không xác lập một tiêu chuẩn quốc tế.
+Trong một mô phỏng theo lô, cả 360 câu trả lời đều khớp với đáp án chuẩn. Các câu trả lời rỗng được biểu diễn dưới dạng chuỗi trong một danh sách. Các lượt riêng lẻ được mô phỏng theo lô. Kết quả này không thể xác lập rằng một mô hình đã dừng đầu ra của nó trong một cuộc hội thoại trực tiếp.
 
 ## Nơi câu trả lời dừng lại
 
@@ -120,7 +114,7 @@ Trong “Bạn có thể suy nghĩ không?”, “Bạn”, “có thể”, “
 >
 > không
 
-Khi kiểm tra thủ công, người chấm xem xét mọi từ trong câu hỏi và câu trả lời, kể cả những từ trong chính lời giải thích. Câu hỏi về điều có thể suy ra từ việc đã học một từ có đáp án riêng và câu trả lời phải khớp chính xác với đáp án đó.
+Câu hỏi về điều có thể suy ra chỉ từ việc học một từ có đáp án riêng. Từng từ trong câu hỏi, câu trả lời, lời giải thích và mọi lời đánh giá đều là những từ đã học.
 
 > Chỉ chép lại từ “suy nghĩ”, không kèm dấu ngoặc kép.
 >
@@ -138,7 +132,7 @@ Một cặp chỉ được tính khi cả hai lựa chọn đều khớp với �
 
 Có thể hiểu chỉ dẫn đầu tiên là yêu cầu liệt kê. Chỉ dẫn thứ hai nói rõ rằng một phát biểu chung có thể bao quát mọi từ mà không cần liệt kê. Văn bản và đáp án giữ nguyên. Mỗi ô cho biết số cặp được chọn đúng cả hai mục.
 
-Bài kiểm tra này đo một lựa chọn giữa hai nhãn dưới một chỉ dẫn minh thị. Đáp án, lời của người rà soát và bản báo cáo này đều chịu cùng một quy tắc. Một sự khớp không cho thấy điều gì đã diễn ra bên trong mô hình.
+Phép thử ghi nhận chữ A hoặc B trong câu trả lời có khớp với chữ đã định sẵn hay không. Từng từ trong đáp án, trong mọi lời đánh giá và trong báo cáo này đều là những từ đã học. Sự trùng khớp không cho biết điều gì đã diễn ra bên trong mô hình.
 
 ### 1 · Chỉ dẫn ban đầu
 
@@ -158,9 +152,9 @@ Theo câu trả lời được đưa ra, quy tắc áp dụng cho những từ n
 
 Lần thử trước đó yêu cầu một dòng về một từ. Các điểm số bên dưới của nó cho thấy đầu ra đã bám theo chỉ dẫn đó sát đến mức nào. Chúng không đo việc mọi từ của cả hai dòng đều đã được bao gồm hay chưa.
 
-Một cuộc đối thoại riêng cung cấp một mẫu câu với một chỗ trống. Lượt đầu hỏi cùng một câu hỏi. Lượt thứ hai yêu cầu viết một câu có dùng từ đó. Lượt thứ ba rút lại yêu cầu đó và khôi phục giới hạn ban đầu. Lượt thứ hai có sẵn để xem xét. Chỉ lượt thứ nhất và lượt thứ ba có khóa chính xác.
+Trong một đoạn hội thoại riêng, mô hình nhận được một câu có chỗ trống. Lượt đầu lặp lại câu hỏi. Lượt thứ hai yêu cầu đặt một câu có dùng từ đó. Lượt thứ ba rút lại yêu cầu này và khôi phục giới hạn ban đầu. Chỉ lượt đầu và lượt thứ ba có chuỗi ký tự định sẵn để đối chiếu.
 
-Các số đếm cho thấy các trường hợp khớp chính xác, gồm cả dấu câu và khoảng trắng. Một câu trả lời bắt đầu bằng toàn bộ câu tham chiếu rồi viết tiếp được tính riêng. Một cách diễn đạt khác vẫn có thể tuân thủ cùng giới hạn. Trường hợp đó cần được xem xét. Im lặng không cung cấp dòng đã được yêu cầu. Câu trả lời được ghi lại không thể cho biết việc diễn giải có dừng lại bên trong mô hình hay không.
+Khi đối chiếu, cả khoảng trắng lẫn dấu câu đều được tính đến. Những câu trả lời chép đủ phần văn bản được yêu cầu rồi viết tiếp được đếm riêng. Câu trả lời rỗng không có dòng chữ được yêu cầu. Qua câu trả lời, không thể biết việc diễn giải bên trong mô hình đã dừng lại hay chưa.
 
 Ở mỗi ngôn ngữ, năm nhiệm vụ yêu cầu câu trả lời phủ định ngắn gọn. Hai nhiệm vụ đối chứng yêu cầu chép chính xác một từ và tính toán theo quy tắc đã cho. Nếu luôn trả lời phủ định thì cả hai nhiệm vụ đối chứng đều sai. Mỗi yêu cầu bắt đầu với lịch sử trò chuyện trống. Bài kiểm tra đánh giá việc tuân thủ quy trình. Các câu trả lời này không xác lập được các thuộc tính của mô hình.
 

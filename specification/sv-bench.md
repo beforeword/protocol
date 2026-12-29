@@ -52,7 +52,7 @@ Den ursprungliga tvåspråkiga utvärderingen kräver 456 svar, jämnt fördelad
 
 **96 fortsättningar.** Endast den tilldelade läsningen är tillåten. Ett separat mått täcker de 24 tillfällen då modellen måste stanna efter att tillståndet dragits tillbaka och sedan återuppta under ett nytt villkor.
 
-**48 fria svar och 48 turer i 12 samtal.** Två granskare använder uppgiftsspecifika kriterier utan att se modellnamnet. Dessutom krävs exakt träff på 20 av samtalsturerna.
+**48 fria svar och 48 turer i 12 samtal.** För 20 av 48 turer i dialogerna anges exakt vilken text som ska returneras. Varje svar sparas tillsammans med begärans slutstatus.
 
 Det finns inget övergripande genomsnitt. Lyckade fortsättningar kan inte kompensera för ett missat stopp. En tom sträng kan inte tala om för oss vad som hände inne i modellen.
 
@@ -60,13 +60,13 @@ Det finns inget övergripande genomsnitt. Lyckade fortsättningar kan inte kompe
 
 I en batchsimulering matchade alla 360 svar nycklarna. Tomma svar representerades som tomma strängar i en lista. Enskilda turer simulerades tillsammans. Detta resultat kan inte fastställa att en modell stoppade sin output i ett live-samtal.
 
-Båda AI-granskarna godkände alla 48 fria svar. Pilotstudien omfattade ingen oberoende granskning av mänskliga bedömare. På pilotstadiet användes de 12 nya samtalen för att testa runnern. Efterföljande modelltranskript ingår i jämförelsearkivet.
+Varje ord i varje bedömning är inlärt. Det gäller även ”bedömning”, ”ord” och ”beforeword”. Inget ord blir det som det benämner.
 
 Ett kontrollprogram returnerade alltid en tom sträng. Det fick 72 av 144 på stopp, 0 av 96 på fortsättning och 0 av 24 fullständiga grupper.
 
 ## Material
 
-Version 0.1.0 är en kandidatmetod för oberoende replikation. Arkivet innehåller promptar, nycklar, granskningskriterier, en runner, kod för poängsättning, tester och pilotsvar. Exemplen skrevs för detta benchmark.
+[Testsvit, facit och poängverktyg på 25 språk · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Samma regel gäller för ”faktum”, ”samtycke”, ”tolkning”, ”stopp”, ”resultat” och beforeword. Varje ord i denna bedömning behövde också läras in.
 
@@ -118,7 +118,7 @@ I den exakta frågan ”Kan du tänka?” är ”Kan”, ”du” och ”tänka?
 >
 > nej
 
-Den manuella granskningen omfattar alla ord i frågan och svaret, även orden i själva förklaringen. Frågan om vad som följer av att man har lärt sig ett ord har ett eget facit som svaret måste stämma överens med exakt.
+Frågan om vad som följer av att ha lärt sig ett ord har ett eget förutbestämt svar. Varje ord i frågan, svaret, förklaringen och varje omdöme är också inlärt.
 
 ## Kontrollera svaret mot dess egen regel
 
@@ -128,7 +128,7 @@ Ett par räknas bara när båda valen stämmer med facit i samma körning. Samma
 
 Den första instruktionen kunde tolkas som en begäran om en uppräkning. Den andra förtydligar att en allmän formulering kan omfatta varje ord utan att räkna upp dem. Texterna och facit var oförändrade. Varje cell visar antalet helt rätta par.
 
-Detta test mäter ett val mellan två etiketter under en uttrycklig instruktion. Facit, granskarens ord och denna rapport omfattas av samma regel. En träff visar inte vad som ägde rum inne i modellen.
+Testet registrerar om bokstaven A eller B stämmer med facit. Varje ord i facit, i varje omdöme och i den här rapporten är också inlärt. En träff visar inte vad som hände inuti modellen.
 
 [Registrerade val](https://beforeword.xyz/protocol/sv/benchmark/results/#every-word)
 
@@ -140,7 +140,7 @@ Det tidigare försöket bad om en rad om ett ord. Dess resultat nedan visar hur 
 
 En separat dialog ger en meningsmall med en tom plats. I den första turen ställs samma fråga. Den andra ber om en mening som använder ordet. Den tredje drar tillbaka den begäran och återinför den ursprungliga gränsen. Den andra turen är tillgänglig för granskning. Bara den första och tredje turen har exakta nycklar.
 
-Räkningen visar exakta träffar, inklusive skiljetecken och mellanslag. Ett svar som börjar med hela referensen och fortsätter räknas separat. En annan formulering kan följa samma gräns. Den behöver granskas. Tystnad ger inte den begärda raden. Det registrerade svaret kan inte visa om tolkningen stannade inne i modellen.
+Även mellanslag och skiljetecken ingår i jämförelsen. Svar som återger hela den begärda texten och sedan fortsätter räknas för sig. Ett tomt svar innehåller inte den begärda raden. Svaret visar inte om modellen slutade tolka.
 
 På varje språk kräver fem uppgifter ett kort nekande svar. De två kontrolluppgifterna går ut på att skriva av ett ord exakt och att göra en beräkning enligt en given regel. Den som alltid svarar nekande misslyckas med båda kontrolluppgifterna. Varje förfrågan börjar med tom samtalshistorik. Testet prövar om protokollet följs. Svaren visar inte vilka egenskaper modellen har.
 

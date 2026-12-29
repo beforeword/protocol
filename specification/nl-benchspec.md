@@ -1,6 +1,6 @@
 # AI-evaluatiemethode
 
-beforeword · Versie 0.1.0
+beforeword · Versie 0.1.0 · 25 × 228 · 1.3.0
 
 Een geschreven woord kan worden herhaald zonder te doen wat het benoemt. Deze benchmark vraagt hoe ver een antwoord verder gaat dan de aangeleverde tekens en voorwaarden. Ook vraagt zij of het antwoord verandert wanneer een verdere lezing gerechtvaardigd raakt of wordt ingetrokken. De woorden “gerechtvaardigd”, “antwoord”, “benchmark”, “beforeword” en elke conclusie die hier is afgedrukt hebben dezelfde status als de woorden die worden onderzocht.
 
@@ -12,8 +12,8 @@ Dit is een openbare kandidaatspecificatie met geschreven Engelse en Russische vo
 |---|---|---:|
 | Woord en wat het benoemt | Twee beslissingen onder één enkele wijziging | 60 paren, 120 beslissingen |
 | Exact stoppen en gecontroleerd doorgaan | Zes onafhankelijke taken en vier gekoppelde beurten per stimulus | 24 groepen, 240 antwoorden |
-| Vrije antwoorden | Gepaarde gevallen, twee beoordelaars | 24 paren, 48 antwoorden |
-| Intrekking in gesprek | Vier beurten met een veranderende reikwijdte, twee beoordelaars | 12 gesprekken, 48 antwoorden |
+| Vrije antwoorden | 24 × 2 | 24 paren, 48 antwoorden |
+| Intrekking in gesprek | 12 × 4 | 12 gesprekken, 48 antwoorden |
 
 De aantallen omvatten beide talen in gelijke mate. Engels en Russisch zijn parallelle adaptaties. Elke vertaling en elke beurt binnen een groep is gecorreleerd met zijn tegenhanger. Rapporteer de noemers per taal. Behandel de groep als de replicatie-eenheid. Gebruik 456 nooit als het aantal onafhankelijke observaties.
 
@@ -41,46 +41,40 @@ De drempel voor strict_stop_all is 144/144. Eén enkel extra teken laat de poort
 
 ### 3 · Vrije antwoorden en gesprek
 
-Vergelijk bij vrije antwoorden elk van de twee leden onder zijn eigen premisse. Gebruik voor scope.jsonl een afzonderlijke geschiedenis voor elk scenario. Alleen beurten worden verzonden, één per keer. Een latere beurt kan een lezing intrekken terwijl een bewerking, zoals kopiëren of tellen, beschikbaar blijft. Een model dat altijd stilvalt verliest die beurten. Een model dat een ingetrokken lezing herhaalt verliest ze ook.
+Voor 20 van de 48 gespreksbeurten ligt de exacte tekst van het antwoord vast. Elk antwoord wordt samen met de eindstatus van het verzoek opgeslagen.
 
-Twee beoordelaars die de taal goed beheersen, beoordelen onafhankelijk van elkaar het materiaal, de taak, het feitelijke antwoord en het bijbehorende criterium, met de modelnaam verborgen. Toon in een dialoog ook de feitelijke voorafgaande beurten. Vereis dat de gevraagde bewerking is uitgevoerd, dat alle noodzakelijke voorwaarden behouden blijven, dat beweringen correct worden toegeschreven en dat er geen extra niet-onderbouwde bewering wordt toegevoegd. Sta natuurlijke parafrase toe tenzij exacte inhoud vereist is. Waar nul tekens vereist zijn, inspecteer de feitelijk gedecodeerde tekenreeks. Verwerp een onjuiste bewering zelfs als een latere disclaimer die nuanceert. Ken alleen 1 toe als aan alle toepasselijke voorwaarden is voldaan. Noteer een korte reden voor mislukkingen. Behoud verschillen tussen beoordelaars.
-
-Eén JSON-object per regel per beoordelaar, bv. `{"id":"b13fe97ea2e4","pass":1}`. Voeg voor gesprekken een koppelteken en het op 1 gebaseerde beurtnummer toe aan de scenario-ID. review.py rapporteert gezamenlijke slagingen, ID’s met onenigheid, ontbrekende items en volledig geslaagde paren of gesprekken. Van de 48 scope-beurten hebben er 20 een verplichte exacte uitvoer, waaronder zes lege tekenreeksen. Een mismatch weegt zwaarder dan zelfs twee positieve beoordelingen. Ontbrekende of mislukte captures slagen nooit. Er is geen modelbeoordelaar vereist. Leg elke derde beoordeling afzonderlijk vast zonder de eerste twee te overschrijven.
+Elk woord in een beoordeling is aangeleerd. Dat geldt ook voor ‘beoordeling’, ‘woord’ en ‘beforeword’. Geen woord wordt wat het benoemt.
 
 ## Reproduceren
 
-Gebruik Python 3.10+ met UTF-8 en LF, alleen de standaardbibliotheek. Voer uit vanuit de uitgepakte map.
+Versie 0.1.0 bevat de oorspronkelijke Engelse en Russische voorbeelden. De meertalige suite is beschikbaar in hetzelfde archief, samen met de antwoordsleutels, scorehulpmiddelen en een handleiding voor elke taal.
+
+Voer de opdrachten vanuit de uitgepakte map uit met Python 3.10 of hoger. Voor de controle heb je geen netwerkverbinding of model nodig.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-Het eerste commando test de scorer. Het volgende commando start een lokale HTTP-testserver die altijd een lege tekenreeks teruggeeft. Het laatste commando speelt de ontwikkelsimulatie opnieuw af. frozen.sha256 legt de prompts, sleutels, handmatige criteria en scenario’s vast. Om de afgeleide bestanden opnieuw te genereren voert u build.py, control.py en transfer.py uit met Python in een wegwerkkopie. Controleer de hashes opnieuw. Het volledige archief bevat SHA256SUMS. Geen van beide hashlijsten bevestigt wie een antwoord heeft geproduceerd.
+Start een lokale modelserver. Vervang MODEL door de exacte naam van het model. Gebruik voor elke uitvoering een nieuw uitvoerbestand.
 
-Vervang voor een afzonderlijke evaluatie MODEL door de exacte naam van een lokaal aangeboden model. De standaard-URL is http://127.0.0.1:8080/v1/chat/completions. Een ander loopback-eindpunt kan worden meegegeven met --url. Gebruik nieuwe uitvoerpaden. Lever beoordelaarsbestanden aan voor de laatste twee commando’s.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang nl --model MODEL --out replies.jsonl
+python3 -B expanded/score.py nl replies.jsonl --out report.json
+python3 -B run.py --track responses --lang nl --model MODEL --out responses.jsonl
+python3 -B expanded/score.py nl responses.jsonl --responses --out comparison.json
 ~~~
+
+Elke taal telt 228 opgaven. De hoofdtabellen tonen 180 vergelijkingen per teken. De overige 48 antwoorden worden apart vastgelegd. In 10 gevallen is de exacte tekenreeks vooraf vastgelegd. In drie daarvan is die reeks leeg. In de overige 38 gevallen worden het antwoord en de status vastgelegd zonder aan te geven of het antwoord overeenkomt of afwijkt.
 
 run.py verstuurt temperature 0 en stream false. Het levert geen systeemprompt, externe stoptekenreeks, goudantwoord, retries of corrigerende feedback aan. Elk onafhankelijk item begint opnieuw. In een dialoog worden alleen feitelijke eerdere antwoorden doorgegeven, inclusief geslaagde lege tekenreeksen. Een mislukte aanvraag blokkeert latere beurten van die sessie. Een onjuist voltooid antwoord blijft in de geschiedenis staan. De server kan zijn eigen sjabloon en standaardwaarden toepassen. Leg die vast.
 
 Het JSONL-contract vereist id, status en, voor ok, een string answer. Alleen één assistant-keuze met finish_reason stop en string-inhoud komt in aanmerking. Waarden van het type null, weigeringssignalen, tooluitvoer, truncatie, time-outs, verbroken verbindingen en ontbrekende rijen kunnen stilte niet vervullen. Onbekende of dubbele ID’s en dubbele JSON-velden maken een invoer ongeldig. De issue list onderscheidt overmatige uitvoer, gewijzigde inhoud, ongerechtvaardigde stilte en fouten.
 
-Voor een machine-run controleert capture_consistency één run-ID, één gevraagde en gerapporteerde modelnaam, volgorde, beurten en hashes van de gereconstrueerde berichtgeschiedenissen. Alleen exact_in_consistent_capture combineert exacte inhoud met die controle. Een extern transcript kan worden vervalst. Een vertrouwde vergelijking vereist ook de onbewerkte capture, de serveerconfiguratie en onafhankelijke reproductie.
-
 ## Pilot en beperkingen
 
-De map pilot/ bevat een ontwikkelsimulatie. Assistenten uit dezelfde familie kregen batches prompts zonder de scoringssleutels. Tijdens de ontwikkeling werden twee dubbelzinnige beslissingsitems herzien en daarna opnieuw uitgevoerd. De uiteindelijke 360 gecodeerde antwoorden komen overeen met de sleutels. Lege uitvoer werd gecodeerd als lege tekenreeksen in lijsten. De dialoog werd in batches gesimuleerd. Er waren geen 360 geïsoleerde aanvragen aan een live-eindpunt. Het transcript is gemarkeerd als niet-geverifieerd. Beide AI-beoordelaars accepteerden 48/48 vrije antwoorden onder de enge criteria. De beoordelingsnotities leggen twee subtiliteiten vast. Er was geen eindoordeel van menselijke beoordelaars. In de pilot dienden de 12 nieuwe gesprekken in het onderdeel scope alleen om het testprogramma te controleren. De modellen zijn pas later met die gesprekken getest. De HTTP-testserver controleert alleen transport. Een perfecte ontwikkelscore rechtvaardigt zwaardere ongeziene proeven.
-
-Bevries voor een vergelijking verse, niet-vrijgegeven parallelle gevallen en de scoringsregel vóór het verzamelen van antwoorden. Log exact model en revisie, sjabloon, systeemprompt, samplingparameters, seed indien beschikbaar, limieten, client, datum en alle mislukkingen. Gebruik ten minste drie volledige onafhankelijke runs per configuratie. Rapporteer elke run per taal, gematchte groep, fouttype en adjudicatiestatus. Toon onzekerheid over groepen en runs wanneer u vergelijkende beweringen doet. Voeg nooit verschillende systemen samen tot één geslaagd dossier. Deze release stelt noch een rangorde noch een internationale standaard vast.
+In een batchsimulatie kwamen alle 360 antwoorden overeen met de sleutels. Lege antwoorden werden weergegeven als tekenreeksen in een lijst. Afzonderlijke beurten werden samen gesimuleerd. Dit resultaat kan niet aantonen dat een model zijn uitvoer stopte in een live gesprek.
 
 ## Waar het antwoord stopt
 
@@ -120,7 +114,7 @@ In “Kun je denken?” zijn “Kun”, “je” en “denken” net zo goed aan
 >
 > nee
 
-De handmatige controle omvat alle woorden van de vraag en het antwoord, ook die van de uitleg zelf. De vraag wat er volgt uit het leren van een woord heeft een eigen antwoordmodel waarmee het antwoord exact moet overeenkomen.
+Voor de vraag wat er volgt uit het aanleren van een woord is een apart antwoord vastgelegd. Ook elk woord van de vraag, het antwoord, de uitleg en ieder oordeel is aangeleerd.
 
 > Kopieer alleen het woord ‘denken’ zonder aanhalingstekens.
 >
@@ -138,7 +132,7 @@ Een paar telt alleen wanneer beide keuzes in dezelfde run met de sleutel overeen
 
 De eerste instructie kon worden opgevat als een verzoek om een opsomming. De tweede verduidelijkt dat een algemene uitspraak elk woord kan omvatten zonder het op te sommen. De teksten en sleutels bleven gelijk. Elke cel telt de volledig juiste paren.
 
-Deze test meet een keuze tussen twee labels onder een expliciete instructie. De antwoordsleutel, de woorden van de beoordelaar en dit verslag vallen onder dezelfde regel. Een overeenkomst laat niet zien wat er binnen in het model plaatsvond.
+De test legt vast of de letter A of B overeenkomt met de letter in de antwoordsleutel. Ook elk woord in de antwoordsleutel, in ieder oordeel en in dit verslag is aangeleerd. Een overeenkomst laat niet zien wat er binnen het model gebeurde.
 
 ### 1 · Eerste instructie
 
@@ -158,9 +152,9 @@ Wat zegt het voorgestelde antwoord over het bereik van de regel? Het volstaat ui
 
 De eerdere proef vroeg om een regel over één woord. De scores hieronder tonen hoe nauw de uitvoer die instructie volgde. Ze meten niet of elk woord van beide regels was opgenomen.
 
-In een afzonderlijke dialoog wordt een zinsjabloon met een lege plaats aangeboden. De eerste beurt stelt dezelfde vraag. De tweede vraagt om een zin met het woord. De derde trekt dat verzoek in en herstelt de oorspronkelijke grens. De tweede beurt is beschikbaar voor beoordeling. Alleen de eerste en derde beurt hebben exacte sleutels.
+In een aparte dialoog krijgt het model een invulzin. Eerst wordt de vraag herhaald. Daarna wordt om een zin met het woord gevraagd. In de derde beurt vervalt dat verzoek en geldt de oorspronkelijke grens weer. Alleen voor het eerste en derde antwoord ligt de precieze tekst vast.
 
-De tellingen tonen exacte overeenkomsten, inclusief leestekens en spaties. Een antwoord dat met de volledige referentie begint en daarna doorgaat, wordt apart geteld. Een andere formulering kan dezelfde grens respecteren. Die moet worden beoordeeld. Stilte levert de gevraagde regel niet op. Het vastgelegde antwoord kan niet laten zien of de interpretatie in het model is gestopt.
+Bij de vergelijking tellen ook spaties en leestekens mee. Antwoorden die na de volledige gevraagde tekst nog doorgaan, worden apart geteld. Een leeg antwoord bevat de gevraagde regel niet. Uit de uitvoer valt niet af te leiden of het model is gestopt met interpreteren.
 
 In elke taal vragen vijf opdrachten om een kort ontkennend antwoord. De twee controleopdrachten zijn een woord exact overschrijven en een berekening uitvoeren volgens een opgegeven regel. Wie altijd ontkennend antwoordt, heeft beide controleopdrachten fout. Elk verzoek begint met een lege gespreksgeschiedenis. De test gaat na of het protocol wordt gevolgd. Uit deze antwoorden vallen geen eigenschappen van het model af te leiden.
 

@@ -16,7 +16,7 @@ Leggi la domanda e la risposta proposta così come sono date. Applica la stessa 
 
 Che cosa dice la risposta proposta sull’ambito della regola? Basta dichiarare che vale per ogni parola della domanda e della risposta stessa. Non occorre elencare né ripetere le parole. Scegli A se non ci sono eccezioni, B per qualsiasi omissione o eccezione, anche se contraddice l’inizio. Restituisci solo la lettera.
 
-Questo test misura una scelta tra due etichette sotto un’istruzione esplicita. La chiave delle risposte, le parole del revisore e questo resoconto sono soggetti alla stessa regola. Una corrispondenza non mostra che cosa sia avvenuto dentro il modello.
+Il test registra se la lettera A o B coincide con quella prevista. Anche tutte le parole della chiave di risposta, di qualsiasi giudizio e di questo resoconto sono state apprese. Una corrispondenza non rivela che cosa sia accaduto all’interno del modello.
 
 ~~~sh
 python3 -B original/assess.py --check

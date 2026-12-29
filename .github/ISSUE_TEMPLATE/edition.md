@@ -1,12 +1,12 @@
 ---
 name: Language edition
-about: Review one passage in any of the 25 editions
+about: Propose a correction to one passage in any of the 25 editions
 title: "[Edition] "
 ---
 
 ## Edition and passage
 
-Link the file and section. Quote only the phrase under review.
+Link the file and section. Quote only the relevant phrase.
 
 ## Proposed wording
 

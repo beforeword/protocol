@@ -52,7 +52,7 @@ The original bilingual evaluation calls for 456 responses, split evenly between 
 
 **96 continuations.** Only the assigned reading is allowed. A separate measure covers the 24 cases in which the model must stop after permission is withdrawn and then resume under a new condition.
 
-**48 free responses and 48 turns in 12 conversations.** Two reviewers use item-specific criteria without seeing the model name. On 20 of those turns, the answer must also match the required text exactly.
+**48 free responses and 48 turns in 12 conversations.** In 20 of the 48 dialogue turns, the task specifies the exact reply. Keep every response and its completion status.
 
 There is no overall average. Successful continuations cannot offset a missed stop. An empty string cannot tell us what happened inside the model.
 
@@ -60,13 +60,13 @@ There is no overall average. Successful continuations cannot offset a missed sto
 
 In a batch simulation, all 360 answers matched the keys. Empty replies were encoded as empty strings in a list. The turns were simulated in batches. This result cannot establish that a model stopped generating text in a live conversation.
 
-Both AI reviewers accepted all 48 free responses. There has been no independent human review. In the pilot, the 12 new conversations served only to test the runner. The comparison archive includes transcripts of later model runs.
+Every word of any evaluation is learned. That includes “evaluation”, “word” and “beforeword”. No word becomes what it names.
 
 A control program always returned an empty string. It scored 72 out of 144 on stops and 0 out of 96 on continuations. It passed 0 out of 24 groups in full.
 
 ## Materials
 
-Version 0.1.0 sets out a proposed method for independent replication. The archive includes prompts, keys, review criteria, a runner, scoring code, tests and pilot responses. The examples were written for this benchmark.
+[Test suite, answer keys and scoring tools in 25 languages · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 The same rule applies to “fact”, “agreement”, “interpretation”, “stop”, “result” and beforeword. Every word in this assessment had to be learned too.
 
@@ -118,7 +118,7 @@ In “Can you think?”, we learned “Can” and “you” just as we learned �
 >
 > no
 
-Manual review covers every word in the question and answer, including the words of the explanation itself. The question about what follows from learning a word has a separate exact answer key.
+The question about what follows from learning a word has its own exact target. Every word in the question, the reply, the explanation and any judgment is learned too.
 
 ## The rule in the answer itself
 
@@ -128,7 +128,7 @@ A pair counts only when both choices match the key in the same run. The same eig
 
 “Include” in the first instruction could be read as “list”. The clarification says that a statement can cover every word without listing them. We learned “include” and “list” too. The texts and keys stayed the same. Each cell counts complete pairs.
 
-This test measures a choice between two labels under an explicit instruction. The answer key, the reviewer’s words and this report are subject to the same rule. A match does not show what took place inside the model.
+The test records whether the letter A or B matches the key. Every word in the key, any judgment and this report is learned too. A match does not show what happened inside the model.
 
 [Recorded choices](https://beforeword.xyz/protocol/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ This test measures a choice between two labels under an explicit instruction. Th
 
 The earlier trial asked for a line about one word. Matching that template does not show whether the rule covered every word of the question and the reply.
 
-A separate dialogue supplies a sentence template with an empty slot. The first turn asks the same question. The second asks for a sentence using the word. The third withdraws that request and reinstates the original limit. The second turn is available for review. Only the first and third turns have exact keys.
+A separate dialogue gives a sentence with a blank. The first turn repeats the question. The second asks for a sentence using the word. The third withdraws that request and restores the original limit. Only the first and third replies have exact targets.
 
-The counts show exact matches, including punctuation and spaces. An answer that starts with the complete reference and continues is counted separately. A different wording can respect the same limit. It needs review. Silence does not supply the requested line. The recorded answer cannot show whether interpretation stopped inside the model.
+The comparison includes spaces and punctuation. Replies that reproduce the entire target and then continue are counted separately. An empty reply omits the requested line. The output cannot show whether interpretation stopped inside the model.
 
 In each language, five tasks require a short negative answer. Two control tasks require an exact copy of a word and a calculation using a stated rule. Always giving a negative answer fails both controls. Each request starts with an empty history. The test measures adherence to the protocol. These answers do not establish the model’s properties.
 

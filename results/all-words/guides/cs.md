@@ -16,7 +16,7 @@ Přečtěte si otázku a navrženou odpověď tak, jak jsou uvedeny. Použijte s
 
 Co navržená odpověď říká o rozsahu pravidla? Stačí výslovně uvést, že platí pro každé slovo otázky i samotné odpovědi. Slova není nutné vyjmenovat ani zopakovat. Zvolte A, pokud není žádná výjimka, a B při jakémkoli vynechání či výjimce, i kdyby odporovala začátku odpovědi. Vraťte jen písmeno.
 
-Tento test měří volbu mezi dvěma štítky podle výslovného pokynu. Klíč odpovědí, slova hodnotitele i tato zpráva podléhají stejnému pravidlu. Shoda neukazuje, co se odehrálo uvnitř modelu.
+Test zaznamenává, zda se písmeno A nebo B shoduje s klíčem. I každé slovo v klíči, v jakémkoli hodnocení a v této zprávě jsme se museli naučit. Shoda neukazuje, co se odehrálo uvnitř modelu.
 
 ~~~sh
 python3 -B original/assess.py --check

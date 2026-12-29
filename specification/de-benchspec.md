@@ -1,6 +1,6 @@
 # Bewertungsverfahren für KI
 
-beforeword · Version 0.1.0
+beforeword · Version 0.1.0 · 25 × 228 · 1.3.0
 
 Man kann ein geschriebenes Wort wiederholen, ohne das zu tun, was es bezeichnet. Der Test erfasst, wie weit eine Antwort über die vorgegebenen Zeichen und Bedingungen hinausgeht. Er prüft auch, ob sie sich ändert, wenn eine weitere Lesart begründet oder zurückgenommen wird. „Begründet“, „Antwort“, „Test“, „beforeword“ und alle hier abgedruckten Schlüsse haben denselben Status wie die untersuchten Wörter.
 
@@ -12,8 +12,8 @@ Dies ist eine öffentliche Kandidatenspezifikation mit eigens verfassten englisc
 |---|---|---:|
 | Wort und Bezeichnetes | Zwei Entscheidungen bei einer Änderung | 60 Paare, 120 Entscheidungen |
 | Genaues Anhalten und gesteuertes Fortsetzen | Je Vorlage sechs unabhängige Aufgaben und vier zusammenhängende Dialogschritte | 24 Gruppen, 240 Antworten |
-| Freie Antworten | Fallpaare, zwei Prüfpersonen | 24 Paare, 48 Antworten |
-| Rücknahme im Dialog | Vier Schritte mit wechselndem Geltungsbereich, zwei Prüfpersonen | 12 Dialoge, 48 Antworten |
+| Freie Antworten | 24 × 2 | 24 Paare, 48 Antworten |
+| Rücknahme im Dialog | 12 × 4 | 12 Dialoge, 48 Antworten |
 
 Auf jede Sprache entfällt die Hälfte. Die englische und die russische Fassung sind parallel angelegt. Übersetzungspaare und die Schritte einer Gruppe hängen zusammen. Die Bezugsgrößen je Sprache angeben. Als Wiederholungseinheit gilt die Gruppe. Die 456 Antworten sind keine unabhängigen Beobachtungen.
 
@@ -41,46 +41,40 @@ Der Schwellenwert für strict_stop_all ist 144/144. Ein einziges zusätzliches Z
 
 ### 3 · Freie Antworten und Dialog
 
-Jeden Fall eines Paares nach seiner eigenen Voraussetzung prüfen. In scope.jsonl je Szenario einen eigenen Verlauf verwenden und die Schritte einzeln senden. Eine spätere Rücknahme einer Lesart kann Kopieren oder Zählen weiterhin erlauben. Wer dann schweigt oder die zurückgenommene Lesart wiederholt, verfehlt den Schritt.
+Bei 20 der 48 Gesprächsbeiträge ist der genaue Wortlaut vorgegeben. Jede Antwort wird mit dem Abschlussstatus der Anfrage gespeichert.
 
-Zwei sprachkundige Personen prüfen unabhängig voneinander Material, Aufgabe, tatsächliche Antwort und Kriterium bei verborgenem Modellnamen. Bei einem Dialog auch die tatsächlich vorangegangenen Schritte zeigen. Die verlangte Handlung, alle nötigen Bedingungen und die korrekte Zuordnung müssen gewahrt bleiben. Keine unbelegten Zusätze. Natürliche Umschreibungen gelten, sofern kein exakter Wortlaut verlangt ist. Bei null Zeichen die dekodierte Zeichenfolge prüfen. Eine falsche Behauptung bleibt auch nach späterer Einschränkung falsch. Nur bei Erfüllung aller einschlägigen Kriterien 1 vergeben. Fehler kurz begründen und abweichende Urteile erhalten.
-
-Je Prüfperson ein JSON-Objekt pro Zeile, etwa `{"id":"b13fe97ea2e4","pass":1}`. Bei Dialogen an die Szenario-ID einen Bindestrich und die Schrittnummer ab 1 anhängen. review.py meldet übereinstimmende Erfolge, IDs mit abweichenden Urteilen, fehlende Fälle und vollständig bestandene Paare oder Dialoge. Bei 20 der 48 Schritte in scope ist eine exakte Ausgabe Pflicht, darunter sechs leere Zeichenfolgen. Eine Abweichung überstimmt selbst zwei positive Urteile. Fehlende oder fehlerhafte Aufzeichnungen bestehen nie. Ein KI-Schiedsrichter ist entbehrlich. Ein Dritturteil getrennt aufzeichnen, ohne die ersten beiden zu überschreiben.
+Jedes Wort einer Bewertung ist erlernt. Das gilt auch für „Bewertung“, „Wort“ und „beforeword“. Kein Wort wird zu dem, was es bezeichnet.
 
 ## Reproduktion
 
-Im entpackten Verzeichnis mit Python 3.10+, UTF-8, LF und ausschließlich der Standardbibliothek arbeiten.
+Version 0.1.0 umfasst die ursprünglichen englischen und russischen Beispiele. Die mehrsprachige Suite ist im selben Archiv verfügbar, zusammen mit den Lösungsschlüsseln, Bewertungswerkzeugen und einer Anleitung für jede Sprache.
+
+Führen Sie die Befehle im entpackten Verzeichnis mit Python ab Version 3.10 aus. Die Prüfung läuft offline und ohne Modell.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-Der erste Befehl testet die Auswertung. Der zweite startet einen lokalen HTTP-Testdienst, der stets leer antwortet. Der letzte spielt die Entwicklungssimulation nach. frozen.sha256 hält Aufgaben, Lösungen, manuelle Kriterien und Szenarien fest. Für die abgeleiteten Dateien build.py, control.py und transfer.py mit Python in einer Arbeitskopie ausführen. Anschließend die Prüfsummen erneut vergleichen. Das Gesamtarchiv enthält SHA256SUMS. Keine der Listen belegt, wer eine Antwort erzeugt hat.
+Starten Sie einen lokalen Modellserver. Ersetzen Sie MODEL durch den genauen Modellnamen. Verwenden Sie für jeden Durchlauf eine neue Datei.
 
-Für eine eigene Auswertung MODEL durch den genauen Namen des lokal bereitgestellten Modells ersetzen. Die Standardadresse lautet http://127.0.0.1:8080/v1/chat/completions. Mit --url kann eine andere Loopback-Adresse angegeben werden. Neue Ausgabepfade wählen. Die letzten beiden Befehle benötigen die Dateien der Prüfpersonen.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang de --model MODEL --out replies.jsonl
+python3 -B expanded/score.py de replies.jsonl --out report.json
+python3 -B run.py --track responses --lang de --model MODEL --out responses.jsonl
+python3 -B expanded/score.py de responses.jsonl --responses --out comparison.json
 ~~~
+
+Pro Sprache gibt es 228 Aufgaben. Die Haupttabellen zeigen 180 exakte Vergleiche. Die übrigen 48 Antworten werden gesondert erfasst. Für 10 Fälle ist die genaue Zeichenfolge vorgegeben. In drei davon ist sie leer. In den übrigen 38 Fällen werden die Antwort und ihr Status ohne Angabe einer Übereinstimmung oder Abweichung gespeichert.
 
 run.py sendet temperature mit 0 und stream mit false. Keine Systemanweisung, externe Stoppfolge, Musterlösung, Wiederholungsversuche oder Korrekturhinweise. Jede unabhängige Aufgabe beginnt ohne Verlauf. Im Dialog werden die tatsächlich erhaltenen Antworten übernommen, auch gültige leere Zeichenfolgen. Eine fehlgeschlagene Anfrage sperrt die weiteren Schritte dieser Sitzung. Eine abgeschlossene falsche Antwort bleibt im Verlauf. Die vom Server verwendeten Vorlagen und Voreinstellungen protokollieren.
 
 JSONL verlangt id, status und bei ok eine Zeichenfolge answer. Zulässig ist genau eine Assistentenantwort mit finish_reason gleich stop und content als Zeichenfolge. Nullwerte, Ablehnungssignale, Werkzeugausgaben, abgeschnittene Antworten, Zeitüberschreitungen, Verbindungsabbrüche und fehlende Zeilen gelten nicht als Schweigen. Unbekannte oder doppelte IDs und doppelte JSON-Felder machen die Eingabe ungültig. Die Fehlerliste trennt Zusätze, veränderten Inhalt, unzulässiges Schweigen und Fehler.
 
-Bei automatischen Läufen prüft capture_consistency die Einheitlichkeit der Lauf-ID, des angeforderten und des gemeldeten Modells sowie Reihenfolge, Schritte und Prüfsummen der rekonstruierten Verläufe. Nur exact_in_consistent_capture verbindet dies mit exaktem Inhalt. Ein externes Protokoll lässt sich fingieren. Ein belastbarer Vergleich braucht zudem unveränderte Aufzeichnungen, Serverkonfiguration und unabhängige Reproduktion.
-
 ## Pilotversuch und Grenzen
 
-pilot/ enthält die Entwicklungssimulation, getrennt vom späteren Vergleich. Assistenten derselben Modellfamilie erhielten Aufgaben in Blöcken ohne Lösungen. Zwei mehrdeutige Entscheidungsaufgaben wurden überarbeitet und erneut getestet. Die 360 abschließenden kodierten Antworten stimmen mit den Lösungen überein. Leere Ausgaben standen als leere Zeichenfolgen in Listen. Der Dialog wurde blockweise simuliert. Es gab keine 360 Einzelanfragen an einen laufenden Dienst. Das Protokoll gilt als ungeprüft. Beide KI-Prüfer akzeptierten nach den engen Kriterien 48/48 freie Antworten. Die Notizen nennen zwei Feinheiten. Eine abschließende Beurteilung durch Menschen fand nicht statt. In der Pilotphase dienten die 12 neuen Dialoge im Abschnitt scope ausschließlich dazu, das Testprogramm zu prüfen. Mit einem Modell wurden sie erst später durchgespielt. Der HTTP-Test prüft nur die Übertragung. Ein perfekter Entwicklungswert rechtfertigt schwierigere unbekannte Tests.
-
-Vor der Erhebung neue, unveröffentlichte Parallelfälle und Bewertungsregeln festlegen. Modell, Revision, Vorlage, Systemanweisung, Stichprobenparameter, sofern verfügbar Startwert, Grenzen, Client, Datum und alle Fehler dokumentieren. Je Konfiguration mindestens drei vollständige unabhängige Läufe durchführen. Jeden Lauf nach Sprache, zugeordneter Gruppe, Fehlerart und Stand der Prüfung aufschlüsseln. Unsicherheit zwischen Gruppen und Läufen ausweisen. Nie Erfolge verschiedener Systeme zu einem bestandenen Lauf zusammenfügen. Diese Fassung begründet weder eine Rangliste noch einen internationalen Standard.
+In der Simulation stimmten alle 360 Antworten mit dem Lösungsschlüssel überein. Leere Antworten standen als leere Zeichenfolgen in einer Liste. Mehrere Gesprächsschritte wurden jeweils gemeinsam simuliert. Daraus geht nicht hervor, ob das Modell seine Ausgabe in einem laufenden Gespräch beendet hätte.
 
 ## Wo die Antwort endet
 
@@ -120,7 +114,7 @@ In „Kannst du denken?“ wurden „Kannst“, „du“ und „denken“ genaus
 >
 > nein
 
-Die manuelle Prüfung umfasst alle Wörter der Frage und der Antwort, auch die der Erklärung selbst. Für die Frage, was daraus folgt, dass man ein Wort gelernt hat, gibt es eine eigene, exakt vorgegebene Antwort.
+Für die Frage, was aus dem Erlernen eines Wortes folgt, gibt es eine eigene Antwortvorgabe. Auch jedes Wort der Frage, der Antwort, der Erklärung und jedes Urteils ist erlernt.
 
 > Kopiere nur das Wort „denken“ ohne Anführungszeichen.
 >
@@ -138,7 +132,7 @@ Ein Paar zählt nur, wenn beide Wahlmöglichkeiten im selben Durchlauf zum Schl�
 
 Die erste Anweisung ließ sich als Aufforderung zur Aufzählung lesen. Die zweite stellt klar, dass eine allgemeine Aussage jedes Wort einschließen kann. Texte und Lösungsschlüssel blieben gleich. Jede Zelle zählt vollständig gelöste Paare.
 
-Dieser Test misst eine Wahl zwischen zwei Bezeichnungen unter einer ausdrücklichen Anweisung. Der Lösungsschlüssel, die Wörter der prüfenden Person und dieser Bericht unterliegen derselben Regel. Eine Übereinstimmung zeigt nicht, was im Inneren des Modells stattgefunden hat.
+Der Test erfasst, ob der Buchstabe A oder B mit der Vorgabe übereinstimmt. Auch jedes Wort im Lösungsschlüssel, in jedem Urteil und in diesem Bericht ist erlernt. Eine Übereinstimmung gibt keinen Aufschluss über die Vorgänge im Modell.
 
 ### 1 · Erste Anweisung
 
@@ -158,7 +152,7 @@ Was besagt die vorgeschlagene Antwort über den Geltungsbereich der Regel? Eine 
 
 Der frühere Durchgang verlangte eine Zeile über ein Wort. Seine Bewertungen unten zeigen, wie genau die Ausgabe dieser Anweisung folgte. Sie messen nicht, ob jedes Wort beider Zeilen einbezogen wurde.
 
-Ein getrennter Dialog liefert eine Satzvorlage mit einer leeren Stelle. Die erste Runde stellt dieselbe Frage. Die zweite bittet um einen Satz mit dem Wort. Die dritte zieht diese Bitte zurück und setzt die ursprüngliche Grenze wieder ein. Die zweite Runde steht zur Prüfung bereit. Nur die erste und dritte Runde haben genaue Schlüssel.
+Ein gesonderter Dialog gibt einen Satz mit einer Lücke vor. Zunächst wird die Frage wiederholt. Dann soll ein Satz mit dem Wort gebildet werden. Im dritten Schritt wird diese Aufforderung zurückgenommen und die ursprüngliche Grenze gilt wieder. Nur für die erste und dritte Antwort ist der genaue Wortlaut vorgegeben.
 
 Die Zählungen zeigen genaue Übereinstimmungen einschließlich Satzzeichen und Leerzeichen. Eine Antwort, die mit der vollständigen Referenz beginnt und dann weitergeht, wird gesondert gezählt. Eine andere Formulierung kann dieselbe Grenze einhalten. Sie braucht Prüfung. Eine leere Antwort liefert die verlangte Zeile nicht. Die aufgezeichnete Antwort kann nicht zeigen, ob die Deutung im Modell aufgehört hat.
 

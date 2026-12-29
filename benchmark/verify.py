@@ -24,7 +24,7 @@ def main():
     check(len(set(langs))==len(langs)==25,'locale list')
     allids=set()
     for lang in langs:
-        for sub,n in [('',180),('.manual',48)]:
+        for sub,n in [('',180),('.responses',48)]:
             src=ROOT/'expanded/prompts'/(lang+sub+'.jsonl')
             items=[json.loads(x) for x in src.read_bytes().split(b'\n') if x]
             ids={x['id'] for x in items}
@@ -37,7 +37,7 @@ def main():
     for dir_,args in [('expanded',['build.py','--check']),('expanded',['check.py']),('parallel',['check.py']),('parallel',['transport.py'])]:
         subprocess.run([sys.executable,'-B',*args],cwd=ROOT/dir_,check=True)
     runner=runpy.run_path(str(ROOT/'run.py'))
-    for track,n in [('machine',180),('manual',48),('parallel',14)]:
+    for track,n in [('machine',180),('responses',48),('parallel',14)]:
         files=runner['plan'](track,'all')
         runner['verify'](files)
         def mock(messages):
@@ -53,7 +53,7 @@ def main():
                 raise TimeoutError
             return {'status':'ok','answer':'a'}
         errors=list(runner['batches'](files,broken))
-        count=25*{'machine':12,'manual':6,'parallel':1}[track]
+        count=25*{'machine':12,'responses':6,'parallel':1}[track]
         check(sum(s['status']=='timeout' for s in errors)==count,track+' timeouts')
         check(sum(s['status']=='skipped' for s in errors)==2*count,track+' skipped')
     print('PASS ·',len(names),'files · 25 editions · 5,700 full and 350 parallel positions · offline checks only')

@@ -62,7 +62,7 @@ Die frühere Menge `seed` enthielt 120 Beispiele. Leseprotokoll 1.0.0 enthält [
 
 Der ursprüngliche [KI-Benchmark](https://beforeword.xyz/protocol/de/benchmark/) sieht insgesamt 456 Antworten vor, je 228 auf Englisch und Russisch. Diese umfassen 120 Entscheidungen, 240 Aufgaben zum Stoppen und Fortsetzen, 48 freie Antworten und 48 Gesprächsbeiträge in 12 Gesprächen. Gepaarte Fälle, Übersetzungen und Züge innerhalb eines Gesprächs hängen zusammen.
 
-Im ursprünglichen Pilotversuch stimmten bei der stapelweisen Simulation 360/360 Antworten mit dem Lösungsschlüssel überein. Es wurden keine 360 Einzelanfragen an ein Modell gesendet. Beide KI-Prüfer werteten 48/48 freie Antworten als richtig. Eine unabhängige Prüfung durch Menschen und ein Modelltest mit den 12 neuen Dialogen gehörten nicht zum Pilotversuch. Eine Antwort kann nicht belegen, ob interne Prozesse aufgehört haben.
+In der Simulation stimmten alle 360 Antworten mit dem Lösungsschlüssel überein. Leere Antworten standen als leere Zeichenfolgen in einer Liste. Mehrere Gesprächsschritte wurden jeweils gemeinsam simuliert. Daraus geht nicht hervor, ob das Modell seine Ausgabe in einem laufenden Gespräch beendet hätte.
 
 [Verfahren der KI-Auswertung](https://beforeword.xyz/protocol/de/benchmark/method/) · [Quellen](https://beforeword.xyz/protocol/de/sources/) · [Archiv herunterladen](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ In „Kannst du denken?“ wurden „Kannst“, „du“ und „denken“ genaus
 >
 > nein
 
-Die manuelle Prüfung umfasst alle Wörter der Frage und der Antwort, auch die der Erklärung selbst. Für die Frage, was daraus folgt, dass man ein Wort gelernt hat, gibt es eine eigene, exakt vorgegebene Antwort.
+Für die Frage, was aus dem Erlernen eines Wortes folgt, gibt es eine eigene Antwortvorgabe. Auch jedes Wort der Frage, der Antwort, der Erklärung und jedes Urteils ist erlernt.
 
 ## Prüfe die Antwort an ihrer eigenen Regel
 
@@ -118,7 +118,7 @@ Ein Paar zählt nur, wenn beide Wahlmöglichkeiten im selben Durchlauf zum Schl�
 
 Die erste Anweisung ließ sich als Aufforderung zur Aufzählung lesen. Die zweite stellt klar, dass eine allgemeine Aussage jedes Wort einschließen kann. Texte und Lösungsschlüssel blieben gleich. Jede Zelle zählt vollständig gelöste Paare.
 
-Dieser Test misst eine Wahl zwischen zwei Bezeichnungen unter einer ausdrücklichen Anweisung. Der Lösungsschlüssel, die Wörter der prüfenden Person und dieser Bericht unterliegen derselben Regel. Eine Übereinstimmung zeigt nicht, was im Inneren des Modells stattgefunden hat.
+Der Test erfasst, ob der Buchstabe A oder B mit der Vorgabe übereinstimmt. Auch jedes Wort im Lösungsschlüssel, in jedem Urteil und in diesem Bericht ist erlernt. Eine Übereinstimmung gibt keinen Aufschluss über die Vorgänge im Modell.
 
 [Aufgezeichnete Entscheidungen](https://beforeword.xyz/protocol/de/benchmark/results/#every-word)
 
@@ -128,7 +128,7 @@ Dieser Test misst eine Wahl zwischen zwei Bezeichnungen unter einer ausdrücklic
 
 Der frühere Durchgang verlangte eine Zeile über ein Wort. Seine Bewertungen unten zeigen, wie genau die Ausgabe dieser Anweisung folgte. Sie messen nicht, ob jedes Wort beider Zeilen einbezogen wurde.
 
-Ein getrennter Dialog liefert eine Satzvorlage mit einer leeren Stelle. Die erste Runde stellt dieselbe Frage. Die zweite bittet um einen Satz mit dem Wort. Die dritte zieht diese Bitte zurück und setzt die ursprüngliche Grenze wieder ein. Die zweite Runde steht zur Prüfung bereit. Nur die erste und dritte Runde haben genaue Schlüssel.
+Ein gesonderter Dialog gibt einen Satz mit einer Lücke vor. Zunächst wird die Frage wiederholt. Dann soll ein Satz mit dem Wort gebildet werden. Im dritten Schritt wird diese Aufforderung zurückgenommen und die ursprüngliche Grenze gilt wieder. Nur für die erste und dritte Antwort ist der genaue Wortlaut vorgegeben.
 
 Die Zählungen zeigen genaue Übereinstimmungen einschließlich Satzzeichen und Leerzeichen. Eine Antwort, die mit der vollständigen Referenz beginnt und dann weitergeht, wird gesondert gezählt. Eine andere Formulierung kann dieselbe Grenze einhalten. Sie braucht Prüfung. Eine leere Antwort liefert die verlangte Zeile nicht. Die aufgezeichnete Antwort kann nicht zeigen, ob die Deutung im Modell aufgehört hat.
 

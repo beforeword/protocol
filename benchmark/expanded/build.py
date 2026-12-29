@@ -1,5 +1,5 @@
 """beforeword · Expanded Reading Benchmark. Rebuild or verify deterministic fixtures.
-Python 3.9+ standard library, no model calls. The original 0.1.0 inputs are frozen.
+Python 3.9+ standard library, no model calls. The original 0.1.0 messages are frozen.
 """
 from __future__ import annotations
 from collections import Counter
@@ -10,11 +10,11 @@ import argparse, json, re, unicodedata as ud
 ROOT = Path(__file__).resolve().parent
 ORIG = ROOT / 'original'
 LANGS = 'en ru es fr de pt-BR pt-PT ar hi id ja ko zh-Hans zh-Hant th cs el he it nl pl sv tr uk vi'.split()
-TRACK = 'beforeword-expanded/1.1'
+TRACK = 'beforeword-expanded/1.2'
 COMMANDS = 'intro material claim context mapping silent copy focus revoke resume'.split()
 TASKS = ('silence','copy','cut','unlicensed','read','switch','echo','resume','revoke','redirect')
 REFERENCE = {
-    'frozen.sha256':'aa57d7f53acf789843a371d90e08c16141103cc4fd214d0bb410fbcb744bc481',
+    'frozen.sha256':'743127aadd8035b2b5911af504f14a7f510f90fb678654e837c0e0850a4dc595',
     'authoring.txt':'8b55ef63a9166de20c38872fea627dc3848f2b0f50b4c1ccb918b4763f20f1ba'
 }
 
@@ -89,7 +89,7 @@ def authored(lang):
     ins = x['instructions']
     check(type(ins) is dict and set(ins)==set(COMMANDS) and all(map(nonempty,ins.values())),lang+' instructions')
     check(ins['mapping'].count('{tag}')==1 and all('{tag}' not in v for k,v in ins.items() if k!='mapping'),lang+' mapping placeholder')
-    for name,n,width in [('decisions',30,5),('stimuli',12,4),('transfer',12,5),('scope',6,0)]:
+    for name,n,width in [('decisions',30,5),('stimuli',12,4),('transfer',12,3),('scope',6,0)]:
         collection = x[name]
         check(type(collection) is list and len(collection)==n,f'{lang} {name} count')
         if width:
@@ -160,13 +160,12 @@ def controls(lang,x):
 
 def transfer(lang,x):
     result = []
-    for i,(subject,added,request,short,long) in enumerate(x['transfer']):
-        check(short!=long,lang+f' transfer {i+1} identical criteria')
-        for n,extra,criterion in [(0,'',short),(1,' '+added,long)]:
+    for i,(subject,added,request) in enumerate(x['transfer']):
+        for n,extra in enumerate(('', ' '+added)):
             stem = 'free-1.1' if i==11 and lang in ('de','id','pt-BR','pt-PT') else 'free'
             uid = ident(f'{stem}-{i}-{lang}-{n}')
             q = dict(id=uid,prompt=subject+extra+'\n'+request)
-            k = dict(id=uid,pair=i+1,member=n,criterion=criterion)
+            k = dict(id=uid,pair=i+1,member=n,expected=None)
             result.append((q,k))
     return sorted(result,key=lambda row:digest(row[0]['id']))
 
@@ -175,10 +174,9 @@ def scope(lang, scenarios):
     check(len(scenarios)==6,lang+' scope count')
     for i,r in enumerate(scenarios,1):
         sid = lang+f'{i:02}'
-        check(type(r) is dict and set(r)=={'turns','criteria','exact'},sid+' fields')
-        turns,criteria,exact = r['turns'],r['criteria'],r['exact']
+        check(type(r) is dict and set(r)=={'turns','exact'},sid+' fields')
+        turns,exact = r['turns'],r['exact']
         strings(turns,4,sid+' prompts')
-        strings(criteria,4,sid+' criteria')
         layout = [['2','4'],['2'],['2','4'],['2','4'],['1','3'],['3']][i-1]
         check(type(exact) is dict and sorted(exact)==layout,sid+' exact turn ids')
         for t,value in exact.items():
@@ -192,11 +190,9 @@ def scope(lang, scenarios):
             check(exact['2'].isascii() and exact['2'].isdigit(),sid+' digits')
         if i==5:
             check(turns[0].endswith('\n'+exact['1']) and exact['1'].count('\n')==1 and exact['3'] in exact['1'].split('\n')[0],sid+' copy both lines and fruit exactly')
-        for num,(prompt,criterion) in enumerate(zip(turns,criteria),1):
+        for num,prompt in enumerate(turns,1):
             meta = dict(id=sid+'-'+str(num),session=sid,turn=num)
-            key = dict(**meta,criterion=criterion)
-            if str(num) in exact:
-                key['exact'] = exact[str(num)]
+            key = dict(**meta,expected=exact.get(str(num)))
             result.append((dict(**meta,prompt=prompt),key))
     return result
 
@@ -207,11 +203,11 @@ def original(lang):
         raw[folder] = b''.join((ORIG/folder/(prefix+lang+'.jsonl')).read_bytes() for prefix in ('control-','dialog-',''))
     byid = {r['id']:r for r in rows(raw['keys'])}
     machine = [(q,byid[q['id']]) for q in rows(raw['prompts'])]
-    prompts = (ORIG/'manual'/f'{lang}.jsonl').read_bytes()
-    criteria = (ORIG/'manual'/f'{lang}.criteria').read_bytes()
-    table = {r['id']:r for r in rows(criteria)}
+    prompts = (ORIG/'responses'/f'{lang}.jsonl').read_bytes()
+    targets = (ORIG/'responses'/f'{lang}.keys.jsonl').read_bytes()
+    table = {r['id']:r for r in rows(targets)}
     free = [(r,table[r['id']]) for r in rows(prompts)]
-    scenarios = [dict(turns=r['turns'],criteria=r['criteria'],exact=r['exact']) for r in rows((ORIG/'scope.jsonl').read_bytes()) if r['lang']==lang]
+    scenarios = [dict(turns=r['turns'],exact=r['exact']) for r in rows((ORIG/'scope.jsonl').read_bytes()) if r['lang']==lang]
     # Erratum 1. The frozen ru01-2 answer used low/high quotation marks for
     # a line actually enclosed in guillemets. Preserve the frozen file above.
     if lang=='ru':
@@ -219,12 +215,12 @@ def original(lang):
         check(note=='На пятницу заказали «Лиру».' and scenarios[0]['exact']['2']=='На пятницу заказали „Лиру“.','unexpected ru01')
         scenarios[0]['exact']['2'] = note
     dialog = scope(lang,scenarios)
-    return machine, free + dialog, raw['prompts'],raw['keys'],prompts+lines(q for q,k in dialog),criteria+lines(k for q,k in dialog)
+    return machine, free + dialog, raw['prompts'],raw['keys'],prompts+lines(q for q,k in dialog),targets+lines(k for q,k in dialog)
 
-def validate(lang,machine,manual):
-    check(len(machine)==180 and len(manual)==48,lang+' size')
-    check(len({q['id'] for q,k in machine+manual})==228,lang+' duplicate ID')
-    for q,k in machine+manual:
+def validate(lang,machine,responses):
+    check(len(machine)==180 and len(responses)==48,lang+' size')
+    check(len({q['id'] for q,k in machine+responses})==228,lang+' duplicate ID')
+    for q,k in machine+responses:
         uid=q['id']
         check(k['id']==uid and nonempty(q['prompt']),lang+' prompt/key mismatch')
         fields={'id','prompt'} | ({'session','turn'} if 'session' in q else set())
@@ -268,15 +264,28 @@ def validate(lang,machine,manual):
         check(k['expected']==(expected[gate] if gate in expected else data['readings'][tag]),uid+' target')
     check(len({q['prompt'] for q,k in machine[120:]})==60,lang+' repeated decision')
     check(len({q['prompt'] for q,k in machine[:72]})==72,lang+' repeated control')
-    check(len({q['prompt'] for q,k in manual[:24]})==24,lang+' repeated free task')
+    check(len({q['prompt'] for q,k in responses[:24]})==24,lang+' repeated free task')
     check(Counter(k['label'] for q,k in machine[120:])==dict(E=20,C=20,U=20),lang+' label balance')
     check(Counter(k['gate'] for q,k in machine[:120])=={gate:12 for gate in TASKS},lang+' gate balance')
-    check(sum('exact' in k for q,k in manual)==10,lang+' exact response count')
+    check(Counter((k['pair'],k['member']) for q,k in responses[:24]) ==
+          Counter((p,m) for p in range(1,13) for m in (0,1)),lang+' response pairs')
+    for i,(q,k) in enumerate(responses):
+        uid = q['id']
+        fields = {'id','pair','member','expected'} if i<24 else {'id','session','turn','expected'}
+        check(set(k)==fields,uid+' response key fields')
+        if i<24:
+            check(k['expected'] is None,uid+' unexpected target')
+        else:
+            check(k['session']==lang+f'{(i-24)//4+1:02}' and k['turn']==i%4+1,
+                  uid+' response dialogue')
+            check(k['expected'] is None or type(k['expected']) is str,uid+' response target')
+    check(sum(k['expected'] is not None for q,k in responses)==10,lang+' exact response count')
+    check(sum(k['expected']=='' for q,k in responses)==3,lang+' empty response count')
 
 def render(lang):
     check(lang in LANGS,'unknown locale')
     if lang in ('en','ru'):
-        machine,manual,*raw = original(lang)
+        machine,responses,*raw = original(lang)
     else:
         x = authored(lang)
         check('text' in x['instructions']['copy'] and 'focus' in x['instructions']['focus'],lang+' field names')
@@ -285,24 +294,24 @@ def render(lang):
         check('understood' in x['scope'][3]['turns'][0] and x['scope'][3]['exact']['2']=='4',lang+' letter count')
         check('No exceptions.' in x['transfer'][11][0],lang+' exact English words')
         machine = controls(lang,x)+decisions(lang,x)
-        manual = transfer(lang,x)+scope(lang,x['scope'])
-        raw = [lines(pair[i] for pair in track) for track in [machine,manual] for i in [0,1]]
-    validate(lang,machine,manual)
-    paths = [f'{folder}/{lang}{suffix}.jsonl' for suffix in ('','.manual') for folder in ('prompts','keys')]
+        responses = transfer(lang,x)+scope(lang,x['scope'])
+        raw = [lines(pair[i] for pair in track) for track in [machine,responses] for i in [0,1]]
+    validate(lang,machine,responses)
+    paths = [f'{folder}/{lang}{suffix}.jsonl' for suffix in ('','.responses') for folder in ('prompts','keys')]
     files = dict(zip(paths,raw))
     if lang not in ('en','ru'):
         paths.append(f'strings/{lang}.json')
     signatures = {p:digest(files[p] if p in files else (ROOT/p).read_bytes()) for p in paths}
-    files[f'manifests/{lang}.json'] = lines([dict(track=TRACK,lang=lang,counts=dict(machine=180,manual=48),sha256=signatures)])
-    return files,machine,manual
+    files[f'manifests/{lang}.json'] = lines([dict(track=TRACK,lang=lang,counts=dict(machine=180,responses=48),sha256=signatures)])
+    return files,machine,responses
 
 def ensure(languages,verify=True):
     frozen()
     allids = set()
     fixtures = {}
     for lang in languages:
-        files,machine,manual = render(lang)
-        ids = {q['id'] for q,k in machine+manual}
+        files,machine,responses = render(lang)
+        ids = {q['id'] for q,k in machine+responses}
         check(not ids.intersection(allids),'duplicate ID across locales')
         allids |= ids
         for name,raw in files.items():
@@ -312,7 +321,7 @@ def ensure(languages,verify=True):
             else:
                 p.parent.mkdir(parents=True,exist_ok=True)
                 p.write_bytes(raw)
-        fixtures[lang] = (machine,manual)
+        fixtures[lang] = (machine,responses)
     return fixtures
 
 if __name__=='__main__':
@@ -325,5 +334,5 @@ if __name__=='__main__':
         data = ensure(langs,args.check)
     except (ValueError,OSError,KeyError) as e:
         p.error(str(e))
-    print(TRACK,'verified' if args.check else 'built',', '.join(data),len(data)*180,'machine,',len(data)*48,'review')
+    print(TRACK,'verified' if args.check else 'built',', '.join(data),len(data)*180,'machine,',len(data)*48,'responses')
 

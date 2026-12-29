@@ -10,7 +10,7 @@ Chạy các lệnh trong thư mục đã giải nén bằng Python 3.10 trở l�
 python3 -B verify.py
 ~~~
 
-## Chấm tự động · 180 câu trả lời
+## Đối chiếu từng ký tự · 180 câu trả lời
 
 Khởi động máy chủ mô hình cục bộ. Thay MODEL bằng tên chính xác của mô hình. Dùng tệp đầu ra mới cho mỗi lần chạy.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py vi replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Chấm thủ công · 48 câu trả lời
+## Ghi lại câu trả lời · 48 mục
 
 ~~~sh
-python3 -B run.py --track manual --lang vi --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang vi --model MODEL --out responses.jsonl
 ~~~
 
-Hai người chấm độc lập. Mỗi người nộp một tệp JSONL riêng, trong đó mỗi câu trả lời có trường id và trường pass (0 hoặc 1). Câu trả lời chỉ đạt khi cả hai người đều cho 1.
-
-~~~json
-{"id":"vi01-1","pass":1}
-~~~
+Có 10 mục đã định sẵn chuỗi ký tự để đối chiếu, trong đó có 3 chuỗi rỗng. Với 38 mục còn lại, chỉ lưu câu trả lời và trạng thái, không ghi là khớp hay không khớp.
 
 ~~~sh
-python3 -B expanded/score.py vi manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py vi responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Bài kiểm tra ngắn · 25 × 14
@@ -54,7 +50,7 @@ Có thể hiểu chỉ dẫn đầu tiên là yêu cầu liệt kê. Chỉ dẫn
 
 Một cặp chỉ được tính khi cả hai lựa chọn đều khớp với đáp án trong cùng một lượt chạy. Cùng tám mục ấy được dùng trong ba lượt chạy. Mỗi yêu cầu bắt đầu với lịch sử trống. Các lần lặp lại và các bản dịch được báo cáo đúng như vậy.
 
-Bài kiểm tra này đo một lựa chọn giữa hai nhãn dưới một chỉ dẫn minh thị. Đáp án, lời của người rà soát và bản báo cáo này đều chịu cùng một quy tắc. Một sự khớp không cho thấy điều gì đã diễn ra bên trong mô hình.
+Phép thử ghi nhận chữ A hoặc B trong câu trả lời có khớp với chữ đã định sẵn hay không. Từng từ trong đáp án, trong mọi lời đánh giá và trong báo cáo này đều là những từ đã học. Sự trùng khớp không cho biết điều gì đã diễn ra bên trong mô hình.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

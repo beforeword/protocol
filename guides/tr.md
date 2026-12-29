@@ -10,7 +10,7 @@ Komutları arşivi açtığınız klasörde Python 3.10 veya daha yeni bir sür�
 python3 -B verify.py
 ~~~
 
-## Otomatik değerlendirme · 180 yanıt
+## Bire bir karşılaştırma · 180 yanıt
 
 Yerel model sunucusunu başlatın. MODEL yerine modelin tam adını yazın. Her çalıştırmada yeni bir çıktı dosyası kullanın.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py tr replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## İnsan değerlendirmesi · 48 yanıt
+## Yanıt kaydı · 48 madde
 
 ~~~sh
-python3 -B run.py --track manual --lang tr --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang tr --model MODEL --out responses.jsonl
 ~~~
 
-İki kişi yanıtları birbirinden bağımsız olarak değerlendirir. Her biri, her yanıt için id ve pass (0 veya 1) alanlarını içeren ayrı bir JSONL dosyası sunar. Yanıtın geçerli sayılması için ikisinin de 1 vermesi gerekir.
-
-~~~json
-{"id":"tr01-1","pass":1}
-~~~
+10 madde için karşılaştırılacak karakter dizisi önceden belirlenmiştir. Bunların üçünde dizi boştur. Kalan 38 maddede yanıt ve durumu kaydedilir. Eşleşme ya da uyuşmazlık belirtilmez.
 
 ~~~sh
-python3 -B expanded/score.py tr manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py tr responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Kısa test · 25 × 14
@@ -65,6 +61,6 @@ Soruyu ve önerilen yanıtı verildiği gibi oku. Aynı kuralı bu yönergenin s
 
 Önerilen yanıt kuralın kapsamını nasıl ifade ediyor? Kuralın sorudaki ve yanıtın kendisindeki her sözcük için geçerli olduğunu açıkça söylemek yeterli. Sözcükleri sıralamak veya tekrarlamak gerekmiyor. İstisna yoksa A, eksik veya istisna varsa, baştaki ifadeyle çelişse bile B seç. Yalnızca harfi yaz.
 
-Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi ölçer. Cevap anahtarı, değerlendiricinin sözcükleri ve bu rapor aynı kurala tabidir. Eşleşme, modelin içinde ne olup bittiğini göstermez.
+Bu testte, yanıt olarak verilen A veya B harfinin anahtardaki harfle eşleşip eşleşmediği kaydedilir. Yanıt anahtarındaki, her türlü değerlendirmedeki ve bu rapordaki her sözcük de öğrenilmiştir. Eşleşme, modelin içinde ne olduğunu göstermez.
 
 [Her sözcük · Eşli testler, tam yanıtlar ve puanlama kodu](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

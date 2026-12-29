@@ -251,7 +251,7 @@
       "ok": 140
      }
     },
-    "ungraded": {
+    "responses": {
      "status": {
       "ok": 397,
       "skipped": 6,
@@ -450,7 +450,7 @@
       "ok": 140
      }
     },
-    "ungraded": {
+    "responses": {
      "status": {
       "ok": 418,
       "truncated": 62
@@ -763,7 +763,7 @@
       "ok": 210
      }
     },
-    "ungraded": {
+    "responses": {
      "status": {
       "ok": 588,
       "skipped": 12,
@@ -962,7 +962,7 @@
       "ok": 210
      }
     },
-    "ungraded": {
+    "responses": {
      "status": {
       "ok": 620,
       "skipped": 6,

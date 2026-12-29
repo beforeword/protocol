@@ -1,0 +1,374 @@
+{
+ "gpt": {
+  "all": {
+   "different": 23,
+   "exact_string": 250,
+   "incomplete": 12,
+   "match": 215,
+   "no_exact_target": 950
+  },
+  "by_language": {
+   "ar": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "cs": {
+    "different": 0,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "de": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "el": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "en": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "es": {
+    "different": 0,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "fr": {
+    "different": 0,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "he": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "hi": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "id": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "it": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "ja": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "ko": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "nl": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "pl": {
+    "different": 0,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 10,
+    "no_exact_target": 38
+   },
+   "pt-BR": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 6,
+    "no_exact_target": 38
+   },
+   "pt-PT": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "ru": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "sv": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "th": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "tr": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "uk": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "vi": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "zh-Hans": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "zh-Hant": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   }
+  }
+ },
+ "mini": {
+  "all": {
+   "different": 49,
+   "exact_string": 250,
+   "incomplete": 4,
+   "match": 197,
+   "no_exact_target": 950
+  },
+  "by_language": {
+   "ar": {
+    "different": 3,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "cs": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "de": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "el": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "en": {
+    "different": 3,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "es": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 6,
+    "no_exact_target": 38
+   },
+   "fr": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "he": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "hi": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "id": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "it": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "ja": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 2,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "ko": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "nl": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "pl": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "pt-BR": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "pt-PT": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "ru": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "sv": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "th": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "tr": {
+    "different": 1,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 9,
+    "no_exact_target": 38
+   },
+   "uk": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   },
+   "vi": {
+    "different": 3,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "zh-Hans": {
+    "different": 3,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 7,
+    "no_exact_target": 38
+   },
+   "zh-Hant": {
+    "different": 2,
+    "exact_string": 10,
+    "incomplete": 0,
+    "match": 8,
+    "no_exact_target": 38
+   }
+  }
+ }
+}

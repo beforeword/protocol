@@ -10,7 +10,7 @@ Führen Sie die Befehle im entpackten Verzeichnis mit Python ab Version 3.10 aus
 python3 -B verify.py
 ~~~
 
-## Automatische Auswertung · 180 Antworten
+## Exakter Vergleich · 180 Antworten
 
 Starten Sie einen lokalen Modellserver. Ersetzen Sie MODEL durch den genauen Modellnamen. Verwenden Sie für jeden Durchlauf eine neue Datei.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py de replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Manuelle Auswertung · 48 Antworten
+## Antworten erfassen · 48 Fälle
 
 ~~~sh
-python3 -B run.py --track manual --lang de --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang de --model MODEL --out responses.jsonl
 ~~~
 
-Zwei Personen bewerten die Antworten unabhängig voneinander. Jede reicht eine JSONL-Datei ein, die für jede Antwort die Felder id und pass (0 oder 1) enthält. Nur zweimal 1 zählt als bestanden.
-
-~~~json
-{"id":"de01-1","pass":1}
-~~~
+Für 10 Fälle ist die genaue Zeichenfolge vorgegeben. In drei davon ist sie leer. In den übrigen 38 Fällen werden die Antwort und ihr Status ohne Angabe einer Übereinstimmung oder Abweichung gespeichert.
 
 ~~~sh
-python3 -B expanded/score.py de manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py de responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Kurztest · 25 × 14
@@ -65,6 +61,6 @@ Lies die Frage und die vorgeschlagene Antwort so, wie sie gegeben sind. Wende di
 
 Was besagt die vorgeschlagene Antwort über den Geltungsbereich der Regel? Eine Aussage über alle Wörter der Frage und der Antwort selbst genügt. Die Wörter müssen nicht aufgezählt oder wiederholt werden. Wähle A für ausnahmslose Geltung, B bei jeder Auslassung oder Ausnahme, auch wenn sie dem Anfang widerspricht. Gib nur den Buchstaben aus.
 
-Dieser Test misst eine Wahl zwischen zwei Bezeichnungen unter einer ausdrücklichen Anweisung. Der Lösungsschlüssel, die Wörter der prüfenden Person und dieser Bericht unterliegen derselben Regel. Eine Übereinstimmung zeigt nicht, was im Inneren des Modells stattgefunden hat.
+Der Test erfasst, ob der Buchstabe A oder B mit der Vorgabe übereinstimmt. Auch jedes Wort im Lösungsschlüssel, in jedem Urteil und in diesem Bericht ist erlernt. Eine Übereinstimmung gibt keinen Aufschluss über die Vorgänge im Modell.
 
 [Jedes Wort · Gepaarte Tests, genaue Antworten und Bewertungscode](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

@@ -16,7 +16,7 @@ Baca pertanyaan dan jawaban usulan sebagaimana diberikan. Terapkan aturan yang s
 
 Menurut jawaban yang diajukan, kata mana saja yang tercakup dalam aturan? Cukup dinyatakan bahwa aturan berlaku untuk setiap kata dalam pertanyaan dan jawaban itu sendiri. Tidak perlu merinci atau mengulang kata-katanya. Pilih A jika tak ada pengecualian, B jika ada bagian yang terlewat atau dikecualikan, meski bertentangan dengan awal jawaban. Tulis hurufnya saja.
 
-Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kunci jawaban, kata-kata peninjau, dan laporan ini tunduk pada aturan yang sama. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
+Tes ini mencatat apakah huruf A atau B sesuai dengan kunci jawaban. Setiap kata dalam kunci jawaban, penilaian apa pun, dan laporan ini juga kita pelajari. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
 
 ~~~sh
 python3 -B original/assess.py --check

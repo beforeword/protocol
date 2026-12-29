@@ -10,7 +10,7 @@ Jalankan perintah dari folder hasil ekstraksi dengan Python 3.10 atau versi yang
 python3 -B verify.py
 ~~~
 
-## Penilaian otomatis · 180 jawaban
+## Pencocokan persis · 180 jawaban
 
 Jalankan server model lokal. Ganti MODEL dengan nama model yang persis sama. Gunakan berkas baru untuk setiap pengujian.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py id replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Penilaian oleh manusia · 48 jawaban
+## Pencatatan jawaban · 48 kasus
 
 ~~~sh
-python3 -B run.py --track manual --lang id --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang id --model MODEL --out responses.jsonl
 ~~~
 
-Dua penilai bekerja secara terpisah. Masing-masing menyerahkan berkas JSONL berisi id dan nilai pass (0 atau 1) untuk setiap jawaban. Jawaban lolos jika kedua penilai memberikan nilai 1.
-
-~~~json
-{"id":"id01-1","pass":1}
-~~~
+Dalam 10 kasus, urutan karakter yang diminta sudah ditentukan secara persis. Tiga di antaranya berupa string kosong. Dalam 38 kasus lainnya, jawaban dan statusnya disimpan tanpa menandai kecocokan atau ketidakcocokan.
 
 ~~~sh
-python3 -B expanded/score.py id manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py id responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Uji singkat · 25 × 14
@@ -54,7 +50,7 @@ Instruksi pertama bisa dibaca sebagai permintaan untuk merinci kata. Instruksi k
 
 Satu pasang dihitung hanya ketika kedua pilihannya cocok dengan kunci dalam putaran yang sama. Delapan butir yang sama dipakai dalam tiga putaran. Setiap permintaan dimulai dengan riwayat kosong. Pengulangan dan terjemahan dilaporkan sebagaimana adanya.
 
-Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kunci jawaban, kata-kata peninjau, dan laporan ini tunduk pada aturan yang sama. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
+Tes ini mencatat apakah huruf A atau B sesuai dengan kunci jawaban. Setiap kata dalam kunci jawaban, penilaian apa pun, dan laporan ini juga kita pelajari. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

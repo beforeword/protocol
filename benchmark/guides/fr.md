@@ -10,7 +10,7 @@ Exécutez les commandes dans le dossier décompressé avec Python 3.10 ou une ve
 python3 -B verify.py
 ~~~
 
-## Évaluation automatique · 180 réponses
+## Comparaison exacte · 180 réponses
 
 Démarrez un serveur local et remplacez MODEL par le nom exact du modèle. Utilisez un nouveau fichier à chaque essai.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py fr replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Évaluation humaine · 48 réponses
+## Enregistrement des réponses · 48 cas
 
 ~~~sh
-python3 -B run.py --track manual --lang fr --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang fr --model MODEL --out responses.jsonl
 ~~~
 
-Deux personnes travaillent indépendamment. Chacune remet un fichier JSONL avec les champs id et pass (0 ou 1) pour chaque réponse. La validation exige deux notes égales à 1.
-
-~~~json
-{"id":"fr01-1","pass":1}
-~~~
+Une chaîne de caractères précise est attendue dans 10 cas. Dans trois de ces cas, la chaîne est vide. Pour les 38 autres, on conserve la réponse et son statut sans indiquer de concordance ni d’écart.
 
 ~~~sh
-python3 -B expanded/score.py fr manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py fr responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Épreuve courte · 25 × 14
@@ -54,7 +50,7 @@ La première consigne pouvait se lire comme une demande d’énumération. La se
 
 Une paire ne compte que si les deux choix correspondent au corrigé dans une même exécution. Les mêmes huit items sont utilisés dans trois exécutions. Chaque requête commence avec un historique vide. Les répétitions et les traductions sont signalées comme telles.
 
-Ce test mesure un choix entre deux étiquettes sous une instruction explicite. Le corrigé, les mots de l’évaluateur et ce rapport sont soumis à la même règle. Une correspondance ne montre pas ce qui s’est passé à l’intérieur du modèle.
+Le test indique si la lettre A ou B correspond à celle du corrigé. Chaque mot du corrigé, de toute appréciation et de ce rapport a lui aussi été appris. Une concordance ne révèle pas ce qui s’est passé dans le modèle.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

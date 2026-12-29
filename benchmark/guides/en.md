@@ -10,7 +10,7 @@ Run all commands from the extracted directory with Python 3.10 or newer. Verific
 python3 -B verify.py
 ~~~
 
-## Machine scoring · 180 responses
+## Exact comparison · 180 responses
 
 Start a local model server. Replace MODEL with its exact model name. Use a new output file for each run.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py en replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Human review · 48 responses
+## Response records · 48 positions
 
 ~~~sh
-python3 -B run.py --track manual --lang en --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang en --model MODEL --out responses.jsonl
 ~~~
 
-Two independent reviewers each submit a JSONL file with one id and a pass value of 0 or 1 per response. Both must approve.
-
-~~~json
-{"id":"en01-1","pass":1}
-~~~
+For 10 positions the key specifies an exact string. Three of those strings are empty. For the other 38, keep the response and its status without assigning a match or mismatch.
 
 ~~~sh
-python3 -B expanded/score.py en manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py en responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Short test · 25 × 14
@@ -54,7 +50,7 @@ Each language has four pairs of proposed answers. The two answers in a pair diff
 
 A pair counts only when both choices match the key in the same run. The same eight items are used in three runs. Each request starts with an empty history. Repetitions and translations are reported as such.
 
-This test measures a choice between two labels under an explicit instruction. The answer key, the reviewer’s words and this report are subject to the same rule. A match does not show what took place inside the model.
+The test records whether the letter A or B matches the key. Every word in the key, any judgment and this report is learned too. A match does not show what happened inside the model.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

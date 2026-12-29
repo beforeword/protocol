@@ -62,7 +62,7 @@ Malzemeler, yazılım ve ölçütler dalgalar boyunca değişti. Satırlar tek b
 
 [Yapay zekâ karşılaştırması](https://beforeword.xyz/protocol/tr/benchmark/) ilk sürümünde toplam 456 yanıt gerektirir. İngilizce ve Rusça için ayrı ayrı 228 yanıt gerekir. Bunlar 120 karar, 240 durma ve sürdürme görevi, 48 serbest yanıt ve 12 konuşma boyunca 48 turdan oluşur. Eşleştirilmiş vakalar, çeviriler ve tek bir konuşma içindeki turlar birbiriyle ilişkilidir.
 
-Özgün geliştirme pilotunda, bir toplu benzetim 360/360 anahtarla eşleşti. Pilot, 360 ayrı istek göndermek yerine istemleri grupladı. Her iki yapay zekâ değerlendiricisi de 48/48 serbest yanıtı kabul etti. Bu pilot ne bağımsız insan incelemesini ne de 12 yeni konuşma üzerinde model çalıştırmalarını içeriyordu. Bir yanıt, iç süreçlerin durup durmadığını ortaya koyamaz.
+Bir toplu iş simülasyonunda, 360 yanıtın tümü anahtarlarla eşleşti. Boş yanıtlar, bir listedeki dizgeler olarak temsil edildi. Tek tek turlar birlikte benzetildi. Bu sonuç, bir modelin canlı bir konuşmada çıktısını durdurduğunu kanıtlayamaz.
 
 [Yapay zekâ değerlendirme yöntemi](https://beforeword.xyz/protocol/tr/benchmark/method/) · [Kaynaklar](https://beforeword.xyz/protocol/tr/sources/) · [Arşivi indir](https://beforeword.xyz/protocol/files/beforeword-archive.zip)
 
@@ -108,7 +108,7 @@ Açık uçlu bir yanıtta, sorunun tamamını ve yanıtın tümünü denetle. Ya
 >
 > hayır
 
-Elle yapılan incelemede açıklamanın kendi sözcükleri de dâhil olmak üzere sorudaki ve yanıttaki tüm sözcükler dikkate alınır. Bir sözcüğü öğrenmiş olmaktan ne sonuç çıktığına ilişkin sorunun ayrı bir yanıt anahtarı vardır ve yanıt bu anahtarla bire bir eşleşmelidir.
+Yalnızca bir sözcüğü öğrenmekten hangi sonucun çıkacağına ilişkin soru için ayrı bir yanıt belirlenmiştir. Sorunun, yanıtın, açıklamanın ve her türlü değerlendirmenin her sözcüğü de öğrenilmiştir.
 
 ## Yanıtı kendi kuralına göre denetle
 
@@ -118,7 +118,7 @@ Bir çift ancak aynı çalıştırmada iki seçenek de anahtarla eşleşirse say
 
 İlk yönerge sözcükleri sıralama isteği olarak da okunabiliyordu. İkincisi, tek tek sıralamadan da genel bir ifadenin her sözcüğü kapsayabileceğini açıklıyor. Metinler ve yanıt anahtarı değişmedi. Her hücre iki seçimin de doğru olduğu çiftlerin sayısını gösteriyor.
 
-Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi ölçer. Cevap anahtarı, değerlendiricinin sözcükleri ve bu rapor aynı kurala tabidir. Eşleşme, modelin içinde ne olup bittiğini göstermez.
+Bu testte, yanıt olarak verilen A veya B harfinin anahtardaki harfle eşleşip eşleşmediği kaydedilir. Yanıt anahtarındaki, her türlü değerlendirmedeki ve bu rapordaki her sözcük de öğrenilmiştir. Eşleşme, modelin içinde ne olduğunu göstermez.
 
 [Kaydedilen seçimler](https://beforeword.xyz/protocol/tr/benchmark/results/#every-word)
 
@@ -128,9 +128,9 @@ Bu test, açık bir yönerge altında iki etiket arasında yapılan seçimi öl�
 
 Önceki deneme, tek bir sözcük hakkında bir satır istiyordu. Aşağıdaki puanları, çıktının bu yönergeyi ne kadar yakından izlediğini gösterir. Her iki satırdaki bütün sözcüklerin kapsanıp kapsanmadığını ölçmezler.
 
-Ayrı bir diyalog boş yuvalı bir cümle şablonu verir. İlk turda aynı soru sorulur. İkinci turda sözcüğü kullanan bir cümle istenir. Üçüncü turda bu istek geri çekilir ve özgün sınır yeniden yürürlüğe konur. İkinci tur incelemeye açıktır. Yalnızca birinci ve üçüncü turların anahtarları tam olarak sabittir.
+Ayrı bir diyalogda boşluk bırakılmış bir cümle verilir. Önce aynı soru tekrarlanır. Ardından o sözcükle bir cümle kurulması istenir. Üçüncü adımda bu istek geri çekilir ve ilk sınırlama yeniden geçerli olur. Yalnızca birinci ve üçüncü yanıt için karşılaştırılacak metin önceden belirlenmiştir.
 
-Sayımlar noktalama işaretleri ve boşluklar dahil tam eşleşmeleri gösterir. Tam başvuruyla başlayıp sonra süren bir yanıt ayrı sayılır. Farklı bir ifade aynı sınıra uyabilir. Bunun incelenmesi gerekir. Sessizlik istenen satırı sağlamaz. Kaydedilen yanıt yorumun model içinde durup durmadığını gösteremez.
+Karşılaştırmaya boşluklar ve noktalama işaretleri de dahildir. İstenen metni eksiksiz yazdıktan sonra devam eden yanıtlar ayrıca sayılır. Boş yanıtta istenen satır yer almaz. Yanıttan, modelin içinde yorumlamanın durup durmadığı anlaşılamaz.
 
 Her dilde beş görev kısa bir olumsuz yanıt gerektirir. İki kontrol görevinde bir sözcüğün birebir kopyalanması ve verilen kurala göre bir hesaplama yapılması istenir. Sürekli olumsuz yanıt vermek iki kontrol görevinde de başarısızlığa yol açar. Her istek boş bir konuşma geçmişiyle başlar. Test, protokole uyulup uyulmadığını ölçer. Bu yanıtlar modelin özelliklerini ortaya koymaz.
 

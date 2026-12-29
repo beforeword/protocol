@@ -10,7 +10,7 @@ Kör kommandona i den uppackade mappen med Python 3.10 eller senare. Kontrollen 
 python3 -B verify.py
 ~~~
 
-## Automatisk bedömning · 180 svar
+## Exakt jämförelse · 180 svar
 
 Starta en lokal modellserver. Ersätt MODEL med modellens exakta namn. Använd en ny utdatafil för varje körning.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py sv replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Manuell bedömning · 48 svar
+## Registrering av svar · 48 fall
 
 ~~~sh
-python3 -B run.py --track manual --lang sv --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang sv --model MODEL --out responses.jsonl
 ~~~
 
-Två personer bedömer svaren oberoende av varandra. Var och en lämnar in en egen JSONL-fil med fälten id och pass (0 eller 1) för varje svar. Båda måste ge 1 för att svaret ska bli godkänt.
-
-~~~json
-{"id":"sv01-1","pass":1}
-~~~
+I 10 fall anges en exakt teckensträng. I tre av dem är strängen tom. I de övriga 38 fallen sparas svaret och dess status utan någon uppgift om överensstämmelse eller avvikelse.
 
 ~~~sh
-python3 -B expanded/score.py sv manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py sv responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Kort test · 25 × 14
@@ -65,6 +61,6 @@ Läs frågan och det föreslagna svaret exakt som de ges. Tillämpa samma regel 
 
 Vad säger det föreslagna svaret om regelns räckvidd? Det räcker att ange att regeln gäller varje ord i frågan och i själva svaret. Orden behöver inte räknas upp eller upprepas. Välj A om det inte finns något undantag och B vid varje utelämnande eller undantag, även om det strider mot inledningen. Svara bara med bokstaven.
 
-Detta test mäter ett val mellan två etiketter under en uttrycklig instruktion. Facit, granskarens ord och denna rapport omfattas av samma regel. En träff visar inte vad som ägde rum inne i modellen.
+Testet registrerar om bokstaven A eller B stämmer med facit. Varje ord i facit, i varje omdöme och i den här rapporten är också inlärt. En träff visar inte vad som hände inuti modellen.
 
 [Varje ord · Parade test, exakta svar och bedömningskod](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)

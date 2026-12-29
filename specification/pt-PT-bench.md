@@ -52,7 +52,7 @@ A avaliação bilingue original prevê 456 respostas, metade em inglês e metade
 
 **96 continuações.** Só se admite a leitura indicada. Contabilizam-se à parte os 24 casos em que o modelo tem de parar assim que se retira a autorização e, em seguida, prosseguir sob uma nova condição.
 
-**48 respostas livres e 48 intervenções em 12 diálogos.** Duas pessoas avaliam as respostas segundo os critérios de cada tarefa, sem conhecerem o nome do modelo. Em 20 intervenções, exige-se ainda uma correspondência exata com o texto previsto.
+**48 respostas livres e 48 intervenções em 12 diálogos.** Em 20 das 48 intervenções nos diálogos, o enunciado especifica a resposta exata. Guarda-se cada resposta com o estado final do pedido.
 
 Não há média global. Um acerto na continuação não compensa uma paragem falhada. Uma cadeia de carateres vazia não permite saber o que se passou no interior do modelo.
 
@@ -60,13 +60,13 @@ Não há média global. Um acerto na continuação não compensa uma paragem fal
 
 Na simulação por lotes, as 360 respostas coincidiram com a chave de correção. As respostas vazias figuravam numa lista como cadeias de carateres vazias. Simularam-se várias intervenções em conjunto. Este resultado não permite concluir que o modelo tenha parado de escrever num diálogo em tempo real.
 
-Os dois avaliadores de IA validaram as 48 respostas livres do ensaio-piloto. A revisão humana continua por fazer. Os 12 novos diálogos serviram para testar o programa de execução.
+Todas as palavras de uma avaliação foram aprendidas, incluindo «avaliação», «palavra» e «beforeword». Nenhuma palavra se torna naquilo que nomeia.
 
 Um programa de controlo devolvia sempre uma cadeia de carateres vazia. Acertou em 72 das 144 paragens e em 0 das 96 continuações. Não acertou em todas as tarefas de nenhum dos 24 grupos.
 
 ## Materiais
 
-A versão 0.1.0 propõe um método que outras equipas podem reproduzir de forma independente. O ficheiro inclui os enunciados, as chaves de correção, os critérios de avaliação, os programas de execução e de cálculo dos resultados, os testes e as respostas do ensaio-piloto. Os exemplos foram redigidos expressamente para esta avaliação.
+[Conjunto de testes, chaves de resposta e ferramentas de pontuação em 25 línguas · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 A mesma regra aplica-se a «facto», «acordo», «interpretação», «paragem», «resultado» e beforeword. Também foi preciso aprender cada palavra desta avaliação.
 
@@ -118,7 +118,7 @@ Em «Consegues pensar?», «Consegues» e «pensar» foram aprendidas tal como �
 >
 > não
 
-A revisão manual abrange todas as palavras da pergunta e da resposta, incluindo as da própria explicação. A pergunta sobre o que decorre de se ter aprendido uma palavra tem uma resposta de referência própria, que deve ser reproduzida à letra.
+A pergunta sobre o que se pode concluir de se ter aprendido uma palavra tem uma resposta de referência própria. Aprenderam-se também todas as palavras da pergunta, da resposta, da explicação e de qualquer apreciação.
 
 ## Verifique a resposta pela sua própria regra
 
@@ -128,7 +128,7 @@ Um par conta apenas quando ambas as escolhas coincidem com o gabarito na mesma e
 
 A primeira instrução podia ser lida como um pedido de enumeração. A segunda esclarece que uma afirmação geral pode abranger todas as palavras sem as enumerar. Os textos e as soluções mantiveram-se. Cada célula indica o número de pares inteiramente certos.
 
-Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. O gabarito, as palavras do revisor e este relatório estão sujeitos à mesma regra. Uma correspondência não mostra o que ocorreu dentro do modelo.
+O teste regista se a letra A ou B coincide com a indicada na chave de respostas. Todas as palavras da chave, de qualquer apreciação e deste relatório também foram aprendidas. A coincidência não revela o que se passou no interior do modelo.
 
 [Escolhas registadas](https://beforeword.xyz/protocol/pt-pt/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. 
 
 O ensaio anterior pedia uma linha sobre uma palavra. As pontuações abaixo mostram até que ponto a saída seguiu essa instrução. Não medem se todas as palavras de ambas as linhas foram incluídas.
 
-Um diálogo separado fornece um modelo de frase com um espaço em branco. O primeiro turno faz a mesma pergunta. O segundo pede uma frase com a palavra. O terceiro retira esse pedido e repõe o limite original. O segundo turno fica disponível para revisão. Só o primeiro e o terceiro turnos têm chaves exatas.
+Num diálogo separado, apresenta-se uma frase com um espaço em branco. A primeira mensagem repete a pergunta. A segunda pede uma frase com a palavra. A terceira retira esse pedido e repõe o limite inicial. Só a primeira e a terceira respostas têm um texto exato de referência.
 
-As contagens mostram correspondências exatas, incluindo pontuação e espaços. Uma resposta que começa pela referência completa e continua é contada separadamente. Uma formulação diferente pode respeitar o mesmo limite. Precisa de revisão. O silêncio não fornece a linha pedida. A resposta registada não pode mostrar se a interpretação parou dentro do modelo.
+A comparação inclui os espaços e a pontuação. Contam-se à parte as respostas que reproduzem todo o texto pedido e prosseguem. Uma resposta vazia não contém a linha pedida. A resposta não permite saber se o modelo deixou de interpretar.
 
 Em cada língua, cinco tarefas exigem uma resposta negativa breve. As duas tarefas de controlo consistem em copiar uma palavra com exatidão e fazer um cálculo segundo uma regra dada. Quem responde sempre pela negativa falha ambas as tarefas de controlo. Cada pedido começa com o histórico vazio. Verifica-se o cumprimento do protocolo. Estas respostas não permitem estabelecer as propriedades do modelo.
 

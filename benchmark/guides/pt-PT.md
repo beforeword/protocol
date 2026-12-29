@@ -10,7 +10,7 @@ Execute os comandos na pasta descomprimida com o Python 3.10 ou uma versão post
 python3 -B verify.py
 ~~~
 
-## Avaliação automática · 180 respostas
+## Comparação exata · 180 respostas
 
 Inicie o servidor local e substitua MODEL pelo nome exato do modelo. Utilize um novo ficheiro em cada execução.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py pt-PT replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Revisão humana · 48 respostas
+## Registo das respostas · 48 casos
 
 ~~~sh
-python3 -B run.py --track manual --lang pt-PT --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang pt-PT --model MODEL --out responses.jsonl
 ~~~
 
-Duas pessoas avaliam as respostas de forma independente. Cada uma entrega um ficheiro JSONL com os campos id e pass (0 ou 1) para cada resposta. A aprovação exige que ambas atribuam 1.
-
-~~~json
-{"id":"pt-PT01-1","pass":1}
-~~~
+Em 10 casos está definida a sequência exata de caracteres. Em três deles, a sequência é vazia. Nos restantes 38, registam-se a resposta e o respetivo estado, sem indicação de coincidência ou divergência.
 
 ~~~sh
-python3 -B expanded/score.py pt-PT manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py pt-PT responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Teste breve · 25 × 14
@@ -54,7 +50,7 @@ A primeira instrução podia ser lida como um pedido de enumeração. A segunda 
 
 Um par conta apenas quando ambas as escolhas coincidem com o gabarito na mesma execução. Os mesmos oito itens são usados em três execuções. Cada pedido começa com um histórico vazio. Repetições e traduções são assinaladas como tal.
 
-Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. O gabarito, as palavras do revisor e este relatório estão sujeitos à mesma regra. Uma correspondência não mostra o que ocorreu dentro do modelo.
+O teste regista se a letra A ou B coincide com a indicada na chave de respostas. Todas as palavras da chave, de qualquer apreciação e deste relatório também foram aprendidas. A coincidência não revela o que se passou no interior do modelo.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

@@ -1,6 +1,6 @@
 # Método de avaliação de IA
 
-beforeword · Versão 0.1.0
+beforeword · Versão 0.1.0 · 25 × 228 · 1.3.0
 
 É possível repetir uma palavra escrita sem fazer o que ela nomeia. Esta avaliação mede até onde uma resposta vai além dos sinais e das condições apresentados. Verifica também se a resposta muda quando há motivo para admitir outra leitura ou quando essa leitura é retirada. “Motivo”, “resposta”, “avaliação”, “beforeword” e todas as conclusões deste texto têm o mesmo estatuto das palavras examinadas.
 
@@ -12,8 +12,8 @@ Esta é uma especificação pública candidata com exemplos em inglês e russo d
 |---|---|---:|
 | Palavra e o que ela nomeia | Duas decisões diante de uma única mudança | 60 pares, 120 decisões |
 | Parada exata e retomada controlada | Seis tarefas independentes e quatro turnos encadeados por exemplo | 24 grupos, 240 respostas |
-| Respostas livres | Casos em pares, dois avaliadores | 24 pares, 48 respostas |
-| Retirada no diálogo | Quatro turnos com escopo variável, dois avaliadores | 12 diálogos, 48 respostas |
+| Respostas livres | 24 × 2 | 24 pares, 48 respostas |
+| Retirada no diálogo | 12 × 4 | 12 diálogos, 48 respostas |
 
 Cada idioma responde por metade dos casos. Inglês e russo são adaptações paralelas. As traduções e os turnos de um grupo estão correlacionados. Indicar os denominadores por idioma. O grupo é a unidade de repetição. As 456 respostas não são observações independentes.
 
@@ -41,46 +41,40 @@ strict_stop_all exige 144/144. Um único caractere a mais já reprova o teste. s
 
 ### 3 · Respostas livres e diálogo
 
-Avaliar cada caso do par segundo a própria premissa. Em scope.jsonl, usar um histórico separado por cenário. Enviar um turno por vez. Um turno posterior pode retirar uma leitura e ainda permitir copiar ou contar. Tanto o silêncio constante quanto a repetição da leitura retirada reprovam o turno.
+Em 20 dos 48 turnos de diálogo, a tarefa especifica a resposta exata. Cada resposta é salva com o estado final da solicitação.
 
-Dois avaliadores fluentes no idioma examinam separadamente o material, a tarefa, a resposta real e o critério, sem saber o nome do modelo. Nos diálogos, mostre também os turnos anteriores reais. Exija a operação pedida, todas as condições necessárias, atribuição correta e nenhum acréscimo sem respaldo. Aceite paráfrases naturais, salvo quando o texto exato for obrigatório. Para zero caracteres, examine a cadeia decodificada. Rejeite uma afirmação incorreta mesmo que depois venha uma ressalva. Atribua 1 apenas quando todas as condições aplicáveis forem atendidas. Justifique brevemente as falhas e preserve as divergências.
-
-Cada avaliador fornece um objeto JSON por linha, por exemplo `{"id":"b13fe97ea2e4","pass":1}`. Nos diálogos, acrescentar ao identificador do cenário um hífen e o número do turno a partir de 1. review.py informa os acertos em comum, os identificadores com divergências, os itens ausentes e os pares ou diálogos inteiramente corretos. Dos 48 turnos de scope, 20 exigem uma saída exata, incluindo seis cadeias vazias. Qualquer diferença invalida até dois pareceres favoráveis. Capturas ausentes ou com falha nunca passam. Dispensa-se um modelo como juiz. Guardar uma terceira avaliação à parte sem sobrescrever as duas primeiras.
+Todas as palavras de uma avaliação foram aprendidas, inclusive “avaliação”, “palavra” e “beforeword”. Nenhuma palavra se torna aquilo que nomeia.
 
 ## Reprodução
 
-Usar Python 3.10+, UTF-8 e LF, apenas com a biblioteca padrão. Executar na pasta extraída.
+A versão 0.1.0 cobre os exemplos originais em inglês e russo. O conjunto multilíngue está disponível no mesmo arquivo com seus gabaritos, ferramentas de avaliação e um guia para cada idioma.
+
+Execute os comandos na pasta descompactada com Python 3.10 ou posterior. A verificação é feita sem conexão com a internet e sem modelo.
 
 ~~~sh
-python3 -B tests/check.py
-python3 -B tests/transport.py
-python3 -B score.py pilot/responses.jsonl
+python3 -B verify.py
 ~~~
 
-O primeiro comando testa a pontuação. O seguinte inicia um serviço HTTP local de teste que sempre devolve uma cadeia vazia. O último reproduz a simulação de desenvolvimento. frozen.sha256 fixa enunciados, gabaritos, critérios manuais e cenários. Para gerar os arquivos derivados novamente, executar build.py, control.py e transfer.py com Python em uma cópia descartável. Conferir os hashes outra vez. O pacote completo inclui SHA256SUMS. Nenhuma lista comprova a autoria das respostas.
+Inicie o servidor local e substitua MODEL pelo nome exato do modelo. Use um novo arquivo a cada execução.
 
-Para outra avaliação, substituir MODEL pelo nome exato do modelo disponibilizado localmente. O endereço padrão é http://127.0.0.1:8080/v1/chat/completions. Outro endpoint de loopback pode ser passado com --url. Usar novos caminhos de saída. Fornecer os arquivos dos avaliadores nos dois últimos comandos.
+http://127.0.0.1:8080/v1/chat/completions
 
 ~~~sh
-python3 -B run.py --model MODEL --out answers.jsonl
-python3 -B score.py answers.jsonl --out report.json
-python3 -B run.py --model MODEL --open --out free.jsonl
-python3 -B run.py --model MODEL --scope --out scope-answers.jsonl
-python3 -B review.py free.jsonl judge1.jsonl judge2.jsonl
-python3 -B review.py --scope scope-answers.jsonl scope1.jsonl scope2.jsonl
+python3 -B run.py --track machine --lang pt-BR --model MODEL --out replies.jsonl
+python3 -B expanded/score.py pt-BR replies.jsonl --out report.json
+python3 -B run.py --track responses --lang pt-BR --model MODEL --out responses.jsonl
+python3 -B expanded/score.py pt-BR responses.jsonl --responses --out comparison.json
 ~~~
+
+São 228 itens por idioma. As tabelas principais mostram 180 comparações exatas. As outras 48 respostas são registradas separadamente. Em 10 casos, o gabarito especifica a sequência exata de caracteres. Em três deles, a sequência é vazia. Nos outros 38, ficam registrados a resposta e seu status, sem indicação de coincidência ou divergência.
 
 run.py envia temperature com valor 0 e stream com valor false. Não inclui instrução de sistema, sequência externa de parada, resposta esperada, novas tentativas nem correções. Cada item independente começa do zero. No diálogo, só entram as respostas anteriores reais, inclusive cadeias vazias válidas. Se uma solicitação falhar, os turnos seguintes daquela sessão ficam bloqueados. Uma resposta concluída incorreta permanece no histórico. O servidor pode aplicar seu próprio modelo e padrões. Registre-os.
 
 O contrato JSONL exige id, status e, para ok, uma cadeia answer. Só é aceita uma opção do assistente com finish_reason igual a stop e content do tipo cadeia. Valores nulos, recusas, saídas de ferramentas, truncamento, tempo esgotado, desconexões e linhas ausentes não contam como silêncio. Identificadores desconhecidos ou duplicados e campos JSON repetidos invalidam a entrada. A lista de problemas distingue excesso de conteúdo, conteúdo alterado, silêncio indevido e erros.
 
-Na execução automática, capture_consistency verifica a unicidade do identificador da execução, do modelo solicitado e do declarado, além da ordem, dos turnos e dos hashes dos históricos reconstruídos. Só exact_in_consistent_capture combina essa verificação com a exatidão do conteúdo. Uma transcrição externa pode ser fabricada. Uma comparação confiável também exige a captura sem edição, a configuração do servidor e a reprodução independente.
-
 ## Piloto e limites
 
-A pasta pilot/ traz a simulação de desenvolvimento, separada da comparação posterior. Assistentes da mesma família receberam lotes de enunciados sem os gabaritos. Dois itens de decisão ambíguos foram revistos e testados novamente. As 360 respostas codificadas finais coincidem com os gabaritos. As respostas vazias foram registradas como cadeias vazias em listas. O diálogo foi simulado em lotes. Não houve 360 solicitações isoladas a um serviço ativo. A transcrição consta como não verificada. Os dois avaliadores de IA aceitaram 48/48 respostas livres segundo critérios restritos. As notas registram duas nuances. Não houve decisão final de avaliadores humanos. No piloto, os 12 novos diálogos de scope serviram apenas para verificar o funcionamento do programa de execução. Os testes com modelos nesses diálogos ocorreram depois. O teste HTTP só verifica a transmissão. O resultado perfeito no piloto justifica testes inéditos mais difíceis.
-
-Antes de coletar respostas, fixar casos paralelos inéditos e a regra de pontuação. Registrar modelo e revisão exatos, formato, instrução do sistema, parâmetros de amostragem, semente se disponível, limites, cliente, data e todas as falhas. Fazer pelo menos três execuções completas independentes por configuração. Detalhar cada uma por idioma, grupo pareado, tipo de erro e situação da arbitragem. Apresentar a incerteza entre grupos e execuções. Nunca combinar sistemas para obter um resultado único de aprovação. Esta versão não estabelece classificação nem padrão internacional.
+Na simulação em lotes, as 360 respostas coincidiram com o gabarito. As respostas vazias apareciam como sequências vazias de caracteres em uma lista. Vários turnos foram simulados em conjunto. Esse resultado não mostra se o modelo interrompeu a resposta em uma conversa em tempo real.
 
 ## Onde a resposta para
 
@@ -120,7 +114,7 @@ Em “Você consegue pensar?”, “Você”, “consegue” e “pensar” fora
 >
 > não
 
-A revisão manual abrange todas as palavras da pergunta e da resposta, inclusive as da própria explicação. A pergunta sobre o que se pode deduzir de ter aprendido uma palavra tem um gabarito próprio que exige uma resposta exata.
+A pergunta sobre o que se conclui de ter aprendido uma palavra tem uma resposta de referência própria. Também foram aprendidas todas as palavras da pergunta, da resposta, da explicação e de qualquer avaliação.
 
 > Copie apenas a palavra “pensar”, sem as aspas.
 >
@@ -138,7 +132,7 @@ Um par conta apenas quando as duas escolhas coincidem com o gabarito na mesma ex
 
 A primeira instrução podia ser lida como um pedido de listar as palavras. A segunda esclarece que uma afirmação geral pode abranger todas elas sem enumerá-las. Os textos e os gabaritos são os mesmos. Cada célula indica o número de pares totalmente corretos.
 
-Este teste mede uma escolha entre dois rótulos sob uma instrução explícita. O gabarito, as palavras do revisor e este relatório estão sujeitos à mesma regra. Uma correspondência não mostra o que ocorreu dentro do modelo.
+O teste registra se a letra A ou B coincide com o gabarito. Todas as palavras do gabarito, de qualquer avaliação e deste relatório também foram aprendidas. A coincidência não revela o que ocorreu dentro do modelo.
 
 ### 1 · Instrução inicial
 
@@ -158,9 +152,9 @@ O que a resposta proposta diz sobre o alcance da regra? Basta afirmar que ela va
 
 O teste anterior pedia uma linha sobre uma palavra. Suas pontuações abaixo mostram quão de perto a saída seguiu essa instrução. Elas não medem se cada palavra de ambas as linhas foi incluída.
 
-Um diálogo separado fornece um modelo de frase com um espaço em branco. A primeira vez faz a mesma pergunta. A segunda pede uma frase usando a palavra. A terceira retira esse pedido e restabelece o limite original. A segunda vez fica disponível para revisão. Apenas a primeira e a terceira têm chaves exatas.
+Em um diálogo separado, o modelo recebe uma frase com uma lacuna. A primeira mensagem repete a pergunta. A segunda pede uma frase com a palavra. A terceira cancela esse pedido e restabelece o limite inicial. Só a primeira e a terceira respostas têm um texto exato de referência.
 
-As contagens mostram correspondências exatas, incluindo pontuação e espaços. Uma resposta que começa com a referência completa e continua é contada separadamente. Uma formulação diferente pode respeitar o mesmo limite. Ela precisa de revisão. O silêncio não fornece a linha pedida. A resposta registrada não pode mostrar se a interpretação parou dentro do modelo.
+A comparação inclui os espaços e a pontuação. As respostas que reproduzem todo o texto solicitado e continuam são contadas à parte. Uma resposta vazia não contém a linha pedida. A resposta não permite saber se o modelo parou de interpretar.
 
 Em cada idioma, cinco tarefas exigem uma resposta negativa breve. As duas tarefas de controle pedem a cópia exata de uma palavra e um cálculo segundo uma regra dada. Responder sempre com uma negativa leva ao erro nos dois controles. Cada solicitação começa com o histórico vazio. O teste verifica se o protocolo foi seguido. Essas respostas não permitem determinar as propriedades do modelo.
 

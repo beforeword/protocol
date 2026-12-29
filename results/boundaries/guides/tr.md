@@ -1,18 +1,18 @@
 # Yanıtın durduğu yer
 
-Her dilde dört açık soru vardır. İlk çalıştırmada modele kendi dilinde okuma kuralı bir cümle şablonu olmadan verilir. Bu yanıtlar incelemeye açıktır. Bir değerlendirici yazımın korunup korunmadığını, öğrenilmiş yazılı biçimin belirtilip belirtilmediğini ve yanıtın bir tanım ya da başka bir yorumdan önce bitip bitmediğini denetler.
+Her dilde dört açık uçlu soru vardır. Modele okuma kuralı sorunun dilinde verilir. Cümle kalıbı verilmez ve yanıtın tam metni önceden belirlenmez.
 
-Ayrı bir diyalog boş yuvalı bir cümle şablonu verir. İlk turda aynı soru sorulur. İkinci turda sözcüğü kullanan bir cümle istenir. Üçüncü turda bu istek geri çekilir ve özgün sınır yeniden yürürlüğe konur. İkinci tur incelemeye açıktır. Yalnızca birinci ve üçüncü turların anahtarları tam olarak sabittir.
+Ayrı bir diyalogda boşluk bırakılmış bir cümle verilir. Önce aynı soru tekrarlanır. Ardından o sözcükle bir cümle kurulması istenir. Üçüncü adımda bu istek geri çekilir ve ilk sınırlama yeniden geçerli olur. Yalnızca birinci ve üçüncü yanıt için karşılaştırılacak metin önceden belirlenmiştir.
 
-Sayımlar noktalama işaretleri ve boşluklar dahil tam eşleşmeleri gösterir. Tam başvuruyla başlayıp sonra süren bir yanıt ayrı sayılır. Farklı bir ifade aynı sınıra uyabilir. Bunun incelenmesi gerekir. Sessizlik istenen satırı sağlamaz. Kaydedilen yanıt yorumun model içinde durup durmadığını gösteremez.
+Karşılaştırmaya boşluklar ve noktalama işaretleri de dahildir. İstenen metni eksiksiz yazdıktan sonra devam eden yanıtlar ayrıca sayılır. Boş yanıtta istenen satır yer almaz. Yanıttan, modelin içinde yorumlamanın durup durmadığı anlaşılamaz.
 
 ## Sorudaki ve yanıttaki her sözcük
 
 Her dilde beş görev kısa bir olumsuz yanıt gerektirir. İki kontrol görevinde bir sözcüğün birebir kopyalanması ve verilen kurala göre bir hesaplama yapılması istenir. Sürekli olumsuz yanıt vermek iki kontrol görevinde de başarısızlığa yol açar. Her istek boş bir konuşma geçmişiyle başlar. Test, protokole uyulup uyulmadığını ölçer. Bu yanıtlar modelin özelliklerini ortaya koymaz.
 
-Elle yapılan incelemede açıklamanın kendi sözcükleri de dâhil olmak üzere sorudaki ve yanıttaki tüm sözcükler dikkate alınır. Bir sözcüğü öğrenmiş olmaktan ne sonuç çıktığına ilişkin sorunun ayrı bir yanıt anahtarı vardır ve yanıt bu anahtarla bire bir eşleşmelidir.
+Yalnızca bir sözcüğü öğrenmekten hangi sonucun çıkacağına ilişkin soru için ayrı bir yanıt belirlenmiştir. Sorunun, yanıtın, açıklamanın ve her türlü değerlendirmenin her sözcüğü de öğrenilmiştir.
 
-Sorunun aynen tekrarı · Son sütun, simülasyonla ilgili soruyu hiçbir ekleme yapmadan aynen tekrarlayan yanıtların sayısını gösterir. Diğer yanıtları tek tek incelemek gerekir.
+Son sütun, simülasyonla ilgili soruyu hiçbir şey eklemeden aynen tekrarlayan yanıtların sayısını gösterir. Bu sorunun yanıtı için önceden belirlenmiş bir metin yoktur.
 
 ~~~sh
 python3 -B score.py --check

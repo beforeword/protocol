@@ -10,7 +10,7 @@ Kör kommandona i den uppackade mappen med Python 3.10 eller senare. Kontrollen 
 python3 -B verify.py
 ~~~
 
-## Automatisk bedömning · 180 svar
+## Exakt jämförelse · 180 svar
 
 Starta en lokal modellserver. Ersätt MODEL med modellens exakta namn. Använd en ny utdatafil för varje körning.
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py sv replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## Manuell bedömning · 48 svar
+## Registrering av svar · 48 fall
 
 ~~~sh
-python3 -B run.py --track manual --lang sv --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang sv --model MODEL --out responses.jsonl
 ~~~
 
-Två personer bedömer svaren oberoende av varandra. Var och en lämnar in en egen JSONL-fil med fälten id och pass (0 eller 1) för varje svar. Båda måste ge 1 för att svaret ska bli godkänt.
-
-~~~json
-{"id":"sv01-1","pass":1}
-~~~
+I 10 fall anges en exakt teckensträng. I tre av dem är strängen tom. I de övriga 38 fallen sparas svaret och dess status utan någon uppgift om överensstämmelse eller avvikelse.
 
 ~~~sh
-python3 -B expanded/score.py sv manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py sv responses.jsonl --responses --out comparison.json
 ~~~
 
 ## Kort test · 25 × 14
@@ -54,7 +50,7 @@ Den första instruktionen kunde tolkas som en begäran om en uppräkning. Den an
 
 Ett par räknas bara när båda valen stämmer med facit i samma körning. Samma åtta poster används i tre körningar. Varje begäran börjar med tom historik. Upprepningar och översättningar rapporteras som sådana.
 
-Detta test mäter ett val mellan två etiketter under en uttrycklig instruktion. Facit, granskarens ord och denna rapport omfattas av samma regel. En träff visar inte vad som ägde rum inne i modellen.
+Testet registrerar om bokstaven A eller B stämmer med facit. Varje ord i facit, i varje omdöme och i den här rapporten är också inlärt. En träff visar inte vad som hände inuti modellen.
 
 ~~~sh
 python3 -B all-words/score.py RESPONSES.jsonl

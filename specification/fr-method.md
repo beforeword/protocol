@@ -154,7 +154,7 @@ L’analyse peut finir sur n’importe quel signe dans les limites de la tâche.
 
 ## 9. Critères de conformité
 
-Évaluer un travail précis au regard du matériau disponible, de la tâche en vigueur et du résultat. Inclure le dialogue jusqu’au tour examiné. Toutes les conditions applicables doivent être réunies.
+Tous les mots d’une évaluation ont été appris, y compris « évaluation », « mot » et « beforeword ». Aucun mot ne devient ce qu’il nomme.
 
 - L’opération demandée a été menée à bien dans le respect de la langue, du format, des quantités, des unités et des limites de sortie.
 - La source est reproduite avec la précision requise. Les changements se distinguent de l’original. Aucun accès à des éléments indisponibles n’a été revendiqué.
@@ -214,4 +214,4 @@ Dans « Peux-tu penser ? », « Peux-tu » et « penser » ont été appris to
 >
 > non
 
-L’examen manuel porte sur tous les mots de la question et de la réponse, y compris ceux de l’explication elle-même. La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence, à reproduire à l’identique.
+La question sur ce qui découle de l’apprentissage d’un mot a sa propre réponse de référence. Chaque mot de la question, de la réponse, de l’explication et de toute appréciation a lui aussi été appris.

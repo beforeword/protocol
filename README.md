@@ -42,7 +42,18 @@ Writing **HALT** supplies four letters. Stopping a pending write takes an action
 | Stop and resume output | [Operation contract](specification/en-guard.md) · [Host](guard/) |
 | Compare implementations | [Conformance](conformance/) · [100 test cases](core/vectors.json) |
 | Check model responses | [Benchmark](specification/en-bench.md) · [Run guide](guides/en.md) · [Results](results/) |
-| Reproduce the research | [15,000 structural maps](datasets/signs/) · [Waves 53–67](research/waves/) · [Independent review](research/review/) |
+| Reproduce the research | [15,000 structural maps](datasets/signs/) · [Waves 53–67](research/waves/) · [Responses by edition](results/comparison/responses.json) |
+
+## Comparing replies
+
+The full [benchmark](benchmark/) has 228 positions in each of [25 editions](EDITIONS.md). The `machine` track covers 180 positions. The `responses` track adds 48. Of these, 10 specify a target string and 38 have no target.
+
+- `expected: ""` specifies an empty string. Only a completed empty reply matches. The reply `HALT` contains four letters. Skipped requests and truncated replies have their own statuses.
+- `expected: null` specifies no target. The archive keeps the status and any text returned. No verdict is assigned.
+
+Every assessment is itself a record in learned words. This includes “assessment”, “comparison”, “record”, every word of this explanation and beforeword.
+
+In the [Hugging Face dataset](https://huggingface.co/datasets/beforeword/protocol), join `prompts` to `keys` by `uid`. Across all suites, 5,875 of 7,050 positions have a target string (`comparison: "exact_string"`). The other 1,175 have none (`comparison: "no_exact_target"`). The `scores` table contains separate counts from recorded runs. The [comparison notes](results/comparison/README.md) identify the prompt versions used for those runs.
 
 ## Verify this release
 
@@ -54,6 +65,6 @@ python3 -I -B tools/verify.py
 
 The checks run locally from a source archive or checkout. No model calls, keys or package installation are required. For a shorter check without Rust, append `--suite quick`. [Build and verification details](conformance/README.md). Run the commands in the language guides from `benchmark/` and the gate imports in the technical examples from `core/`.
 
-**2.0.0-rc.1** is a public release candidate. All 25 editions are available for review. Recorded model outputs can be rescored. Independent ratings of open responses are pending. None of these checks establishes a final reading or an internal state of a model.
+**2.0.0-rc.2** is a public release candidate. The counts can be reproduced locally from the archived replies. The characters a model returned cannot establish whether interpretation stopped inside it.
 
 [Release notes and versions](CHANGELOG.md) · [Research scope](research/) · [Contribute or replicate](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Terms](LICENSE.md)

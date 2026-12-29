@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the version used and identify the language edition, data format or study."
 type: software
 title: "beforeword: Reading Protocol"
-version: "2.0.0-rc.1"
+version: "2.0.0-rc.2"
 date-released: 2026-12-29
 authors:
   - family-names: Shebetov

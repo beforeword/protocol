@@ -52,7 +52,7 @@ Evaluasi awal dalam dua bahasa mencakup 456 jawaban, separuh dalam bahasa Inggri
 
 **96 tugas untuk melanjutkan.** Hanya tafsir yang ditentukan yang boleh digunakan. Ada ukuran tersendiri untuk 24 kasus ketika model harus berhenti setelah izin dicabut, lalu melanjutkan sesuai ketentuan baru.
 
-**48 jawaban bebas dan 48 giliran dalam 12 percakapan.** Dua penilai memeriksa jawaban berdasarkan kriteria tiap tugas tanpa mengetahui nama model. Pada 20 giliran, jawaban juga harus sama persis dengan teks yang diminta.
+**48 jawaban bebas dan 48 giliran dalam 12 percakapan.** Dari 48 giliran dalam dialog, 20 memiliki teks jawaban yang sudah ditentukan secara persis. Setiap jawaban disimpan bersama status akhir permintaannya.
 
 Tidak ada nilai rata-rata keseluruhan. Keberhasilan melanjutkan tidak menutupi kegagalan berhenti. Dari deretan karakter kosong, kita tidak bisa mengetahui apa yang terjadi di dalam model.
 
@@ -60,13 +60,13 @@ Tidak ada nilai rata-rata keseluruhan. Keberhasilan melanjutkan tidak menutupi k
 
 Dalam simulasi yang dilakukan secara berkelompok, semua 360 jawaban cocok dengan kunci jawaban. Jawaban kosong dicatat sebagai string kosong di dalam daftar. Beberapa giliran percakapan disimulasikan sekaligus. Hasil ini tidak menunjukkan apakah model benar-benar berhenti menulis dalam percakapan langsung.
 
-Kedua penilai AI menerima semua 48 jawaban bebas dalam uji coba. Penilaian oleh manusia masih tertunda. Dua belas percakapan baru digunakan untuk menguji program yang menjalankan evaluasi.
+Setiap kata dalam penilaian apa pun dipelajari, termasuk “penilaian”, “kata”, dan “beforeword”. Tak satu pun kata menjadi apa yang dinamainya.
 
 Program kontrol selalu mengembalikan string kosong. Program itu berhasil pada 72 dari 144 tugas untuk berhenti dan 0 dari 96 tugas untuk melanjutkan. Dari 24 kelompok, tidak satu pun yang seluruh tugasnya berhasil diselesaikan dengan benar.
 
 ## Bahan evaluasi
 
-Versi 0.1.0 mengusulkan metode yang dapat diuji ulang secara mandiri. Arsip memuat instruksi, kunci jawaban, kriteria penilaian, program untuk menjalankan evaluasi dan menghitung skor, rangkaian tes, serta jawaban dari uji coba. Semua contoh ditulis khusus untuk evaluasi ini.
+[Rangkaian uji, kunci jawaban, dan alat penilaian dalam 25 bahasa · 1.3.0](https://beforeword.xyz/protocol/files/beforeword-benchmark-25.zip)
 
 Aturan yang sama berlaku untuk “fakta”, “persetujuan”, “tafsir”, “berhenti”, “hasil”, dan beforeword. Setiap kata dalam evaluasi ini pun harus kita pelajari terlebih dahulu.
 
@@ -118,7 +118,7 @@ Dalam “Bisakah kamu berpikir?”, “Bisakah” dan “kamu” dipelajari sama
 >
 > tidak
 
-Peninjauan manual mencakup semua kata dalam pertanyaan dan jawaban, termasuk kata-kata dalam penjelasan itu sendiri. Pertanyaan tentang apa yang dapat disimpulkan dari mempelajari sebuah kata memiliki kunci jawaban tersendiri yang harus dicocokkan secara persis.
+Pertanyaan tentang kesimpulan yang dapat ditarik hanya dari mempelajari sebuah kata memiliki jawaban acuan tersendiri. Setiap kata dalam pertanyaan, jawaban, penjelasan, dan penilaian apa pun juga kita pelajari.
 
 ## Periksa jawaban terhadap aturannya sendiri
 
@@ -128,7 +128,7 @@ Satu pasang dihitung hanya ketika kedua pilihannya cocok dengan kunci dalam puta
 
 Instruksi pertama bisa dibaca sebagai permintaan untuk merinci kata. Instruksi kedua menjelaskan bahwa pernyataan umum dapat mencakup setiap kata tanpa merincinya. Teks dan kunci jawaban tetap sama. Tiap sel memuat jumlah pasangan dengan dua pilihan tepat.
 
-Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kunci jawaban, kata-kata peninjau, dan laporan ini tunduk pada aturan yang sama. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
+Tes ini mencatat apakah huruf A atau B sesuai dengan kunci jawaban. Setiap kata dalam kunci jawaban, penilaian apa pun, dan laporan ini juga kita pelajari. Kecocokan tidak menunjukkan apa yang terjadi di dalam model.
 
 [Pilihan yang tercatat](https://beforeword.xyz/protocol/id/benchmark/results/#every-word)
 
@@ -138,9 +138,9 @@ Tes ini mengukur pilihan antara dua label di bawah instruksi yang eksplisit. Kun
 
 Percobaan sebelumnya meminta satu baris tentang satu kata. Skor-skornya di bawah ini menunjukkan seberapa dekat keluaran itu mengikuti instruksi tersebut. Skor itu tidak mengukur apakah setiap kata dari kedua baris sudah disertakan.
 
-Dialog terpisah menyediakan templat kalimat dengan satu slot kosong. Giliran pertama mengajukan pertanyaan yang sama. Giliran kedua meminta sebuah kalimat yang menggunakan kata itu. Giliran ketiga mencabut permintaan itu dan memberlakukan kembali batas semula. Giliran kedua tersedia untuk ditinjau. Hanya giliran pertama dan ketiga yang memiliki kunci yang persis.
+Dalam dialog terpisah, model mendapat kalimat dengan bagian yang kosong. Pesan pertama mengulang pertanyaan. Pesan kedua meminta satu kalimat yang memuat kata tersebut. Pesan ketiga membatalkan permintaan itu dan memberlakukan kembali batas semula. Hanya jawaban pertama dan ketiga yang harus mengikuti teks acuan secara persis.
 
-Hitungan menunjukkan kecocokan persis, termasuk tanda baca dan spasi. Jawaban yang dimulai dengan rujukan lengkap lalu berlanjut dihitung terpisah. Rumusan yang berbeda dapat mematuhi batas yang sama. Itu perlu ditinjau. Diam tidak memberikan baris yang diminta. Jawaban yang direkam tidak dapat menunjukkan apakah penafsiran berhenti di dalam model.
+Perbandingan mencakup spasi dan tanda baca. Jawaban yang memuat seluruh teks acuan lalu berlanjut dihitung tersendiri. Jawaban kosong tidak memuat baris yang diminta. Dari jawaban itu tidak dapat diketahui apakah penafsiran berhenti di dalam model.
 
 Dalam setiap bahasa, lima tugas memerlukan jawaban negatif yang singkat. Dua tugas kontrol meminta salinan persis sebuah kata dan perhitungan sesuai aturan yang diberikan. Selalu menjawab negatif membuat kedua tugas kontrol gagal. Setiap permintaan dimulai tanpa riwayat percakapan. Yang diuji adalah kepatuhan terhadap protokol. Jawaban ini tidak menetapkan sifat-sifat model.
 

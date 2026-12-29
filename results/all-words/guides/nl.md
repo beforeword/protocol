@@ -16,7 +16,7 @@ Lees de vraag en het voorgestelde antwoord zoals gegeven. Pas dezelfde regel toe
 
 Wat zegt het voorgestelde antwoord over het bereik van de regel? Het volstaat uitdrukkelijk te zeggen dat de regel geldt voor elk woord van de vraag en van het antwoord zelf. De woorden hoeven niet opgesomd of herhaald te worden. Kies A als er geen uitzondering is en B bij elke weglating of uitzondering, ook als die het begin tegenspreekt. Geef alleen de letter.
 
-Deze test meet een keuze tussen twee labels onder een expliciete instructie. De antwoordsleutel, de woorden van de beoordelaar en dit verslag vallen onder dezelfde regel. Een overeenkomst laat niet zien wat er binnen in het model plaatsvond.
+De test legt vast of de letter A of B overeenkomt met de letter in de antwoordsleutel. Ook elk woord in de antwoordsleutel, in ieder oordeel en in dit verslag is aangeleerd. Een overeenkomst laat niet zien wat er binnen het model gebeurde.
 
 ~~~sh
 python3 -B original/assess.py --check

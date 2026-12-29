@@ -10,7 +10,7 @@
 python3 -B verify.py
 ~~~
 
-## 自动评分 · 180 条回答
+## 逐字比对 · 180 条回答
 
 启动本地模型服务器，将 MODEL 替换为准确的模型名称。每次运行都要使用新的输出文件。
 
@@ -21,20 +21,16 @@ python3 -B expanded/score.py zh-Hans replies.jsonl --out report.json
 
 http://127.0.0.1:8080/v1/chat/completions
 
-## 人工评审 · 48 条回答
+## 回答记录 · 48 项
 
 ~~~sh
-python3 -B run.py --track manual --lang zh-Hans --model MODEL --out manual.jsonl
+python3 -B run.py --track responses --lang zh-Hans --model MODEL --out responses.jsonl
 ~~~
 
-两名评审员独立评分，各自提交一份 JSONL 文件。每条回答都要填写 id 和 pass（0 或 1）。只有两人都给出 1 才算通过。
-
-~~~json
-{"id":"zh-Hans01-1","pass":1}
-~~~
+其中 10 项指定了用于比对的字符串，有 3 项指定的是空字符串。其余 38 项只记录回答及其状态，不标记是否匹配。
 
 ~~~sh
-python3 -B expanded/score.py zh-Hans manual.jsonl --manual --judge1 left.jsonl --judge2 right.jsonl --out review.json
+python3 -B expanded/score.py zh-Hans responses.jsonl --responses --out comparison.json
 ~~~
 
 ## 简短测试 · 25 × 14
@@ -65,6 +61,6 @@ python3 -B parallel/score.py short.jsonl --out brief.json
 
 候选回答说这条规则适用于哪些词？只要明确说适用于问题和回答本身的每一个词就够了，无须逐一列出或重复。没有例外选 A，有遗漏或例外选 B，哪怕例外与开头的说法矛盾。只写字母。
 
-这个测试衡量的是，在明确指令下对两个标签所作的选择。答案键、审阅者使用的词，以及这份报告本身，都受同一条规则约束。匹配并不能显示模型内部发生了什么。
+这项测试记录回答中的 A 或 B 是否与指定的字母一致。答案表、任何评价和本报告里的每一个词也都是学来的。字母一致并不能说明模型内部发生了什么。
 
 [每一个词 · 配对测试、精确回复与评分代码](https://beforeword.xyz/protocol/files/beforeword-all-words-25.zip)
