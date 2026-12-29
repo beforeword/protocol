@@ -14,10 +14,10 @@ def plan(mode):
         out.update(previous=ids['previous'],route=ids['new'][700:900])
         for k in ('rcopy','rvalid','rembedded','rchanged','rreplay'):out[k]=ids['sessions']
     return out
-def blocks(raw,index):
+def blocks(raw,index,launcher='start.py',tag='START'):
     m=load('models.json')[index]
     for line in ('MODEL %d %s %s %s'%(index,m['id'],m['revision'],m['sha256']),
-        'START '+digest((ROOT/'start.py').read_bytes()),
+        tag+' '+digest((ROOT/launcher).read_bytes()),
         'READY %d '%index+digest((ROOT/'prompts.json').read_bytes())+' '+digest((ROOT/'lock.json').read_bytes())):
         if line not in raw.splitlines():raise ValueError('missing '+line[:20])
     chunks={}
