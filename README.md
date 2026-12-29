@@ -55,6 +55,12 @@ Every assessment is itself a record in learned words. This includes “assessmen
 
 In the [Hugging Face dataset](https://huggingface.co/datasets/beforeword/protocol), join `prompts` to `keys` by `uid`. Across all suites, 5,875 of 7,050 positions have a target string (`comparison: "exact_string"`). The other 1,175 have none (`comparison: "no_exact_target"`). The `scores` table contains separate counts from recorded runs. The [comparison notes](results/comparison/README.md) identify the prompt versions used for those runs.
 
+## Download and cite the full release
+
+[Zenodo · 2.0.0-rc.2](https://zenodo.org/records/25745761) · [DOI 10.5281/zenodo.25745761](https://doi.org/10.5281/zenodo.25745761)
+
+The archive contains the reading protocol, technical specifications, reference implementations, dataset, AI benchmarks and all four OSF attachments. Use the Zenodo DOI to cite the complete release.
+
 ## Cite the study
 
 Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [OSF registration](https://osf.io/y6v7m/) · [DOI 10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M)

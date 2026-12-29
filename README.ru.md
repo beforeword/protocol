@@ -55,6 +55,12 @@ node --input-type=module -e "import {fromString} from './core/dist/record.js'; c
 
 В [наборе данных на Hugging Face](https://huggingface.co/datasets/beforeword/protocol) задания `prompts` и ключи `keys` связаны полем `uid`. Во всех сериях вместе 7 050 позиций. У 5 875 задана строка (`comparison: "exact_string"`), у 1 175 её нет (`comparison: "no_exact_target"`). В таблице `scores` приведены отдельные подсчёты по сохранённым запускам. [Описание результатов](results/comparison/README.md) связывает ответы с исходными версиями заданий.
 
+## Как скачать и процитировать полный выпуск
+
+[Zenodo · 2.0.0-rc.2](https://zenodo.org/records/25745761) · [DOI 10.5281/zenodo.25745761](https://doi.org/10.5281/zenodo.25745761)
+
+В архив входят протокол чтения, технические спецификации, эталонные реализации, набор данных, бенчмарки ИИ и все четыре приложения с OSF. Для ссылки на весь выпуск используйте DOI Zenodo.
+
 ## Как сослаться на исследование
 
 Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [Регистрация на OSF](https://osf.io/y6v7m/) · [DOI 10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M)

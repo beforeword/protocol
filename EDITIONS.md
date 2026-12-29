@@ -4,6 +4,8 @@ Each language links to the full text, the reading rules, the technical specifica
 
 Для каждой редакции доступны полный текст протокола, правила чтения, техническая спецификация, бенчмарк и руководство по запуску. Последняя колонка ведёт на сайт.
 
+[Zenodo · Full release / Полный выпуск 2.0.0-rc.2](https://zenodo.org/records/25745761) · [DOI 10.5281/zenodo.25745761](https://doi.org/10.5281/zenodo.25745761)
+
 **2.0.0-rc.2 · Retrospective study registration / Ретроспективная регистрация исследования**
 
 [OSF](https://osf.io/y6v7m/) · [DOI 10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M) · [GitHub](https://github.com/beforeword/protocol/tree/6226fcbe9bc41b48f0c35191c623f79cfd4f84b3) · [Hugging Face](https://huggingface.co/datasets/beforeword/protocol/tree/15735794950cee9a0dd988ccade2a772b0ed9540) · [Kirill Shebetov · ORCID](https://orcid.org/0009-0001-6500-098X)

@@ -2,6 +2,12 @@
 
 [Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Earlier waves](waves/)
 
+## Complete release
+
+[Zenodo · 2.0.0-rc.2](https://zenodo.org/records/25745761) · [DOI 10.5281/zenodo.25745761](https://doi.org/10.5281/zenodo.25745761)
+
+The release includes [source at `9616600`](https://github.com/beforeword/protocol/tree/961660023c3912d03f1d8b7c0b5f0a6604c6185c), [data at `c5bc2b1`](https://huggingface.co/datasets/beforeword/protocol/tree/c5bc2b12cd5d8c5ce13c24bcba5fa89cbc9aba6b) and all four OSF attachments. For the exact revisions used in the study, follow the manifest below.
+
 ## Registered study
 
 [Kirill Shebetov](https://orcid.org/0009-0001-6500-098X) registered the comparison **after** the analyses were complete. The [OSF registration](https://osf.io/y6v7m/) for 2.0.0-rc.2 has DOI [10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M). The [bilingual plan](https://osf.io/download/6b33630c439ba44e718d82b3) and [edition index](https://osf.io/download/6b33630c439ba44e718d82b4) cover all [25 editions](../EDITIONS.md).
