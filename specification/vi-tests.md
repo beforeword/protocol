@@ -14,7 +14,7 @@ Một [lần chạy mới trên 15.000 đoạn](https://beforeword.xyz/protocol/
 
 [Thiết kế cốt lõi](https://beforeword.xyz/protocol/vi/core/) · [Tải lõi và các phép kiểm tra](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Tải các bảng ánh xạ và phép kiểm tra](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Kết quả lưu trữ cho các đợt 53–67
+## Kết quả các đợt thử nghiệm trước
 
 Bảng này đưa ra các số liệu từ những báo cáo trước đó. Cột chính đếm các đầu vào đã vượt qua các phép kiểm tra kỹ thuật của đợt đó. Cột tiếp theo cho biết các phép kiểm tra đơn vị hoặc kiểm tra worker. Hai cột cuối bao quát chế độ `pairs` trước đó. Các cặp khớp chính xác được đối chiếu với các nhãn dương của dự án. Các dấu sai được đếm trên các mẫu đối chứng. Dấu gạch ngang nghĩa là việc chọn cặp không được đánh giá.
 
@@ -38,7 +38,7 @@ Bảng này đưa ra các số liệu từ những báo cáo trước đó. Cộ
 
 Tài liệu, phần mềm và tiêu chí đã thay đổi qua các đợt. Các hàng này không thể dùng để suy ra một tỷ lệ thành công duy nhất hoặc một bảng xếp hạng.
 
-## Mỗi đợt đo điều gì
+## Nội dung đo lường của từng đợt
 
 **53–61.** Các phép kiểm tra của phần mở rộng trước đó bao quát đầu vào mới và đầu vào cũ, các thay đổi về khoảng trắng và thứ tự gửi, các phép thay thế, tài liệu, các đoạn gộp và các kịch bản bàn phím. Thời gian được ghi riêng. Một đoạn có thể xuất hiện trong nhiều nhóm. Một phép kiểm tra giao diện có thể đạt với cờ báo phân tích một phần.
 

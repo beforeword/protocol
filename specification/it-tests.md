@@ -14,11 +14,11 @@ Una nuova [esecuzione su 15.000 frammenti](https://beforeword.xyz/protocol/it/da
 
 [Progetto di base](https://beforeword.xyz/protocol/it/core/) · [Scarica il nucleo e i test](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Scarica le mappe e le verifiche](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Risultati archiviati per le ondate 53–67
+## Risultati archiviati per le serie 53–67
 
-La tabella riporta i valori dei resoconti precedenti. La colonna principale conta gli input che hanno superato le verifiche tecniche per quell’ondata. La colonna successiva riporta i test unitari o dei worker. Le ultime due colonne riguardano la precedente modalità `pairs`. Le coppie esatte sono state controllate rispetto alle etichette positive del progetto. I contrassegni falsi sono stati conteggiati sui controlli. Un trattino indica che la selezione delle coppie non è stata valutata.
+La tabella riporta i valori dei resoconti precedenti. La colonna principale conta gli input che hanno superato le verifiche tecniche per quella serie. La colonna successiva riporta i test unitari o dei worker. Le ultime due colonne riguardano la precedente modalità `pairs`. Le coppie esatte sono state controllate rispetto alle etichette positive del progetto. I contrassegni falsi sono stati conteggiati sui controlli. Un trattino indica che la selezione delle coppie non è stata valutata.
 
-| Fase | Verifica principale | Test | Coppie esatte | Segnalazioni errate |
+| Serie | Verifica principale | Test | Coppie esatte | Segnalazioni errate |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ La tabella riporta i valori dei resoconti precedenti. La colonna principale cont
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materiali, software e criteri sono cambiati tra un’ondata e l’altra. Le righe non possono sostenere un unico tasso di successo né una classifica.
+Materiali, software e criteri sono cambiati tra una serie e l’altra. Le righe non possono sostenere un unico tasso di successo né una classifica.
 
-## Che cosa misurava ciascuna ondata
+## Che cosa misurava ciascuna serie
 
 **53–61.** Le verifiche della precedente estensione coprivano input nuovi e storici, cambiamenti nella spaziatura e nell’ordine di invio, sostituzioni, documenti, passi combinati e scenari da tastiera. I tempi sono stati registrati separatamente. Uno stesso passo poteva comparire in più gruppi. Una verifica dell’interfaccia poteva risultare superata con un indicatore di analisi parziale.
 
 **53.** La tabella conserva il primo risultato. La verifica iniziale di accessibilità ometteva il testo circostante. Il resoconto registra un controllo successivo su 1.172 casi, compresi tutti i 173 indicatori iniziali. La verifica finale ha registrato 1.000/1.000 input principali e 4.608/4.608 casi in nove gruppi.
 
-**61–63.** La modalità `pairs` non ha raggiunto l’obiettivo congiunto in nessuna delle tre ondate. I criteri richiedevano almeno il 95% di richiamo sia complessivamente sia per i collegamenti impliciti, almeno il 98% di precisione e un tasso di contrassegni falsi non superiore al 2%.
+**61–63.** La modalità `pairs` non ha raggiunto l’obiettivo congiunto in nessuna delle tre serie. I criteri richiedevano almeno il 95% di richiamo sia complessivamente sia per i collegamenti impliciti, almeno il 98% di precisione e un tasso di contrassegni falsi non superiore al 2%.
 
-**62–63.** In ciascuna ondata, le verifiche dei documenti hanno superato 28/28 e le verifiche di carico hanno superato 84/84. Il conteggio separato `full` era zero per entrambi i gruppi. Per input di 10.000 unità UTF-16, i 95º percentili registrati per il tempo di calcolo sono stati 314.3 e 285.3 ms a fronte di un obiettivo di 200 ms. Un’ulteriore esecuzione nell’ondata 62 si è fermata dopo 200 di 250 risposte. Le 50 successive sono state registrate separatamente.
+**62–63.** In ciascuna serie, le verifiche dei documenti hanno superato 28/28 e le verifiche di carico hanno superato 84/84. Il conteggio separato `full` era zero per entrambi i gruppi. Per input di 10.000 unità UTF-16, i 95º percentili registrati per il tempo di calcolo sono stati 314.3 e 285.3 ms a fronte di un obiettivo di 200 ms. Un’ulteriore esecuzione nella serie 62 si è fermata dopo 200 di 250 risposte. Le 50 successive sono state registrate separatamente.
 
-**64–65.** L’ondata 64 ha verificato mappe UTF-8 in Node e Chrome, coprendo 250.739 celle e altrettanti intervalli del browser. L’ondata 65 ha coperto 12.000 stati di modifica e 104.000 intervalli del browser.
+**64–65.** La serie 64 ha verificato mappe UTF-8 in Node e Chrome, coprendo 250.739 celle e altrettanti intervalli del browser. La serie 65 ha coperto 12.000 stati di modifica e 104.000 intervalli del browser.
 
-**66–67.** L’ondata 66 ha verificato 5.000 selezioni e 1.000 ripristini in Chrome. L’ondata 67 ha usato Node e jsdom per 5.000 selezioni, 3.000 coppie e 9.000 viste. Un insieme separato di test dimostrativi ha superato 12/12. Un’esecuzione con jsdom non può stabilire come si sia comportata un’estensione Chrome installata.
+**66–67.** La serie 66 ha verificato 5.000 selezioni e 1.000 ripristini in Chrome. La serie 67 ha usato Node e jsdom per 5.000 selezioni, 3.000 coppie e 9.000 viste. Un insieme separato di test dimostrativi ha superato 12/12. Un’esecuzione con jsdom non può stabilire come si sia comportata un’estensione Chrome installata.
 
-Per le ondate 64–67, i 1.000 input di ciascuna ondata sono stati conteggiati una sola volta quando entrambi i resoconti mostravano successo con digest corrispondenti e conteggi uguali alla dimensione del lotto. Il rifiuto di input malformati poteva essere il risultato atteso di un test superato.
+Per le serie 64–67, i 1.000 input di ciascuna serie sono stati conteggiati una sola volta quando entrambi i resoconti mostravano successo con digest corrispondenti e conteggi uguali alla dimensione del lotto. Il rifiuto di input malformati poteva essere il risultato atteso di un test superato.
 
 [Scarica i 15 resoconti e i risultati combinati](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Esegui `python3 -B verify.py` per verificare i valori e ricostruire il riepilogo in memoria. Usa `python3 -B verify.py --sources ARCHIVE_ROOT` per confrontarlo con i resoconti originali. L’aggregazione dei risultati non riesegue l’estensione.
 

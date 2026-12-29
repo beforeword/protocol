@@ -13,7 +13,7 @@ Litery można policzyć. Słów „litery”, „można” i „policzyć” te�
 
 ## Zakres
 
-Każda z 15 fal rozwojowych od 53 do 67 używała 1 000 fragmentów. Każda fala obejmowała 496 fragmentów angielskich oraz po 36 w każdym z 14 pozostałych ustawień regionalnych. Daje to 7 440 fragmentów angielskich i po 540 na każde inne ustawienie regionalne. Portugalski i chiński mają po dwa oznaczenia ustawień regionalnych.
+Każda z 15 serii testów od 53 do 67 używała 1 000 fragmentów. Każda seria obejmowała 496 fragmentów angielskich oraz po 36 w każdym z 14 pozostałych ustawień regionalnych. Daje to 7 440 fragmentów angielskich i po 540 na każde inne ustawienie regionalne. Portugalski i chiński mają po dwa oznaczenia ustawień regionalnych.
 
 | Miara | Liczba |
 | --- | ---: |
@@ -28,9 +28,9 @@ Wszystkie 15 000 oryginalnych ciągów miały różne skróty SHA-256. Kilka f
 
 ## Dwa rekordy dla każdego fragmentu
 
-W obu plikach `wave` i `index` identyfikują wiersz. Indeks biegnie od 0 do 999 w każdej fali.
+W obu plikach `wave` i `index` identyfikują wiersz. Indeks biegnie od 0 do 999 w każdej serii.
 
-**Indeks** w `fragments.jsonl` podaje ustawienie regionalne, URL, sekcję, długości i skrót dokładnego ciągu UTF-8. Dla fal 53–63 tekst i ustawienie regionalne 11 000 wejść sprawdzono względem zarchiwizowanych zapisów. Lokalizatory wskazują akapity oraz, tam gdzie są dostępne, zdania. Dla fal 64–67 sprawdzono skróty plików 1 067 pełnych migawek oraz wszystkie 4 000 zakresy bajtów. Pozycja początkowa jest włączna, a końcowa wyłączna.
+**Indeks** w `fragments.jsonl` podaje ustawienie regionalne, URL, sekcję, długości i skrót dokładnego ciągu UTF-8. Dla serii 53–63 tekst i ustawienie regionalne 11 000 wejść sprawdzono względem zarchiwizowanych zapisów. Lokalizatory wskazują akapity oraz, tam gdzie są dostępne, zdania. Dla serii 64–67 sprawdzono skróty plików 1 067 pełnych migawek oraz wszystkie 4 000 zakresy bajtów. Pozycja początkowa jest włączna, a końcowa wyłączna.
 
 **Mapy** w `signs.jsonl` podają szerokość w bajtach na każdej pozycji, częstość każdego punktu kodowego oraz skróty sekwencji w przód i odwróconej. W nowym przebiegu odwrócenie kolejności punktów kodowych zachowało liczności i zmieniło skrót we wszystkich 15 000 przypadkach. Drugie odwrócenie przywróciło pierwotną kolejność. Odwracanie punktów kodowych może rozdzielić wyświetlany znak.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-Ostatnie polecenie odtwarza wszystkie trzy formy rekordów, sprawdza granice, odtworzenie bajtów i permutację oraz zapisuje wyniki do `replay/`. Aby sprawdzić pełne migawki źródeł dla fal 64–67, użyj `python3 -B validate.py --sources DIR`.
+Ostatnie polecenie odtwarza wszystkie trzy formy rekordów, sprawdza granice, odtworzenie bajtów i permutację oraz zapisuje wyniki do `replay/`. Aby sprawdzić pełne migawki źródeł dla serii 64–67, użyj `python3 -B validate.py --sources DIR`.
 
 [Podstawa](https://beforeword.xyz/protocol/pl/core/) · [Źródła](https://beforeword.xyz/protocol/pl/sources/) · [Przykłady lektury](https://beforeword.xyz/protocol/pl/examples/)

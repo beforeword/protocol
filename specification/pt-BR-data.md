@@ -13,7 +13,7 @@ Podemos contar as letras. “Podemos”, “contar”, “as” e “letras” s
 
 ## Cobertura
 
-Cada uma das 15 ondas de desenvolvimento, de 53 a 67, usou 1.000 fragmentos. Cada onda incluiu 496 fragmentos em inglês e 36 em cada uma das outras 14 localidades. Isso totaliza 7.440 fragmentos em inglês e 540 por variante restante. Português e chinês têm, cada um, dois rótulos de localidade.
+Cada uma das 15 séries de testes, de 53 a 67, usou 1.000 fragmentos. Cada série incluiu 496 fragmentos em inglês e 36 em cada uma das outras 14 localidades. Isso totaliza 7.440 fragmentos em inglês e 540 por variante restante. Português e chinês têm, cada um, dois rótulos de localidade.
 
 | Medida | Contagem |
 | --- | ---: |
@@ -28,9 +28,9 @@ Todas as 15.000 cadeias de caracteres originais tinham resumos SHA-256 distintos
 
 ## Dois registros para cada fragmento
 
-Em ambos os arquivos, `wave` e `index` identificam a linha. O índice vai de 0 a 999 em cada onda.
+Em ambos os arquivos, `wave` e `index` identificam a linha. O índice vai de 0 a 999 em cada série.
 
-**O índice** em `fragments.jsonl` fornece a localidade, a URL, a seção, os comprimentos e o resumo da cadeia exata em UTF-8. Para as ondas 53–63, o texto e a localidade de 11.000 entradas foram verificados em relação a registros arquivados. Os localizadores identificam parágrafos e, quando disponíveis, frases. Para as ondas 64–67, foram verificados os resumos dos arquivos de 1.067 instantâneos completos e todos os 4.000 intervalos de bytes. A posição inicial é inclusiva e a final é exclusiva.
+**O índice** em `fragments.jsonl` fornece a localidade, a URL, a seção, os comprimentos e o resumo da cadeia exata em UTF-8. Para as séries 53–63, o texto e a localidade de 11.000 entradas foram verificados em relação a registros arquivados. Os localizadores identificam parágrafos e, quando disponíveis, frases. Para as séries 64–67, foram verificados os resumos dos arquivos de 1.067 instantâneos completos e todos os 4.000 intervalos de bytes. A posição inicial é inclusiva e a final é exclusiva.
 
 **Os mapas** em `signs.jsonl` fornecem a largura em bytes em cada posição, a frequência de cada ponto de código e os resumos das sequências direta e invertida. Na nova execução, inverter a ordem dos pontos de código preservou as contagens e alterou o resumo em todos os 15.000 casos. Uma segunda inversão restaurou a ordem original. Inverter pontos de código pode separar um caractere exibido.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-O último comando reconstrói as três formas de registro, verifica limites, restauração de bytes e permutação, e grava os resultados em `replay/`. Para verificar instantâneos completos das fontes das ondas 64–67, use `python3 -B validate.py --sources DIR`.
+O último comando reconstrói as três formas de registro, verifica limites, restauração de bytes e permutação, e grava os resultados em `replay/`. Para verificar instantâneos completos das fontes das séries 64–67, use `python3 -B validate.py --sources DIR`.
 
 [Núcleo](https://beforeword.xyz/protocol/pt-br/core/) · [Fontes](https://beforeword.xyz/protocol/pt-br/sources/) · [Exemplos de leitura](https://beforeword.xyz/protocol/pt-br/examples/)

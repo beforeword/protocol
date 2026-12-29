@@ -13,7 +13,7 @@ Kita bisa menghitung huruf. “Kita”, “bisa”, “menghitung” dan “huru
 
 ## Cakupan
 
-Masing-masing dari 15 gelombang pengembangan dari 53 sampai 67 menggunakan 1.000 fragmen. Setiap gelombang mencakup 496 fragmen bahasa Inggris dan 36 fragmen dalam masing-masing dari 14 varian bahasa lain. Itu menghasilkan 7.440 fragmen bahasa Inggris dan 540 untuk setiap varian bahasa lain. Bahasa Portugis dan bahasa Tionghoa masing-masing memiliki dua label varian bahasa.
+Masing-masing dari 15 rangkaian pengujian dari 53 sampai 67 menggunakan 1.000 fragmen. Setiap rangkaian mencakup 496 fragmen bahasa Inggris dan 36 fragmen dalam masing-masing dari 14 varian bahasa lain. Itu menghasilkan 7.440 fragmen bahasa Inggris dan 540 untuk setiap varian bahasa lain. Bahasa Portugis dan bahasa Tionghoa masing-masing memiliki dua label varian bahasa.
 
 | Ukuran | Jumlah |
 | --- | ---: |
@@ -28,9 +28,9 @@ Semua 15.000 string asli memiliki nilai hash SHA-256 yang berbeda. Beberapa frag
 
 ## Dua rekaman untuk setiap fragmen
 
-Dalam kedua berkas, `wave` dan `index` mengidentifikasi baris. Indeks berjalan dari 0 sampai 999 pada setiap gelombang.
+Dalam kedua berkas, `wave` dan `index` mengidentifikasi baris. Indeks berjalan dari 0 sampai 999 pada setiap rangkaian.
 
-**Indeks** dalam `fragments.jsonl` memberikan varian bahasa, URL, bagian, panjang, dan nilai hash dari string UTF-8 yang persis sama. Untuk gelombang 53–63, teks dan varian bahasa dari 11.000 masukan diperiksa terhadap rekaman arsip. Lokator mengidentifikasi paragraf dan, jika tersedia, kalimat. Untuk gelombang 64–67, nilai hash berkas dari 1.067 snapshot lengkap dan semua 4.000 rentang bita diperiksa. Posisi awal bersifat inklusif dan posisi akhir bersifat eksklusif.
+**Indeks** dalam `fragments.jsonl` memberikan varian bahasa, URL, bagian, panjang, dan nilai hash dari string UTF-8 yang persis sama. Untuk rangkaian 53–63, teks dan varian bahasa dari 11.000 masukan diperiksa terhadap rekaman arsip. Lokator mengidentifikasi paragraf dan, jika tersedia, kalimat. Untuk rangkaian 64–67, nilai hash berkas dari 1.067 snapshot lengkap dan semua 4.000 rentang bita diperiksa. Posisi awal bersifat inklusif dan posisi akhir bersifat eksklusif.
 
 **Peta** dalam `signs.jsonl` memberikan lebar bita pada setiap posisi, frekuensi setiap titik kode, dan nilai hash dari urutan maju serta urutan terbalik. Dalam pelaksanaan baru, membalik urutan titik kode mempertahankan jumlah dan mengubah nilai hash dalam semua 15.000 kasus. Pembalikan kedua memulihkan urutan asli. Membalik titik kode dapat memecah satu karakter yang ditampilkan.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-Perintah terakhir membangun ulang ketiga bentuk rekaman, memeriksa batas, pemulihan bita, dan permutasi, lalu menulis hasil ke `replay/`. Untuk memeriksa snapshot sumber lengkap untuk gelombang 64–67, gunakan `python3 -B validate.py --sources DIR`.
+Perintah terakhir membangun ulang ketiga bentuk rekaman, memeriksa batas, pemulihan bita, dan permutasi, lalu menulis hasil ke `replay/`. Untuk memeriksa snapshot sumber lengkap untuk rangkaian 64–67, gunakan `python3 -B validate.py --sources DIR`.
 
 [Inti](https://beforeword.xyz/protocol/id/core/) · [Sumber](https://beforeword.xyz/protocol/id/sources/) · [Contoh pembacaan](https://beforeword.xyz/protocol/id/examples/)

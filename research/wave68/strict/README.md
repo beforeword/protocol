@@ -1,4 +1,4 @@
-# Wave 68 · Exact output checks
+# Reading instruction 2.6 · Exact output checks
 
 From this directory in the full research archive, run with Node.js 22 or later. The script reads local inputs and writes only to standard output.
 

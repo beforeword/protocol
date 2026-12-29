@@ -1,6 +1,6 @@
 # beforeword/1.0
 
-Wave 64 · Candidate specification · 29 December 2026
+Candidate specification · 29 December 2026
 
 A record is a finite sequence of bytes in strict UTF-8. An empty sequence is valid. Every scalar has a position, including controls, space, U+0000, U+FEFF at any position, U+FFFD encoded literally, unassigned values and Unicode noncharacters. Decoding follows [RFC 3629 §4](https://www.rfc-editor.org/rfc/rfc3629.html#section-4). Remove no initial bytes. Perform no normalization, trimming, folding, replacement, punctuation filtering, typographical conversion, language identification, word segmentation or semantic classification.
 

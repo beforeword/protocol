@@ -13,7 +13,7 @@ Podemos contar as letras. «Podemos», «contar», «as» e «letras» são pala
 
 ## Cobertura
 
-Cada uma das 15 vagas de desenvolvimento, da 53 à 67, usou 1 000 fragmentos. Cada vaga incluiu 496 fragmentos em inglês e 36 em cada uma das outras 14 variantes linguísticas. Isso perfaz 7 440 fragmentos em inglês e 540 por cada uma das restantes variantes. O português e o chinês têm, cada um, dois identificadores de variante linguística.
+Cada uma das 15 séries de testes, da 53 à 67, usou 1 000 fragmentos. Cada série incluiu 496 fragmentos em inglês e 36 em cada uma das outras 14 variantes linguísticas. Isso perfaz 7 440 fragmentos em inglês e 540 por cada uma das restantes variantes. O português e o chinês têm, cada um, dois identificadores de variante linguística.
 
 | Medida | Contagem |
 | --- | ---: |
@@ -28,9 +28,9 @@ As 15 000 cadeias originais tinham todas resumos SHA-256 distintos. Vários fr
 
 ## Dois registos para cada fragmento
 
-Em ambos os ficheiros, `wave` e `index` identificam a linha. O índice vai de 0 a 999 em cada vaga.
+Em ambos os ficheiros, `wave` e `index` identificam a linha. O índice vai de 0 a 999 em cada série.
 
-**O índice** em `fragments.jsonl` indica a variante linguística, o URL, a secção, os comprimentos e o resumo da cadeia UTF-8 exata. Para as vagas 53–63, o texto e a variante linguística de 11 000 entradas foram verificados face a registos arquivados. Os localizadores identificam parágrafos e, quando disponíveis, frases. Para as vagas 64–67, foram verificados os resumos dos ficheiros de 1 067 instantâneos completos e todos os 4 000 intervalos de bytes. A posição inicial é inclusiva e a final é exclusiva.
+**O índice** em `fragments.jsonl` indica a variante linguística, o URL, a secção, os comprimentos e o resumo da cadeia UTF-8 exata. Para as séries 53–63, o texto e a variante linguística de 11 000 entradas foram verificados face a registos arquivados. Os localizadores identificam parágrafos e, quando disponíveis, frases. Para as séries 64–67, foram verificados os resumos dos ficheiros de 1 067 instantâneos completos e todos os 4 000 intervalos de bytes. A posição inicial é inclusiva e a final é exclusiva.
 
 **Os mapas** em `signs.jsonl` indicam a largura em bytes em cada posição, a frequência de cada ponto de código e os resumos das sequências direta e invertida. Na nova execução, inverter a ordem dos pontos de código preservou as contagens e alterou o resumo em todos os 15 000 casos. Uma segunda inversão repôs a ordem original. Inverter pontos de código pode dividir um caráter apresentado.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-O último comando reconstrói as três formas de registo, verifica limites, reposição de bytes e permutação, e escreve os resultados em `replay/`. Para verificar instantâneos completos das fontes para as vagas 64–67, use `python3 -B validate.py --sources DIR`.
+O último comando reconstrói as três formas de registo, verifica limites, reposição de bytes e permutação, e escreve os resultados em `replay/`. Para verificar instantâneos completos das fontes para as séries 64–67, use `python3 -B validate.py --sources DIR`.
 
 [Núcleo](https://beforeword.xyz/protocol/pt-pt/core/) · [Fontes](https://beforeword.xyz/protocol/pt-pt/sources/) · [Exemplos de leitura](https://beforeword.xyz/protocol/pt-pt/examples/)

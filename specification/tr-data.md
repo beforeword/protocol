@@ -13,7 +13,7 @@ Harfleri sayabiliriz. “Harfleri” ve “sayabiliriz” de bu açıklamadaki b
 
 ## Kapsam
 
-53’ten 67’ye kadar olan 15 geliştirme dalgasının her birinde 1.000 parçacık kullanıldı. Her dalga 496 İngilizce parçacık ve 14 başka yerelin her birinde 36 parçacık içeriyordu. Bu da 7.440 İngilizce parçacık ve diğer her yerel için 540 parçacık eder. Portekizce ve Çince’nin her birinin 2 yerel etiketi vardır.
+53’ten 67’ye kadar olan 15 test serisinin her birinde 1.000 parçacık kullanıldı. Her seri 496 İngilizce parçacık ve 14 başka yerelin her birinde 36 parçacık içeriyordu. Bu da 7.440 İngilizce parçacık ve diğer her yerel için 540 parçacık eder. Portekizce ve Çince’nin her birinin 2 yerel etiketi vardır.
 
 | Ölçü | Sayı |
 | --- | ---: |
@@ -28,9 +28,9 @@ Harfleri sayabiliriz. “Harfleri” ve “sayabiliriz” de bu açıklamadaki b
 
 ## Her parçacık için 2 kayıt
 
-Her iki dosyada da, `wave` ve `index` satırı tanımlar. Dizin her dalgada 0’dan 999’a kadar gider.
+Her iki dosyada da, `wave` ve `index` satırı tanımlar. Dizin her seride 0’dan 999’a kadar gider.
 
-**Dizin**, `fragments.jsonl` içinde, tam UTF-8 dizgesinin yerelini, URL’sini, bölümünü, uzunluklarını ve özetini verir. 53–63 dalgaları için 11.000 girdinin metni ve yereli arşivlenmiş kayıtlara karşı denetlendi. Konumlayıcılar paragrafları ve mevcut olduğunda cümleleri tanımlar. 64–67 dalgaları için 1.067 tam anlık görüntünün dosya özetleri ve 4.000 bayt aralığının tümü denetlendi. Başlangıç konumu kapsayıcıdır, bitiş konumu hariçtir.
+**Dizin**, `fragments.jsonl` içinde, tam UTF-8 dizgesinin yerelini, URL’sini, bölümünü, uzunluklarını ve özetini verir. 53–63 serileri için 11.000 girdinin metni ve yereli arşivlenmiş kayıtlara karşı denetlendi. Konumlayıcılar paragrafları ve mevcut olduğunda cümleleri tanımlar. 64–67 serileri için 1.067 tam anlık görüntünün dosya özetleri ve 4.000 bayt aralığının tümü denetlendi. Başlangıç konumu kapsayıcıdır, bitiş konumu hariçtir.
 
 **Haritalar**, `signs.jsonl` içinde, her konumdaki bayt genişliğini, her kod noktasının sıklığını ve ileri ile ters çevrilmiş dizilerin özetlerini verir. Yeni çalıştırmada, kod noktalarının sırasını tersine çevirmek 15.000 vakanın tümünde sayımları korudu ve özeti değiştirdi. İkinci bir ters çevirme özgün sırayı geri getirdi. Kod noktalarını ters çevirmek görüntülenen bir karakteri bölebilir.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-Son komut 3 kayıt biçiminin tümünü yeniden kurar, sınırları, bayt geri yüklemeyi ve permütasyonu denetler ve sonuçları `replay/` içine yazar. 64–67 dalgaları için tam kaynak anlık görüntülerini denetlemek üzere `python3 -B validate.py --sources DIR` kullanın.
+Son komut 3 kayıt biçiminin tümünü yeniden kurar, sınırları, bayt geri yüklemeyi ve permütasyonu denetler ve sonuçları `replay/` içine yazar. 64–67 serileri için tam kaynak anlık görüntülerini denetlemek üzere `python3 -B validate.py --sources DIR` kullanın.
 
 [Çekirdek](https://beforeword.xyz/protocol/tr/core/) · [Kaynaklar](https://beforeword.xyz/protocol/tr/sources/) · [Okuma örnekleri](https://beforeword.xyz/protocol/tr/examples/)

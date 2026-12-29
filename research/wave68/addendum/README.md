@@ -1,4 +1,4 @@
-# Wave 68 · Prompt overlap and ten additional tests
+# Reading instruction 2.6 · Prompt overlap and ten additional tests
 
 [Русский](README.ru.md) · [A01–A10](cases.json) · [Llama](local-0.json) · [Qwen](local-1.json) · [GGUF](models.json) · [Python](replay.py)
 

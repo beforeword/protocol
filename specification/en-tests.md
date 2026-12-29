@@ -14,11 +14,11 @@ A new [run on 15,000 fragments](https://beforeword.xyz/protocol/dataset/) checke
 
 [Core design](https://beforeword.xyz/protocol/core/) · [Download the core and tests](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Download the maps and checks](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Archived results for waves 53–67
+## Archived results for batches 53–67
 
-The table reproduces figures from earlier reports. The Primary column counts inputs that passed each wave’s technical checks. The Tests column gives the results of unit or worker tests. The last two columns cover the earlier `pairs` mode. Exact pairs were checked against the project’s positive labels. False marks were counted on control items. A dash means pair selection was not assessed.
+The table reproduces figures from earlier reports. The Primary column counts inputs that passed each batch’s technical checks. The Tests column gives the results of unit or worker tests. The last two columns cover the earlier `pairs` mode. Exact pairs were checked against the project’s positive labels. False marks were counted on control items. A dash means pair selection was not assessed.
 
-| Wave | Primary | Tests | Exact pairs | False marks |
+| Batch | Primary | Tests | Exact pairs | False marks |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ The table reproduces figures from earlier reports. The Primary column counts inp
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materials, software and criteria changed across waves. The figures do not support a combined success rate or a ranking.
+Materials, software and criteria changed across batches. The figures do not support a combined success rate or a ranking.
 
-## What each wave measured
+## What each batch measured
 
 **53–61.** Checks of the earlier extension covered new and archived inputs, changes in spacing and submission order, substitutions, documents, combined passages and keyboard scenarios. Timing was recorded separately. One passage could appear in several groups. An interface check could pass even if the analysis was flagged as partial.
 
 **53.** The table retains the first result. The initial accessibility check omitted surrounding text. The report describes a follow-up check of 1,172 cases, including all 173 initial flags. The final check recorded 1,000/1,000 primary inputs and 4,608/4,608 cases across nine groups.
 
-**61–63.** The `pairs` mode fell short of the combined target in all three waves. The criteria required at least 95% recall both overall and for implicit links, at least 98% precision and a false-mark rate of at most 2%.
+**61–63.** The `pairs` mode fell short of the combined target in all three batches. The criteria required at least 95% recall both overall and for implicit links, at least 98% precision and a false-mark rate of at most 2%.
 
-**62–63.** In each wave, 28/28 document checks and 84/84 load checks passed. The separate `full` count was zero for both groups. For inputs of 10,000 UTF-16 code units, the 95th percentile of computation time was 314.3 ms in the first wave and 285.3 ms in the second. The target was 200 ms. An additional run in wave 62 stopped after 200 of 250 responses. The next 50 were recorded separately.
+**62–63.** In each batch, 28/28 document checks and 84/84 load checks passed. The separate `full` count was zero for both groups. For inputs of 10,000 UTF-16 code units, the 95th percentile of computation time was 314.3 ms in the first batch and 285.3 ms in the second. The target was 200 ms. An additional run in batch 62 stopped after 200 of 250 responses. The next 50 were recorded separately.
 
-**64–65.** Wave 64 tested UTF-8 maps in Node and Chrome, covering 250,739 cells and the same number of browser ranges. Wave 65 covered 12,000 editing states and 104,000 browser ranges.
+**64–65.** Batch 64 tested UTF-8 maps in Node and Chrome, covering 250,739 cells and the same number of browser ranges. Batch 65 covered 12,000 editing states and 104,000 browser ranges.
 
-**66–67.** Wave 66 tested 5,000 selections and 1,000 restorations in Chrome. Wave 67 used Node and jsdom for 5,000 selections, 3,000 pairs and 9,000 views. A separate set of demonstration tests passed 12/12. A jsdom run cannot establish how an installed Chrome extension performed.
+**66–67.** Batch 66 tested 5,000 selections and 1,000 restorations in Chrome. Batch 67 used Node and jsdom for 5,000 selections, 3,000 pairs and 9,000 views. A separate set of demonstration tests passed 12/12. A jsdom run cannot establish how an installed Chrome extension performed.
 
-For waves 64–67, each of the 1,000 inputs per wave counted once when both reports showed success, the digests matched and the counts matched the batch size. A test could pass by correctly rejecting malformed input.
+For batches 64–67, each of the 1,000 inputs per batch counted once when both reports showed success, the digests matched and the counts matched the batch size. A test could pass by correctly rejecting malformed input.
 
 [Download the 15 reports and combined results](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Run `python3 -B verify.py` to check the figures and rebuild the summary in memory. Use `python3 -B verify.py --sources ARCHIVE_ROOT` to compare it with the original reports. Aggregating results does not rerun the extension.
 

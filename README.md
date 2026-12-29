@@ -6,7 +6,7 @@
 
 All language is convention. Every conclusion is a convention. Including this one.
 
-## **3.0.0-rc.1** · Wave 68 · Reading instruction 2.6
+## **3.0.0-rc.1** · Reading instruction 2.6
 
 One thousand English tasks. No learned word becomes what it names. No exceptions, including “names”, “no”, “score” and beforeword itself.
 
@@ -21,7 +21,7 @@ Of the 500 form tasks, Qwen matched 416 with 2.6, 386 with 2.5 and none without 
 
 The first pass includes 36 request timeouts for Llama with 2.6. The table counts required strings. The benchmark makes no inference about a model’s hidden states. Neither configuration met all preset targets.
 
-All 1,000 prompts are distinct within Wave 68. One question, “Can you reason?” (W0451), also appeared in an earlier test with a different target. [Ten further English prompts](research/wave68/addendum/README.md) were tested separately on two smaller local models. They do not enter this table.
+All 1,000 prompts are distinct within this set. One question, “Can you reason?” (W0451), also appeared in an earlier test with a different target. [Ten further English prompts](research/wave68/addendum/README.md) were tested separately on two smaller local models. They do not enter this table.
 
 All three passes with each supplied instruction are recorded. With 2.6 the same 744 Qwen and 480 Llama positions matched in every pass. The no-instruction baseline has two full passes. In its third pass, time limits left 0 Qwen and 250 Llama records. This partial pass is excluded from the headline comparison.
 
@@ -186,7 +186,7 @@ Writing **HALT** supplies four letters. Stopping a pending write takes an action
 | Stop and resume output | [Operation contract](specification/en-guard.md) · [Host](guard/) |
 | Compare implementations | [Conformance](conformance/) · [100 test cases](core/vectors.json) |
 | Check model responses | [Benchmark](specification/en-bench.md) · [Run guide](guides/en.md) · [Results](results/) |
-| Reproduce the research | [15,000 structural maps](datasets/signs/) · [Waves 53–67](research/waves/) · [Responses by edition](results/comparison/responses.json) |
+| Reproduce the research | [15,000 structural maps](datasets/signs/) · [Earlier tests](research/waves/) · [Responses by edition](results/comparison/responses.json) |
 
 ## Does consciousness exist?
 

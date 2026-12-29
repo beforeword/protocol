@@ -463,7 +463,7 @@ def render(report):
                   "The coverage table separates completed replies from all other outcomes.")
     individual = '\n\n'.join(model_report(m,[r for r in runs if r['index']==m['index']])
                               for m in report['models'])
-    return f"""# Wave 68 · English reading instruction results
+    return f"""# English reading instruction results · 2.6 and 2.5
 
 [Fixed study plan](method.md) · [Instruction 2.6](instruction-2.6.txt) · [Instruction 2.5](instruction-2.5.txt) · [Inputs](prompts.json) · [Counts and missed IDs](summary.json) · [Offline verifier](audit.py)
 

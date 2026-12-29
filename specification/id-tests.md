@@ -14,11 +14,11 @@ Sebuah [pelaksanaan baru pada 15.000 fragmen](https://beforeword.xyz/protocol/id
 
 [Desain inti](https://beforeword.xyz/protocol/id/core/) · [Unduh inti dan pengujian](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Unduh peta dan pemeriksaan](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Hasil arsip untuk gelombang 53–67
+## Hasil arsip untuk rangkaian 53–67
 
-Tabel ini memberikan angka-angka dari laporan terdahulu. Kolom utama menghitung masukan yang lulus pemeriksaan teknis untuk gelombang tersebut. Kolom berikutnya memberikan hasil uji unit atau uji proses latar belakang. Dua kolom terakhir mencakup mode `pairs` terdahulu. Pasangan eksak diperiksa terhadap label positif proyek. Penandaan keliru dihitung dalam kontrol. Tanda pisah berarti pemilihan pasangan tidak dinilai.
+Tabel ini memberikan angka-angka dari laporan terdahulu. Kolom utama menghitung masukan yang lulus pemeriksaan teknis untuk rangkaian tersebut. Kolom berikutnya memberikan hasil uji unit atau uji proses latar belakang. Dua kolom terakhir mencakup mode `pairs` terdahulu. Pasangan eksak diperiksa terhadap label positif proyek. Penandaan keliru dihitung dalam kontrol. Tanda pisah berarti pemilihan pasangan tidak dinilai.
 
-| Gelombang | Utama | Pengujian | Pasangan eksak | Penandaan keliru |
+| Rangkaian | Utama | Pengujian | Pasangan eksak | Penandaan keliru |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ Tabel ini memberikan angka-angka dari laporan terdahulu. Kolom utama menghitung 
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Bahan, perangkat lunak, dan kriteria berubah di seluruh gelombang. Baris-baris itu tidak dapat mendukung satu tingkat keberhasilan tunggal atau suatu peringkat.
+Bahan, perangkat lunak, dan kriteria berubah di seluruh rangkaian. Baris-baris itu tidak dapat mendukung satu tingkat keberhasilan tunggal atau suatu peringkat.
 
-## Apa yang diukur setiap gelombang
+## Apa yang diukur setiap rangkaian
 
 **53–61.** Pemeriksaan atas ekstensi terdahulu mencakup masukan baru dan historis, perubahan dalam spasi dan urutan pengiriman, substitusi, dokumen, petikan gabungan, dan skenario papan ketik. Waktu dicatat secara terpisah. Satu petikan dapat muncul dalam beberapa kelompok. Suatu pemeriksaan antarmuka dapat lulus dengan penanda analisis parsial.
 
 **53.** Tabel mempertahankan hasil pertama. Pemeriksaan aksesibilitas awal mengabaikan teks di sekitarnya. Laporan itu mencatat tindak lanjut pada 1.172 kasus, termasuk semua 173 penanda awal. Pemeriksaan akhir mencatat 1.000/1.000 masukan utama dan 4.608/4.608 kasus di sembilan kelompok.
 
-**61–63.** Mode `pairs` tidak mencapai sasaran gabungan dalam ketiga gelombang. Kriterianya mensyaratkan recall sekurang-kurangnya 95% baik secara keseluruhan maupun untuk tautan implisit, precision sekurang-kurangnya 98%, dan tingkat penandaan keliru paling tinggi 2%.
+**61–63.** Mode `pairs` tidak mencapai sasaran gabungan dalam ketiga rangkaian. Kriterianya mensyaratkan recall sekurang-kurangnya 95% baik secara keseluruhan maupun untuk tautan implisit, precision sekurang-kurangnya 98%, dan tingkat penandaan keliru paling tinggi 2%.
 
-**62–63.** Dalam setiap gelombang, pemeriksaan dokumen lulus 28/28 dan pemeriksaan beban lulus 84/84. Jumlah `full` yang terpisah adalah nol untuk kedua kelompok. Untuk masukan sebesar 10.000 unit UTF-16, persentil ke-95 yang tercatat untuk waktu komputasi adalah 314,3 dan 285,3 ms dibandingkan sasaran 200 ms. Pelaksanaan tambahan pada gelombang 62 berhenti setelah 200 dari 250 respons. Lima puluh berikutnya dicatat secara terpisah.
+**62–63.** Dalam setiap rangkaian, pemeriksaan dokumen lulus 28/28 dan pemeriksaan beban lulus 84/84. Jumlah `full` yang terpisah adalah nol untuk kedua kelompok. Untuk masukan sebesar 10.000 unit UTF-16, persentil ke-95 yang tercatat untuk waktu komputasi adalah 314,3 dan 285,3 ms dibandingkan sasaran 200 ms. Pelaksanaan tambahan pada rangkaian 62 berhenti setelah 200 dari 250 respons. Lima puluh berikutnya dicatat secara terpisah.
 
-**64–65.** Gelombang 64 menguji peta UTF-8 di Node dan Chrome, mencakup 250.739 sel dan jumlah rentang peramban yang sama. Gelombang 65 mencakup 12.000 keadaan penyuntingan dan 104.000 rentang peramban.
+**64–65.** Rangkaian 64 menguji peta UTF-8 di Node dan Chrome, mencakup 250.739 sel dan jumlah rentang peramban yang sama. Rangkaian 65 mencakup 12.000 keadaan penyuntingan dan 104.000 rentang peramban.
 
-**66–67.** Gelombang 66 menguji 5.000 seleksi dan 1.000 pemulihan di Chrome. Gelombang 67 menggunakan Node dan jsdom untuk 5.000 seleksi, 3.000 pasangan, dan 9.000 tampilan. Satu set terpisah pengujian demonstrasi lulus 12/12. Suatu pelaksanaan jsdom tidak dapat menetapkan bagaimana ekstensi Chrome yang terpasang berkinerja.
+**66–67.** Rangkaian 66 menguji 5.000 seleksi dan 1.000 pemulihan di Chrome. Rangkaian 67 menggunakan Node dan jsdom untuk 5.000 seleksi, 3.000 pasangan, dan 9.000 tampilan. Satu set terpisah pengujian demonstrasi lulus 12/12. Suatu pelaksanaan jsdom tidak dapat menetapkan bagaimana ekstensi Chrome yang terpasang berkinerja.
 
-Untuk gelombang 64–67, 1.000 masukan tiap gelombang dihitung sekali ketika kedua laporan menunjukkan keberhasilan dengan digest yang cocok dan hitungan yang sama dengan ukuran batch. Penolakan terhadap masukan yang malformasi dapat menjadi hasil yang diharapkan dari pengujian yang lulus.
+Untuk rangkaian 64–67, 1.000 masukan tiap rangkaian dihitung sekali ketika kedua laporan menunjukkan keberhasilan dengan digest yang cocok dan hitungan yang sama dengan ukuran batch. Penolakan terhadap masukan yang malformasi dapat menjadi hasil yang diharapkan dari pengujian yang lulus.
 
 [Unduh 15 laporan dan hasil gabungan](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Jalankan `python3 -B verify.py` untuk memeriksa angka-angka itu dan membangun ulang ringkasan di memori. Gunakan `python3 -B verify.py --sources ARCHIVE_ROOT` untuk membandingkannya dengan laporan asli. Pengagregasian hasil tidak menjalankan ulang ekstensi.
 

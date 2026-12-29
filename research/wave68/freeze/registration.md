@@ -1,4 +1,4 @@
-# beforeword · Wave 68 study commitments
+# beforeword · Study commitments for reading instruction 2.6
 
 Kirill Shebetov · [beforeword reading protocol](https://beforeword.xyz/protocol/) · [First publication](https://github.com/beforeword/protocol/commit/ed0a7a22f2ea776018f1aafdbd154733caa2d534)
 

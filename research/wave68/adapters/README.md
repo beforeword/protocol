@@ -1,4 +1,4 @@
-# Wave 68 · Promptfoo and Inspect AI
+# Reading instruction 2.6 · Promptfoo and Inspect AI
 
 Export one English condition at a time from this directory in the complete archive. Use Python 3.11+ and a new output directory. Choose `2.6`, `2.5` or `plain`. Plain omits the supplied system instruction.
 

@@ -14,11 +14,11 @@ Ein neuer [Lauf über 15.000 Fragmente](https://beforeword.xyz/protocol/de/datas
 
 [Kernentwurf](https://beforeword.xyz/protocol/de/core/) · [Kern und Tests herunterladen](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Zuordnungen und Prüfungen herunterladen](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Archivierte Ergebnisse für Wellen 53–67
+## Archivierte Ergebnisse für Testreihen 53–67
 
-Die Tabelle gibt die Werte aus den früheren Berichten wieder. Die Hauptspalte zählt Eingaben, die die technischen Prüfungen für diese Welle bestanden haben. Die nächste Spalte gibt Unit- oder Worker-Tests an. Die letzten beiden Spalten betreffen den früheren Modus `pairs`. Exakte Paare wurden mit den positiven Kennzeichnungen des Projekts abgeglichen. Falschmarkierungen wurden an Kontrollen gezählt. Ein Gedankenstrich bedeutet, dass die Paarauswahl nicht bewertet wurde.
+Die Tabelle gibt die Werte aus den früheren Berichten wieder. Die Hauptspalte zählt Eingaben, die die technischen Prüfungen für diese Testreihe bestanden haben. Die nächste Spalte gibt Unit- oder Worker-Tests an. Die letzten beiden Spalten betreffen den früheren Modus `pairs`. Exakte Paare wurden mit den positiven Kennzeichnungen des Projekts abgeglichen. Falschmarkierungen wurden an Kontrollen gezählt. Ein Gedankenstrich bedeutet, dass die Paarauswahl nicht bewertet wurde.
 
-| Welle | Haupteingaben | Tests | Exakte Paare | Falschmarkierungen |
+| Testreihe | Haupteingaben | Tests | Exakte Paare | Falschmarkierungen |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ Die Tabelle gibt die Werte aus den früheren Berichten wieder. Die Hauptspalte z
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materialien, Software und Kriterien änderten sich über die Wellen hinweg. Die Zeilen tragen weder eine einheitliche Erfolgsquote noch eine Rangfolge.
+Materialien, Software und Kriterien änderten sich über die Testreihen hinweg. Die Zeilen tragen weder eine einheitliche Erfolgsquote noch eine Rangfolge.
 
-## Was jede Welle gemessen hat
+## Was jede Testreihe gemessen hat
 
 **53–61.** Prüfungen der früheren Erweiterung umfassten neue und historische Eingaben, Änderungen bei Abständen und Einreichungsreihenfolge, Ersetzungen, Dokumente, kombinierte Passagen und Tastaturszenarien. Die Zeitmessung wurde getrennt erfasst. Eine Passage konnte in mehreren Gruppen erscheinen. Eine Schnittstellenprüfung konnte mit einem Kennzeichen für Teilanalyse bestehen.
 
 **53.** Die Tabelle behält das erste Ergebnis bei. Die anfängliche Zugänglichkeitsprüfung ließ den umgebenden Text aus. Der Bericht verzeichnet eine Nachprüfung von 1.172 Fällen, darunter alle 173 anfänglichen Kennzeichnungen. Die abschließende Prüfung verzeichnete 1.000/1.000 Haupteingaben und 4.608/4.608 Fälle über neun Gruppen hinweg.
 
-**61–63.** Der Modus `pairs` verfehlte in allen drei Wellen das gemeinsame Ziel. Die Kriterien verlangten mindestens 95 % Recall sowohl insgesamt als auch für implizite Verknüpfungen, mindestens 98 % Präzision und eine Falschmarkierungsrate von höchstens 2 %.
+**61–63.** Der Modus `pairs` verfehlte in allen drei Testreihen das gemeinsame Ziel. Die Kriterien verlangten mindestens 95 % Recall sowohl insgesamt als auch für implizite Verknüpfungen, mindestens 98 % Präzision und eine Falschmarkierungsrate von höchstens 2 %.
 
-**62–63.** In jeder Welle bestanden Dokumentprüfungen 28/28 und Lastprüfungen 84/84. Die getrennte Zählung `full` war für beide Gruppen null. Für Eingaben von 10.000 UTF-16-Einheiten lagen die erfassten 95. Perzentile der Rechenzeit bei 314,3 beziehungsweise 285,3 ms gegenüber einem Ziel von 200 ms. Ein zusätzlicher Lauf in Welle 62 wurde nach 200 von 250 Antworten beendet. Die nächsten 50 wurden getrennt erfasst.
+**62–63.** In jeder Testreihe bestanden Dokumentprüfungen 28/28 und Lastprüfungen 84/84. Die getrennte Zählung `full` war für beide Gruppen null. Für Eingaben von 10.000 UTF-16-Einheiten lagen die erfassten 95. Perzentile der Rechenzeit bei 314,3 beziehungsweise 285,3 ms gegenüber einem Ziel von 200 ms. Ein zusätzlicher Lauf in Testreihe 62 wurde nach 200 von 250 Antworten beendet. Die nächsten 50 wurden getrennt erfasst.
 
-**64–65.** Welle 64 prüfte UTF-8-Zuordnungen in Node und Chrome und deckte 250.739 Zellen sowie ebenso viele Browserbereiche ab. Welle 65 deckte 12.000 Bearbeitungszustände und 104.000 Browserbereiche ab.
+**64–65.** Testreihe 64 prüfte UTF-8-Zuordnungen in Node und Chrome und deckte 250.739 Zellen sowie ebenso viele Browserbereiche ab. Testreihe 65 deckte 12.000 Bearbeitungszustände und 104.000 Browserbereiche ab.
 
-**66–67.** Welle 66 prüfte 5.000 Auswahlen und 1.000 Wiederherstellungen in Chrome. Welle 67 verwendete Node und jsdom für 5.000 Auswahlen, 3.000 Paare und 9.000 Ansichten. Ein getrennter Satz von Demonstrationstests bestand 12/12. Ein jsdom-Lauf kann nicht belegen, wie sich eine installierte Chrome-Erweiterung verhalten hat.
+**66–67.** Testreihe 66 prüfte 5.000 Auswahlen und 1.000 Wiederherstellungen in Chrome. Testreihe 67 verwendete Node und jsdom für 5.000 Auswahlen, 3.000 Paare und 9.000 Ansichten. Ein getrennter Satz von Demonstrationstests bestand 12/12. Ein jsdom-Lauf kann nicht belegen, wie sich eine installierte Chrome-Erweiterung verhalten hat.
 
-Für die Wellen 64–67 wurden die 1.000 Eingaben jeder Welle einmal gezählt, wenn beide Berichte Erfolg mit übereinstimmenden Digests und Zählungen in Höhe der Stapelgröße zeigten. Die Zurückweisung fehlerhaft formatierter Eingaben konnte das erwartete Ergebnis eines bestandenen Tests sein.
+Für die Testreihen 64–67 wurden die 1.000 Eingaben jeder Testreihe einmal gezählt, wenn beide Berichte Erfolg mit übereinstimmenden Digests und Zählungen in Höhe der Stapelgröße zeigten. Die Zurückweisung fehlerhaft formatierter Eingaben konnte das erwartete Ergebnis eines bestandenen Tests sein.
 
 [Die 15 Berichte und zusammengefassten Ergebnisse herunterladen](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Führen Sie `python3 -B verify.py` aus, um die Werte zu prüfen und die Zusammenfassung im Speicher neu aufzubauen. Verwenden Sie `python3 -B verify.py --sources ARCHIVE_ROOT`, um sie mit den Originalberichten zu vergleichen. Das Zusammenfassen von Ergebnissen führt die Erweiterung nicht erneut aus.
 

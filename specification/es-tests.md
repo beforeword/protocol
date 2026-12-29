@@ -14,11 +14,11 @@ Una nueva [ejecución sobre 15.000 fragmentos](https://beforeword.xyz/protocol/e
 
 [Diseño del núcleo](https://beforeword.xyz/protocol/es/core/) · [Descargar el núcleo y las pruebas](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Descargar los mapas y las comprobaciones](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Resultados archivados de las olas 53–67
+## Resultados archivados de las series 53–67
 
-La tabla ofrece las cifras de los informes anteriores. La columna principal cuenta las entradas que superaron las comprobaciones técnicas de esa ola. La columna siguiente recoge las pruebas unitarias o de trabajador. Las dos últimas columnas cubren el modo `pairs` anterior. Los pares exactos se comprobaron frente a las etiquetas positivas del proyecto. Las marcas falsas se contaron en controles. Un guion significa que no se evaluó la selección de pares.
+La tabla ofrece las cifras de los informes anteriores. La columna principal cuenta las entradas que superaron las comprobaciones técnicas de esa serie. La columna siguiente recoge las pruebas unitarias o de trabajador. Las dos últimas columnas cubren el modo `pairs` anterior. Los pares exactos se comprobaron frente a las etiquetas positivas del proyecto. Las marcas falsas se contaron en controles. Un guion significa que no se evaluó la selección de pares.
 
-| Ola | Principal | Pruebas | Pares exactos | Marcas falsas |
+| Serie | Principal | Pruebas | Pares exactos | Marcas falsas |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ La tabla ofrece las cifras de los informes anteriores. La columna principal cuen
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Los materiales, el software y los criterios cambiaron entre olas. Las filas no permiten sostener una única tasa de éxito ni una clasificación.
+Los materiales, el software y los criterios cambiaron entre series. Las filas no permiten sostener una única tasa de éxito ni una clasificación.
 
-## Qué midió cada ola
+## Qué midió cada serie
 
 **53–61.** Las comprobaciones de la extensión anterior cubrieron entradas nuevas e históricas, cambios en el espaciado y en el orden de envío, sustituciones, documentos, pasajes combinados y escenarios de teclado. El tiempo se registró por separado. Un pasaje podía aparecer en varios grupos. Una comprobación de interfaz podía aprobar con una marca de análisis parcial.
 
 **53.** La tabla conserva el primer resultado. La comprobación inicial de accesibilidad omitió el texto circundante. El informe registra un seguimiento sobre 1.172 casos, incluidas las 173 marcas iniciales. La comprobación final registró 1.000/1.000 entradas principales y 4.608/4.608 casos en nueve grupos.
 
-**61–63.** El modo `pairs` no alcanzó el objetivo conjunto en ninguna de las tres olas. Los criterios exigían al menos un 95 % de exhaustividad tanto en conjunto como para los enlaces implícitos, al menos un 98 % de precisión y una tasa de marcas falsas de como máximo el 2 %.
+**61–63.** El modo `pairs` no alcanzó el objetivo conjunto en ninguna de las tres series. Los criterios exigían al menos un 95 % de exhaustividad tanto en conjunto como para los enlaces implícitos, al menos un 98 % de precisión y una tasa de marcas falsas de como máximo el 2 %.
 
-**62–63.** En cada ola, las comprobaciones de documentos aprobaron 28/28 y las comprobaciones de carga aprobaron 84/84. El recuento separado de `full` fue cero para ambos grupos. Para entradas de 10.000 unidades UTF-16, los percentiles 95 registrados del tiempo de cálculo fueron de 314,3 y 285,3 ms frente a un objetivo de 200 ms. Una ejecución adicional en la ola 62 se detuvo tras 200 de 250 respuestas. Las 50 siguientes se registraron por separado.
+**62–63.** En cada serie, las comprobaciones de documentos aprobaron 28/28 y las comprobaciones de carga aprobaron 84/84. El recuento separado de `full` fue cero para ambos grupos. Para entradas de 10.000 unidades UTF-16, los percentiles 95 registrados del tiempo de cálculo fueron de 314,3 y 285,3 ms frente a un objetivo de 200 ms. Una ejecución adicional en la serie 62 se detuvo tras 200 de 250 respuestas. Las 50 siguientes se registraron por separado.
 
-**64–65.** La ola 64 probó mapas UTF-8 en Node y Chrome, cubriendo 250.739 celdas y el mismo número de intervalos del navegador. La ola 65 cubrió 12.000 estados de edición y 104.000 intervalos del navegador.
+**64–65.** La serie 64 probó mapas UTF-8 en Node y Chrome, cubriendo 250.739 celdas y el mismo número de intervalos del navegador. La serie 65 cubrió 12.000 estados de edición y 104.000 intervalos del navegador.
 
-**66–67.** La ola 66 probó 5.000 selecciones y 1.000 restauraciones en Chrome. La ola 67 usó Node y jsdom para 5.000 selecciones, 3.000 pares y 9.000 vistas. Un conjunto separado de pruebas de demostración aprobó 12/12. Una ejecución con jsdom no puede establecer cómo funcionó una extensión de Chrome instalada.
+**66–67.** La serie 66 probó 5.000 selecciones y 1.000 restauraciones en Chrome. La serie 67 usó Node y jsdom para 5.000 selecciones, 3.000 pares y 9.000 vistas. Un conjunto separado de pruebas de demostración aprobó 12/12. Una ejecución con jsdom no puede establecer cómo funcionó una extensión de Chrome instalada.
 
-Para las olas 64–67, las 1.000 entradas de cada ola se contaron una vez cuando ambos informes mostraban éxito con resúmenes criptográficos coincidentes y recuentos iguales al tamaño del lote. Rechazar una entrada malformada podía ser el resultado esperado de una prueba aprobada.
+Para las series 64–67, las 1.000 entradas de cada serie se contaron una vez cuando ambos informes mostraban éxito con resúmenes criptográficos coincidentes y recuentos iguales al tamaño del lote. Rechazar una entrada malformada podía ser el resultado esperado de una prueba aprobada.
 
 [Descargar los 15 informes y los resultados combinados](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Ejecute `python3 -B verify.py` para comprobar las cifras y reconstruir el resumen en memoria. Use `python3 -B verify.py --sources ARCHIVE_ROOT` para compararlo con los informes originales. La agregación de resultados no vuelve a ejecutar la extensión.
 

@@ -13,7 +13,7 @@ Písmena lze spočítat. I slova „písmena“, „lze“ a „spočítat“ js
 
 ## Pokrytí
 
-Každá z 15 vývojových vln od 53 do 67 použila 1 000 fragmentů. Každá vlna zahrnovala 496 anglických fragmentů a 36 v každém z 14 dalších jazykových prostředí. To dává 7 440 anglických fragmentů a 540 pro každé další jazykové prostředí. Portugalština a čínština mají každá 2 označení jazykového prostředí.
+Každá z 15 testovacích sad od 53 do 67 použila 1 000 fragmentů. Každá sada zahrnovala 496 anglických fragmentů a 36 v každém z 14 dalších jazykových prostředí. To dává 7 440 anglických fragmentů a 540 pro každé další jazykové prostředí. Portugalština a čínština mají každá 2 označení jazykového prostředí.
 
 | Měřítko | Počet |
 | --- | ---: |
@@ -28,7 +28,7 @@ Všech 15 000 původních řetězců mělo odlišné otisky SHA-256. Několik fr
 
 ## Dva záznamy pro každý fragment
 
-V obou souborech označují `wave` a `index` řádek. Index běží v každé vlně od 0 do 999.
+V obou souborech označují `wave` a `index` řádek. Index běží v každé sadě od 0 do 999.
 
 **Index** v `fragments.jsonl` uvádí jazykové prostředí, URL, oddíl, délky a digest přesného řetězce UTF-8. U vln 53–63 byly text a jazykové prostředí 11 000 vstupů zkontrolovány podle archivovaných záznamů. Lokátory určují odstavce a tam, kde jsou k dispozici, i věty. U vln 64–67 byly zkontrolovány otisky souborů 1 067 úplných snímků a všech 4 000 bajtových úseků. Počáteční pozice se započítává a koncová ne.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-Poslední příkaz znovu sestaví všechny 3 podoby záznamu, zkontroluje hranice, obnovení bajtů a permutaci a zapíše výsledky do `replay/`. Chcete-li zkontrolovat úplné snímky zdrojů pro vlny 64–67, použijte `python3 -B validate.py --sources DIR`.
+Poslední příkaz znovu sestaví všechny 3 podoby záznamu, zkontroluje hranice, obnovení bajtů a permutaci a zapíše výsledky do `replay/`. Chcete-li zkontrolovat úplné snímky zdrojů pro sady 64–67, použijte `python3 -B validate.py --sources DIR`.
 
 [Jádro](https://beforeword.xyz/protocol/cs/core/) · [Zdroje](https://beforeword.xyz/protocol/cs/sources/) · [Příklady čtení](https://beforeword.xyz/protocol/cs/examples/)

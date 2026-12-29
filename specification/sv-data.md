@@ -13,7 +13,7 @@ Vi kan räkna bokstäverna. ”Vi”, ”kan”, ”räkna” och ”bokstävern
 
 ## Täckning
 
-Var och en av de 15 utvecklingsvågorna från 53 till 67 använde 1 000 fragment. Varje våg innehöll 496 engelska fragment och 36 i var och en av 14 andra språkversioner. Det ger 7 440 engelska fragment och 540 per annan språkversion. Portugisiska och kinesiska har vardera två språkversionsetiketter.
+Var och en av de 15 testomgångarna från 53 till 67 använde 1 000 fragment. Varje omgång innehöll 496 engelska fragment och 36 i var och en av 14 andra språkversioner. Det ger 7 440 engelska fragment och 540 per annan språkversion. Portugisiska och kinesiska har vardera två språkversionsetiketter.
 
 | Mått | Antal |
 | --- | ---: |
@@ -28,9 +28,9 @@ Alla 15 000 ursprungliga strängar hade olika SHA-256-digest. Flera fragment k
 
 ## Två poster för varje fragment
 
-I båda filerna identifierar `wave` och `index` raden. Indexet löper från 0 till 999 i varje våg.
+I båda filerna identifierar `wave` och `index` raden. Indexet löper från 0 till 999 i varje omgång.
 
-**Indexet** i `fragments.jsonl` anger språkversion, URL, avsnitt, längder och digest för den exakta UTF-8-strängen. För vågorna 53–63 kontrollerades texten och språkversionen för 11 000 indata mot arkiverade poster. Lokatorer identifierar stycken och, där de finns, meningar. För vågorna 64–67 kontrollerades fildigesten för 1 067 fullständiga ögonblicksbilder och samtliga 4 000 bytespann. Startpositionen är inklusive och slutet är exklusive.
+**Indexet** i `fragments.jsonl` anger språkversion, URL, avsnitt, längder och digest för den exakta UTF-8-strängen. För omgångorna 53–63 kontrollerades texten och språkversionen för 11 000 indata mot arkiverade poster. Lokatorer identifierar stycken och, där de finns, meningar. För omgångorna 64–67 kontrollerades fildigesten för 1 067 fullständiga ögonblicksbilder och samtliga 4 000 bytespann. Startpositionen är inklusive och slutet är exklusive.
 
 **Kartorna** i `signs.jsonl` anger bytebredden vid varje position, frekvensen för varje kodpunkt och digesten för sekvenserna i framåtriktad och omvänd ordning. I den nya körningen bevarade omvänd kodpunktsordning antalen och ändrade digesten i samtliga 15 000 fall. En andra omvändning återställde den ursprungliga ordningen. Att vända kodpunktsordningen kan dela ett visat tecken.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-Det sista kommandot bygger om alla tre postformerna, kontrollerar gränser, byteåterställning och permutation och skriver resultat till `replay/`. För att kontrollera fullständiga källögonblicksbilder för vågorna 64–67 använder du `python3 -B validate.py --sources DIR`.
+Det sista kommandot bygger om alla tre postformerna, kontrollerar gränser, byteåterställning och permutation och skriver resultat till `replay/`. För att kontrollera fullständiga källögonblicksbilder för omgångorna 64–67 använder du `python3 -B validate.py --sources DIR`.
 
 [Kärna](https://beforeword.xyz/protocol/sv/core/) · [Källor](https://beforeword.xyz/protocol/sv/sources/) · [Läsexempel](https://beforeword.xyz/protocol/sv/examples/)

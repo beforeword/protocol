@@ -1,6 +1,6 @@
 # beforeword · UTF-8 records and reversible edits
 
-Developer kit for the Wave 64 record module and Wave 65 transformations, version 1.0.0-rc.1, MIT. [Быстрый старт на русском](QUICKSTART.ru.md)
+Developer kit for the record and transformation modules, version 1.0.0-rc.1, MIT. [Быстрый старт на русском](QUICKSTART.ru.md)
 
 Keep the input bytes, choose scalar ranges explicitly and render an edited copy. The two wire formats are `beforeword/1.0` and `beforeword/transform/1.0`. A map records the supplied sequence. Its flags (`RECORD_ONLY`, `NONE` and `finalMeaningAllowed: false`) give no verdict on the content or its author.
 
@@ -23,7 +23,7 @@ The checker reads [vectors.json](vectors.json) and exits with a nonzero status o
 | Reversible scenarios | 7 | 48 states including the initial views, 560 boundary queries across source and view |
 | Other failures | 28 | Error class, code, applicable offsets, unchanged session after rejection |
 
-For the five original test files use Node.js 20 or later. They use `toReversed` and global Web Crypto. The command also compares the Wave 64 source, JavaScript and declarations against the integrated copies. It then runs 91 original tests, including exhaustive scalar coverage and seeded histories. Some inputs overlap the quick checks. The two totals describe separate runs.
+For the five original test files use Node.js 20 or later. They use `toReversed` and global Web Crypto. The command also compares the original record module source, JavaScript and declarations against the integrated copies. It then runs 91 original tests, including exhaustive scalar coverage and seeded histories. Some inputs overlap the quick checks. The two totals describe separate runs.
 
 ```sh
 node check.mjs --full
@@ -31,7 +31,7 @@ node check.mjs --full
 
 ## Use the modules
 
-Keep both JavaScript files together in an ES module package. `dist/index.js` exposes both APIs. `dist/record.js` can run on its own. TypeScript declarations sit beside the modules. The package also exports `beforeword-transform` and `beforeword-transform/record` for package-based imports. The browser examples open directly from `examples/Beforeword-Transform-Wave65.html` and `wave64/examples/Beforeword-Core-Wave64.html`.
+Keep both JavaScript files together in an ES module package. `dist/index.js` exposes both APIs. `dist/record.js` can run on its own. TypeScript declarations sit beside the modules. The package also exports `beforeword-transform` and `beforeword-transform/record` for package-based imports. Open the [transformation example](examples/Beforeword-Transform-Wave65.html) or [record example](wave64/examples/Beforeword-Core-Wave64.html) directly in a browser.
 
 Save the following as `demo.mjs` in the extracted directory and run `node demo.mjs`.
 
@@ -66,13 +66,13 @@ Use `hide` or `slot` for nonempty ranges, `replace` with a nonempty value, and `
 
 | File | Role |
 | --- | --- |
-| [Wave 64 contract](wave64/docs/protocol.md) and [JSON Schema](wave64/docs/schema.json) | Record shapes, coordinate invariants, error codes, exact serialization |
-| [Wave 65 contract](docs/protocol.md) | Edits, history, ambiguous boundaries and projection |
+| [Record contract](wave64/docs/protocol.md) and [JSON Schema](wave64/docs/schema.json) | Record shapes, coordinate invariants, error codes, exact serialization |
+| [Transformation contract](docs/protocol.md) | Edits, history, ambiguous boundaries and projection |
 | [Fixture guide](conformance/README.md) | Data layout and instructions for checking another implementation |
 | `src/` and `dist/` | TypeScript and compiled ES modules |
-| `test/` and `wave64/test/` | Original suites, optional corpus, browser and performance tools |
-| `reference/` and `wave64/reference/` | Independent Python computations with their original notes |
-| [Wave 65 notes](WAVE65.md) and [Wave 64 notes](wave64/README.md) | Original Russian documentation. References to separate npm archives describe those earlier distributions. |
+| `test/` and [record tests](wave64/test/) | Original suites, optional corpus, browser and performance tools |
+| `reference/` and [record reference](wave64/reference/) | Independent Python computations with their original notes |
+| [Transformation notes](WAVE65.md) and [Record notes](wave64/README.md) | Original Russian documentation. References to separate npm archives describe those earlier distributions. |
 
 The optional reference checks use only the Python standard library. Use Python 3.12. The last command recomputes each fixture and compares the UTF-8 file byte for byte. It leaves the file unchanged.
 

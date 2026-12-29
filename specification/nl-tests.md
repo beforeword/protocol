@@ -14,9 +14,9 @@ Een nieuwe [run op 15.000 fragmenten](https://beforeword.xyz/protocol/nl/dataset
 
 [Kernontwerp](https://beforeword.xyz/protocol/nl/core/) · [Download de kern en tests](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Download de toewijzingen en controles](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Gearchiveerde resultaten voor golven 53–67
+## Gearchiveerde resultaten voor rondes 53–67
 
-De tabel geeft de cijfers uit de eerdere rapporten. De primaire kolom telt invoeren die de technische controles voor die golf doorstonden. De volgende kolom geeft unit- of workertests. De laatste twee kolommen betreffen de eerdere modus `pairs`. Exacte paren zijn getoetst aan de positieve labels van het project. Valse markeringen zijn geteld op controles. Een streepje betekent dat de paarselectie niet is beoordeeld.
+De tabel geeft de cijfers uit de eerdere rapporten. De primaire kolom telt invoeren die de technische controles voor die ronde doorstonden. De volgende kolom geeft unit- of workertests. De laatste twee kolommen betreffen de eerdere modus `pairs`. Exacte paren zijn getoetst aan de positieve labels van het project. Valse markeringen zijn geteld op controles. Een streepje betekent dat de paarselectie niet is beoordeeld.
 
 | Ronde | Hoofdcontrole | Tests | Exacte paren | Onterechte markeringen |
 | --- | ---: | ---: | ---: | ---: |
@@ -36,23 +36,23 @@ De tabel geeft de cijfers uit de eerdere rapporten. De primaire kolom telt invoe
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materialen, software en criteria veranderden tussen de golven. De rijen kunnen geen enkelvoudig slagingspercentage of een rangschikking ondersteunen.
+Materialen, software en criteria veranderden tussen de rondes. De rijen kunnen geen enkelvoudig slagingspercentage of een rangschikking ondersteunen.
 
-## Wat elke golf mat
+## Wat elke ronde mat
 
 **53–61.** Controles van de eerdere extensie bestreken nieuwe en historische invoeren, veranderingen in spatiëring en inzendvolgorde, substituties, documenten, gecombineerde passages en toetsenbordscenario’s. Timing werd afzonderlijk vastgelegd. Eén passage kon in meerdere groepen voorkomen. Een interfacecontrole kon slagen met een markering voor gedeeltelijke analyse.
 
 **53.** De tabel behoudt het eerste resultaat. De eerste toegankelijkheidscontrole liet omringende tekst weg. Het rapport vermeldt een vervolgmeting op 1.172 gevallen, waaronder alle 173 eerste markeringen. De eindcontrole noteerde 1.000/1.000 primaire invoeren en 4.608/4.608 gevallen over negen groepen.
 
-**61–63.** De modus `pairs` miste het gezamenlijke doel in alle drie de golven. De criteria vereisten ten minste 95% recall, zowel in totaal als voor impliciete koppelingen, ten minste 98% precisie en een vals-markeringspercentage van hoogstens 2%.
+**61–63.** De modus `pairs` miste het gezamenlijke doel in alle drie de rondes. De criteria vereisten ten minste 95% recall, zowel in totaal als voor impliciete koppelingen, ten minste 98% precisie en een vals-markeringspercentage van hoogstens 2%.
 
-**62–63.** In elke golf slaagden documentcontroles met 28/28 en belastingcontroles met 84/84. De afzonderlijke telling `full` was nul voor beide groepen. Voor invoeren van 10.000 UTF-16-eenheden waren de vastgelegde 95e percentielen voor rekentijd 314.3 en 285.3 ms tegenover een doel van 200 ms. Een extra run in golf 62 stopte na 200 van 250 antwoorden. De volgende 50 zijn afzonderlijk vastgelegd.
+**62–63.** In elke ronde slaagden documentcontroles met 28/28 en belastingcontroles met 84/84. De afzonderlijke telling `full` was nul voor beide groepen. Voor invoeren van 10.000 UTF-16-eenheden waren de vastgelegde 95e percentielen voor rekentijd 314.3 en 285.3 ms tegenover een doel van 200 ms. Een extra run in ronde 62 stopte na 200 van 250 antwoorden. De volgende 50 zijn afzonderlijk vastgelegd.
 
-**64–65.** Golf 64 testte UTF-8-toewijzingen in Node en Chrome, met dekking van 250.739 cellen en evenzoveel browserbereiken. Golf 65 bestreek 12.000 bewerkingstoestanden en 104.000 browserbereiken.
+**64–65.** Ronde 64 testte UTF-8-toewijzingen in Node en Chrome, met dekking van 250.739 cellen en evenzoveel browserbereiken. Ronde 65 bestreek 12.000 bewerkingstoestanden en 104.000 browserbereiken.
 
-**66–67.** Golf 66 testte 5.000 selecties en 1.000 herstelacties in Chrome. Golf 67 gebruikte Node en jsdom voor 5.000 selecties, 3.000 paren en 9.000 weergaven. Een afzonderlijke reeks demonstratietests slaagde met 12/12. Een jsdom-run kan niet vaststellen hoe een geïnstalleerde Chrome-extensie presteerde.
+**66–67.** Ronde 66 testte 5.000 selecties en 1.000 herstelacties in Chrome. Ronde 67 gebruikte Node en jsdom voor 5.000 selecties, 3.000 paren en 9.000 weergaven. Een afzonderlijke reeks demonstratietests slaagde met 12/12. Een jsdom-run kan niet vaststellen hoe een geïnstalleerde Chrome-extensie presteerde.
 
-Voor golven 64–67 telden de 1.000 invoeren van elke golf één keer mee wanneer beide rapporten succes toonden met overeenkomende digests en aantallen gelijk aan de batchgrootte. Het afwijzen van misvormde invoer kon het verwachte resultaat zijn van een geslaagde test.
+Voor rondes 64–67 telden de 1.000 invoeren van elke ronde één keer mee wanneer beide rapporten succes toonden met overeenkomende digests en aantallen gelijk aan de batchgrootte. Het afwijzen van misvormde invoer kon het verwachte resultaat zijn van een geslaagde test.
 
 [Download de 15 rapporten en gecombineerde resultaten](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Voer `python3 -B verify.py` uit om de cijfers te controleren en de samenvatting in het geheugen opnieuw op te bouwen. Gebruik `python3 -B verify.py --sources ARCHIVE_ROOT` om die met de oorspronkelijke rapporten te vergelijken. Het aggregeren van resultaten voert de extensie niet opnieuw uit.
 

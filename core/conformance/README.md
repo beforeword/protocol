@@ -36,6 +36,6 @@ Compare the error class and code. Record errors include an offset or `null`. Inv
 
 ## How the expected results are made
 
-[reference.py](reference.py) uses the supplied Wave 64 Python decoder and Wave 65 Python projection code. It checks the original 65 record fixtures, uses explicit active edits and expected text for each scenario, and derives the transaction list by comparing successive active sets. It enumerates boundary contributions and checks a twelve-state scenario against the original timeline. Additional error cases specify the expected class, code and offset directly.
+[reference.py](reference.py) uses the supplied Python decoder and projection code. It checks the original 65 record fixtures, uses explicit active edits and expected text for each scenario, and derives the transaction list by comparing successive active sets. It enumerates boundary contributions and checks a twelve-state scenario against the original timeline. Additional error cases specify the expected class, code and offset directly.
 
 Run `python3 -B conformance/reference.py` from the kit root to check the fixture bytes with Python 3.12. Only `--write` replaces the file. The Node runner reads fixed expectations and never regenerates them. This checks the cases in this kit and does not certify another implementation.

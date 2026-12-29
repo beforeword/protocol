@@ -13,7 +13,7 @@ We kunnen de letters tellen. Ook “we”, “kunnen”, “de”, “letters”
 
 ## Dekking
 
-Elk van de 15 ontwikkelgolven van 53 tot en met 67 gebruikte 1.000 fragmenten. Elke golf omvatte 496 Engelse fragmenten en 36 in elk van 14 andere locales. Dat geeft 7.440 Engelse fragmenten en 540 per andere locale. Portugees en Chinees hebben elk twee localelabels.
+Elk van de 15 testrondes van 53 tot en met 67 gebruikte 1.000 fragmenten. Elke ronde omvatte 496 Engelse fragmenten en 36 in elk van 14 andere locales. Dat geeft 7.440 Engelse fragmenten en 540 per andere locale. Portugees en Chinees hebben elk twee localelabels.
 
 | Maatstaf | Aantal |
 | --- | ---: |
@@ -28,9 +28,9 @@ Alle 15.000 oorspronkelijke tekenreeksen hadden verschillende SHA-256-digests. M
 
 ## Twee records voor elk fragment
 
-In beide bestanden identificeren `wave` en `index` de rij. De index loopt van 0 tot 999 in elke golf.
+In beide bestanden identificeren `wave` en `index` de rij. De index loopt van 0 tot 999 in elke ronde.
 
-**De index** in `fragments.jsonl` geeft de landinstelling, URL, sectie, lengtes en digest van de exacte UTF-8-tekenreeks. Voor golven 53–63 zijn de tekst en locale van 11.000 invoerrecords gecontroleerd aan de hand van gearchiveerde records. Locators identificeren alinea’s en, waar beschikbaar, zinnen. Voor golven 64–67 zijn de bestandsdigests van 1.067 volledige snapshots en alle 4.000 bytebereiken gecontroleerd. De beginpositie is inclusief en de eindpositie exclusief.
+**De index** in `fragments.jsonl` geeft de landinstelling, URL, sectie, lengtes en digest van de exacte UTF-8-tekenreeks. Voor rondes 53–63 zijn de tekst en locale van 11.000 invoerrecords gecontroleerd aan de hand van gearchiveerde records. Locators identificeren alinea’s en, waar beschikbaar, zinnen. Voor rondes 64–67 zijn de bestandsdigests van 1.067 volledige snapshots en alle 4.000 bytebereiken gecontroleerd. De beginpositie is inclusief en de eindpositie exclusief.
 
 **De kaarten** in `signs.jsonl` geven de bytebreedte op elke positie, de frequentie van elk codepunt en de digests van de voorwaartse en omgekeerde reeksen. In de nieuwe run behield het omkeren van de codepuntvolgorde de aantallen en veranderde het de digest in alle 15.000 gevallen. Een tweede omkering herstelde de oorspronkelijke volgorde. Het omkeren van codepunten kan een weergegeven teken opsplitsen.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-De laatste opdracht bouwt alle drie recordvormen opnieuw op, controleert grenzen, byteherstel en permutatie, en schrijft resultaten naar `replay/`. Gebruik `python3 -B validate.py --sources DIR` om volledige bronmomentopnamen voor golven 64–67 te controleren.
+De laatste opdracht bouwt alle drie recordvormen opnieuw op, controleert grenzen, byteherstel en permutatie, en schrijft resultaten naar `replay/`. Gebruik `python3 -B validate.py --sources DIR` om volledige bronmomentopnamen voor rondes 64–67 te controleren.
 
 [Kern](https://beforeword.xyz/protocol/nl/core/) · [Bronnen](https://beforeword.xyz/protocol/nl/sources/) · [Leesvoorbeelden](https://beforeword.xyz/protocol/nl/examples/)

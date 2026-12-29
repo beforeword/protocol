@@ -14,11 +14,11 @@ Nowy [przebieg na 15 000 fragmentach](https://beforeword.xyz/protocol/pl/datas
 
 [Główny projekt](https://beforeword.xyz/protocol/pl/core/) · [Pobierz rdzeń i testy](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Pobierz mapy i kontrole](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Zarchiwizowane wyniki dla fal 53–67
+## Zarchiwizowane wyniki dla serii 53–67
 
-Tabela podaje wartości z wcześniejszych raportów. Główna kolumna liczy dane wejściowe, które przeszły kontrole techniczne dla danej fali. Następna kolumna podaje testy jednostkowe lub testy wykonawcy. Ostatnie dwie kolumny obejmują wcześniejszy tryb `pairs`. Dokładne pary sprawdzano względem pozytywnych oznaczeń projektu. Fałszywe oznaczenia liczono na kontrolach. Myślnik oznacza, że doboru par nie oceniano.
+Tabela podaje wartości z wcześniejszych raportów. Główna kolumna liczy dane wejściowe, które przeszły kontrole techniczne dla danej serii. Następna kolumna podaje testy jednostkowe lub testy wykonawcy. Ostatnie dwie kolumny obejmują wcześniejszy tryb `pairs`. Dokładne pary sprawdzano względem pozytywnych oznaczeń projektu. Fałszywe oznaczenia liczono na kontrolach. Myślnik oznacza, że doboru par nie oceniano.
 
-| Fala | Główne | Testy | Dokładne pary | Fałszywe oznaczenia |
+| Seria | Główne | Testy | Dokładne pary | Fałszywe oznaczenia |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ Tabela podaje wartości z wcześniejszych raportów. Główna kolumna liczy dane
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materiały, oprogramowanie i kryteria zmieniały się między falami. Wiersze nie mogą stanowić podstawy dla jednego wskaźnika powodzenia ani rankingu.
+Materiały, oprogramowanie i kryteria zmieniały się między seriami. Wiersze nie mogą stanowić podstawy dla jednego wskaźnika powodzenia ani rankingu.
 
-## Co mierzyła każda fala
+## Co mierzyła każda seria
 
 **53–61.** Kontrole wcześniejszego rozszerzenia obejmowały nowe i historyczne dane wejściowe, zmiany odstępów i kolejności zgłoszeń, podstawienia, dokumenty, łączone fragmenty i scenariusze klawiaturowe. Czas mierzono osobno. Jeden fragment mógł pojawić się w kilku grupach. Kontrola interfejsu mogła przejść z flagą analizy częściowej.
 
 **53.** Tabela zachowuje pierwszy wynik. Początkowa kontrola dostępności pomijała otaczający tekst. Raport odnotowuje kontrolę uzupełniającą na 1 172 przypadkach, w tym wszystkich 173 początkowych flagach. Końcowa kontrola odnotowała 1 000/1 000 głównych danych wejściowych i 4 608/4 608 przypadków w dziewięciu grupach.
 
-**61–63.** Tryb `pairs` nie osiągnął wspólnego celu we wszystkich trzech falach. Kryteria wymagały co najmniej 95% czułości zarówno ogółem, jak i dla powiązań ukrytych, co najmniej 98% precyzji oraz odsetka fałszywych oznaczeń nie większego niż 2%.
+**61–63.** Tryb `pairs` nie osiągnął wspólnego celu we wszystkich trzech seriach. Kryteria wymagały co najmniej 95% czułości zarówno ogółem, jak i dla powiązań ukrytych, co najmniej 98% precyzji oraz odsetka fałszywych oznaczeń nie większego niż 2%.
 
-**62–63.** W każdej fali kontrole dokumentów przeszły 28/28, a kontrole obciążenia 84/84. Osobny licznik `full` wynosił zero dla obu grup. Dla danych wejściowych o długości 10 000 jednostek UTF-16 odnotowane 95. percentyle czasów obliczeń wyniosły 314.3 i 285.3 ms wobec celu 200 ms. Dodatkowy przebieg w fali 62 zatrzymał się po 200 z 250 odpowiedzi. Kolejne 50 odnotowano osobno.
+**62–63.** W każdej serii kontrole dokumentów przeszły 28/28, a kontrole obciążenia 84/84. Osobny licznik `full` wynosił zero dla obu grup. Dla danych wejściowych o długości 10 000 jednostek UTF-16 odnotowane 95. percentyle czasów obliczeń wyniosły 314.3 i 285.3 ms wobec celu 200 ms. Dodatkowy przebieg w serii 62 zatrzymał się po 200 z 250 odpowiedzi. Kolejne 50 odnotowano osobno.
 
-**64–65.** Fala 64 testowała mapy UTF-8 w Node i Chrome, obejmując 250 739 komórek i tyle samo zakresów przeglądarki. Fala 65 objęła 12 000 stanów edycji i 104 000 zakresów przeglądarki.
+**64–65.** Seria 64 testowała mapy UTF-8 w Node i Chrome, obejmując 250 739 komórek i tyle samo zakresów przeglądarki. Seria 65 objęła 12 000 stanów edycji i 104 000 zakresów przeglądarki.
 
-**66–67.** Fala 66 testowała 5 000 zaznaczeń i 1 000 odtworzeń w Chrome. Fala 67 używała Node i jsdom do 5 000 zaznaczeń, 3 000 par i 9 000 widoków. Osobny zestaw testów demonstracyjnych przeszedł 12/12. Przebieg w jsdom nie może ustalić, jak działało zainstalowane rozszerzenie do Chrome.
+**66–67.** Seria 66 testowała 5 000 zaznaczeń i 1 000 odtworzeń w Chrome. Seria 67 używała Node i jsdom do 5 000 zaznaczeń, 3 000 par i 9 000 widoków. Osobny zestaw testów demonstracyjnych przeszedł 12/12. Przebieg w jsdom nie może ustalić, jak działało zainstalowane rozszerzenie do Chrome.
 
-Dla fal 64–67 każde 1 000 danych wejściowych danej fali liczono raz, gdy oba raporty wykazywały powodzenie przy zgodnych skrótach i liczbach równych wielkości partii. Odrzucenie nieprawidłowych danych wejściowych mogło być oczekiwanym wynikiem zaliczonego testu.
+Dla serii 64–67 każde 1 000 danych wejściowych danej serii liczono raz, gdy oba raporty wykazywały powodzenie przy zgodnych skrótach i liczbach równych wielkości partii. Odrzucenie nieprawidłowych danych wejściowych mogło być oczekiwanym wynikiem zaliczonego testu.
 
 [Pobierz 15 raportów i wyniki łączne](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Uruchom `python3 -B verify.py`, aby sprawdzić wartości i odbudować podsumowanie w pamięci. Użyj `python3 -B verify.py --sources ARCHIVE_ROOT`, aby porównać je z oryginalnymi raportami. Agregacja wyników nie uruchamia rozszerzenia ponownie.
 

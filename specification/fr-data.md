@@ -13,7 +13,7 @@ On peut compter les lettres. « On », « peut », « compter », «
 
 ## Couverture
 
-Chacune des 15 vagues de développement, de 53 à 67, a utilisé 1 000 fragments. Chaque vague comprenait 496 fragments en anglais et 36 dans chacune de 14 autres locales. Cela donne 7 440 fragments en anglais et 540 pour chaque autre langue. Le portugais et le chinois ont chacun deux étiquettes de locale.
+Chacune des 15 séries de tests, de 53 à 67, a utilisé 1 000 fragments. Chaque série comprenait 496 fragments en anglais et 36 dans chacune de 14 autres locales. Cela donne 7 440 fragments en anglais et 540 pour chaque autre langue. Le portugais et le chinois ont chacun deux étiquettes de locale.
 
 | Mesure | Nombre |
 | --- | ---: |
@@ -28,9 +28,9 @@ Les 15 000 chaînes d’origine avaient toutes des condensats SHA-256 distinct
 
 ## Deux enregistrements pour chaque fragment
 
-Dans les deux fichiers, `wave` et `index` identifient la ligne. L’index va de 0 à 999 dans chaque vague.
+Dans les deux fichiers, `wave` et `index` identifient la ligne. L’index va de 0 à 999 dans chaque série.
 
-**L’index** dans `fragments.jsonl` donne la langue, l’URL, la section, les longueurs et le condensat de la chaîne UTF-8 exacte. Pour les vagues 53–63, le texte et la locale de 11 000 entrées ont été vérifiés par rapport aux archives. Les localisateurs identifient les paragraphes et, lorsqu’elles sont disponibles, les phrases. Pour les vagues 64–67, les condensats de fichier de 1 067 instantanés complets et l’ensemble des 4 000 plages d’octets ont été vérifiés. La position de départ est inclusive et la position de fin est exclusive.
+**L’index** dans `fragments.jsonl` donne la langue, l’URL, la section, les longueurs et le condensat de la chaîne UTF-8 exacte. Pour les séries 53–63, le texte et la locale de 11 000 entrées ont été vérifiés par rapport aux archives. Les localisateurs identifient les paragraphes et, lorsqu’elles sont disponibles, les phrases. Pour les séries 64–67, les condensats de fichier de 1 067 instantanés complets et l’ensemble des 4 000 plages d’octets ont été vérifiés. La position de départ est inclusive et la position de fin est exclusive.
 
 **Les cartes** dans `signs.jsonl` donnent la largeur en octets à chaque position, la fréquence de chaque point de code et les condensats des séquences en ordre direct et inversé. Dans la nouvelle exécution, l’inversion de l’ordre des points de code a conservé les décomptes et modifié le condensat dans les 15 000 cas. Une seconde inversion a rétabli l’ordre d’origine. Inverser les points de code peut scinder un caractère affiché.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-La dernière commande reconstruit les trois formes d’enregistrement, vérifie les limites, la restauration des octets et la permutation, puis écrit les résultats dans `replay/`. Pour vérifier les instantanés complets des sources pour les vagues 64–67, utilisez `python3 -B validate.py --sources DIR`.
+La dernière commande reconstruit les trois formes d’enregistrement, vérifie les limites, la restauration des octets et la permutation, puis écrit les résultats dans `replay/`. Pour vérifier les instantanés complets des sources pour les séries 64–67, utilisez `python3 -B validate.py --sources DIR`.
 
 [Noyau](https://beforeword.xyz/protocol/fr/core/) · [Sources](https://beforeword.xyz/protocol/fr/sources/) · [Exemples de lecture](https://beforeword.xyz/protocol/fr/examples/)

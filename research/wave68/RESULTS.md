@@ -1,4 +1,4 @@
-# Wave 68 · English reading instruction results
+# English reading instruction results · 2.6 and 2.5
 
 [Fixed study plan](method.md) · [Instruction 2.6](instruction-2.6.txt) · [Instruction 2.5](instruction-2.5.txt) · [Inputs](prompts.json) · [Counts and missed IDs](summary.json) · [Offline verifier](audit.py)
 

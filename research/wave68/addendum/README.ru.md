@@ -1,4 +1,4 @@
-# Wave 68 · Повтор вопроса и десять дополнительных заданий
+# Инструкция чтения 2.6 · Повтор вопроса и десять дополнительных заданий
 
 [English](README.md) · [A01–A10](cases.json) · [Llama](local-0.json) · [Qwen](local-1.json) · [GGUF](models.json) · [Python](replay.py)
 

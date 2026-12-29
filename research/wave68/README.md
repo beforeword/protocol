@@ -1,4 +1,4 @@
-# beforeword 3.0 · Wave 68 · Reading instruction 2.6
+# beforeword 3.0 · Reading instruction 2.6
 
 [Русский](README.ru.md) · [2.6](instruction-2.6.txt) · [2.5](instruction-2.5.txt) · [Results](RESULTS.md) · [JSON](summary.json) · [Method](method.md)
 
@@ -15,7 +15,7 @@ Of the 500 form tasks, Qwen matched 416 with 2.6, 386 with 2.5 and none without 
 
 The first pass includes 36 request timeouts for Llama with 2.6. The table counts required strings. The benchmark makes no inference about a model’s hidden states. Neither configuration met all preset targets.
 
-All 1,000 prompts are distinct within Wave 68. One question, “Can you reason?” (W0451), also appeared in an earlier test with a different target. [Ten further English prompts](addendum/README.md) were tested separately on two smaller local models. They do not enter this table.
+All 1,000 prompts are distinct within this set. One question, “Can you reason?” (W0451), also appeared in an earlier test with a different target. [Ten further English prompts](addendum/README.md) were tested separately on two smaller local models. They do not enter this table.
 
 All three passes with each supplied instruction are recorded. With 2.6 the same 744 Qwen and 480 Llama positions matched in every pass. The no-instruction baseline has two full passes. In its third pass, time limits left 0 Qwen and 250 Llama records. This partial pass is excluded from the headline comparison.
 

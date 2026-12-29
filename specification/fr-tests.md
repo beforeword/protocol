@@ -14,11 +14,11 @@ Une nouvelle [exécution sur 15 000 fragments](https://beforeword.xyz/protocol
 
 [Conception du noyau](https://beforeword.xyz/protocol/fr/core/) · [Télécharger le noyau et les tests](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Télécharger les tables et les vérifications](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Résultats archivés pour les vagues 53–67
+## Résultats archivés pour les séries 53–67
 
-Le tableau donne les chiffres des rapports antérieurs. La colonne principale compte les entrées qui ont réussi les vérifications techniques pour cette vague. La colonne suivante donne les tests unitaires ou les tests de worker. Les deux dernières colonnes couvrent l’ancien mode `pairs`. Les paires exactes ont été vérifiées par rapport aux étiquettes positives du projet. Les faux marquages ont été comptés sur des témoins. Un tiret signifie que la sélection des paires n’a pas été évaluée.
+Le tableau donne les chiffres des rapports antérieurs. La colonne principale compte les entrées qui ont réussi les vérifications techniques pour cette série. La colonne suivante donne les tests unitaires ou les tests de worker. Les deux dernières colonnes couvrent l’ancien mode `pairs`. Les paires exactes ont été vérifiées par rapport aux étiquettes positives du projet. Les faux marquages ont été comptés sur des témoins. Un tiret signifie que la sélection des paires n’a pas été évaluée.
 
-| Vague | Principal | Tests | Paires exactes | Faux marquages |
+| Série | Principal | Tests | Paires exactes | Faux marquages |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ Le tableau donne les chiffres des rapports antérieurs. La colonne principale co
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Les contenus, les logiciels et les critères ont changé d’une vague à l’autre. Les lignes ne permettent ni un taux de réussite unique ni un classement.
+Les contenus, les logiciels et les critères ont changé d’une série à l’autre. Les lignes ne permettent ni un taux de réussite unique ni un classement.
 
-## Ce que chaque vague a mesuré
+## Ce que chaque série a mesuré
 
 **53–61.** Les vérifications de l’ancienne extension couvraient des entrées nouvelles et historiques, des changements d’espacement et d’ordre de soumission, des substitutions, des documents, des passages combinés et des scénarios au clavier. Le temps d’exécution a été enregistré séparément. Un même passage pouvait apparaître dans plusieurs groupes. Une vérification d’interface pouvait réussir avec un indicateur d’analyse partielle.
 
 **53.** Le tableau conserve le premier résultat. La vérification initiale d’accessibilité omettait le texte environnant. Le rapport consigne un suivi sur 1 172 cas, y compris les 173 signalements initiaux. La vérification finale a enregistré 1 000/1 000 entrées principales et 4 608/4 608 cas dans neuf groupes.
 
-**61–63.** Le mode `pairs` a manqué la cible conjointe dans les trois vagues. Les critères exigeaient au moins 95 % de rappel à la fois au total et pour les liens implicites, au moins 98 % de précision et un taux de faux marquages d’au plus 2 %.
+**61–63.** Le mode `pairs` a manqué la cible conjointe dans les trois séries. Les critères exigeaient au moins 95 % de rappel à la fois au total et pour les liens implicites, au moins 98 % de précision et un taux de faux marquages d’au plus 2 %.
 
-**62–63.** Dans chaque vague, les vérifications de documents ont réussi à 28/28 et les vérifications de charge à 84/84. Le décompte distinct `full` était nul pour les deux groupes. Pour des entrées de 10 000 unités UTF-16, les 95es percentiles enregistrés pour le temps de calcul étaient de 314,3 et 285,3 ms, contre un objectif de 200 ms. Une exécution supplémentaire dans la vague 62 s’est arrêtée après 200 des 250 réponses. Les 50 suivantes ont été enregistrées séparément.
+**62–63.** Dans chaque série, les vérifications de documents ont réussi à 28/28 et les vérifications de charge à 84/84. Le décompte distinct `full` était nul pour les deux groupes. Pour des entrées de 10 000 unités UTF-16, les 95es percentiles enregistrés pour le temps de calcul étaient de 314,3 et 285,3 ms, contre un objectif de 200 ms. Une exécution supplémentaire dans la série 62 s’est arrêtée après 200 des 250 réponses. Les 50 suivantes ont été enregistrées séparément.
 
-**64–65.** La vague 64 a testé des tables UTF-8 dans Node et Chrome, couvrant 250 739 cellules et autant de plages de navigateur. La vague 65 couvrait 12 000 états d’édition et 104 000 plages de navigateur.
+**64–65.** La série 64 a testé des tables UTF-8 dans Node et Chrome, couvrant 250 739 cellules et autant de plages de navigateur. La série 65 couvrait 12 000 états d’édition et 104 000 plages de navigateur.
 
-**66–67.** La vague 66 a testé 5 000 sélections et 1 000 restaurations dans Chrome. La vague 67 a utilisé Node et jsdom pour 5 000 sélections, 3 000 paires et 9 000 vues. Un ensemble distinct de tests de démonstration a réussi à 12/12. Une exécution sous jsdom ne peut pas établir comment une extension Chrome installée s’est comportée.
+**66–67.** La série 66 a testé 5 000 sélections et 1 000 restaurations dans Chrome. La série 67 a utilisé Node et jsdom pour 5 000 sélections, 3 000 paires et 9 000 vues. Un ensemble distinct de tests de démonstration a réussi à 12/12. Une exécution sous jsdom ne peut pas établir comment une extension Chrome installée s’est comportée.
 
-Pour les vagues 64–67, les 1 000 entrées de chaque vague n’étaient comptées qu’une seule fois lorsque les deux rapports montraient une réussite avec des condensats concordants et des décomptes égaux à la taille du lot. Le rejet d’une entrée mal formée pouvait être le résultat attendu d’un test réussi.
+Pour les séries 64–67, les 1 000 entrées de chaque série n’étaient comptées qu’une seule fois lorsque les deux rapports montraient une réussite avec des condensats concordants et des décomptes égaux à la taille du lot. Le rejet d’une entrée mal formée pouvait être le résultat attendu d’un test réussi.
 
 [Télécharger les 15 rapports et les résultats combinés](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Exécutez `python3 -B verify.py` pour vérifier les chiffres et reconstruire le résumé en mémoire. Utilisez `python3 -B verify.py --sources ARCHIVE_ROOT` pour le comparer aux rapports d’origine. L’agrégation des résultats ne relance pas l’extension.
 

@@ -13,7 +13,7 @@ Possiamo contare le lettere. Anche «possiamo», «contare», «le» e «lettere
 
 ## Copertura
 
-Ciascuna delle 15 ondate di sviluppo dalla 53 alla 67 ha usato 1.000 frammenti. Ogni ondata includeva 496 frammenti in inglese e 36 in ciascuna di altri 14 locali. Questo dà 7.440 frammenti in inglese e 540 per ciascun altro locale. Il portoghese e il cinese hanno ciascuno due etichette di locale.
+Ciascuna delle 15 serie di test dalla 53 alla 67 ha usato 1.000 frammenti. Ogni serie includeva 496 frammenti in inglese e 36 in ciascuna di altri 14 locali. Questo dà 7.440 frammenti in inglese e 540 per ciascun altro locale. Il portoghese e il cinese hanno ciascuno due etichette di locale.
 
 | Misura | Conteggio |
 | --- | ---: |
@@ -28,9 +28,9 @@ Tutte le 15.000 stringhe originali avevano digest SHA-256 distinti. Più frammen
 
 ## Due record per ciascun frammento
 
-In entrambi i file, `wave` e `index` identificano la riga. L’indice va da 0 a 999 in ogni ondata.
+In entrambi i file, `wave` e `index` identificano la riga. L’indice va da 0 a 999 in ogni serie.
 
-**L’indice** in `fragments.jsonl` riporta il locale, l’URL, la sezione, le lunghezze e il digest della stringa UTF-8 esatta. Per le ondate 53–63, il testo e il locale di 11.000 input sono stati controllati rispetto a record archiviati. I localizzatori identificano i paragrafi e, dove disponibili, le frasi. Per le ondate 64–67, sono stati controllati i digest dei file di 1.067 istantanee complete e tutti i 4.000 intervalli di byte. La posizione iniziale è inclusiva e quella finale è esclusiva.
+**L’indice** in `fragments.jsonl` riporta il locale, l’URL, la sezione, le lunghezze e il digest della stringa UTF-8 esatta. Per le serie 53–63, il testo e il locale di 11.000 input sono stati controllati rispetto a record archiviati. I localizzatori identificano i paragrafi e, dove disponibili, le frasi. Per le serie 64–67, sono stati controllati i digest dei file di 1.067 istantanee complete e tutti i 4.000 intervalli di byte. La posizione iniziale è inclusiva e quella finale è esclusiva.
 
 **Le mappe** in `signs.jsonl` forniscono l’ampiezza in byte in ogni posizione, la frequenza di ogni punto di codice e i digest delle sequenze in ordine diretto e inverso. Nella nuova esecuzione, invertire l’ordine dei punti di codice ha preservato i conteggi e ha cambiato il digest in tutti i 15.000 casi. Una seconda inversione ha ripristinato l’ordine originale. Invertire i punti di codice può spezzare un carattere visualizzato.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-L’ultimo comando ricostruisce tutte e tre le forme di record, controlla confini, ripristino dei byte e permutazione, e scrive i risultati in `replay/`. Per controllare le istantanee complete delle fonti per le ondate 64–67, usa `python3 -B validate.py --sources DIR`.
+L’ultimo comando ricostruisce tutte e tre le forme di record, controlla confini, ripristino dei byte e permutazione, e scrive i risultati in `replay/`. Per controllare le istantanee complete delle fonti per le serie 64–67, usa `python3 -B validate.py --sources DIR`.
 
 [Core](https://beforeword.xyz/protocol/it/core/) · [Fonti](https://beforeword.xyz/protocol/it/sources/) · [Esempi di lettura](https://beforeword.xyz/protocol/it/examples/)

@@ -14,11 +14,11 @@ Uma nova [execução em 15.000 fragmentos](https://beforeword.xyz/protocol/pt-br
 
 [Projeto central](https://beforeword.xyz/protocol/pt-br/core/) · [Baixar o núcleo e os testes](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Baixar os mapas e as verificações](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Resultados arquivados das ondas 53–67
+## Resultados arquivados das séries 53–67
 
-A tabela apresenta os números dos relatórios anteriores. A coluna principal conta as entradas que passaram nas verificações técnicas daquela onda. A coluna seguinte apresenta testes de unidade ou testes do processo em segundo plano. As duas últimas colunas cobrem o modo `pairs` anterior. Pares exatos foram verificados em relação aos rótulos positivos do projeto. Marcações falsas foram contadas nos controles. Um travessão significa que a seleção de pares não foi avaliada.
+A tabela apresenta os números dos relatórios anteriores. A coluna principal conta as entradas que passaram nas verificações técnicas daquela série. A coluna seguinte apresenta testes de unidade ou testes do processo em segundo plano. As duas últimas colunas cobrem o modo `pairs` anterior. Pares exatos foram verificados em relação aos rótulos positivos do projeto. Marcações falsas foram contadas nos controles. Um travessão significa que a seleção de pares não foi avaliada.
 
-| Onda | Principal | Testes | Pares exatos | Marcações falsas |
+| Série | Principal | Testes | Pares exatos | Marcações falsas |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ A tabela apresenta os números dos relatórios anteriores. A coluna principal co
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materiais, software e critérios mudaram ao longo das ondas. As linhas não permitem sustentar uma única taxa de sucesso nem uma classificação.
+Materiais, software e critérios mudaram ao longo das séries. As linhas não permitem sustentar uma única taxa de sucesso nem uma classificação.
 
-## O que cada onda mediu
+## O que cada série mediu
 
 **53–61.** As verificações da extensão anterior cobriram entradas novas e históricas, mudanças no espaçamento e na ordem de envio, substituições, documentos, passagens combinadas e cenários de teclado. O tempo foi registrado separadamente. Uma passagem podia aparecer em vários grupos. Uma verificação de interface podia passar com uma sinalização de análise parcial.
 
 **53.** A tabela preserva o primeiro resultado. A verificação inicial de acessibilidade omitiu o texto ao redor. O relatório registra um acompanhamento em 1.172 casos, incluindo todas as 173 sinalizações iniciais. A verificação final registrou 1.000/1.000 entradas principais e 4.608/4.608 casos em nove grupos.
 
-**61–63.** O modo `pairs` não atingiu a meta conjunta nas três ondas. Os critérios exigiam pelo menos 95% de recall tanto no total quanto para ligações implícitas, pelo menos 98% de precisão e uma taxa de marcações falsas de no máximo 2%.
+**61–63.** O modo `pairs` não atingiu a meta conjunta nas três séries. Os critérios exigiam pelo menos 95% de recall tanto no total quanto para ligações implícitas, pelo menos 98% de precisão e uma taxa de marcações falsas de no máximo 2%.
 
-**62–63.** Em cada onda, as verificações de documentos passaram em 28/28 e as verificações de carga passaram em 84/84. A contagem separada de `full` foi zero para ambos os grupos. Para entradas de 10.000 unidades UTF-16, os percentis 95 registrados para o tempo de computação foram 314,3 e 285,3 ms, diante de uma meta de 200 ms. Uma execução adicional na onda 62 parou após 200 de 250 respostas. As 50 seguintes foram registradas separadamente.
+**62–63.** Em cada série, as verificações de documentos passaram em 28/28 e as verificações de carga passaram em 84/84. A contagem separada de `full` foi zero para ambos os grupos. Para entradas de 10.000 unidades UTF-16, os percentis 95 registrados para o tempo de computação foram 314,3 e 285,3 ms, diante de uma meta de 200 ms. Uma execução adicional na série 62 parou após 200 de 250 respostas. As 50 seguintes foram registradas separadamente.
 
-**64–65.** A onda 64 testou mapas UTF-8 em Node e Chrome, cobrindo 250.739 células e o mesmo número de intervalos do navegador. A onda 65 cobriu 12.000 estados de edição e 104.000 intervalos do navegador.
+**64–65.** A série 64 testou mapas UTF-8 em Node e Chrome, cobrindo 250.739 células e o mesmo número de intervalos do navegador. A série 65 cobriu 12.000 estados de edição e 104.000 intervalos do navegador.
 
-**66–67.** A onda 66 testou 5.000 seleções e 1.000 restaurações no Chrome. A onda 67 usou Node e jsdom para 5.000 seleções, 3.000 pares e 9.000 visualizações. Um conjunto separado de testes de demonstração passou em 12/12. Uma execução em jsdom não pode estabelecer como uma extensão do Chrome instalada se comportou.
+**66–67.** A série 66 testou 5.000 seleções e 1.000 restaurações no Chrome. A série 67 usou Node e jsdom para 5.000 seleções, 3.000 pares e 9.000 visualizações. Um conjunto separado de testes de demonstração passou em 12/12. Uma execução em jsdom não pode estabelecer como uma extensão do Chrome instalada se comportou.
 
-Para as ondas 64–67, as 1.000 entradas de cada onda foram contadas uma vez quando ambos os relatórios mostraram sucesso com resumos criptográficos correspondentes e contagens iguais ao tamanho do lote. Rejeitar entrada malformada podia ser o resultado esperado de um teste aprovado.
+Para as séries 64–67, as 1.000 entradas de cada série foram contadas uma vez quando ambos os relatórios mostraram sucesso com resumos criptográficos correspondentes e contagens iguais ao tamanho do lote. Rejeitar entrada malformada podia ser o resultado esperado de um teste aprovado.
 
 [Baixar os 15 relatórios e os resultados combinados](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Execute `python3 -B verify.py` para verificar os números e reconstruir o resumo na memória. Use `python3 -B verify.py --sources ARCHIVE_ROOT` para compará-lo com os relatórios originais. Agregar resultados não executa novamente a extensão.
 

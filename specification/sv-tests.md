@@ -14,9 +14,9 @@ En ny [körning på 15 000 fragment](https://beforeword.xyz/protocol/sv/datase
 
 [Kärndesign](https://beforeword.xyz/protocol/sv/core/) · [Ladda ner kärnan och testerna](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Ladda ner kartorna och kontrollerna](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Arkiverade resultat för våg 53–67
+## Arkiverade resultat för omgång 53–67
 
-Tabellen visar siffrorna från de tidigare rapporterna. Den primära kolumnen räknar indata som klarade de tekniska kontrollerna för den vågen. Nästa kolumn anger enhets- eller arbetartester. De sista två kolumnerna avser det tidigare läget `pairs`. Exakta par kontrollerades mot projektets positiva etiketter. Felaktiga markeringar räknades på kontroller. Ett streck betyder att parurval inte bedömdes.
+Tabellen visar siffrorna från de tidigare rapporterna. Den primära kolumnen räknar indata som klarade de tekniska kontrollerna för den omgången. Nästa kolumn anger enhets- eller arbetartester. De sista två kolumnerna avser det tidigare läget `pairs`. Exakta par kontrollerades mot projektets positiva etiketter. Felaktiga markeringar räknades på kontroller. Ett streck betyder att parurval inte bedömdes.
 
 | Omgång | Huvudkontroll | Tester | Exakta par | Felaktiga markeringar |
 | --- | ---: | ---: | ---: | ---: |
@@ -36,23 +36,23 @@ Tabellen visar siffrorna från de tidigare rapporterna. Den primära kolumnen r�
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Material, programvara och kriterier ändrades mellan vågorna. Raderna kan inte ligga till grund för en enda framgångsgrad eller en rangordning.
+Material, programvara och kriterier ändrades mellan omgångorna. Raderna kan inte ligga till grund för en enda framgångsgrad eller en rangordning.
 
-## Vad varje våg mätte
+## Vad varje omgång mätte
 
 **53–61.** Kontroller av det tidigare tillägget omfattade nya och historiska indata, ändringar i mellanrum och insändningsordning, ersättningar, dokument, kombinerade passager och tangentbordsscenarier. Tidsmätning registrerades separat. En passage kunde förekomma i flera grupper. En gränssnittskontroll kunde godkännas med en flagga för partiell analys.
 
 **53.** Tabellen behåller det första resultatet. Den inledande tillgänglighetskontrollen utelämnade omgivande text. Rapporten redovisar en uppföljning på 1 172 fall, inklusive alla 173 inledande flaggor. Den slutliga kontrollen registrerade 1 000/1 000 primära indata och 4 608/4 608 fall i nio grupper.
 
-**61–63.** Läget `pairs` missade det gemensamma målet i alla tre vågorna. Kriterierna krävde minst 95 % recall både totalt och för implicita länkar, minst 98 % precision och en andel felmarkeringar på högst 2 %.
+**61–63.** Läget `pairs` missade det gemensamma målet i alla tre omgångorna. Kriterierna krävde minst 95 % recall både totalt och för implicita länkar, minst 98 % precision och en andel felmarkeringar på högst 2 %.
 
-**62–63.** I varje våg klarade dokumentkontroller 28/28 och belastningskontroller 84/84. Det separata antalet `full` var noll för båda grupperna. För indata på 10 000 UTF-16-enheter var de registrerade 95:e percentilerna för beräkningstiden 314.3 respektive 285.3 ms jämfört med ett mål på 200 ms. En ytterligare körning i våg 62 avbröts efter 200 av 250 svar. De följande 50 registrerades separat.
+**62–63.** I varje omgång klarade dokumentkontroller 28/28 och belastningskontroller 84/84. Det separata antalet `full` var noll för båda grupperna. För indata på 10 000 UTF-16-enheter var de registrerade 95:e percentilerna för beräkningstiden 314.3 respektive 285.3 ms jämfört med ett mål på 200 ms. En ytterligare körning i omgång 62 avbröts efter 200 av 250 svar. De följande 50 registrerades separat.
 
-**64–65.** Våg 64 testade UTF-8-kartor i Node och Chrome och omfattade 250 739 celler och lika många webbläsarintervall. Våg 65 omfattade 12 000 redigeringstillstånd och 104 000 webbläsarintervall.
+**64–65.** Omgång 64 testade UTF-8-kartor i Node och Chrome och omfattade 250 739 celler och lika många webbläsarintervall. Omgång 65 omfattade 12 000 redigeringstillstånd och 104 000 webbläsarintervall.
 
-**66–67.** Våg 66 testade 5 000 markeringar och 1 000 återställningar i Chrome. Våg 67 använde Node och jsdom för 5 000 markeringar, 3 000 par och 9 000 vyer. En separat uppsättning demonstrationstester klarade 12/12. En jsdom-körning kan inte fastställa hur ett installerat Chrome-tillägg fungerade.
+**66–67.** Omgång 66 testade 5 000 markeringar och 1 000 återställningar i Chrome. Omgång 67 använde Node och jsdom för 5 000 markeringar, 3 000 par och 9 000 vyer. En separat uppsättning demonstrationstester klarade 12/12. En jsdom-körning kan inte fastställa hur ett installerat Chrome-tillägg fungerade.
 
-För våg 64–67 räknades varje vågs 1 000 indata en gång när båda rapporterna visade godkänt resultat med matchande digestvärden och antal lika med batchstorleken. Att avvisa felaktigt formaterade indata kunde vara det förväntade resultatet av ett godkänt test.
+För omgång 64–67 räknades varje omgångs 1 000 indata en gång när båda rapporterna visade godkänt resultat med matchande digestvärden och antal lika med batchstorleken. Att avvisa felaktigt formaterade indata kunde vara det förväntade resultatet av ett godkänt test.
 
 [Ladda ner de 15 rapporterna och de sammanställda resultaten](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Kör `python3 -B verify.py` för att kontrollera siffrorna och bygga om sammanfattningen i minnet. Använd `python3 -B verify.py --sources ARCHIVE_ROOT` för att jämföra den med originalrapporterna. Att sammanställa resultaten kör inte tillägget på nytt.
 

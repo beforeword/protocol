@@ -2,7 +2,7 @@
 
 ## 3.0.0-rc.1 · 2026-12-29
 
-- [Wave 68](research/wave68/) adds a frozen English reading instruction, 1,000 new paired and standalone tasks, a separate 48-item bridge, two pinned model configurations and three conditions.
+- [Reading instruction 2.6](research/wave68/) adds a frozen English reading instruction, 1,000 new paired and standalone tasks, a separate 48-item bridge, two pinned model configurations and three conditions.
 - Counts distinguish required strings, exact bytes, complementary decisions, interruptions, missing requests, paired regressions and repeatability. Both models miss the preset release targets.
 - [Action Gate 1.0](research/wave68/gate/) adds separate JavaScript and Python packages. [Inspect AI and Promptfoo adapters](research/wave68/adapters/) and a [receipt format proposal](research/wave68/spec/) accompany the trials.
 - The existing core, the multilingual 2.0.0-rc.2 material and the earlier archives keep their original versions.
@@ -22,7 +22,7 @@ First standalone GitHub release of the beforeword Reading Protocol. The [25 read
 
 - Added an independent Rust implementation of the UTF-8 record contract and byte comparisons against the TypeScript implementation.
 - Added a synchronous host demonstration with revocation, stale permissions and a fresh grant. Added a reversible edit example with exact byte recovery.
-- Collected the original test material, 15,000 structural maps, historical wave reports and captured model replies with their original component inventories.
+- Collected the original test material, 15,000 structural maps, historical test reports and captured model replies with their original component inventories.
 - Added per-edition score tables, a Unicode-safe JSONL adapter and an offline verification command.
 
 ## Version map

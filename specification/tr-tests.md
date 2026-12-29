@@ -14,11 +14,11 @@ Paketlenmiş komut `node check.mjs` **100 vakadan 100**’ünü geçti. Bunları
 
 [Çekirdek tasarım](https://beforeword.xyz/protocol/tr/core/) · [Çekirdeği ve testleri indir](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Eşlemeleri ve denetimleri indir](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## 53–67 dalgaları için arşivlenmiş sonuçlar
+## 53–67 serileri için arşivlenmiş sonuçlar
 
-Tablo, önceki raporlardaki sayıları verir. Birincil sütun, o dalga için teknik denetimleri geçen girdileri sayar. Sonraki sütun birim ya da çalışan testlerini verir. Son iki sütun önceki `pairs` kipini kapsar. Tam çiftler projenin olumlu etiketlerine karşı denetlendi. Yanlış işaretler kontroller üzerinde sayıldı. Tire, çift seçiminin değerlendirilmediği anlamına gelir.
+Tablo, önceki raporlardaki sayıları verir. Birincil sütun, o seri için teknik denetimleri geçen girdileri sayar. Sonraki sütun birim ya da çalışan testlerini verir. Son iki sütun önceki `pairs` kipini kapsar. Tam çiftler projenin olumlu etiketlerine karşı denetlendi. Yanlış işaretler kontroller üzerinde sayıldı. Tire, çift seçiminin değerlendirilmediği anlamına gelir.
 
-| Dalga | Birincil | Testler | Tam çiftler | Yanlış işaretler |
+| Seri | Birincil | Testler | Tam çiftler | Yanlış işaretler |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ Tablo, önceki raporlardaki sayıları verir. Birincil sütun, o dalga için tek
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Malzemeler, yazılım ve ölçütler dalgalar boyunca değişti. Satırlar tek bir başarı oranını ya da bir sıralamayı destekleyemez.
+Malzemeler, yazılım ve ölçütler seriler boyunca değişti. Satırlar tek bir başarı oranını ya da bir sıralamayı destekleyemez.
 
-## Her dalganın neyi ölçtüğü
+## Her serinin neyi ölçtüğü
 
 **53–61.** Önceki uzantının denetimleri yeni ve tarihsel girdileri, boşluklandırmadaki ve gönderim sırasındaki değişiklikleri, ikameleri, belgeleri, birleştirilmiş pasajları ve klavye senaryolarını kapsıyordu. Zamanlama ayrı kaydedildi. Bir pasaj birkaç grupta görünebilirdi. Bir arayüz denetimi, kısmi analiz bayrağıyla geçebilirdi.
 
 **53.** Tablo ilk sonucu korur. İlk erişilebilirlik denetimi çevreleyen metni dışarıda bıraktı. Rapor, ilk 173 bayrağın tümü dâhil olmak üzere 1.172 vaka üzerindeki bir izlemeyi kaydeder. Son denetim 1.000/1.000 birincil girdiyi ve dokuz grup genelinde 4.608/4.608 vakayı kaydetti.
 
-**61–63.** `pairs` kipi üç dalganın hiçbirinde ortak hedefi tutturamadı. Ölçütler, hem genel olarak hem de örtük bağlantılar için en az %95 geri çağırma, en az %98 kesinlik ve en çok %2 yanlış işaret oranı gerektiriyordu.
+**61–63.** `pairs` kipi üç serinin hiçbirinde ortak hedefi tutturamadı. Ölçütler, hem genel olarak hem de örtük bağlantılar için en az %95 geri çağırma, en az %98 kesinlik ve en çok %2 yanlış işaret oranı gerektiriyordu.
 
-**62–63.** Her dalgada belge denetimleri 28/28, yük denetimleri ise 84/84 geçti. Ayrı `full` sayısı her iki grup için de sıfırdı. 10.000 UTF-16 birimli girdiler için hesaplama süresinin kaydedilen 95. yüzdelikleri, 200 ms hedefe karşı 314.3 ve 285.3 ms idi. 62. dalgadaki ek bir çalıştırma 250 yanıttan 200’ünden sonra durdu. Sonraki 50 ayrı kaydedildi.
+**62–63.** Her seride belge denetimleri 28/28, yük denetimleri ise 84/84 geçti. Ayrı `full` sayısı her iki grup için de sıfırdı. 10.000 UTF-16 birimli girdiler için hesaplama süresinin kaydedilen 95. yüzdelikleri, 200 ms hedefe karşı 314.3 ve 285.3 ms idi. 62. serideki ek bir çalıştırma 250 yanıttan 200’ünden sonra durdu. Sonraki 50 ayrı kaydedildi.
 
-**64–65.** 64. dalga, Node ve Chrome’da UTF-8 eşlemelerini sınadı; 250.739 hücreyi ve aynı sayıda tarayıcı aralığını kapsadı. 65. dalga 12.000 düzenleme durumunu ve 104.000 tarayıcı aralığını kapsadı.
+**64–65.** 64. seri, Node ve Chrome’da UTF-8 eşlemelerini sınadı; 250.739 hücreyi ve aynı sayıda tarayıcı aralığını kapsadı. 65. seri 12.000 düzenleme durumunu ve 104.000 tarayıcı aralığını kapsadı.
 
-**66–67.** 66. dalga Chrome’da 5.000 seçimi ve 1.000 geri yüklemeyi sınadı. 67. dalga, 5.000 seçim, 3.000 çift ve 9.000 görünüm için Node ve jsdom kullandı. Ayrı bir gösterim testleri kümesi 12/12 geçti. Bir jsdom çalıştırması, kurulu bir Chrome uzantısının nasıl çalıştığını ortaya koyamaz.
+**66–67.** 66. seri Chrome’da 5.000 seçimi ve 1.000 geri yüklemeyi sınadı. 67. seri, 5.000 seçim, 3.000 çift ve 9.000 görünüm için Node ve jsdom kullandı. Ayrı bir gösterim testleri kümesi 12/12 geçti. Bir jsdom çalıştırması, kurulu bir Chrome uzantısının nasıl çalıştığını ortaya koyamaz.
 
-64–67 dalgaları için, her dalganın 1.000 girdisi, her iki rapor da eşleşen özetlerle ve parti boyutuna eşit sayımlarla başarı gösterdiğinde bir kez sayıldı. Bozuk biçimli girdiyi reddetmek, geçen bir testin beklenen sonucu olabilirdi.
+64–67 serileri için, her serinin 1.000 girdisi, her iki rapor da eşleşen özetlerle ve parti boyutuna eşit sayımlarla başarı gösterdiğinde bir kez sayıldı. Bozuk biçimli girdiyi reddetmek, geçen bir testin beklenen sonucu olabilirdi.
 
 [15 raporu ve birleştirilmiş sonuçları indir](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Sayıları denetlemek ve özeti bellekte yeniden kurmak için `python3 -B verify.py` çalıştırın. Bunu özgün raporlarla karşılaştırmak için `python3 -B verify.py --sources ARCHIVE_ROOT` kullanın. Sonuçları birleştirmek uzantıyı yeniden çalıştırmaz.
 

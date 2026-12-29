@@ -1,8 +1,8 @@
 # Reproducing a result
 
-[Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Earlier waves](waves/)
+[Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Previous results](waves/)
 
-## Wave 68 · English · 1,000 tasks
+## Reading instruction 2.6 · English · 1,000 tasks
 
 [Reading instruction 2.6](wave68/) · [Comparison with 2.5 and no supplied system message](wave68/RESULTS.md) · [First publication](wave68/freeze/) · [Raw responses](wave68/logs/) · [Action Gate](wave68/gate/)
 
@@ -51,6 +51,6 @@ The first command downloads and verifies the files. The second reuses them offli
 
 ## Limits of the material
 
-The [15,000-row index](../datasets/signs/) covers 15 locale labels. It includes 7,440 English positions. Width maps cannot recover which scalar occupied a cell. Exact source replay requires separately supplied bytes. The [wave reports](waves/) use changing tests and inputs. They do not give a combined detection rate for the current kernel.
+The [15,000-row index](../datasets/signs/) covers 15 locale labels. It includes 7,440 English positions. Width maps cannot recover which scalar occupied a cell. Exact source replay requires separately supplied bytes. The [test reports](waves/) use changing tests and inputs. They do not give a combined detection rate for the current kernel.
 
 Repeated items, translations and related prompts share structure. The clarified paired-choice instruction followed inspection of the first runs. The public comparison is descriptive, with no hidden test set, independent replication claim or overall ranking. A result remains a written result. No exception is made for its label or for beforeword.

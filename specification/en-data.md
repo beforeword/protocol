@@ -13,7 +13,7 @@ We can count the letters. “We”, “can”, “count”, “the” and “let
 
 ## Coverage
 
-Each of the 15 development waves from 53 through 67 used 1,000 fragments. Each wave included 496 fragments in English and 36 in each of 14 other locales. That gives 7,440 fragments in English and 540 in each of the other locales. Portuguese and Chinese each have two locale labels.
+Each of the 15 batches from 53 through 67 used 1,000 fragments. Each batch included 496 fragments in English and 36 in each of 14 other locales. That gives 7,440 fragments in English and 540 in each of the other locales. Portuguese and Chinese each have two locale labels.
 
 | Measure | Count |
 | --- | ---: |
@@ -28,9 +28,9 @@ All 15,000 original strings had distinct SHA-256 digests. Several fragments may 
 
 ## Two records for each fragment
 
-In both files, `wave` and `index` together identify a row. The index runs from 0 to 999 in each wave.
+In both files, `wave` and `index` together identify a row. The index runs from 0 to 999 in each batch.
 
-**The index** in `fragments.jsonl` gives the locale, URL, section, lengths and digest of the exact UTF-8 string. For waves 53–63, the text and locale of 11,000 inputs were checked against archived records. Locators identify paragraphs and, where available, sentences. For waves 64–67, the checks covered the file digests of 1,067 complete snapshots and all 4,000 byte spans. Each span includes its start offset and excludes its end offset.
+**The index** in `fragments.jsonl` gives the locale, URL, section, lengths and digest of the exact UTF-8 string. For batches 53–63, the text and locale of 11,000 inputs were checked against archived records. Locators identify paragraphs and, where available, sentences. For batches 64–67, the checks covered the file digests of 1,067 complete snapshots and all 4,000 byte spans. Each span includes its start offset and excludes its end offset.
 
 **The maps** in `signs.jsonl` give the byte width at each position, the frequency of every code point and the digests of the forward and reversed sequences. In the new run, reversing the order of the code points preserved the counts and changed the digest in all 15,000 cases. A second reversal restored the original order. Reversing code points can split a displayed character.
 
@@ -53,6 +53,6 @@ python3 -B check-signs.py --inputs DIR
 node replay.mjs DIR
 ```
 
-The last command rebuilds all three record forms, checks the boundaries, restored bytes and permutation, and writes the results to `replay/`. To check complete source snapshots for waves 64–67, use `python3 -B validate.py --sources DIR`.
+The last command rebuilds all three record forms, checks the boundaries, restored bytes and permutation, and writes the results to `replay/`. To check complete source snapshots for batches 64–67, use `python3 -B validate.py --sources DIR`.
 
 [Core](https://beforeword.xyz/protocol/core/) · [Sources](https://beforeword.xyz/protocol/sources/) · [Reading examples](https://beforeword.xyz/protocol/examples/)

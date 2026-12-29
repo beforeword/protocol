@@ -1,10 +1,10 @@
-# beforeword · Archived test results, Waves 53–67
+# beforeword · Archived test results, batches 53–67
 
 [Русская версия](README.ru.md) · [All 15 summaries in JSON](results.json)
 
-The primary count is the number of inputs that passed the technical checks defined for that wave. The inputs, software and criteria changed. The rows cannot support a single success rate or a ranking. The reports describe earlier runs. Aggregating these files does not rerun the extension, grade new answers or test readers.
+The primary count is the number of inputs that passed the technical checks defined for that batch. The inputs, software and criteria changed. The rows cannot support a single success rate or a ranking. The reports describe earlier runs. Aggregating these files does not rerun the extension, grade new answers or test readers.
 
-| Wave | Primary checks | Unit or worker tests | Exact pairs / positives | False marks / controls |
+| Batch | Primary checks | Unit or worker tests | Exact pairs / positives | False marks / controls |
 | --- | ---: | ---: | ---: | ---: |
 | [53](wave53.json) | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | [54](wave54.json) | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -26,14 +26,14 @@ The primary count is the number of inputs that passed the technical checks defin
 
 - **53–61** tested an earlier extension. Each file includes every family in the archived statistics. These include the primary set, spacing changes, reversed input order, substitutions, documents, prior inputs, combined passages, timing, probes and keyboard cases. Supplemental cases appear separately. The same material can recur in several families. A passing interface check can coexist with a partial analysis flag.
 - **53** retains all first-check failures. The primary, spacing and reverse runs each passed 999/1,000. The document, combined and timing checks passed 25/28, 92/250 and 75/84. The original accessibility check omitted surrounding text. The archive reports a follow-up covering 1,172 cases, including all 173 initial flags. The final verification records 1,000/1,000 primary inputs and 4,608/4,608 across nine main families. The separate run A is also retained.
-- **62–63** each report five primary families. Documents passed 28/28 and timing trials 84/84 in both waves. The separate `full` count was zero for both families. On 10,000 UTF-16 units the recorded 95th percentiles for the engine were 314.3 and 285.3 ms, above the 200 ms goal. Wave 62's additional long run stopped after 200 of 250 responses. A separate archive records the remaining 50. The repeat counts stay separate.
+- **62–63** each report five primary families. Documents passed 28/28 and timing trials 84/84 in both batches. The separate `full` count was zero for both families. On 10,000 UTF-16 units the recorded 95th percentiles for the engine were 314.3 and 285.3 ms, above the 200 ms goal. Batch 62's additional long run stopped after 200 of 250 responses. A separate archive records the remaining 50. The repeat counts stay separate.
 - **64** checked UTF-8 maps in Node and Chrome, including 250,739 cells and 250,739 browser ranges. **65** checked 12,000 transformation states and 104,000 browser ranges. Unit tests, independent review, viewer, reference checks and benchmark samples are separate fields.
-- **66** checked the panel in Chrome with 5,000 selections and 1,000 restorations. **67** used Node and jsdom, with 5,000 selections, 3,000 pairs and 9,000 views. The 19 worker tests in Wave 67 were accompanied by 12/12 demonstration tests. A simulated DOM run supplies no evidence of an installed Chrome run for Wave 67.
-- Each of **64–67** has 1,000 cases across 15 locales, including 496 English cases. Both recorded adapters had to report success, matching run digests and counts equal to the corpus size. This is one corpus per wave. Expected rejections, conflicts and malformed inputs can be successful negative tests.
+- **66** checked the panel in Chrome with 5,000 selections and 1,000 restorations. **67** used Node and jsdom, with 5,000 selections, 3,000 pairs and 9,000 views. The 19 worker tests in Batch 67 were accompanied by 12/12 demonstration tests. A simulated DOM run supplies no evidence of an installed Chrome run for Batch 67.
+- Each of **64–67** has 1,000 cases across 15 locales, including 496 English cases. Both recorded adapters had to report success, matching run digests and counts equal to the corpus size. This is one corpus per batch. Expected rejections, conflicts and malformed inputs can be successful negative tests.
 
 ## Reading the quality columns
 
-The last two columns use the archived `pairs` mode and the project's own labels. They measure agreement with the recorded target ranges and control labels separately from the technical checks. The implicit subset can overlap other counts. No pair-selection score applies to Waves 64–67. For Waves 61–63 the joint target failed in `pairs` mode. It required recall and implicit recall of at least 95%, precision of at least 98% and a false-mark rate of at most 2%. Different candidate modes remain separate.
+The last two columns use the archived `pairs` mode and the project's own labels. They measure agreement with the recorded target ranges and control labels separately from the technical checks. The implicit subset can overlap other counts. No pair-selection score applies to Batches 64–67. For Batches 61–63 the joint target failed in `pairs` mode. It required recall and implicit recall of at least 95%, precision of at least 98% and a false-mark rate of at most 2%. Different candidate modes remain separate.
 
 ## Reproduce the aggregation
 

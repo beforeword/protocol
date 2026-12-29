@@ -14,11 +14,11 @@ Nový [běh na 15 000 fragmentech](https://beforeword.xyz/protocol/cs/dataset/
 
 [Návrh jádra](https://beforeword.xyz/protocol/cs/core/) · [Stáhnout jádro a testy](https://beforeword.xyz/protocol/files/beforeword-core-2-25.zip) · [Stáhnout mapy a kontroly](https://beforeword.xyz/protocol/files/beforeword-signs-15000.zip)
 
-## Archivované výsledky pro vlny 53–67
+## Archivované výsledky pro sady 53–67
 
-Tabulka uvádí hodnoty z dřívějších zpráv. Primární sloupec počítá vstupy, které prošly technickými kontrolami pro danou vlnu. Další sloupec uvádí jednotkové testy nebo testy pracovníků. Poslední dva sloupce pokrývají dřívější režim `pairs`. Přesné dvojice byly kontrolovány vůči pozitivním štítkům projektu. Falešná označení byla počítána na kontrolách. Pomlčka znamená, že výběr dvojic nebyl hodnocen.
+Tabulka uvádí hodnoty z dřívějších zpráv. Primární sloupec počítá vstupy, které prošly technickými kontrolami pro danou sadu. Další sloupec uvádí jednotkové testy nebo testy pracovníků. Poslední dva sloupce pokrývají dřívější režim `pairs`. Přesné dvojice byly kontrolovány vůči pozitivním štítkům projektu. Falešná označení byla počítána na kontrolách. Pomlčka znamená, že výběr dvojic nebyl hodnocen.
 
-| Etapa | Hlavní test | Testy | Přesné dvojice | Chybná označení |
+| Sada | Hlavní test | Testy | Přesné dvojice | Chybná označení |
 | --- | ---: | ---: | ---: | ---: |
 | 53 | 999/1000 | 1204/1204 | 251/491 | 110/509 |
 | 54 | 1000/1000 | 1290/1290 | 275/513 | 131/487 |
@@ -36,23 +36,23 @@ Tabulka uvádí hodnoty z dřívějších zpráv. Primární sloupec počítá v
 | 66 | 1000/1000 | 19/19 | — | — |
 | 67 | 1000/1000 | 19/19 | — | — |
 
-Materiály, software a kritéria se mezi vlnami měnily. Řádky nemohou podpořit jedinou míru úspěšnosti ani pořadí.
+Materiály, software a kritéria se mezi sadami měnily. Řádky nemohou podpořit jedinou míru úspěšnosti ani pořadí.
 
-## Co jednotlivé vlny měřily
+## Co jednotlivé sady měřily
 
 **53–61.** Kontroly dřívějšího rozšíření pokrývaly nové i historické vstupy, změny v mezerách a pořadí odeslání, záměny, dokumenty, spojené pasáže a scénáře s klávesnicí. Časování bylo zaznamenáváno odděleně. Jedna pasáž se mohla objevit v několika skupinách. Kontrola rozhraní mohla projít s příznakem částečné analýzy.
 
 **53.** Tabulka zachovává první výsledek. Počáteční kontrola přístupnosti vynechala okolní text. Zpráva zaznamenává navazující kontrolu na 1 172 případech, včetně všech 173 počátečních příznaků. Konečná kontrola zaznamenala 1 000/1 000 primárních vstupů a 4 608/4 608 případů v devíti skupinách.
 
-**61–63.** Režim `pairs` minul společný cíl ve všech třech vlnách. Kritéria vyžadovala alespoň 95% úplnost jak celkově, tak pro implicitní odkazy, alespoň 98% přesnost a míru falešných označení nejvýše 2%.
+**61–63.** Režim `pairs` minul společný cíl ve všech třech sadách. Kritéria vyžadovala alespoň 95% úplnost jak celkově, tak pro implicitní odkazy, alespoň 98% přesnost a míru falešných označení nejvýše 2%.
 
-**62–63.** V každé vlně kontroly dokumentů prošly 28/28 a kontroly zátěže prošly 84/84. Samostatný počet `full` byl pro obě skupiny nulový. Pro vstupy o 10 000 jednotkách UTF-16 byly zaznamenané 95. percentily výpočetního času 314.3 a 285.3 ms oproti cíli 200 ms. Dodatečný běh ve vlně 62 se zastavil po 200 z 250 odpovědí. Dalších 50 bylo zaznamenáno odděleně.
+**62–63.** V každé sadě kontroly dokumentů prošly 28/28 a kontroly zátěže prošly 84/84. Samostatný počet `full` byl pro obě skupiny nulový. Pro vstupy o 10 000 jednotkách UTF-16 byly zaznamenané 95. percentily výpočetního času 314.3 a 285.3 ms oproti cíli 200 ms. Dodatečný běh v sadě 62 se zastavil po 200 z 250 odpovědí. Dalších 50 bylo zaznamenáno odděleně.
 
-**64–65.** Vlna 64 testovala mapy UTF-8 v Node a Chrome a pokryla 250 739 buněk a stejný počet rozsahů v prohlížeči. Vlna 65 pokryla 12 000 stavů úprav a 104 000 rozsahů v prohlížeči.
+**64–65.** Sada 64 testovala mapy UTF-8 v Node a Chrome a pokryla 250 739 buněk a stejný počet rozsahů v prohlížeči. Sada 65 pokryla 12 000 stavů úprav a 104 000 rozsahů v prohlížeči.
 
-**66–67.** Vlna 66 testovala 5 000 výběrů a 1 000 obnovení v Chrome. Vlna 67 použila Node a jsdom pro 5 000 výběrů, 3 000 dvojic a 9 000 zobrazení. Samostatná sada demonstračních testů prošla 12/12. Běh v jsdom nemůže doložit, jak si vedlo nainstalované rozšíření Chrome.
+**66–67.** Sada 66 testovala 5 000 výběrů a 1 000 obnovení v Chrome. Sada 67 použila Node a jsdom pro 5 000 výběrů, 3 000 dvojic a 9 000 zobrazení. Samostatná sada demonstračních testů prošla 12/12. Běh v jsdom nemůže doložit, jak si vedlo nainstalované rozšíření Chrome.
 
-Pro vlny 64–67 se 1 000 vstupů každé vlny započítalo jednou, když obě zprávy vykázaly úspěch se shodnými digesty a počty rovnými velikosti dávky. Odmítnutí chybně utvořeného vstupu mohlo být očekávaným výsledkem úspěšného testu.
+Pro sady 64–67 se 1 000 vstupů každé sady započítalo jednou, když obě zprávy vykázaly úspěch se shodnými digesty a počty rovnými velikosti dávky. Odmítnutí chybně utvořeného vstupu mohlo být očekávaným výsledkem úspěšného testu.
 
 [Stáhnout 15 zpráv a souhrnné výsledky](https://beforeword.xyz/protocol/files/beforeword-tests-53-67.zip). Spusťte `python3 -B verify.py`, chcete-li ověřit hodnoty a znovu sestavit souhrn v paměti. Pomocí `python3 -B verify.py --sources ARCHIVE_ROOT` jej porovnáte s původními zprávami. Agregace výsledků znovu nespouští rozšíření.
 

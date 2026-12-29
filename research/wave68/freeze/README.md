@@ -1,4 +1,4 @@
-# beforeword · Wave 68 first publication
+# beforeword · First publication of reading instruction 2.6
 
 **Offline verification kit** · Python 3.11+ · Standard library
 
