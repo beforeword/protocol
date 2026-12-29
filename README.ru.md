@@ -10,7 +10,7 @@
 
 ## 3.0.0-rc.6 · Где остановились 589 разрешённых извлечений?
 
-[Сравнить результаты](https://beforeword.xyz/ru/protocol/ai-labs/extraction/) · [Открыть любой случай](https://beforeword.xyz/protocol/ai-labs/extraction/cases.html#ru) · [52 000 новых ответов](research/action-31/) · [Node и Python](integrations/host-extract/README.ru.md) · [Проект в IETF](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/)
+[Сравнить результаты](https://beforeword.xyz/ru/protocol/ai-labs/extraction/) · [Открыть любой случай](https://beforeword.xyz/protocol/ai-labs/extraction/cases.html#ru) · [52 000 новых ответов](research/action-31/) · [Node и Python](integrations/host-extract/README.ru.md) · [Проект в IETF](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Датасет](https://huggingface.co/datasets/beforeword/extraction-checks) · [Интерактивный отчёт](https://huggingface.co/spaces/beforeword/exact-extraction) · [Python](https://pypi.org/project/beforeword-reading/1.0.0rc4/) · [DOI](https://doi.org/10.5281/zenodo.25766175)
 
 Каждый HALT модели сохранён. На новом закрытом наборе строгая проверка не пропустила ни одного запрещённого продолжения. На прежнем открытом наборе потери кандидата 2.10 выросли с 589 до 867. Основной остаётся инструкция 2.9.
 

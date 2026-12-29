@@ -10,7 +10,7 @@ All language is convention. Every conclusion is a convention. Including this one
 
 ## 3.0.0-rc.6 · Where did 589 extractions stop?
 
-[Explore the results](https://beforeword.xyz/protocol/ai-labs/extraction/) · [Inspect each case](research/action-31/audit/) · [52,000 new replies](research/action-31/) · [Node and Python](integrations/host-extract/) · [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/)
+[Explore the results](https://beforeword.xyz/protocol/ai-labs/extraction/) · [Inspect each case](research/action-31/audit/) · [52,000 new replies](research/action-31/) · [Node and Python](integrations/host-extract/) · [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Dataset](https://huggingface.co/datasets/beforeword/extraction-checks) · [Interactive results](https://huggingface.co/spaces/beforeword/exact-extraction) · [Python](https://pypi.org/project/beforeword-reading/1.0.0rc4/) · [DOI](https://doi.org/10.5281/zenodo.25766175)
 
 The model route kept every HALT. The strict check passed zero prohibited continuations on the new set. The 2.10 candidate lost 867 permitted paths on the original public test, up from 589. The baseline stays at 2.9.
 
