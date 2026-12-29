@@ -55,6 +55,14 @@ node --input-type=module -e "import {fromString} from './core/dist/record.js'; c
 
 В [наборе данных на Hugging Face](https://huggingface.co/datasets/beforeword/protocol) задания `prompts` и ключи `keys` связаны полем `uid`. Во всех сериях вместе 7 050 позиций. У 5 875 задана строка (`comparison: "exact_string"`), у 1 175 её нет (`comparison: "no_exact_target"`). В таблице `scores` приведены отдельные подсчёты по сохранённым запускам. [Описание результатов](results/comparison/README.md) связывает ответы с исходными версиями заданий.
 
+## Как сослаться на исследование
+
+Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [Регистрация на OSF](https://osf.io/y6v7m/) · [DOI 10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M)
+
+DOI относится к ретроспективной регистрации исследования на 25 языках. Результаты испытаний версии **2.0.0-rc.2** уже были известны к моменту регистрации. В [плане на русском и английском языках](https://osf.io/download/6b33630c439ba44e718d82b3) описано, как [повторить подсчёт](research/#registered-study) по сохранённым ответам моделей.
+
+Для ссылки на код используйте [сведения о версии](CITATION.cff) и [коммит исследования на GitHub](https://github.com/beforeword/protocol/tree/6226fcbe9bc41b48f0c35191c623f79cfd4f84b3), для ссылки на таблицы — [версию набора данных на Hugging Face](https://huggingface.co/datasets/beforeword/protocol/tree/15735794950cee9a0dd988ccade2a772b0ed9540). В обоих случаях укажите [языковую редакцию](EDITIONS.md).
+
 ## Проверка выпуска
 
 В корне репозитория выполните команду с Python 3.11 или новее, Node.js 22 или 24 и стабильной версией Rust с Cargo.

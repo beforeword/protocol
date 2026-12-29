@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the version used and identify the language edition, data format or study."
+message: "Cite the software version and language edition used. Cite the retrospective OSF registration separately when referring to the study."
 type: software
 title: "beforeword: Reading Protocol"
 version: "2.0.0-rc.2"
@@ -15,3 +15,27 @@ keywords:
   - language
   - UTF-8
   - reproducibility
+references:
+  - type: generic
+    title: "beforeword 2.0.0-rc.2 — Reading Protocol and AI Response Benchmark in 25 Languages"
+    authors:
+      - family-names: Shebetov
+        given-names: Kirill
+        orcid: "https://orcid.org/0009-0001-6500-098X"
+    publisher:
+      name: "OSF Registries"
+    date-published: 2026-12-29
+    year: 2026
+    doi: "10.17605/OSF.IO/Y6V7M"
+    url: "https://osf.io/y6v7m/"
+    scope: "Retrospective registration of the 25-language study. Analyses were complete at registration."
+  - type: data
+    title: "beforeword · Reading Protocol"
+    authors:
+      - family-names: Shebetov
+        given-names: Kirill
+        orcid: "https://orcid.org/0009-0001-6500-098X"
+    repository: "https://huggingface.co/datasets/beforeword/protocol"
+    commit: "15735794950cee9a0dd988ccade2a772b0ed9540"
+    url: "https://huggingface.co/datasets/beforeword/protocol/tree/15735794950cee9a0dd988ccade2a772b0ed9540"
+    scope: "Dataset revision used for the registered study."

@@ -55,6 +55,14 @@ Every assessment is itself a record in learned words. This includes “assessmen
 
 In the [Hugging Face dataset](https://huggingface.co/datasets/beforeword/protocol), join `prompts` to `keys` by `uid`. Across all suites, 5,875 of 7,050 positions have a target string (`comparison: "exact_string"`). The other 1,175 have none (`comparison: "no_exact_target"`). The `scores` table contains separate counts from recorded runs. The [comparison notes](results/comparison/README.md) identify the prompt versions used for those runs.
 
+## Cite the study
+
+Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [OSF registration](https://osf.io/y6v7m/) · [DOI 10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M)
+
+The DOI identifies the retrospective registration of the 25-language study for **2.0.0-rc.2**. The results were known at registration. The [plan in English and Russian](https://osf.io/download/6b33630c439ba44e718d82b3) explains how to [reproduce the response counts](research/#registered-study) from the archived runs.
+
+For the software, cite the [version](CITATION.cff) and [GitHub commit](https://github.com/beforeword/protocol/tree/6226fcbe9bc41b48f0c35191c623f79cfd4f84b3) used in the study. For the tables, cite the [Hugging Face revision](https://huggingface.co/datasets/beforeword/protocol/tree/15735794950cee9a0dd988ccade2a772b0ed9540). Identify the [language edition](EDITIONS.md) in either case.
+
 ## Verify this release
 
 From the repository root, with Python 3.11+, Node.js 22 or 24 and stable Rust with Cargo.

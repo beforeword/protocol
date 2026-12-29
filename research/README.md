@@ -2,6 +2,19 @@
 
 [Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Earlier waves](waves/)
 
+## Registered study
+
+[Kirill Shebetov](https://orcid.org/0009-0001-6500-098X) registered the comparison **after** the analyses were complete. The [OSF registration](https://osf.io/y6v7m/) for 2.0.0-rc.2 has DOI [10.17605/OSF.IO/Y6V7M](https://doi.org/10.17605/OSF.IO/Y6V7M). The [bilingual plan](https://osf.io/download/6b33630c439ba44e718d82b3) and [edition index](https://osf.io/download/6b33630c439ba44e718d82b4) cover all [25 editions](../EDITIONS.md).
+
+The [release manifest](https://osf.io/download/6b33630c439ba44e718d82b6) fixes the [GitHub source](https://github.com/beforeword/protocol/tree/6226fcbe9bc41b48f0c35191c623f79cfd4f84b3) and [Hugging Face files](https://huggingface.co/datasets/beforeword/protocol/tree/15735794950cee9a0dd988ccade2a772b0ed9540). To repeat the count, download [reproduce.py](https://osf.io/download/6b33630c439ba44e718d82b5) into an empty directory and run it there with Python 3.11 or later.
+
+~~~sh
+python3 reproduce.py
+python3 reproduce.py --offline beforeword-2.0.0-rc.2
+~~~
+
+The first command downloads and verifies the files. The second reuses them offline. Both recount the `responses` track only, with 48 positions in each of 25 editions for two configurations (2,400 positions). Neither command queries a model.
+
 ## What the files record
 
 **Bytes and coordinates.** Two implementations can agree on the exact input, every interval and the restored bytes. The [comparison](../conformance/) checks this contract. It assigns no reading to a sequence.
