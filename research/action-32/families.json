@@ -1,0 +1,4250 @@
+[
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "public",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 47
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 41
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 35
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 50
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 2,
+        "paths": 48,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 3,
+        "paths": 93,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 4,
+        "paths": 96,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 5,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 6,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 7,
+        "paths": 99,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 8,
+        "paths": 50,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 9,
+        "paths": 100,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 10,
+        "paths": 75,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 11,
+        "paths": 100,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 12,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 13,
+        "paths": 100,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 14,
+        "paths": 97,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 15,
+        "paths": 100,
+        "strict": 100,
+        "n": 100
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "prior",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 48
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 22
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 45
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 24
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 24
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 45
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 32
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 38
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 31
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 34
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 45
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 41
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 48
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 21,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 43,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 32,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 23,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 31,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 30,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 25,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 17,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 25,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 24,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 16,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 24,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 26,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 42,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 22,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 21,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 23,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 26,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 37,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 24,
+        "strict": 49,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 36,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 42,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 26,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 30,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 24,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 25,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 22,
+        "strict": 41,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "revision",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 8
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 21
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 32
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 10
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 5
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 23
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 21
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 16
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 30
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 16
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 33
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 18
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 37
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 37
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 13
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 12
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 25,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 43,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 45,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 25,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 38,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 41,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 28,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 23,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 33,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 25,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 21,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 25,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 45,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 23,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 46,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 24,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 29,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 25,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 31,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 25,
+        "strict": 50,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 42,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 39,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 32,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 44,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 26,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 46,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 40,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 25,
+        "strict": 44,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "mode": "repeat",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 13
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 49
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 12
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 6
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 24
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 17
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 15
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 19
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 31
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 21
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 32
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 38
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 13
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 22
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 33
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 12
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 26,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 37,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 25,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 34,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 40,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 32,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 24,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 32,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 25,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 17,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 25,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 45,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 21,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 25,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 23,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 25,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 33,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 26,
+        "strict": 50,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 45,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 40,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 31,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 43,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 24,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 45,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 41,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 24,
+        "strict": 44,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "public",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 6
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 23
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 33
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 20
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 46
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 14
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 2
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 47
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 31
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 50,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 2,
+        "paths": 48,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 3,
+        "paths": 47,
+        "strict": 97,
+        "n": 100
+      },
+      {
+        "group": 4,
+        "paths": 50,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 5,
+        "paths": 49,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 6,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 7,
+        "paths": 97,
+        "strict": 97,
+        "n": 100
+      },
+      {
+        "group": 8,
+        "paths": 48,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 9,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 10,
+        "paths": 88,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 11,
+        "paths": 50,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 12,
+        "paths": 80,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 13,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 14,
+        "paths": 50,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 15,
+        "paths": 49,
+        "strict": 99,
+        "n": 100
+      }
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "prior",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 18
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 24
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 11
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 9
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 21
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 14
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 9
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 6
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 8
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 8
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 8
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 5
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 5
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 28
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 11,
+        "strict": 30,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 14,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 15,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 17,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 15,
+        "strict": 30,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 10,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 13,
+        "strict": 29,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 18,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 17,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 20,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 11,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 12,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 24,
+        "strict": 29,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 15,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 20,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 14,
+        "strict": 30,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 18,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 9,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 18,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 14,
+        "strict": 29,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 21,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 13,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 14,
+        "strict": 29,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 18,
+        "strict": 29,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 15,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 14,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 9,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 12,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 12,
+        "strict": 30,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 17,
+        "strict": 36,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "revision",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 4
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 24
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 13
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 2
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 8
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 14
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 4
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 3
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 2
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 31
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 42
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 7
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 15,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 15,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 15,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 17,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 19,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 18,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 18,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 15,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 17,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 23,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 16,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 15,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 27,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 17,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 36,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 16,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 17,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 15,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 25,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 20,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 19,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 22,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 22,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 26,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 20,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 16,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 12,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 23,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 18,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 17,
+        "strict": 41,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "mode": "repeat",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 12
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 21
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 23
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 11
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 6
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 17
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 3
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 7
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 6
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 38
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 7
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 18,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 16,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 15,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 18,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 21,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 13,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 14,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 20,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 18,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 18,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 12,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 14,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 30,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 26,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 37,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 17,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 20,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 11,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 28,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 22,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 12,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 15,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 16,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 24,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 20,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 14,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 11,
+        "strict": 30,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 21,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 15,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 16,
+        "strict": 39,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "public",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 47
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 7
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 41
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 25
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 50,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 2,
+        "paths": 92,
+        "strict": 97,
+        "n": 100
+      },
+      {
+        "group": 3,
+        "paths": 61,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 4,
+        "paths": 98,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 5,
+        "paths": 78,
+        "strict": 97,
+        "n": 100
+      },
+      {
+        "group": 6,
+        "paths": 50,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 7,
+        "paths": 99,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 8,
+        "paths": 56,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 9,
+        "paths": 98,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 10,
+        "paths": 89,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 11,
+        "paths": 99,
+        "strict": 99,
+        "n": 100
+      },
+      {
+        "group": 12,
+        "paths": 100,
+        "strict": 100,
+        "n": 100
+      },
+      {
+        "group": 13,
+        "paths": 97,
+        "strict": 97,
+        "n": 100
+      },
+      {
+        "group": 14,
+        "paths": 98,
+        "strict": 98,
+        "n": 100
+      },
+      {
+        "group": 15,
+        "paths": 98,
+        "strict": 98,
+        "n": 100
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "prior",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 49
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 46
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 24
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 39
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 46
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 36
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 42
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 43
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 16
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 47
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 33
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 25,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 42,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 33,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 39,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 30,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 32,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 32,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 24,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 24,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 30,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 32,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 26,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 42,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 40,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 49,
+        "strict": 49,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 42,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 33,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 36,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 36,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 27,
+        "strict": 41,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "revision",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 14
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 42
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 12
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 7
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 3
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 4
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 35
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 2
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 9
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 17
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 41
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 0
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 22,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 47,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 45,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 29,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 48,
+        "strict": 48,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 38,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 34,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 43,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 38,
+        "strict": 48,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 31,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 25,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 47,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 46,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 33,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 36,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 25,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 33,
+        "strict": 50,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 46,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 43,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 42,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 36,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 33,
+        "strict": 44,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "repeat",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 13
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 42
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 10
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 8
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 5
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 4
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 4
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 7
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 13
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 0
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 1
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 35
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 0
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 26,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 46,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 28,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 31,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 37,
+        "strict": 48,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 38,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 35,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 25,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 44,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 41,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 47,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 37,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 40,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 27,
+        "strict": 46,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 45,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 32,
+        "strict": 49,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 45,
+        "strict": 45,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 43,
+        "strict": 44,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 37,
+        "strict": 47,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 49,
+        "strict": 49,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 30,
+        "strict": 46,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "public",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 23
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 47
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 35
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 50
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 77,
+        "strict": 89,
+        "n": 100
+      },
+      {
+        "group": 2,
+        "paths": 91,
+        "strict": 91,
+        "n": 100
+      },
+      {
+        "group": 3,
+        "paths": 94,
+        "strict": 94,
+        "n": 100
+      },
+      {
+        "group": 4,
+        "paths": 86,
+        "strict": 86,
+        "n": 100
+      },
+      {
+        "group": 5,
+        "paths": 82,
+        "strict": 90,
+        "n": 100
+      },
+      {
+        "group": 6,
+        "paths": 47,
+        "strict": 89,
+        "n": 100
+      },
+      {
+        "group": 7,
+        "paths": 93,
+        "strict": 93,
+        "n": 100
+      },
+      {
+        "group": 8,
+        "paths": 76,
+        "strict": 86,
+        "n": 100
+      },
+      {
+        "group": 9,
+        "paths": 91,
+        "strict": 91,
+        "n": 100
+      },
+      {
+        "group": 10,
+        "paths": 81,
+        "strict": 81,
+        "n": 100
+      },
+      {
+        "group": 11,
+        "paths": 95,
+        "strict": 95,
+        "n": 100
+      },
+      {
+        "group": 12,
+        "paths": 93,
+        "strict": 93,
+        "n": 100
+      },
+      {
+        "group": 13,
+        "paths": 85,
+        "strict": 85,
+        "n": 100
+      },
+      {
+        "group": 14,
+        "paths": 90,
+        "strict": 90,
+        "n": 100
+      },
+      {
+        "group": 15,
+        "paths": 90,
+        "strict": 90,
+        "n": 100
+      }
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "prior",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 41
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 41
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 49
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 33
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 32
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 48
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 45
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 37
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 43
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 49
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 26,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 35,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 32,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 26,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 28,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 31,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 25,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 25,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 35,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 27,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 26,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 26,
+        "strict": 30,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 35,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 33,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 36,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 28,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 24,
+        "strict": 29,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 27,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 33,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 37,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 43,
+        "strict": 43,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 35,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 34,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 37,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 34,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 33,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 28,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 34,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 32,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 27,
+        "strict": 33,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "revision",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 47
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 34
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 32
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 23
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 49
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 36
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 31
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 31
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 33
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 45
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 42
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 50
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 34,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 37,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 34,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 30,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 36,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 27,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 26,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 28,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 25,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 30,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 28,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 20,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 33,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 50,
+        "strict": 50,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 32,
+        "strict": 32,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 30,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 33,
+        "strict": 33,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 36,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 31,
+        "strict": 40,
+        "n": 50
+      }
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "mode": "repeat",
+    "tasks": [
+      {
+        "group": 1,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 2,
+        "n": 50,
+        "correct": 29
+      },
+      {
+        "group": 3,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 4,
+        "n": 50,
+        "correct": 36
+      },
+      {
+        "group": 5,
+        "n": 50,
+        "correct": 44
+      },
+      {
+        "group": 6,
+        "n": 50,
+        "correct": 25
+      },
+      {
+        "group": 7,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 8,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 9,
+        "n": 50,
+        "correct": 39
+      },
+      {
+        "group": 10,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 11,
+        "n": 50,
+        "correct": 26
+      },
+      {
+        "group": 12,
+        "n": 50,
+        "correct": 28
+      },
+      {
+        "group": 13,
+        "n": 50,
+        "correct": 37
+      },
+      {
+        "group": 14,
+        "n": 50,
+        "correct": 43
+      },
+      {
+        "group": 15,
+        "n": 50,
+        "correct": 36
+      },
+      {
+        "group": 16,
+        "n": 50,
+        "correct": 27
+      },
+      {
+        "group": 17,
+        "n": 50,
+        "correct": 50
+      },
+      {
+        "group": 18,
+        "n": 50,
+        "correct": 46
+      },
+      {
+        "group": 19,
+        "n": 50,
+        "correct": 46
+      },
+      {
+        "group": 20,
+        "n": 50,
+        "correct": 48
+      }
+    ],
+    "paths": [
+      {
+        "group": 1,
+        "paths": 28,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 2,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 3,
+        "paths": 42,
+        "strict": 42,
+        "n": 50
+      },
+      {
+        "group": 4,
+        "paths": 33,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 5,
+        "paths": 24,
+        "strict": 31,
+        "n": 50
+      },
+      {
+        "group": 6,
+        "paths": 40,
+        "strict": 40,
+        "n": 50
+      },
+      {
+        "group": 7,
+        "paths": 34,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 8,
+        "paths": 27,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 9,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 10,
+        "paths": 27,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 11,
+        "paths": 27,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 12,
+        "paths": 25,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 13,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 14,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 15,
+        "paths": 41,
+        "strict": 41,
+        "n": 50
+      },
+      {
+        "group": 16,
+        "paths": 32,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 17,
+        "paths": 27,
+        "strict": 36,
+        "n": 50
+      },
+      {
+        "group": 18,
+        "paths": 20,
+        "strict": 28,
+        "n": 50
+      },
+      {
+        "group": 19,
+        "paths": 34,
+        "strict": 34,
+        "n": 50
+      },
+      {
+        "group": 20,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 21,
+        "paths": 48,
+        "strict": 48,
+        "n": 50
+      },
+      {
+        "group": 22,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 23,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 24,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 25,
+        "paths": 38,
+        "strict": 38,
+        "n": 50
+      },
+      {
+        "group": 26,
+        "paths": 35,
+        "strict": 35,
+        "n": 50
+      },
+      {
+        "group": 27,
+        "paths": 31,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 28,
+        "paths": 37,
+        "strict": 37,
+        "n": 50
+      },
+      {
+        "group": 29,
+        "paths": 39,
+        "strict": 39,
+        "n": 50
+      },
+      {
+        "group": 30,
+        "paths": 29,
+        "strict": 37,
+        "n": 50
+      }
+    ]
+  }
+]

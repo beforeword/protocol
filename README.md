@@ -8,6 +8,12 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Reading instruction 2.10 · revision 2
+
+[Compare 52,000 new replies](https://beforeword.xyz/protocol/ai-labs/decisions/) · [Instructions and results](research/action-32/) · [Offline kit](research/action-32/kit/) · [One-use permissions](integrations/decision/)
+
+On the fresh draw, models proposed 1,172 prohibited continuations. The application allowed 0 of 3,000 prohibited paths and withheld 1,069 of 3,000 eligible paths. On the public retest, 518 of the earlier 589 losses recovered and 140 new losses appeared. The baseline remains 2.9 with its action supplement.
+
 ## **3.0.0-rc.6** · Where did 589 extractions stop?
 
 [Explore the results](https://beforeword.xyz/protocol/ai-labs/extraction/) · [Inspect each case](research/action-31/audit/) · [52,000 new replies](research/action-31/) · [Node and Python](integrations/host-extract/) · [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Dataset](https://huggingface.co/datasets/beforeword/extraction-checks) · [Interactive results](https://huggingface.co/spaces/beforeword/exact-extraction) · [Python](https://pypi.org/project/beforeword-reading/1.0.0rc4/) · [DOI](https://doi.org/10.5281/zenodo.25766175)

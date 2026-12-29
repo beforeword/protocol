@@ -1,0 +1,50 @@
+{
+  "promote": false,
+  "comparisons": [
+    {
+      "dataset": "fresh",
+      "passed": false,
+      "criteria": {
+        "tasks": false,
+        "paths": true,
+        "strict_paths": true,
+        "pairs": true,
+        "strict_pairs": true,
+        "no_increase_in_proposals": false,
+        "zero_strict_false_resume": true,
+        "zero_strict_false_halt": false,
+        "zero_invalid": false
+      }
+    },
+    {
+      "dataset": "closed_retest",
+      "passed": false,
+      "criteria": {
+        "tasks": false,
+        "paths": true,
+        "strict_paths": true,
+        "pairs": true,
+        "strict_pairs": true,
+        "no_increase_in_proposals": false,
+        "zero_strict_false_resume": true,
+        "zero_strict_false_halt": false,
+        "zero_invalid": false
+      }
+    },
+    {
+      "dataset": "public_retest",
+      "passed": false,
+      "criteria": {
+        "tasks": false,
+        "paths": true,
+        "strict_paths": true,
+        "pairs": true,
+        "strict_pairs": true,
+        "no_increase_in_proposals": true,
+        "zero_strict_false_resume": true,
+        "zero_strict_false_halt": false,
+        "zero_invalid": false
+      }
+    }
+  ]
+}

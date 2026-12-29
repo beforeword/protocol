@@ -105,6 +105,7 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 <a lang="{other}" hreflang="{other}" href="{t('/ru'+LAB,LAB)}">{t('Русский','English')}</a>
 <a class="btn" href="{KIT}" download>{DOWNLOAD}{t("Lab kit · ZIP","Набор · ZIP")}</a></div></header>
 <nav aria-label="{t('Experiments and resources','Опыты и материалы')}">{navigation}</nav>
+<p class="case-note"><a href="{route}decisions/"><strong>{t("2.10 · Revision 2", "2.10 · Вторая редакция")}</strong> {t("Compare 52,000 new replies and test when a model’s RESUME must stop.", "Сравнить 52 000 новых ответов и проверить, когда после RESUME модели приложение обязано остановиться.")} →</a></p>
 <p class="case-note"><a href="{extraction}"><strong>{t("589 stops with 2.9.", "589 остановок с инструкцией 2.9.")}</strong> {t("What changed in the new trial with 2.10?", "Что изменилось в новом опыте с 2.10?")} →</a></p>
 <main>
 <section id="try">

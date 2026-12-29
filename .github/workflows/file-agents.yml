@@ -42,3 +42,13 @@ jobs:
           node --test integrations/host-extract/test.mjs
           python3 -IB research/action-31/web/build.py research/action-31/summary.json "$RUNNER_TEMP/report"
           sh integrations/standards/implementations/check-go.sh
+      - name: Compare recorded decisions with the one-use host
+        run: |
+          set -euo pipefail
+          python3 -IB research/action-32/score.py
+          python3 -IB research/action-32/losses.py
+          node --test integrations/decision/test.mjs
+          node integrations/decision/replay.mjs
+          node integrations/decision/compare.mjs
+          python3 -IB research/action-32/web/build.py research/action-32/summary.json "$RUNNER_TEMP/decisions"
+          python3 -IB research/action-32/kit/build_kit.py "$RUNNER_TEMP/beforeword-decision.zip"

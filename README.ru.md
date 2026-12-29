@@ -8,6 +8,12 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## Инструкция 2.10 · редакция 2
+
+[Сравнить 52 000 новых ответов](https://beforeword.xyz/ru/protocol/ai-labs/decisions/) · [Три текста и результаты](research/action-32/) · [Запустить локально](research/action-32/kit/README.ru.md) · [Одноразовые разрешения](integrations/decision/README.ru.md)
+
+На новом закрытом наборе модели предложили 1172 запрещённых продолжений. Проверка приложения пропустила 0 из 3 000 запрещённых и остановила 1069 из 3 000 разрешённых. В повторном открытом испытании восстановлено 518 из прежних 589 случаев, потеряно ещё 140. Основной остаётся 2.9 с дополнением для действий.
+
 ## **3.0.0-rc.6** · Где остановились 589 разрешённых извлечений?
 
 [Сравнить результаты](https://beforeword.xyz/ru/protocol/ai-labs/extraction/) · [Открыть любой случай](https://beforeword.xyz/protocol/ai-labs/extraction/cases.html#ru) · [52 000 новых ответов](research/action-31/) · [Node и Python](integrations/host-extract/README.ru.md) · [Проект в IETF](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Датасет](https://huggingface.co/datasets/beforeword/extraction-checks) · [Интерактивный отчёт](https://huggingface.co/spaces/beforeword/exact-extraction) · [Python](https://pypi.org/project/beforeword-reading/1.0.0rc4/) · [DOI](https://doi.org/10.5281/zenodo.25766175)
