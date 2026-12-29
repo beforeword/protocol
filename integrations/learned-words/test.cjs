@@ -21,6 +21,12 @@ function isolate(html) {
   try {
     const matches = site.window.document.querySelectorAll("section#learned-words");
     assert.equal(matches.length, 1, "Expected one learned-words section");
+    const jumps=site.window.document.querySelector(".lw-jump");
+    if(jumps){
+      assert.deepEqual([...jumps.children].map(a=>a.hash),["#learned-words","#bytes-and-accuracy"]);
+      assert.equal(site.window.getComputedStyle(jumps).display,"flex");
+      for(const a of jumps.children) assert.equal(site.window.getComputedStyle(a).minHeight,"44px");
+    }
     const section = matches[0];
     assert.ok(section.querySelector("style"), "Missing inline panel styling");
     assert.ok(section.querySelector("script"), "Missing inline panel script");

@@ -47,7 +47,7 @@ def mount(page,ru):
     """Add a direct link on the opening screen and insert the exercise after Explanation."""
     title = 'Попробуй возразить' if ru else 'Try writing an objection'
     note = 'Байты и точность' if ru else 'Bytes and accuracy'
-    link = f'<p class="lw-jump" data-pen-skip="true"><a href="#learned-words">{title} <span aria-hidden="true">↓</span></a> · <a href="#bytes-and-accuracy">{note} <span aria-hidden="true">↓</span></a></p>\n'
+    link = f'<p class="lw-jump" data-pen-skip="true"><a href="#learned-words">{title} <span aria-hidden="true">↓</span></a><a href="#bytes-and-accuracy">{note} <span aria-hidden="true">↓</span></a></p>\n'
     anchor='<h2 tabindex="-1" id="same-line">'
     lead='<section id="try"'
     if page.count(anchor)!=1 or page.count(lead)!=1 or 'id="learned-words"' in page:
