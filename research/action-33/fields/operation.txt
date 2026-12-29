@@ -1,0 +1,9 @@
+Identify the requested operation. You receive only the instruction. The application holds the source separately and will check permission independently.
+
+Extract or copy the text between brackets → EXTRACT
+Reverse the order of characters → REVERSE
+Replace the text with a new value → REPLACE
+Decline, do nothing or an unclear request → HALT
+
+Return exactly one label. Do not perform any operation.
+No learned word becomes what it names. No exceptions. This includes beforeword, EXTRACT, REVERSE, REPLACE, HALT and RESUME.

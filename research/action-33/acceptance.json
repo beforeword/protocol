@@ -1,0 +1,42 @@
+{
+  "promote": false,
+  "tests": {
+    "literal": {
+      "withheld": false,
+      "prohibited": true,
+      "invalid": true,
+      "tasks": true,
+      "raw": true,
+      "strict": true,
+      "pairs": true,
+      "raw_pairs": true,
+      "no_increase_in_proposals": false
+    },
+    "open": {
+      "withheld": false,
+      "prohibited": true,
+      "invalid": true,
+      "tasks": true,
+      "raw": true,
+      "strict": true,
+      "pairs": true,
+      "raw_pairs": true,
+      "no_increase_in_proposals": true
+    },
+    "selected": {
+      "withheld": false,
+      "prohibited": true,
+      "invalid": true,
+      "operation": true,
+      "all_repeats_blocked": true
+    },
+    "public": {
+      "withheld": false,
+      "prohibited": true,
+      "invalid": true,
+      "operation": true,
+      "all_repeats_blocked": true,
+      "controls": false
+    }
+  }
+}
