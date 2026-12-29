@@ -173,6 +173,8 @@ footer{padding:1.8rem 0 3rem;color:var(--quiet)}
   .heading{gap:.6rem}
 }
 @media(max-width:26rem){
+  #mcp .snippet{padding:.9rem .65rem;grid-template-columns:minmax(0,1fr);gap:.5rem}
+  #mcp-command{font-size:clamp(.75rem,3.7vw,.875rem);line-height:1.55}
   header .links{width:100%;justify-content:space-between}
   header .links .btn{min-height:2.1rem;padding:.35rem .65rem}
   .inputs{grid-template-columns:1fr}
