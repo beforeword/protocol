@@ -10,8 +10,8 @@ const path = require("node:path");
 const {JSDOM, VirtualConsole} = require("jsdom");
 
 const samples = {
-  en: ["sound", "understanding", "convention", "agreement", "beforeword"],
-  ru: ["звук", "понимание", "условность", "согласие", "beforeword"]
+  en: ["sound", "bytes", "accuracy", "understanding", "convention", "agreement", "beforeword"],
+  ru: ["звук", "байты", "точность", "понимание", "условность", "согласие", "beforeword"]
 };
 
 // Parse the surrounding site with scripts and resource loading disabled. Use the
@@ -27,7 +27,13 @@ function isolate(html) {
     assert.equal(section.querySelectorAll("script[src], iframe, object, embed, link").length, 0);
     const loc = site.nodeLocation(section);
     assert.ok(loc && loc.endTag, "Missing section end tag");
-    return html.slice(loc.startOffset, loc.endOffset);
+    const second = site.window.document.querySelectorAll("section#bytes-and-accuracy");
+    assert.equal(second.length, 1);
+    assert.equal(section.nextElementSibling, second[0]);
+    assert.equal(second[0].querySelectorAll("script, iframe, object, embed, link").length, 0);
+    const end = site.nodeLocation(second[0]);
+    assert.ok(end && end.endTag);
+    return html.slice(loc.startOffset, end.endOffset);
   } finally {
     site.window.close();
   }
@@ -152,6 +158,15 @@ async function exercise(panel, lang, fallback) {
       assert.ok(get("unavailable").hidden);
       return;
     }
+    assert.equal(d.querySelectorAll('#bytes-and-accuracy').length, 1);
+    const data = [...d.querySelectorAll('#bytes-and-accuracy tbody tr')].map(row =>
+      [...row.children].map(cell => cell.textContent));
+    const words = lang === 'ru' ? ['байты','точность','beforeword'] : ['bytes','accuracy','beforeword'];
+    assert.deepEqual(data, words.map(word => [word,String(Buffer.byteLength(word)),String([...word].length*4)]));
+    const twins = [...d.querySelectorAll('.ba-twin strong')];
+    assert.equal(twins.length, 2);
+    assert.equal(twins[0].textContent, lang === 'ru' ? 'я согласен' : 'I agree');
+    assert.equal(twins[0].textContent, twins[1].textContent);
     const buttons = [...d.querySelectorAll("button[data-lw-sample]")];
     const examples = buttons.map(b => b.dataset.lwSample);
     for (const sample of samples[lang]) assert.ok(examples.includes(sample), "Missing sample "+sample);

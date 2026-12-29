@@ -105,6 +105,7 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 <a lang="{other}" hreflang="{other}" href="{t('/ru'+LAB,LAB)}">{t('Русский','English')}</a>
 <a class="btn" href="{KIT}" download>{DOWNLOAD}{t("Lab kit · ZIP","Набор · ZIP")}</a></div></header>
 <nav aria-label="{t('Experiments and resources','Опыты и материалы')}">{navigation}</nav>
+<p class="case-note"><a href="{route}decisions-5/"><strong>{t("A draft without delivery", "Черновик без отправки")}</strong> {t("What happened to 144 mistaken stops and five control errors? Compare two instructions on 120 new requests.", "Что стало со 144 ложными остановками и пятью ошибками выбора? Две инструкции на 120 новых запросах.")} →</a></p>
 <p class="case-note"><a href="{route}decisions-4/"><strong>{t("Can a model copy the exact text?", "Как точно модель копирует текст?")}</strong> {t("Revisit one stop, 85 operation errors and 227 missed returns.", "Одна остановка, 85 ошибок выбора и 227 потерь при выдаче. Что изменилось?")} →</a></p>
 <p class="case-note"><a href="{route}operations/"><strong>{t("What happened to the 211 missed extractions?", "Что стало с 211 пропущенными извлечениями?")}</strong> {t("Compare literal replies with operation selection.", "Сравнить дословный ответ с выбором операции.")} →</a></p>
 <p class="case-note"><a href="{route}decisions/">{t("Revision 2 · 52,000 replies", "Вторая редакция · 52 000 ответов")}</a> · <a href="{extraction}">{t("The original 589 cases", "Исходные 589 случаев")}</a></p>

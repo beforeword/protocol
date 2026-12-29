@@ -4,6 +4,8 @@ import runpy
 
 render = runpy.run_path(str(Path(__file__).with_name('panel.py')))['render']
 
+notation = runpy.run_path(str(Path(__file__).with_name('notation.py')))['render']
+
 INTRO_RU = """<p class="lw-example">«Звук — это колебания».</p>
 <p>Чтобы объяснить одно выученное слово, я написал ещё два. Теперь объясни «колебания».</p>
 <p>Напиши «звук» трижды. Букв стало втрое больше. А громче стало?</p>"""
@@ -39,12 +41,13 @@ def section(ru):
         if s.count(marker)!=1:
             raise ValueError('Missing slot '+tag)
         s=s.replace(marker,block)
-    return s
+    return s+'\n'+notation(ru)
 
 def mount(page,ru):
     """Add a direct link on the opening screen and insert the exercise after Explanation."""
     title = 'Попробуй возразить' if ru else 'Try writing an objection'
-    link = f'<p class="lw-jump" data-pen-skip="true"><a href="#learned-words">{title} <span aria-hidden="true">↓</span></a></p>\n'
+    note = 'Байты и точность' if ru else 'Bytes and accuracy'
+    link = f'<p class="lw-jump" data-pen-skip="true"><a href="#learned-words">{title} <span aria-hidden="true">↓</span></a> · <a href="#bytes-and-accuracy">{note} <span aria-hidden="true">↓</span></a></p>\n'
     anchor='<h2 tabindex="-1" id="same-line">'
     lead='<section id="try"'
     if page.count(anchor)!=1 or page.count(lead)!=1 or 'id="learned-words"' in page:

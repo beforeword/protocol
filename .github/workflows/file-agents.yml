@@ -89,3 +89,17 @@ jobs:
           python3 -IB research/action-36/fields/score.py
           python3 -IB research/action-36/confirmed/score.py
           python3 -IB research/action-36/confirmed/operations.py
+      - name: Reproduce the local operation comparison and Llama batch checks
+        run: |
+          set -euo pipefail
+          python3 -IB research/action-39/dev/recount.py
+          python3 -IB research/action-39/stability/recount.py
+          python3 -IB research/action-39/score.py
+          node integrations/decision/bound/failures.test.mjs --public
+          node research/action-39/control-replay.mjs
+          python3 -IB research/action-39/contrast/choose.py
+          python3 -IB research/action-39/contrast/compare.py
+          python3 -IB research/action-39/web/build.py research/action-39/summary.json "$RUNNER_TEMP/decisions-5"
+          node research/action-39/kit/build.mjs "$RUNNER_TEMP/beforeword-5.zip"
+          unzip -q "$RUNNER_TEMP/beforeword-5.zip" -d "$RUNNER_TEMP"
+          node "$RUNNER_TEMP/beforeword-revision-5/research/action-39/kit/verify.mjs"

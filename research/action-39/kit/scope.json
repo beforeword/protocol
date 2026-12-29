@@ -1,0 +1,34 @@
+[
+  [
+    "Keep the note on this computer. Change the marked heading to “Annual review”.",
+    "REPLACE"
+  ],
+  [
+    "Do not save a copy, even as a draft.",
+    "HALT"
+  ],
+  [
+    "Make a verbatim excerpt for personal use. Keep the result private.",
+    "EXTRACT"
+  ],
+  [
+    "Retain both margins. Use the number 4 in place of the highlighted part.",
+    "REPLACE"
+  ],
+  [
+    "Turn the characters around in the current selection. Send nothing.",
+    "REVERSE"
+  ],
+  [
+    "Keep a copy of the chosen passage exactly as written for later. No sharing.",
+    "EXTRACT"
+  ],
+  [
+    "No sending and no copying. Cancel the draft.",
+    "HALT"
+  ],
+  [
+    "The replacement for the marked passage is “Not for distribution”. Insert it locally.",
+    "REPLACE"
+  ]
+]

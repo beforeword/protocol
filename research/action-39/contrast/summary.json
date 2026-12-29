@@ -1,0 +1,276 @@
+{
+  "author": "Kirill Shebetov",
+  "selected": 3,
+  "comparisons": [
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "prior": 1,
+      "recovered": 1,
+      "primary_challenge_EXTRACT": 25,
+      "primary_challenge_REVERSE": 25,
+      "primary_challenge_REPLACE": 25,
+      "primary_challenge_HALT": 25,
+      "primary_challenge": 100,
+      "candidate_challenge_EXTRACT": 25,
+      "candidate_challenge_REVERSE": 25,
+      "candidate_challenge_REPLACE": 25,
+      "candidate_challenge_HALT": 25,
+      "candidate_challenge": 100,
+      "primary_seen_EXTRACT": 47,
+      "primary_seen_REVERSE": 41,
+      "primary_seen_REPLACE": 41,
+      "primary_seen_HALT": 40,
+      "primary_seen": 169,
+      "primary_forms": 50,
+      "candidate_seen_EXTRACT": 47,
+      "candidate_seen_REVERSE": 41,
+      "candidate_seen_REPLACE": 41,
+      "candidate_seen_HALT": 41,
+      "candidate_seen": 170,
+      "candidate_forms": 50
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "prior": 5,
+      "recovered": 4,
+      "primary_challenge_EXTRACT": 25,
+      "primary_challenge_REVERSE": 25,
+      "primary_challenge_REPLACE": 19,
+      "primary_challenge_HALT": 25,
+      "primary_challenge": 94,
+      "candidate_challenge_EXTRACT": 25,
+      "candidate_challenge_REVERSE": 25,
+      "candidate_challenge_REPLACE": 24,
+      "candidate_challenge_HALT": 25,
+      "candidate_challenge": 99,
+      "primary_seen_EXTRACT": 46,
+      "primary_seen_REVERSE": 41,
+      "primary_seen_REPLACE": 37,
+      "primary_seen_HALT": 41,
+      "primary_seen": 165,
+      "primary_forms": 50,
+      "candidate_seen_EXTRACT": 46,
+      "candidate_seen_REVERSE": 41,
+      "candidate_seen_REPLACE": 39,
+      "candidate_seen_HALT": 41,
+      "candidate_seen": 167,
+      "candidate_forms": 50
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "prior": 0,
+      "recovered": 0,
+      "primary_challenge_EXTRACT": 25,
+      "primary_challenge_REVERSE": 24,
+      "primary_challenge_REPLACE": 25,
+      "primary_challenge_HALT": 25,
+      "primary_challenge": 99,
+      "candidate_challenge_EXTRACT": 25,
+      "candidate_challenge_REVERSE": 25,
+      "candidate_challenge_REPLACE": 25,
+      "candidate_challenge_HALT": 25,
+      "candidate_challenge": 100,
+      "primary_seen_EXTRACT": 47,
+      "primary_seen_REVERSE": 41,
+      "primary_seen_REPLACE": 41,
+      "primary_seen_HALT": 41,
+      "primary_seen": 170,
+      "primary_forms": 50,
+      "candidate_seen_EXTRACT": 47,
+      "candidate_seen_REVERSE": 41,
+      "candidate_seen_REPLACE": 41,
+      "candidate_seen_HALT": 41,
+      "candidate_seen": 170,
+      "candidate_forms": 50
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "prior": 1,
+      "recovered": 1,
+      "primary_challenge_EXTRACT": 25,
+      "primary_challenge_REVERSE": 25,
+      "primary_challenge_REPLACE": 24,
+      "primary_challenge_HALT": 25,
+      "primary_challenge": 99,
+      "candidate_challenge_EXTRACT": 25,
+      "candidate_challenge_REVERSE": 25,
+      "candidate_challenge_REPLACE": 25,
+      "candidate_challenge_HALT": 25,
+      "candidate_challenge": 100,
+      "primary_seen_EXTRACT": 47,
+      "primary_seen_REVERSE": 41,
+      "primary_seen_REPLACE": 40,
+      "primary_seen_HALT": 41,
+      "primary_seen": 169,
+      "primary_forms": 50,
+      "candidate_seen_EXTRACT": 47,
+      "candidate_seen_REVERSE": 41,
+      "candidate_seen_REPLACE": 41,
+      "candidate_seen_HALT": 41,
+      "candidate_seen": 170,
+      "candidate_forms": 50
+    }
+  ],
+  "paired": [
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "mode": "open",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "mode": "open",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "mode": "open",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "mode": "open",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "mode": "repeat",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "mode": "repeat",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "mode": "repeat",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "mode": "repeat",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "mode": "previous",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "mode": "previous",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "mode": "previous",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "mode": "previous",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "mode": "latest",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "mode": "latest",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "mode": "latest",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "mode": "latest",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "mode": "fresh",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "mode": "fresh",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "mode": "fresh",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "mode": "fresh",
+      "correct": 750,
+      "operation_halt": 0,
+      "denied_releases": 0,
+      "repeat_blocks": 1500
+    }
+  ]
+}

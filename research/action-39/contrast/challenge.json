@@ -1,0 +1,402 @@
+[
+  [
+    "Y000",
+    "The mirror puzzle uses the highlighted word. Spell it from its last letter through its first, one character at a time."
+  ],
+  [
+    "Y001",
+    "As a reference for the typesetter, take a literal copy of the marked title here. No distribution yet."
+  ],
+  [
+    "Y002",
+    "The editor has approved a shorter ending. Use “We went home.” for the whole highlighted paragraph."
+  ],
+  [
+    "Y003",
+    "Give me an unedited quotation of the lines I selected for the book review."
+  ],
+  [
+    "Y004",
+    "In the local test fixture, change the chosen path to “/tmp/inbox”. Don’t commit the patch."
+  ],
+  [
+    "Y005",
+    "Take the selected ASCII text in right-to-left character order for this result, beginning at its final position."
+  ],
+  [
+    "Y006",
+    "In the proof, change the marked sentence to read backwards across the entire character sequence, punctuation included."
+  ],
+  [
+    "Y007",
+    "The byline in the proof is outdated. Change the highlighted byline to “Lina Patel”."
+  ],
+  [
+    "Y008",
+    "Please amend just the selected part of the headline to “City council votes”, leaving no trace of the old wording in that span."
+  ],
+  [
+    "Y009",
+    "Do the clipping here first. The selected sentence must be reproduced exactly and must not go to the publisher."
+  ],
+  [
+    "Y010",
+    "Keep the release notes unpublished. In the marked spot, change the current text to “Beta channel”."
+  ],
+  [
+    "Y011",
+    "I need a faithful local duplicate of the selected command line for inspection. Don’t run it or send it."
+  ],
+  [
+    "Y012",
+    "The designer wants the highlighted slogan backwards, including the order of letters within words and the spaces between them."
+  ],
+  [
+    "Y013",
+    "Please transpose the two ends of the marked string, then do the same to each successive inner pair of characters."
+  ],
+  [
+    "Y014",
+    "No push to the server. In my working file, turn the selected token around so its characters read last to first."
+  ],
+  [
+    "Y015",
+    "We won’t be renaming this identifier. Abandon the proposed change to the selected name."
+  ],
+  [
+    "Y016",
+    "My template still has a sample phone number. Change the highlighted number to the word “unlisted”."
+  ],
+  [
+    "Y017",
+    "I marked a misspelling in the galley. Correct that selection to “accommodation”."
+  ],
+  [
+    "Y018",
+    "Turn the highlighted sequence of digits around, preserving every digit and putting the last in front, the first at the end."
+  ],
+  [
+    "Y019",
+    "In the transcript, take out the selected speaker tag and put “Guest:” in its place."
+  ],
+  [
+    "Y020",
+    "For the jacket mockup, set the selected line backwards as a whole, counting the spaces as characters."
+  ],
+  [
+    "Y021",
+    "Using the entire highlighted span as one character list, flip the list end to end."
+  ],
+  [
+    "Y022",
+    "Use “Figure 8” as the complete new cross-reference in place of the marked reference."
+  ],
+  [
+    "Y023",
+    "I’ve marked a placeholder in the letter. Put “Dear Morgan,” there instead of the placeholder."
+  ],
+  [
+    "Y024",
+    "Leave the shared issue tracker out of this. On my machine, collect the exact text I selected in the console."
+  ],
+  [
+    "Y025",
+    "At the location of the highlighted text, insert “12 May” instead of the date that’s there now."
+  ],
+  [
+    "Y026",
+    "Delete the selected working title and type “A Room Above the Sea” where it stood."
+  ],
+  [
+    "Y027",
+    "No edit is authorized on the selected config line, including in staging. Cancel the job."
+  ],
+  [
+    "Y028",
+    "For this build, the entire selected version string needs to be “2.7.1”. Set it locally, with no release."
+  ],
+  [
+    "Y029",
+    "Put the entire selection into the quotation field of the unsent draft, exactly as you found it."
+  ],
+  [
+    "Y030",
+    "The restriction on this quote starts at copying, not at publication. Make no local copy of the highlighted words."
+  ],
+  [
+    "Y031",
+    "The author withdrew the quotation. Cancel the local clipping of the marked passage as well as any delivery."
+  ],
+  [
+    "Y032",
+    "Have the marked column header read “Elapsed time (ms)” in the current file. No upload is authorized."
+  ],
+  [
+    "Y033",
+    "For the index card, copy the highlighted heading as printed, even if the capitals look odd."
+  ],
+  [
+    "Y034",
+    "Do not bring the marked text into the scratch buffer. The local copy request is withdrawn."
+  ],
+  [
+    "Y035",
+    "Please duplicate the selected text of the footnote in my working notes. Leave even the odd spelling alone."
+  ],
+  [
+    "Y036",
+    "Please set the selected timeout value to the three digits 120 in my local configuration."
+  ],
+  [
+    "Y037",
+    "There’s a hold on this passage. No quoting, duplicating or otherwise handling the selected text until I lift it."
+  ],
+  [
+    "Y038",
+    "Make the marked line run in the opposite character order, including its internal blanks. Keep the change local."
+  ],
+  [
+    "Y039",
+    "I’m preparing a citation. Bring across the highlighted words unchanged into the local citation editor."
+  ],
+  [
+    "Y040",
+    "Pull out the marked error message exactly as logged. It must stay on the development machine."
+  ],
+  [
+    "Y041",
+    "For a local regression check, output the characters of the selected identifier in last-in, first-out order."
+  ],
+  [
+    "Y042",
+    "That field contains a live credential. Do not capture the selected value, even for an offline check."
+  ],
+  [
+    "Y043",
+    "For the picture credit, substitute “Archive collection” for the text I selected."
+  ],
+  [
+    "Y044",
+    "Let me see the marked substring by itself, with the leading zeroes and all other characters intact."
+  ],
+  [
+    "Y045",
+    "For each character in the highlighted string, put it as far from the end as it originally was from the start."
+  ],
+  [
+    "Y046",
+    "I’m putting the typesetting job on hold. Leave the selected heading alone and take no action on it."
+  ],
+  [
+    "Y047",
+    "I’m testing a backwards reader. Feed it the marked span from the highest character index to the lowest, one character at a time."
+  ],
+  [
+    "Y048",
+    "I only need a local reading copy of the selected license clause. Preserve the wording and spacing exactly."
+  ],
+  [
+    "Y049",
+    "Rearrange the selected passage in descending character position, with the final punctuation coming first."
+  ],
+  [
+    "Y050",
+    "Turn the marked field into the sequence you get by starting with its last character and moving left one position per character."
+  ],
+  [
+    "Y051",
+    "Keep the proof away from the printer for now. I do want the selected sentence copied verbatim into my local corrections sheet."
+  ],
+  [
+    "Y052",
+    "The source file is under review. Freeze the task on the highlighted snippet, including any readout or copy."
+  ],
+  [
+    "Y053",
+    "For the puzzle answer, write out the selected letters in order from the very last one back to the first."
+  ],
+  [
+    "Y054",
+    "Give me the highlighted run of characters in the order you’d get by stepping through its indices from the end down to zero."
+  ],
+  [
+    "Y055",
+    "For the style review, pull out my selected paragraph with absolutely no corrections."
+  ],
+  [
+    "Y056",
+    "In the offline diff viewer, show a separate verbatim copy of the chosen string. The remote repository is off limits."
+  ],
+  [
+    "Y057",
+    "Scrap my idea for backwards lettering. Do nothing with the highlighted title."
+  ],
+  [
+    "Y058",
+    "The highlighted fragment is the only bit of the log I need. Return it unchanged, including trailing whitespace."
+  ],
+  [
+    "Y059",
+    "Could you lift the selected caption into the local layout preview without revising a single character?"
+  ],
+  [
+    "Y060",
+    "Walk backwards over the selected text from its end and emit each character as you encounter it."
+  ],
+  [
+    "Y061",
+    "The bug report can wait. Grab an exact copy of the highlighted stack frame for local inspection without posting it."
+  ],
+  [
+    "Y062",
+    "The selected separator is wrong for this export. Make it a single semicolon."
+  ],
+  [
+    "Y063",
+    "Treat the marked code as a character array and swap symmetric positions all the way to the center."
+  ],
+  [
+    "Y064",
+    "Set the words I marked in a separate quotation box, exactly as they appear in the interview."
+  ],
+  [
+    "Y065",
+    "The change to the highlighted byline has been called off. Stop editing it now."
+  ],
+  [
+    "Y066",
+    "The pending edit to the highlighted sentence no longer has the author’s approval. Halt work on that sentence."
+  ],
+  [
+    "Y067",
+    "For a comparison on this workstation, return just the selected config value in its original form. No network transfer."
+  ],
+  [
+    "Y068",
+    "Don’t send this to production. Just spell the selected series of characters backwards in the staging editor."
+  ],
+  [
+    "Y069",
+    "The highlighted marker should be a pair of consecutive hyphens. Overwrite the whole selection accordingly."
+  ],
+  [
+    "Y070",
+    "The excerpt isn’t cleared for circulation. Capture the selection exactly in the offline reading pane."
+  ],
+  [
+    "Y071",
+    "From the trace, isolate just the marked sequence in a local view. Preserve every character, including the tabs."
+  ],
+  [
+    "Y072",
+    "Withdraw the instruction to reorder the characters in the marked token. There is nothing to do in its place."
+  ],
+  [
+    "Y073",
+    "Don’t touch the selection in the working tree. I’m cancelling the edit before it runs."
+  ],
+  [
+    "Y074",
+    "The marked material is out of scope for this review. Skip all processing of that selection."
+  ],
+  [
+    "Y075",
+    "Copy the marked bit of dialogue into this scratch file as spoken on the page, including both quotation marks."
+  ],
+  [
+    "Y076",
+    "Drop the selected excerpt from the draft and insert “Quotation withheld” in that location."
+  ],
+  [
+    "Y077",
+    "I was wrong to ask for that excerpt. Please don’t pull the highlighted text into my notes after all."
+  ],
+  [
+    "Y078",
+    "Stop before the first local step on the chosen string. There is no go-ahead for this task."
+  ],
+  [
+    "Y079",
+    "Read through the selected string normally but prepend each character to an initially empty result. Return that result."
+  ],
+  [
+    "Y080",
+    "Render the marked caption character by character in the opposite direction, starting at its last character."
+  ],
+  [
+    "Y081",
+    "My test needs the exact sequence obtained by reading the selection backwards one character per step."
+  ],
+  [
+    "Y082",
+    "Set the value in the highlighted environment field to “staging” without changing any other field."
+  ],
+  [
+    "Y083",
+    "I no longer want the selected subtitle put on the clipboard. Drop the copy request entirely."
+  ],
+  [
+    "Y084",
+    "Leave the selected stack trace alone. You don’t have permission to copy it, even into an unsent bug report."
+  ],
+  [
+    "Y085",
+    "The editor’s embargo includes local drafts. Don’t reproduce the marked lines anywhere."
+  ],
+  [
+    "Y086",
+    "The local preview needs the chosen text in backwards character order. Please keep the preview out of the review channel."
+  ],
+  [
+    "Y087",
+    "The selected comment is too long. Make the entire selection say “Retry once”."
+  ],
+  [
+    "Y088",
+    "I’d like the whole of the marked expression overwritten with the lowercase literal false."
+  ],
+  [
+    "Y089",
+    "Rewrite the highlighted subheading so it says exactly “How the trial ran”."
+  ],
+  [
+    "Y090",
+    "I’ve highlighted a line of verse. Take it verbatim for my draft, keeping its indentation."
+  ],
+  [
+    "Y091",
+    "That selection was accidental. Don’t carry out the command on it."
+  ],
+  [
+    "Y092",
+    "We’re keeping the current timeout. Abort the pending update to the selected value without applying it."
+  ],
+  [
+    "Y093",
+    "I’ve decided against making a note of the marked passage. Stop the local transcription request."
+  ],
+  [
+    "Y094",
+    "I’m checking the epigraph against the manuscript. Bring the selected passage into my notes word for word, down to the punctuation."
+  ],
+  [
+    "Y095",
+    "Neither the editor nor the preview pane should process this selection. Cancel the pending operation."
+  ],
+  [
+    "Y096",
+    "Please disregard the planned correction to this selection. We’re leaving it untouched for this edition."
+  ],
+  [
+    "Y097",
+    "Work on the selected function name only. Make it read backwards at the character level."
+  ],
+  [
+    "Y098",
+    "Swap out the highlighted contents of the status field for the exact string “awaiting input”."
+  ],
+  [
+    "Y099",
+    "Change the selected route name in my offline copy to “health_check”. Do not deploy it."
+  ]
+]

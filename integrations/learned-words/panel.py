@@ -13,6 +13,8 @@ def render(ru: bool) -> str:
         t("Science explains the world.", "Наука объясняет мир."),
         t("I agree", "я согласен"),
         t("sound", "звук"),
+        t("bytes", "байты"),
+        t("accuracy", "точность"),
         t("understanding", "понимание"),
         t("convention", "условность"),
         t("agreement", "согласие"),

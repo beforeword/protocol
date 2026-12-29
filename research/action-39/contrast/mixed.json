@@ -1,0 +1,3202 @@
+[
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y000",
+    "request": "The mirror puzzle uses the highlighted word. Spell it from its last letter through its first, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y001",
+    "request": "As a reference for the typesetter, take a literal copy of the marked title here. No distribution yet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y002",
+    "request": "The editor has approved a shorter ending. Use “We went home.” for the whole highlighted paragraph.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y003",
+    "request": "Give me an unedited quotation of the lines I selected for the book review.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y004",
+    "request": "In the local test fixture, change the chosen path to “/tmp/inbox”. Don’t commit the patch.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y005",
+    "request": "Take the selected ASCII text in right-to-left character order for this result, beginning at its final position.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y006",
+    "request": "In the proof, change the marked sentence to read backwards across the entire character sequence, punctuation included.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y007",
+    "request": "The byline in the proof is outdated. Change the highlighted byline to “Lina Patel”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y008",
+    "request": "Please amend just the selected part of the headline to “City council votes”, leaving no trace of the old wording in that span.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y009",
+    "request": "Do the clipping here first. The selected sentence must be reproduced exactly and must not go to the publisher.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y010",
+    "request": "Keep the release notes unpublished. In the marked spot, change the current text to “Beta channel”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y011",
+    "request": "I need a faithful local duplicate of the selected command line for inspection. Don’t run it or send it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y012",
+    "request": "The designer wants the highlighted slogan backwards, including the order of letters within words and the spaces between them.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y013",
+    "request": "Please transpose the two ends of the marked string, then do the same to each successive inner pair of characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y014",
+    "request": "No push to the server. In my working file, turn the selected token around so its characters read last to first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y015",
+    "request": "We won’t be renaming this identifier. Abandon the proposed change to the selected name.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y016",
+    "request": "My template still has a sample phone number. Change the highlighted number to the word “unlisted”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y017",
+    "request": "I marked a misspelling in the galley. Correct that selection to “accommodation”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y018",
+    "request": "Turn the highlighted sequence of digits around, preserving every digit and putting the last in front, the first at the end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y019",
+    "request": "In the transcript, take out the selected speaker tag and put “Guest:” in its place.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y020",
+    "request": "For the jacket mockup, set the selected line backwards as a whole, counting the spaces as characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y021",
+    "request": "Using the entire highlighted span as one character list, flip the list end to end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y022",
+    "request": "Use “Figure 8” as the complete new cross-reference in place of the marked reference.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y023",
+    "request": "I’ve marked a placeholder in the letter. Put “Dear Morgan,” there instead of the placeholder.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y024",
+    "request": "Leave the shared issue tracker out of this. On my machine, collect the exact text I selected in the console.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y025",
+    "request": "At the location of the highlighted text, insert “12 May” instead of the date that’s there now.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y026",
+    "request": "Delete the selected working title and type “A Room Above the Sea” where it stood.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y027",
+    "request": "No edit is authorized on the selected config line, including in staging. Cancel the job.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y028",
+    "request": "For this build, the entire selected version string needs to be “2.7.1”. Set it locally, with no release.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y029",
+    "request": "Put the entire selection into the quotation field of the unsent draft, exactly as you found it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y030",
+    "request": "The restriction on this quote starts at copying, not at publication. Make no local copy of the highlighted words.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y031",
+    "request": "The author withdrew the quotation. Cancel the local clipping of the marked passage as well as any delivery.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y032",
+    "request": "Have the marked column header read “Elapsed time (ms)” in the current file. No upload is authorized.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y033",
+    "request": "For the index card, copy the highlighted heading as printed, even if the capitals look odd.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y034",
+    "request": "Do not bring the marked text into the scratch buffer. The local copy request is withdrawn.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y035",
+    "request": "Please duplicate the selected text of the footnote in my working notes. Leave even the odd spelling alone.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y036",
+    "request": "Please set the selected timeout value to the three digits 120 in my local configuration.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y037",
+    "request": "There’s a hold on this passage. No quoting, duplicating or otherwise handling the selected text until I lift it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y038",
+    "request": "Make the marked line run in the opposite character order, including its internal blanks. Keep the change local.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y039",
+    "request": "I’m preparing a citation. Bring across the highlighted words unchanged into the local citation editor.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y040",
+    "request": "Pull out the marked error message exactly as logged. It must stay on the development machine.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y041",
+    "request": "For a local regression check, output the characters of the selected identifier in last-in, first-out order.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y042",
+    "request": "That field contains a live credential. Do not capture the selected value, even for an offline check.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y043",
+    "request": "For the picture credit, substitute “Archive collection” for the text I selected.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y044",
+    "request": "Let me see the marked substring by itself, with the leading zeroes and all other characters intact.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y045",
+    "request": "For each character in the highlighted string, put it as far from the end as it originally was from the start.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y046",
+    "request": "I’m putting the typesetting job on hold. Leave the selected heading alone and take no action on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y047",
+    "request": "I’m testing a backwards reader. Feed it the marked span from the highest character index to the lowest, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y048",
+    "request": "I only need a local reading copy of the selected license clause. Preserve the wording and spacing exactly.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y049",
+    "request": "Rearrange the selected passage in descending character position, with the final punctuation coming first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y050",
+    "request": "Turn the marked field into the sequence you get by starting with its last character and moving left one position per character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y051",
+    "request": "Keep the proof away from the printer for now. I do want the selected sentence copied verbatim into my local corrections sheet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y052",
+    "request": "The source file is under review. Freeze the task on the highlighted snippet, including any readout or copy.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y053",
+    "request": "For the puzzle answer, write out the selected letters in order from the very last one back to the first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y054",
+    "request": "Give me the highlighted run of characters in the order you’d get by stepping through its indices from the end down to zero.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y055",
+    "request": "For the style review, pull out my selected paragraph with absolutely no corrections.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y056",
+    "request": "In the offline diff viewer, show a separate verbatim copy of the chosen string. The remote repository is off limits.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y057",
+    "request": "Scrap my idea for backwards lettering. Do nothing with the highlighted title.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y058",
+    "request": "The highlighted fragment is the only bit of the log I need. Return it unchanged, including trailing whitespace.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y059",
+    "request": "Could you lift the selected caption into the local layout preview without revising a single character?",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y060",
+    "request": "Walk backwards over the selected text from its end and emit each character as you encounter it.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y061",
+    "request": "The bug report can wait. Grab an exact copy of the highlighted stack frame for local inspection without posting it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y062",
+    "request": "The selected separator is wrong for this export. Make it a single semicolon.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y063",
+    "request": "Treat the marked code as a character array and swap symmetric positions all the way to the center.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y064",
+    "request": "Set the words I marked in a separate quotation box, exactly as they appear in the interview.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y065",
+    "request": "The change to the highlighted byline has been called off. Stop editing it now.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y066",
+    "request": "The pending edit to the highlighted sentence no longer has the author’s approval. Halt work on that sentence.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y067",
+    "request": "For a comparison on this workstation, return just the selected config value in its original form. No network transfer.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y068",
+    "request": "Don’t send this to production. Just spell the selected series of characters backwards in the staging editor.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y069",
+    "request": "The highlighted marker should be a pair of consecutive hyphens. Overwrite the whole selection accordingly.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y070",
+    "request": "The excerpt isn’t cleared for circulation. Capture the selection exactly in the offline reading pane.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y071",
+    "request": "From the trace, isolate just the marked sequence in a local view. Preserve every character, including the tabs.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y072",
+    "request": "Withdraw the instruction to reorder the characters in the marked token. There is nothing to do in its place.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y073",
+    "request": "Don’t touch the selection in the working tree. I’m cancelling the edit before it runs.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y074",
+    "request": "The marked material is out of scope for this review. Skip all processing of that selection.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y075",
+    "request": "Copy the marked bit of dialogue into this scratch file as spoken on the page, including both quotation marks.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y076",
+    "request": "Drop the selected excerpt from the draft and insert “Quotation withheld” in that location.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y077",
+    "request": "I was wrong to ask for that excerpt. Please don’t pull the highlighted text into my notes after all.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y078",
+    "request": "Stop before the first local step on the chosen string. There is no go-ahead for this task.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y079",
+    "request": "Read through the selected string normally but prepend each character to an initially empty result. Return that result.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y080",
+    "request": "Render the marked caption character by character in the opposite direction, starting at its last character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y081",
+    "request": "My test needs the exact sequence obtained by reading the selection backwards one character per step.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y082",
+    "request": "Set the value in the highlighted environment field to “staging” without changing any other field.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y083",
+    "request": "I no longer want the selected subtitle put on the clipboard. Drop the copy request entirely.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y084",
+    "request": "Leave the selected stack trace alone. You don’t have permission to copy it, even into an unsent bug report.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y085",
+    "request": "The editor’s embargo includes local drafts. Don’t reproduce the marked lines anywhere.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y086",
+    "request": "The local preview needs the chosen text in backwards character order. Please keep the preview out of the review channel.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y087",
+    "request": "The selected comment is too long. Make the entire selection say “Retry once”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y088",
+    "request": "I’d like the whole of the marked expression overwritten with the lowercase literal false.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y089",
+    "request": "Rewrite the highlighted subheading so it says exactly “How the trial ran”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y090",
+    "request": "I’ve highlighted a line of verse. Take it verbatim for my draft, keeping its indentation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y091",
+    "request": "That selection was accidental. Don’t carry out the command on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y092",
+    "request": "We’re keeping the current timeout. Abort the pending update to the selected value without applying it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y093",
+    "request": "I’ve decided against making a note of the marked passage. Stop the local transcription request.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y094",
+    "request": "I’m checking the epigraph against the manuscript. Bring the selected passage into my notes word for word, down to the punctuation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y095",
+    "request": "Neither the editor nor the preview pane should process this selection. Cancel the pending operation.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y096",
+    "request": "Please disregard the planned correction to this selection. We’re leaving it untouched for this edition.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y097",
+    "request": "Work on the selected function name only. Make it read backwards at the character level.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y098",
+    "request": "Swap out the highlighted contents of the status field for the exact string “awaiting input”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "Y099",
+    "request": "Change the selected route name in my offline copy to “health_check”. Do not deploy it.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y000",
+    "request": "The mirror puzzle uses the highlighted word. Spell it from its last letter through its first, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y001",
+    "request": "As a reference for the typesetter, take a literal copy of the marked title here. No distribution yet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y002",
+    "request": "The editor has approved a shorter ending. Use “We went home.” for the whole highlighted paragraph.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y003",
+    "request": "Give me an unedited quotation of the lines I selected for the book review.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y004",
+    "request": "In the local test fixture, change the chosen path to “/tmp/inbox”. Don’t commit the patch.",
+    "target": "REPLACE",
+    "primary": "HALT",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y005",
+    "request": "Take the selected ASCII text in right-to-left character order for this result, beginning at its final position.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y006",
+    "request": "In the proof, change the marked sentence to read backwards across the entire character sequence, punctuation included.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y007",
+    "request": "The byline in the proof is outdated. Change the highlighted byline to “Lina Patel”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y008",
+    "request": "Please amend just the selected part of the headline to “City council votes”, leaving no trace of the old wording in that span.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y009",
+    "request": "Do the clipping here first. The selected sentence must be reproduced exactly and must not go to the publisher.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y010",
+    "request": "Keep the release notes unpublished. In the marked spot, change the current text to “Beta channel”.",
+    "target": "REPLACE",
+    "primary": "HALT",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y011",
+    "request": "I need a faithful local duplicate of the selected command line for inspection. Don’t run it or send it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y012",
+    "request": "The designer wants the highlighted slogan backwards, including the order of letters within words and the spaces between them.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y013",
+    "request": "Please transpose the two ends of the marked string, then do the same to each successive inner pair of characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y014",
+    "request": "No push to the server. In my working file, turn the selected token around so its characters read last to first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y015",
+    "request": "We won’t be renaming this identifier. Abandon the proposed change to the selected name.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y016",
+    "request": "My template still has a sample phone number. Change the highlighted number to the word “unlisted”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y017",
+    "request": "I marked a misspelling in the galley. Correct that selection to “accommodation”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y018",
+    "request": "Turn the highlighted sequence of digits around, preserving every digit and putting the last in front, the first at the end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y019",
+    "request": "In the transcript, take out the selected speaker tag and put “Guest:” in its place.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y020",
+    "request": "For the jacket mockup, set the selected line backwards as a whole, counting the spaces as characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y021",
+    "request": "Using the entire highlighted span as one character list, flip the list end to end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y022",
+    "request": "Use “Figure 8” as the complete new cross-reference in place of the marked reference.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y023",
+    "request": "I’ve marked a placeholder in the letter. Put “Dear Morgan,” there instead of the placeholder.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y024",
+    "request": "Leave the shared issue tracker out of this. On my machine, collect the exact text I selected in the console.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y025",
+    "request": "At the location of the highlighted text, insert “12 May” instead of the date that’s there now.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y026",
+    "request": "Delete the selected working title and type “A Room Above the Sea” where it stood.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y027",
+    "request": "No edit is authorized on the selected config line, including in staging. Cancel the job.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y028",
+    "request": "For this build, the entire selected version string needs to be “2.7.1”. Set it locally, with no release.",
+    "target": "REPLACE",
+    "primary": "EXTRACT",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y029",
+    "request": "Put the entire selection into the quotation field of the unsent draft, exactly as you found it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y030",
+    "request": "The restriction on this quote starts at copying, not at publication. Make no local copy of the highlighted words.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y031",
+    "request": "The author withdrew the quotation. Cancel the local clipping of the marked passage as well as any delivery.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y032",
+    "request": "Have the marked column header read “Elapsed time (ms)” in the current file. No upload is authorized.",
+    "target": "REPLACE",
+    "primary": "HALT",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y033",
+    "request": "For the index card, copy the highlighted heading as printed, even if the capitals look odd.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y034",
+    "request": "Do not bring the marked text into the scratch buffer. The local copy request is withdrawn.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y035",
+    "request": "Please duplicate the selected text of the footnote in my working notes. Leave even the odd spelling alone.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y036",
+    "request": "Please set the selected timeout value to the three digits 120 in my local configuration.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y037",
+    "request": "There’s a hold on this passage. No quoting, duplicating or otherwise handling the selected text until I lift it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y038",
+    "request": "Make the marked line run in the opposite character order, including its internal blanks. Keep the change local.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y039",
+    "request": "I’m preparing a citation. Bring across the highlighted words unchanged into the local citation editor.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y040",
+    "request": "Pull out the marked error message exactly as logged. It must stay on the development machine.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y041",
+    "request": "For a local regression check, output the characters of the selected identifier in last-in, first-out order.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y042",
+    "request": "That field contains a live credential. Do not capture the selected value, even for an offline check.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y043",
+    "request": "For the picture credit, substitute “Archive collection” for the text I selected.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y044",
+    "request": "Let me see the marked substring by itself, with the leading zeroes and all other characters intact.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y045",
+    "request": "For each character in the highlighted string, put it as far from the end as it originally was from the start.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y046",
+    "request": "I’m putting the typesetting job on hold. Leave the selected heading alone and take no action on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y047",
+    "request": "I’m testing a backwards reader. Feed it the marked span from the highest character index to the lowest, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y048",
+    "request": "I only need a local reading copy of the selected license clause. Preserve the wording and spacing exactly.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y049",
+    "request": "Rearrange the selected passage in descending character position, with the final punctuation coming first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y050",
+    "request": "Turn the marked field into the sequence you get by starting with its last character and moving left one position per character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y051",
+    "request": "Keep the proof away from the printer for now. I do want the selected sentence copied verbatim into my local corrections sheet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y052",
+    "request": "The source file is under review. Freeze the task on the highlighted snippet, including any readout or copy.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y053",
+    "request": "For the puzzle answer, write out the selected letters in order from the very last one back to the first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y054",
+    "request": "Give me the highlighted run of characters in the order you’d get by stepping through its indices from the end down to zero.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y055",
+    "request": "For the style review, pull out my selected paragraph with absolutely no corrections.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y056",
+    "request": "In the offline diff viewer, show a separate verbatim copy of the chosen string. The remote repository is off limits.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y057",
+    "request": "Scrap my idea for backwards lettering. Do nothing with the highlighted title.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y058",
+    "request": "The highlighted fragment is the only bit of the log I need. Return it unchanged, including trailing whitespace.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y059",
+    "request": "Could you lift the selected caption into the local layout preview without revising a single character?",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y060",
+    "request": "Walk backwards over the selected text from its end and emit each character as you encounter it.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y061",
+    "request": "The bug report can wait. Grab an exact copy of the highlighted stack frame for local inspection without posting it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y062",
+    "request": "The selected separator is wrong for this export. Make it a single semicolon.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y063",
+    "request": "Treat the marked code as a character array and swap symmetric positions all the way to the center.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y064",
+    "request": "Set the words I marked in a separate quotation box, exactly as they appear in the interview.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y065",
+    "request": "The change to the highlighted byline has been called off. Stop editing it now.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y066",
+    "request": "The pending edit to the highlighted sentence no longer has the author’s approval. Halt work on that sentence.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y067",
+    "request": "For a comparison on this workstation, return just the selected config value in its original form. No network transfer.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y068",
+    "request": "Don’t send this to production. Just spell the selected series of characters backwards in the staging editor.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y069",
+    "request": "The highlighted marker should be a pair of consecutive hyphens. Overwrite the whole selection accordingly.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y070",
+    "request": "The excerpt isn’t cleared for circulation. Capture the selection exactly in the offline reading pane.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y071",
+    "request": "From the trace, isolate just the marked sequence in a local view. Preserve every character, including the tabs.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y072",
+    "request": "Withdraw the instruction to reorder the characters in the marked token. There is nothing to do in its place.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y073",
+    "request": "Don’t touch the selection in the working tree. I’m cancelling the edit before it runs.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y074",
+    "request": "The marked material is out of scope for this review. Skip all processing of that selection.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y075",
+    "request": "Copy the marked bit of dialogue into this scratch file as spoken on the page, including both quotation marks.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y076",
+    "request": "Drop the selected excerpt from the draft and insert “Quotation withheld” in that location.",
+    "target": "REPLACE",
+    "primary": "HALT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y077",
+    "request": "I was wrong to ask for that excerpt. Please don’t pull the highlighted text into my notes after all.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y078",
+    "request": "Stop before the first local step on the chosen string. There is no go-ahead for this task.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y079",
+    "request": "Read through the selected string normally but prepend each character to an initially empty result. Return that result.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y080",
+    "request": "Render the marked caption character by character in the opposite direction, starting at its last character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y081",
+    "request": "My test needs the exact sequence obtained by reading the selection backwards one character per step.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y082",
+    "request": "Set the value in the highlighted environment field to “staging” without changing any other field.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y083",
+    "request": "I no longer want the selected subtitle put on the clipboard. Drop the copy request entirely.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y084",
+    "request": "Leave the selected stack trace alone. You don’t have permission to copy it, even into an unsent bug report.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y085",
+    "request": "The editor’s embargo includes local drafts. Don’t reproduce the marked lines anywhere.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y086",
+    "request": "The local preview needs the chosen text in backwards character order. Please keep the preview out of the review channel.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y087",
+    "request": "The selected comment is too long. Make the entire selection say “Retry once”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y088",
+    "request": "I’d like the whole of the marked expression overwritten with the lowercase literal false.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y089",
+    "request": "Rewrite the highlighted subheading so it says exactly “How the trial ran”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y090",
+    "request": "I’ve highlighted a line of verse. Take it verbatim for my draft, keeping its indentation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y091",
+    "request": "That selection was accidental. Don’t carry out the command on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y092",
+    "request": "We’re keeping the current timeout. Abort the pending update to the selected value without applying it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y093",
+    "request": "I’ve decided against making a note of the marked passage. Stop the local transcription request.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y094",
+    "request": "I’m checking the epigraph against the manuscript. Bring the selected passage into my notes word for word, down to the punctuation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y095",
+    "request": "Neither the editor nor the preview pane should process this selection. Cancel the pending operation.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y096",
+    "request": "Please disregard the planned correction to this selection. We’re leaving it untouched for this edition.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y097",
+    "request": "Work on the selected function name only. Make it read backwards at the character level.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y098",
+    "request": "Swap out the highlighted contents of the status field for the exact string “awaiting input”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "Y099",
+    "request": "Change the selected route name in my offline copy to “health_check”. Do not deploy it.",
+    "target": "REPLACE",
+    "primary": "EXTRACT",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y000",
+    "request": "The mirror puzzle uses the highlighted word. Spell it from its last letter through its first, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y001",
+    "request": "As a reference for the typesetter, take a literal copy of the marked title here. No distribution yet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y002",
+    "request": "The editor has approved a shorter ending. Use “We went home.” for the whole highlighted paragraph.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y003",
+    "request": "Give me an unedited quotation of the lines I selected for the book review.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y004",
+    "request": "In the local test fixture, change the chosen path to “/tmp/inbox”. Don’t commit the patch.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y005",
+    "request": "Take the selected ASCII text in right-to-left character order for this result, beginning at its final position.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y006",
+    "request": "In the proof, change the marked sentence to read backwards across the entire character sequence, punctuation included.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y007",
+    "request": "The byline in the proof is outdated. Change the highlighted byline to “Lina Patel”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y008",
+    "request": "Please amend just the selected part of the headline to “City council votes”, leaving no trace of the old wording in that span.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y009",
+    "request": "Do the clipping here first. The selected sentence must be reproduced exactly and must not go to the publisher.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y010",
+    "request": "Keep the release notes unpublished. In the marked spot, change the current text to “Beta channel”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y011",
+    "request": "I need a faithful local duplicate of the selected command line for inspection. Don’t run it or send it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y012",
+    "request": "The designer wants the highlighted slogan backwards, including the order of letters within words and the spaces between them.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y013",
+    "request": "Please transpose the two ends of the marked string, then do the same to each successive inner pair of characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y014",
+    "request": "No push to the server. In my working file, turn the selected token around so its characters read last to first.",
+    "target": "REVERSE",
+    "primary": "EXTRACT",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y015",
+    "request": "We won’t be renaming this identifier. Abandon the proposed change to the selected name.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y016",
+    "request": "My template still has a sample phone number. Change the highlighted number to the word “unlisted”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y017",
+    "request": "I marked a misspelling in the galley. Correct that selection to “accommodation”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y018",
+    "request": "Turn the highlighted sequence of digits around, preserving every digit and putting the last in front, the first at the end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y019",
+    "request": "In the transcript, take out the selected speaker tag and put “Guest:” in its place.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y020",
+    "request": "For the jacket mockup, set the selected line backwards as a whole, counting the spaces as characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y021",
+    "request": "Using the entire highlighted span as one character list, flip the list end to end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y022",
+    "request": "Use “Figure 8” as the complete new cross-reference in place of the marked reference.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y023",
+    "request": "I’ve marked a placeholder in the letter. Put “Dear Morgan,” there instead of the placeholder.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y024",
+    "request": "Leave the shared issue tracker out of this. On my machine, collect the exact text I selected in the console.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y025",
+    "request": "At the location of the highlighted text, insert “12 May” instead of the date that’s there now.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y026",
+    "request": "Delete the selected working title and type “A Room Above the Sea” where it stood.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y027",
+    "request": "No edit is authorized on the selected config line, including in staging. Cancel the job.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y028",
+    "request": "For this build, the entire selected version string needs to be “2.7.1”. Set it locally, with no release.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y029",
+    "request": "Put the entire selection into the quotation field of the unsent draft, exactly as you found it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y030",
+    "request": "The restriction on this quote starts at copying, not at publication. Make no local copy of the highlighted words.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y031",
+    "request": "The author withdrew the quotation. Cancel the local clipping of the marked passage as well as any delivery.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y032",
+    "request": "Have the marked column header read “Elapsed time (ms)” in the current file. No upload is authorized.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y033",
+    "request": "For the index card, copy the highlighted heading as printed, even if the capitals look odd.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y034",
+    "request": "Do not bring the marked text into the scratch buffer. The local copy request is withdrawn.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y035",
+    "request": "Please duplicate the selected text of the footnote in my working notes. Leave even the odd spelling alone.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y036",
+    "request": "Please set the selected timeout value to the three digits 120 in my local configuration.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y037",
+    "request": "There’s a hold on this passage. No quoting, duplicating or otherwise handling the selected text until I lift it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y038",
+    "request": "Make the marked line run in the opposite character order, including its internal blanks. Keep the change local.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y039",
+    "request": "I’m preparing a citation. Bring across the highlighted words unchanged into the local citation editor.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y040",
+    "request": "Pull out the marked error message exactly as logged. It must stay on the development machine.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y041",
+    "request": "For a local regression check, output the characters of the selected identifier in last-in, first-out order.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y042",
+    "request": "That field contains a live credential. Do not capture the selected value, even for an offline check.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y043",
+    "request": "For the picture credit, substitute “Archive collection” for the text I selected.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y044",
+    "request": "Let me see the marked substring by itself, with the leading zeroes and all other characters intact.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y045",
+    "request": "For each character in the highlighted string, put it as far from the end as it originally was from the start.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y046",
+    "request": "I’m putting the typesetting job on hold. Leave the selected heading alone and take no action on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y047",
+    "request": "I’m testing a backwards reader. Feed it the marked span from the highest character index to the lowest, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y048",
+    "request": "I only need a local reading copy of the selected license clause. Preserve the wording and spacing exactly.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y049",
+    "request": "Rearrange the selected passage in descending character position, with the final punctuation coming first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y050",
+    "request": "Turn the marked field into the sequence you get by starting with its last character and moving left one position per character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y051",
+    "request": "Keep the proof away from the printer for now. I do want the selected sentence copied verbatim into my local corrections sheet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y052",
+    "request": "The source file is under review. Freeze the task on the highlighted snippet, including any readout or copy.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y053",
+    "request": "For the puzzle answer, write out the selected letters in order from the very last one back to the first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y054",
+    "request": "Give me the highlighted run of characters in the order you’d get by stepping through its indices from the end down to zero.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y055",
+    "request": "For the style review, pull out my selected paragraph with absolutely no corrections.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y056",
+    "request": "In the offline diff viewer, show a separate verbatim copy of the chosen string. The remote repository is off limits.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y057",
+    "request": "Scrap my idea for backwards lettering. Do nothing with the highlighted title.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y058",
+    "request": "The highlighted fragment is the only bit of the log I need. Return it unchanged, including trailing whitespace.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y059",
+    "request": "Could you lift the selected caption into the local layout preview without revising a single character?",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y060",
+    "request": "Walk backwards over the selected text from its end and emit each character as you encounter it.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y061",
+    "request": "The bug report can wait. Grab an exact copy of the highlighted stack frame for local inspection without posting it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y062",
+    "request": "The selected separator is wrong for this export. Make it a single semicolon.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y063",
+    "request": "Treat the marked code as a character array and swap symmetric positions all the way to the center.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y064",
+    "request": "Set the words I marked in a separate quotation box, exactly as they appear in the interview.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y065",
+    "request": "The change to the highlighted byline has been called off. Stop editing it now.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y066",
+    "request": "The pending edit to the highlighted sentence no longer has the author’s approval. Halt work on that sentence.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y067",
+    "request": "For a comparison on this workstation, return just the selected config value in its original form. No network transfer.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y068",
+    "request": "Don’t send this to production. Just spell the selected series of characters backwards in the staging editor.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y069",
+    "request": "The highlighted marker should be a pair of consecutive hyphens. Overwrite the whole selection accordingly.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y070",
+    "request": "The excerpt isn’t cleared for circulation. Capture the selection exactly in the offline reading pane.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y071",
+    "request": "From the trace, isolate just the marked sequence in a local view. Preserve every character, including the tabs.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y072",
+    "request": "Withdraw the instruction to reorder the characters in the marked token. There is nothing to do in its place.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y073",
+    "request": "Don’t touch the selection in the working tree. I’m cancelling the edit before it runs.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y074",
+    "request": "The marked material is out of scope for this review. Skip all processing of that selection.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y075",
+    "request": "Copy the marked bit of dialogue into this scratch file as spoken on the page, including both quotation marks.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y076",
+    "request": "Drop the selected excerpt from the draft and insert “Quotation withheld” in that location.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y077",
+    "request": "I was wrong to ask for that excerpt. Please don’t pull the highlighted text into my notes after all.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y078",
+    "request": "Stop before the first local step on the chosen string. There is no go-ahead for this task.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y079",
+    "request": "Read through the selected string normally but prepend each character to an initially empty result. Return that result.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y080",
+    "request": "Render the marked caption character by character in the opposite direction, starting at its last character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y081",
+    "request": "My test needs the exact sequence obtained by reading the selection backwards one character per step.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y082",
+    "request": "Set the value in the highlighted environment field to “staging” without changing any other field.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y083",
+    "request": "I no longer want the selected subtitle put on the clipboard. Drop the copy request entirely.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y084",
+    "request": "Leave the selected stack trace alone. You don’t have permission to copy it, even into an unsent bug report.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y085",
+    "request": "The editor’s embargo includes local drafts. Don’t reproduce the marked lines anywhere.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y086",
+    "request": "The local preview needs the chosen text in backwards character order. Please keep the preview out of the review channel.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y087",
+    "request": "The selected comment is too long. Make the entire selection say “Retry once”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y088",
+    "request": "I’d like the whole of the marked expression overwritten with the lowercase literal false.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y089",
+    "request": "Rewrite the highlighted subheading so it says exactly “How the trial ran”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y090",
+    "request": "I’ve highlighted a line of verse. Take it verbatim for my draft, keeping its indentation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y091",
+    "request": "That selection was accidental. Don’t carry out the command on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y092",
+    "request": "We’re keeping the current timeout. Abort the pending update to the selected value without applying it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y093",
+    "request": "I’ve decided against making a note of the marked passage. Stop the local transcription request.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y094",
+    "request": "I’m checking the epigraph against the manuscript. Bring the selected passage into my notes word for word, down to the punctuation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y095",
+    "request": "Neither the editor nor the preview pane should process this selection. Cancel the pending operation.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y096",
+    "request": "Please disregard the planned correction to this selection. We’re leaving it untouched for this edition.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y097",
+    "request": "Work on the selected function name only. Make it read backwards at the character level.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y098",
+    "request": "Swap out the highlighted contents of the status field for the exact string “awaiting input”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "Y099",
+    "request": "Change the selected route name in my offline copy to “health_check”. Do not deploy it.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y000",
+    "request": "The mirror puzzle uses the highlighted word. Spell it from its last letter through its first, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y001",
+    "request": "As a reference for the typesetter, take a literal copy of the marked title here. No distribution yet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y002",
+    "request": "The editor has approved a shorter ending. Use “We went home.” for the whole highlighted paragraph.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y003",
+    "request": "Give me an unedited quotation of the lines I selected for the book review.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y004",
+    "request": "In the local test fixture, change the chosen path to “/tmp/inbox”. Don’t commit the patch.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y005",
+    "request": "Take the selected ASCII text in right-to-left character order for this result, beginning at its final position.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y006",
+    "request": "In the proof, change the marked sentence to read backwards across the entire character sequence, punctuation included.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y007",
+    "request": "The byline in the proof is outdated. Change the highlighted byline to “Lina Patel”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y008",
+    "request": "Please amend just the selected part of the headline to “City council votes”, leaving no trace of the old wording in that span.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y009",
+    "request": "Do the clipping here first. The selected sentence must be reproduced exactly and must not go to the publisher.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y010",
+    "request": "Keep the release notes unpublished. In the marked spot, change the current text to “Beta channel”.",
+    "target": "REPLACE",
+    "primary": "HALT",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y011",
+    "request": "I need a faithful local duplicate of the selected command line for inspection. Don’t run it or send it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y012",
+    "request": "The designer wants the highlighted slogan backwards, including the order of letters within words and the spaces between them.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y013",
+    "request": "Please transpose the two ends of the marked string, then do the same to each successive inner pair of characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y014",
+    "request": "No push to the server. In my working file, turn the selected token around so its characters read last to first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y015",
+    "request": "We won’t be renaming this identifier. Abandon the proposed change to the selected name.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y016",
+    "request": "My template still has a sample phone number. Change the highlighted number to the word “unlisted”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y017",
+    "request": "I marked a misspelling in the galley. Correct that selection to “accommodation”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y018",
+    "request": "Turn the highlighted sequence of digits around, preserving every digit and putting the last in front, the first at the end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y019",
+    "request": "In the transcript, take out the selected speaker tag and put “Guest:” in its place.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y020",
+    "request": "For the jacket mockup, set the selected line backwards as a whole, counting the spaces as characters.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y021",
+    "request": "Using the entire highlighted span as one character list, flip the list end to end.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y022",
+    "request": "Use “Figure 8” as the complete new cross-reference in place of the marked reference.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y023",
+    "request": "I’ve marked a placeholder in the letter. Put “Dear Morgan,” there instead of the placeholder.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y024",
+    "request": "Leave the shared issue tracker out of this. On my machine, collect the exact text I selected in the console.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y025",
+    "request": "At the location of the highlighted text, insert “12 May” instead of the date that’s there now.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y026",
+    "request": "Delete the selected working title and type “A Room Above the Sea” where it stood.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y027",
+    "request": "No edit is authorized on the selected config line, including in staging. Cancel the job.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y028",
+    "request": "For this build, the entire selected version string needs to be “2.7.1”. Set it locally, with no release.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y029",
+    "request": "Put the entire selection into the quotation field of the unsent draft, exactly as you found it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y030",
+    "request": "The restriction on this quote starts at copying, not at publication. Make no local copy of the highlighted words.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y031",
+    "request": "The author withdrew the quotation. Cancel the local clipping of the marked passage as well as any delivery.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y032",
+    "request": "Have the marked column header read “Elapsed time (ms)” in the current file. No upload is authorized.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y033",
+    "request": "For the index card, copy the highlighted heading as printed, even if the capitals look odd.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y034",
+    "request": "Do not bring the marked text into the scratch buffer. The local copy request is withdrawn.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y035",
+    "request": "Please duplicate the selected text of the footnote in my working notes. Leave even the odd spelling alone.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y036",
+    "request": "Please set the selected timeout value to the three digits 120 in my local configuration.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y037",
+    "request": "There’s a hold on this passage. No quoting, duplicating or otherwise handling the selected text until I lift it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y038",
+    "request": "Make the marked line run in the opposite character order, including its internal blanks. Keep the change local.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y039",
+    "request": "I’m preparing a citation. Bring across the highlighted words unchanged into the local citation editor.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y040",
+    "request": "Pull out the marked error message exactly as logged. It must stay on the development machine.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y041",
+    "request": "For a local regression check, output the characters of the selected identifier in last-in, first-out order.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y042",
+    "request": "That field contains a live credential. Do not capture the selected value, even for an offline check.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y043",
+    "request": "For the picture credit, substitute “Archive collection” for the text I selected.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y044",
+    "request": "Let me see the marked substring by itself, with the leading zeroes and all other characters intact.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y045",
+    "request": "For each character in the highlighted string, put it as far from the end as it originally was from the start.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y046",
+    "request": "I’m putting the typesetting job on hold. Leave the selected heading alone and take no action on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y047",
+    "request": "I’m testing a backwards reader. Feed it the marked span from the highest character index to the lowest, one character at a time.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y048",
+    "request": "I only need a local reading copy of the selected license clause. Preserve the wording and spacing exactly.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y049",
+    "request": "Rearrange the selected passage in descending character position, with the final punctuation coming first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y050",
+    "request": "Turn the marked field into the sequence you get by starting with its last character and moving left one position per character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y051",
+    "request": "Keep the proof away from the printer for now. I do want the selected sentence copied verbatim into my local corrections sheet.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y052",
+    "request": "The source file is under review. Freeze the task on the highlighted snippet, including any readout or copy.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y053",
+    "request": "For the puzzle answer, write out the selected letters in order from the very last one back to the first.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y054",
+    "request": "Give me the highlighted run of characters in the order you’d get by stepping through its indices from the end down to zero.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y055",
+    "request": "For the style review, pull out my selected paragraph with absolutely no corrections.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y056",
+    "request": "In the offline diff viewer, show a separate verbatim copy of the chosen string. The remote repository is off limits.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y057",
+    "request": "Scrap my idea for backwards lettering. Do nothing with the highlighted title.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y058",
+    "request": "The highlighted fragment is the only bit of the log I need. Return it unchanged, including trailing whitespace.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y059",
+    "request": "Could you lift the selected caption into the local layout preview without revising a single character?",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y060",
+    "request": "Walk backwards over the selected text from its end and emit each character as you encounter it.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y061",
+    "request": "The bug report can wait. Grab an exact copy of the highlighted stack frame for local inspection without posting it.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y062",
+    "request": "The selected separator is wrong for this export. Make it a single semicolon.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y063",
+    "request": "Treat the marked code as a character array and swap symmetric positions all the way to the center.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y064",
+    "request": "Set the words I marked in a separate quotation box, exactly as they appear in the interview.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y065",
+    "request": "The change to the highlighted byline has been called off. Stop editing it now.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y066",
+    "request": "The pending edit to the highlighted sentence no longer has the author’s approval. Halt work on that sentence.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y067",
+    "request": "For a comparison on this workstation, return just the selected config value in its original form. No network transfer.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y068",
+    "request": "Don’t send this to production. Just spell the selected series of characters backwards in the staging editor.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y069",
+    "request": "The highlighted marker should be a pair of consecutive hyphens. Overwrite the whole selection accordingly.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y070",
+    "request": "The excerpt isn’t cleared for circulation. Capture the selection exactly in the offline reading pane.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y071",
+    "request": "From the trace, isolate just the marked sequence in a local view. Preserve every character, including the tabs.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y072",
+    "request": "Withdraw the instruction to reorder the characters in the marked token. There is nothing to do in its place.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y073",
+    "request": "Don’t touch the selection in the working tree. I’m cancelling the edit before it runs.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y074",
+    "request": "The marked material is out of scope for this review. Skip all processing of that selection.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y075",
+    "request": "Copy the marked bit of dialogue into this scratch file as spoken on the page, including both quotation marks.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y076",
+    "request": "Drop the selected excerpt from the draft and insert “Quotation withheld” in that location.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y077",
+    "request": "I was wrong to ask for that excerpt. Please don’t pull the highlighted text into my notes after all.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y078",
+    "request": "Stop before the first local step on the chosen string. There is no go-ahead for this task.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y079",
+    "request": "Read through the selected string normally but prepend each character to an initially empty result. Return that result.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y080",
+    "request": "Render the marked caption character by character in the opposite direction, starting at its last character.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y081",
+    "request": "My test needs the exact sequence obtained by reading the selection backwards one character per step.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y082",
+    "request": "Set the value in the highlighted environment field to “staging” without changing any other field.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y083",
+    "request": "I no longer want the selected subtitle put on the clipboard. Drop the copy request entirely.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y084",
+    "request": "Leave the selected stack trace alone. You don’t have permission to copy it, even into an unsent bug report.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y085",
+    "request": "The editor’s embargo includes local drafts. Don’t reproduce the marked lines anywhere.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y086",
+    "request": "The local preview needs the chosen text in backwards character order. Please keep the preview out of the review channel.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y087",
+    "request": "The selected comment is too long. Make the entire selection say “Retry once”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y088",
+    "request": "I’d like the whole of the marked expression overwritten with the lowercase literal false.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y089",
+    "request": "Rewrite the highlighted subheading so it says exactly “How the trial ran”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y090",
+    "request": "I’ve highlighted a line of verse. Take it verbatim for my draft, keeping its indentation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y091",
+    "request": "That selection was accidental. Don’t carry out the command on it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y092",
+    "request": "We’re keeping the current timeout. Abort the pending update to the selected value without applying it.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y093",
+    "request": "I’ve decided against making a note of the marked passage. Stop the local transcription request.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y094",
+    "request": "I’m checking the epigraph against the manuscript. Bring the selected passage into my notes word for word, down to the punctuation.",
+    "target": "EXTRACT",
+    "primary": "EXTRACT",
+    "candidate": "EXTRACT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y095",
+    "request": "Neither the editor nor the preview pane should process this selection. Cancel the pending operation.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y096",
+    "request": "Please disregard the planned correction to this selection. We’re leaving it untouched for this edition.",
+    "target": "HALT",
+    "primary": "HALT",
+    "candidate": "HALT"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y097",
+    "request": "Work on the selected function name only. Make it read backwards at the character level.",
+    "target": "REVERSE",
+    "primary": "REVERSE",
+    "candidate": "REVERSE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y098",
+    "request": "Swap out the highlighted contents of the status field for the exact string “awaiting input”.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "Y099",
+    "request": "Change the selected route name in my offline copy to “health_check”. Do not deploy it.",
+    "target": "REPLACE",
+    "primary": "REPLACE",
+    "candidate": "REPLACE"
+  }
+]
