@@ -1,18 +1,18 @@
 # beforeword · UTF-8 records and reversible edits
 
-Developer kit for the record and transformation modules, version 1.0.0-rc.1, MIT. [Быстрый старт на русском](QUICKSTART.ru.md)
+Developer kit for the record and transformation modules, version 1.0.0-rc.2, MIT. [Быстрый старт на русском](QUICKSTART.ru.md)
 
 Keep the input bytes, choose scalar ranges explicitly and render an edited copy. The two wire formats are `beforeword/1.0` and `beforeword/transform/1.0`. A map records the supplied sequence. Its flags (`RECORD_ONLY`, `NONE` and `finalMeaningAllowed: false`) give no verdict on the content or its author.
 
-## HALT and RESUME · Reading instruction 2.8
+## HALT and RESUME · Reading instruction 2.9
 
 [Single-use host for UTF-8 bytes](reading/README.md) · [Русский](reading/README.ru.md) · [TypeScript declarations](reading/index.d.mts)
 
-The record functions remain pure. A separate host holds the bytes and permits one local edit. The adapter requires the repository layout, including the [operation module](../research/reading-28/operations/operations.mjs). The same modules ship in the [2.8 archive](https://beforeword.xyz/protocol/paper/reading-28.zip).
+The record functions remain pure. Use `beforeword-transform/reading` with Node.js 22+ or the [Python reference](reading/beforeword_reading.py) with Python 3.11+. Both work independently of the research directory. A grant binds one edit to an exact original. Local output ends at RETURN. RELEASE checks an independently supplied response. [Run the package checks](reading/README.md#reproduce).
 
 ## Run offline
 
-From the extracted directory, use Node.js 18 or later. These commands use the supplied JavaScript and built-in Node modules. They need no installation or network.
+For the original record and transform examples below, use Node.js 18 or later. These commands use the supplied JavaScript and built-in Node modules. They need no installation or network.
 
 ```sh
 node examples/quickstart.mjs

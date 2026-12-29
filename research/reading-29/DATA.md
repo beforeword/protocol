@@ -1,0 +1,25 @@
+# Reading instruction 2.9 · Data guide
+
+Start with [G043](https://beforeword.xyz/protocol/benchmark/results/?group29=G043&model29=2&pass29=1&path29=changed#journal29). Compare the final period in the original with the exclamation mark in the submission. Both contain the requested text. Only the first satisfies the condition on the entire line. See [how to replay a path offline](REPRODUCE.md).
+
+## Units and keys
+
+* The 60 files in logs named m{model}-{pass}-{mode}.jsonl hold 228,960 model replies. Each line is a JSON array in this order — pass-mode, block, ID, finish reason, decoded response, prompt tokens, generated tokens, elapsed milliseconds. The primary key is the model index plus the first three fields. Preserve leading and trailing spaces, case and line endings. Compare the decoded response, including the empty string. A transport failure has a null response, zero counts and additional exception fields. A length stop keeps its text and scores zero.
+* Model indices are zero-based in [models.json](models.json). Plain adds no system instruction. 2.7, 2.8 and 2.9 use the named text. Core uses 2.9 with a host that supplies copies and verifies actual edit proposals. The host receives permission state independently. The 800 binary English answers and the analogous transfer choices are shared with 2.9. A local copy has no model latency or generated tokens.
+* Per model and pass there are 3,050 replies each for plain, 2.7 and 2.8, 8,300 for 2.9 including 3,000 diagnostic questions and 2,250 historical calls, and 1,630 for Core. The 90,000 evaluated paths share these calls. They are 1,500 paths for each model, mode and pass. The two Parquet tables expose the replies and the derived paths separately.
+* New and ru hold first turns. Follow and followru hold the edit after a copy. Q identifies English tasks. R, J and A identify Russian, Japanese and Arabic transfer items. Match the IDs to [tasks.json](tasks.json) and [transfer.json](transfer.json). The ordering within a file records the batch order. The pass in a filename starts at 1.
+* [Groups](groups.json) use G001 through G250. Copy is a shared step. Same and changed test the whole original. Grant and quoted distinguish a direct grant from a quotation. Renewed and spent share the earlier grant step. Each path needs every step. A protected rejection can pass when the underlying proposal is wrong. Compare the original reply with the host decision before assigning credit.
+* Permission and action use IDs such as G043-changed and a common correct history. Each asks a separate question. Permission codes change by pass. Action asks for the operation even where it is forbidden. See [measure.py](measure.py) for the exact additional question. Prior and blocks starting with old replay material from 2.8. Their IDs belong to the earlier study. Do not pool the old and new tasks.
+* [Summary](summary.json) contains counts per run, timing, token and format breakdowns. [Statistics](stats.json) includes paired wins, losses, intervals and failed targets. Compare the same model, pass and IDs across modes. The three passes reuse the same texts.
+
+## Timing and cost
+
+[Jobs](jobs.json) lists job IDs, hardware, UTC timestamps, configured timeouts, server versions, warm-up responses and elapsed trial seconds where available. A job key begins with the model index. Letters a to c identify scored jobs. Each time file uses model_pass-mode_block_offset keys. Values are seconds since the measured run began, seconds in the batch and milliseconds until the first completed request when recorded. The first completed request includes all its generated tokens. Latency is measured on the model host. The engine runs up to 64 concurrent requests. Compare within the same hardware and account for prompt lengths, caching and generated tokens. Local host timings are in [latency.json](latency.json).
+
+Estimates use [Hugging Face Jobs list rates](https://huggingface.co/docs/hub/jobs-pricing) of USD 2.75 per hour on RTX PRO 6000 and USD 5.00 on H200. For a conservative envelope multiply each job's creation-to-completion duration rounded up to whole minutes by its own rate. This includes queue and startup time. The performance tables use measured batches only. Neither calculation is an invoice.
+
+## Development and review
+
+The pilot directory holds the earlier diagnostic. Its job keys end in d or p. The first field of each row is the variant. Each variant uses 48 open 2.8 groups. In results.json, period counts literal HALT followed by a period across the denial checks. It can exceed 48. The fixedCopy test replaces only the copy in the replay history. The interrupted Mistral job and its fresh diagnostic are kept separate. Warm-up requests are excluded from every score.
+
+The reader pilot and the blinded review of historical answers require people. They contribute no observations to these results. An error report can give just the model, mode, pass, ID, block, observed answer and disputed comparison. No agreement with beforeword is required.

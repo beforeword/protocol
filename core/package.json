@@ -1,7 +1,7 @@
 {
   "name": "beforeword-transform",
-  "version": "1.0.0-rc.1",
-  "description": "Deterministic, reversible UTF-8 range edits in original scalar coordinates",
+  "version": "1.0.0-rc.2",
+  "description": "Exact UTF-8 records, reversible range edits and single-use reading sessions",
   "type": "module",
   "sideEffects": false,
   "license": "MIT",
@@ -19,6 +19,11 @@
       "types": "./dist/record.d.ts",
       "import": "./dist/record.js",
       "default": "./dist/record.js"
+    },
+    "./reading": {
+      "types": "./reading/index.d.mts",
+      "import": "./reading/index.mjs",
+      "default": "./reading/index.mjs"
     }
   },
   "files": [
@@ -36,13 +41,25 @@
     "reference",
     "wave64",
     "examples",
-    "conformance"
+    "conformance",
+    "reading/index.mjs",
+    "reading/index.d.mts",
+    "reading/beforeword_reading.py",
+    "reading/README.md",
+    "reading/README.ru.md",
+    "reading/check.py",
+    "reading/compare.mjs",
+    "reading/vectors.json",
+    "reading/bench.py",
+    "guard"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "node check.mjs",
     "bench": "node test/bench.mjs",
-    "test:full": "node check.mjs --full"
+    "test:full": "node check.mjs --full",
+    "test:reading": "python3 -IB reading/check.py",
+    "bench:reading": "python3 -IB reading/bench.py"
   },
   "devDependencies": {
     "typescript": "5.9.3"

@@ -1,5 +1,11 @@
 # Release history
 
+## 3.0.0-rc.4 · 2026-12-29
+
+Reading Instruction 2.9 in English and Russian. The first 1,000 English positions include explicit answer formats and 100 copy/edit pairs. Six paths per source now check both sides of three conditions. The package exports a self-contained reading interface. Local RETURN and externally validated RELEASE have separate outcomes. The release includes raw replies, paired comparisons, regression on the 2.8 set and three multilingual transfer panels.
+
+[Method](research/reading-29/method.md) · [Results](research/reading-29/) · [Recount](research/reading-29/REPRODUCE.md) · [DOI](https://doi.org/10.5281/zenodo.25760665)
+
 ## 3.0.0-rc.3 · 2026-12-29
 
 - [Reading instruction 2.8](research/reading-28/) with 1,000 English tasks, 1,000 one-use paths and a separate [session follow-up](research/reading-28/focus/).

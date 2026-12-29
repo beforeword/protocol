@@ -184,6 +184,8 @@ def main():
     run("node", "operations/test.mjs", at=reading)
 
     run("node", "core/reading/test.mjs")
+    run(*PY, "reading/check.py", "--study", "../research/reading-29", at="core")
+    run(*PY, "verify.py", at="research/reading-29")
     reading = "research/reading-28"
     run(*PY, "novelty.py", at=reading)
     run(*PY, "restore.py", at=reading)

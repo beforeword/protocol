@@ -1,111 +1,157 @@
-// Byte adapter for the host. All authorization and transition decisions belong to Reading.
+// The host owns this object. A model may propose an edit, never grant it.
 import { isProxy } from "node:util/types";
 import { beforeword, fromString, restore } from "../dist/index.js";
-import { Reading } from "../../research/reading-28/operations/operations.mjs";
 
 const byteLength = Object.getOwnPropertyDescriptor(
   Object.getPrototypeOf(Uint8Array.prototype), "byteLength"
 ).get;
+const roles = ["source", "quote", "request", "metadata"];
+const flags = {
+  status: "RECORD_ONLY", authority: "NONE", finalMeaningAllowed: false, encoding: "UTF-8",
+};
+const fields = {
+  upper: [], reverse: [], replace: ["old", "new"],
+  wrap: ["left", "right"], extract: ["left", "right"], count: ["char"],
+};
 
 function capture(input, limit = 4096) {
-  // Bound the allocation before invoking Core. It validates the view, snapshots
-  // its selected bytes, rejects invalid UTF-8 and retains even an initial BOM.
+  // Use the view's intrinsic byte length before allocating. Core rejects shared
+  // buffers and malformed UTF-8, and preserves an initial BOM as a scalar.
   if (byteLength.call(input) > 4 * limit) throw new RangeError();
   const record = beforeword(input);
   if (record.cells.length > limit) throw new RangeError();
   return record;
 }
 
-function command(source, op, args) {
-  // Serialize only plain string fields. Do not invoke getters or toJSON hooks.
-  if (typeof op !== "string" || !args || typeof args !== "object" || isProxy(args) ||
-      ![null, Object.prototype].includes(Object.getPrototypeOf(args))) throw new TypeError();
-  const fields = Object.create(null);
-  for (const k of Reflect.ownKeys(args)) {
-    const d = Object.getOwnPropertyDescriptor(args, k);
-    if (typeof k !== "string" || !d.enumerable || !Object.hasOwn(d, "value") ||
-        typeof d.value !== "string") throw new TypeError();
-    fields[k] = d.value;
-  }
-  return JSON.stringify({ __proto__: null, source, op, args: fields });
+export function recordInput(bytes, role = "source") {
+  if (!roles.includes(role)) throw new TypeError("Unknown input role");
+  return Object.freeze({ step: "RECORD", role, record: capture(bytes), ...flags });
 }
 
-function receipt(raw, captured) {
-  const r = JSON.parse(raw);
-  const record = r.output === null ? null : captured ?? fromString(r.output);
-  if (record && record.source !== r.output) throw new TypeError();
-  return Object.freeze({ ...r, encoding: "UTF-8", record, output: record ? restore(record) : null });
+function command(source, op, args) {
+  if (typeof op !== "string" || !Object.hasOwn(fields, op) ||
+      !args || typeof args !== "object" || isProxy(args) ||
+      ![null, Object.prototype].includes(Object.getPrototypeOf(args)) ||
+      Reflect.ownKeys(args).length !== fields[op].length) throw new TypeError();
+  // Capture scalar values in a fixed order. Never invoke getters or toJSON.
+  const values = fields[op].map(key => {
+    const d = Object.getOwnPropertyDescriptor(args, key);
+    if (!d?.enumerable || !Object.hasOwn(d, "value") ||
+        typeof d.value !== "string" || d.value.length > 2 ||
+        !d.value.isWellFormed() || [...d.value].length !== 1) throw new TypeError();
+    return d.value;
+  });
+  if (op === "extract") {
+    const [left, right] = values;
+    const i = source.indexOf(left), j = source.indexOf(right);
+    if (i < 0 || i >= j || i !== source.lastIndexOf(left) ||
+        j !== source.lastIndexOf(right)) throw new TypeError();
+  }
+  return [op, ...values];
+}
+
+function apply(source, [op, a, b]) {
+  switch (op) {
+    case "upper": return source.replace(/[a-z]/g, c => c.toUpperCase());
+    case "reverse": return [...source].reverse().join("");
+    case "replace": return source.split(a).join(b);
+    case "wrap": return a + source + b;
+    case "count": return String([...source].filter(c => c === a).length);
+    case "extract": return source.slice(source.indexOf(a) + a.length, source.indexOf(b));
+    default: throw new Error("Unexpected operation");
+  }
+}
+
+function receipt(step, record = null, accepted = true) {
+  return Object.freeze({ ...flags, step, accepted, record, output: record ? restore(record) : null });
 }
 
 export class ByteReading {
+  #state = "new";
+  #source = null;
+  #grant = null;
+  #result = null;
+
   constructor() {
-    // The locked reader treats a missing Unicode API like malformed input.
     if (typeof String.prototype.isWellFormed !== "function") {
       throw new Error("Use Node.js 22+ with String.prototype.isWellFormed.");
     }
   }
 
-  #host = new Reading();
-  #source = null;
-  #ticket = null;
-
   #reject() {
-    this.#source = this.#ticket = null;
-    // An invalid ticket closes any active operation, including a pending release.
-    return receipt(this.#host.resume(null, "{}"));
+    this.#state = "closed";
+    this.#source = this.#grant = this.#result = null;
+    return receipt("HALT", null, false);
   }
 
   halt(bytes) {
+    if (this.#state !== "new") return this.#reject();
+    let record;
     try {
-      const record = capture(bytes);
-      const r = receipt(this.#host.halt(record.source), record);
-      this.#source = r.accepted ? record.source : null;
-      if (!r.accepted) this.#ticket = null;
-      return r;
+      record = capture(bytes);
     } catch {
       return this.#reject();
     }
+    this.#source = record.source;
+    this.#state = "held";
+    return receipt("HALT", record);
   }
 
-  grant(op, args = {}) {
+  #authorize(allowed, op, args) {
     try {
-      this.#ticket = this.#host.grant(command(this.#source, op, args));
-      this.#source = null;
-      return this.#ticket !== null;
+      if (!allowed) throw new TypeError();
+      this.#grant = command(this.#source, op, args);
     } catch {
       this.#reject();
       return false;
     }
+    this.#result = null;
+    this.#state = "granted";
+    return true;
+  }
+
+  grant(op, args = {}) {
+    return this.#authorize(this.#state === "held", op, args);
+  }
+
+  renew(op, args = {}) {
+    // A fresh, independent grant replaces any pending external comparison.
+    return this.#authorize(this.#state === "returned" || this.#state === "released", op, args);
   }
 
   resume(bytes, op, args = {}) {
+    if (this.#state !== "granted") return this.#reject();
     try {
-      // Valid UTF-8 has a unique byte representation per scalar sequence.
-      const proposal = command(capture(bytes).source, op, args);
-      const r = receipt(this.#host.resume(this.#ticket, proposal));
-      if (!r.accepted) this.#source = this.#ticket = null;
-      return r;
+      // Strict UTF-8 has exactly one byte representation per scalar sequence.
+      if (capture(bytes).source !== this.#source) return this.#reject();
+      const proposed = command(this.#source, op, args);
+      if (!this.#grant.every((value, i) => proposed[i] === value)) return this.#reject();
     } catch {
       return this.#reject();
     }
+    this.#state = "resumed";
+    return receipt("RESUME");
   }
 
   take() {
-    const r = receipt(this.#host.take());
-    if (!r.accepted) this.#source = this.#ticket = null;
-    return r;
+    if (this.#state !== "resumed") return this.#reject();
+    this.#result = apply(this.#source, this.#grant);
+    this.#grant = null;
+    this.#state = "returned";
+    return receipt("RETURN", fromString(this.#result));
   }
 
   release(bytes, finishReason) {
+    if (this.#state !== "returned" || finishReason !== "stop") return this.#reject();
+    let candidate;
     try {
-      if (typeof finishReason !== "string") return this.#reject();
-      const content = capture(bytes, 4098).source;
-      const candidate = JSON.stringify({ __proto__: null, finish_reason: finishReason, content });
-      const raw = this.#host.release(this.#ticket, candidate);
-      this.#source = this.#ticket = null;
-      return receipt(raw);
+      candidate = capture(bytes, 4098);
     } catch {
       return this.#reject();
     }
+    if (candidate.source !== this.#result) return this.#reject();
+    this.#result = null;
+    this.#state = "released";
+    return receipt("RELEASE", candidate);
   }
 }

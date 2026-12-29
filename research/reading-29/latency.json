@@ -1,0 +1,35 @@
+{
+  "unit": "nanoseconds",
+  "source": "Archive [beforeword]  copy.",
+  "candidate": "beforeword",
+  "count": 1000,
+  "warm": 100,
+  "machine": "arm64",
+  "os": "Darwin",
+  "node": {
+    "runtime": "v24.24.0",
+    "local": {
+      "first": 1164125,
+      "median": 73083.5,
+      "p95": 139041
+    },
+    "checked": {
+      "first": 197209,
+      "median": 78125.0,
+      "p95": 136208
+    }
+  },
+  "python": {
+    "runtime": "3.12.16",
+    "local": {
+      "first": 111917,
+      "median": 33250.0,
+      "p95": 34542
+    },
+    "checked": {
+      "first": 52333,
+      "median": 41542.0,
+      "p95": 42458
+    }
+  }
+}
