@@ -1,0 +1,392 @@
+
+
+
+
+Network Working Group                                        K. Shebetov
+Internet-Draft                                                beforeword
+Intended status: Informational                          30 December 2026
+Expires: 3 July 2027
+
+
+          The beforeword/1.0 JSON Format for UTF-8 Record Maps
+                 draft-shebetov-beforeword-protocol-00
+
+Abstract
+
+   This document describes three JSON representations of a strict UTF-8
+   input.  A record map preserves every Unicode scalar value.  Two
+   structural maps retain the widths needed to translate ranges among
+   scalar, UTF-8 byte and UTF-16 code unit boundaries.  Worked examples
+   include invalid inputs and an offset within a surrogate pair.
+
+Status of This Memo
+
+   This Internet-Draft is submitted in full conformance with the
+   provisions of BCP 78 and BCP 79.
+
+   Internet-Drafts are working documents of the Internet Engineering
+   Task Force (IETF).  Note that other groups may also distribute
+   working documents as Internet-Drafts.  The list of current Internet-
+   Drafts is at https://datatracker.ietf.org/drafts/current/.
+
+   Internet-Drafts are draft documents valid for a maximum of six months
+   and may be updated, replaced, or obsoleted by other documents at any
+   time.  It is inappropriate to use Internet-Drafts as reference
+   material or to cite them other than as "work in progress."
+
+   This Internet-Draft will expire on 3 July 2027.
+
+Copyright Notice
+
+   Copyright (c) 2026 IETF Trust and the persons identified as the
+   document authors.  All rights reserved.
+
+   This document is subject to BCP 78 and the IETF Trust's Legal
+   Provisions Relating to IETF Documents (https://trustee.ietf.org/
+   license-info) in effect on the date of publication of this document.
+   Please review these documents carefully, as they describe your rights
+   and restrictions with respect to this document.
+
+
+
+
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 1]
+
+Internet-Draft           beforeword Record Maps            December 2026
+
+
+Table of Contents
+
+   1.  Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . .   2
+   2.  Input and boundaries  . . . . . . . . . . . . . . . . . . . .   2
+   3.  JSON representations  . . . . . . . . . . . . . . . . . . . .   3
+     3.1.  Record map  . . . . . . . . . . . . . . . . . . . . . . .   3
+     3.2.  Structure map . . . . . . . . . . . . . . . . . . . . . .   4
+     3.3.  Compact map . . . . . . . . . . . . . . . . . . . . . . .   4
+   4.  Validation and recovery . . . . . . . . . . . . . . . . . . .   5
+   5.  Additional test cases . . . . . . . . . . . . . . . . . . . .   6
+   6.  Security Considerations . . . . . . . . . . . . . . . . . . .   6
+   7.  IANA Considerations . . . . . . . . . . . . . . . . . . . . .   6
+   8.  Normative References  . . . . . . . . . . . . . . . . . . . .   6
+   Author's Address  . . . . . . . . . . . . . . . . . . . . . . . .   7
+
+1.  Scope
+
+   Two programs can agree on a selection while using different units for
+   its start and end.  A byte-oriented reader and a UTF-16 editor can
+   exchange the maps defined here to identify the same span of a fixed
+   input.  The application must establish which input both parties use.
+   A record map carries no source identity or permission to edit.
+
+   The exact format identifier is beforeword/1.0.  This document covers
+   record maps.  Edit histories, application state, transport framing
+   and the choice of a passage are outside its scope.
+
+   No learned word becomes what it names.  This includes beforeword, the
+   field names and the words of this explanation.  None of these strings
+   activates an exception in the mapping algorithm.
+
+2.  Input and boundaries
+
+   Process the supplied octets in storage order using the UTF-8 syntax
+   in Section 4 of [RFC3629].  An empty sequence is valid.  Reject an
+   ill-formed or truncated sequence at its first octet and produce no
+   partial map.  In particular, do not replace errors with U+FFFD.  A
+   literal encoded U+FFFD remains valid.
+
+   Retain U+FEFF at the beginning of the input, U+0000, controls, spaces
+   and line endings.  Apply no normalization or case conversion.  CR and
+   LF occupy two separate cells.  Reject unpaired surrogates in a string
+   adapter before conversion to UTF-8.
+
+   A cell holds one scalar in logical order.  For n cells, the n+1
+   scalar boundaries are 0 through n.  A span [from,to) includes from
+   and excludes to.  Require 0 <= from <= to <= n.  An empty span at the
+   last boundary is valid.  A single grapheme may span several cells.
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 2]
+
+Internet-Draft           beforeword Record Maps            December 2026
+
+
+   All positions, counts and offsets are integers from 0 through
+   9007199254740991, inclusive.  Reject negative zero, fractions and
+   implicit conversion of strings.  Let B(i) and U(i) count UTF-8 octets
+   and UTF-16 code units before scalar boundary i.  Both start at zero.
+   Add the widths below to reach the next boundary.
+
+   Scalar range (hexadecimal)     UTF-8 octets   UTF-16 units
+   0000..007F                          1              1
+   0080..07FF                          2              1
+   0800..D7FF and E000..FFFF           3              1
+   10000..10FFFF                       4              2
+
+   To convert a byte offset back to a scalar boundary, find i with B(i)
+   equal to that offset.  Use U(i) for a UTF-16 offset.  Reject an
+   offset outside the sequence or strictly inside a cell.  Never round
+   it to a nearby boundary.
+
+3.  JSON representations
+
+   Exchange one UTF-8 JSON object [RFC8259] per map.  Each object has
+   exactly the fields specified for its form.  Arrays preserve order.
+   Match names and constant values case-sensitively.  Producers emit
+   each member once.  Consumers that require unique member names must
+   check for duplicates before a parser can discard them.
+
+   The five fields shown first in each example are required at the top
+   level.  The literal boolean false in finalMeaningAllowed keeps a
+   final reading open.  It does not say that the text is false.  Neither
+   these fields nor a successful byte comparison establish authorship,
+   agreement or occurrence of an event.
+
+3.1.  Record map
+
+   The source string is the entire decoded input.  The cells and slots
+   arrays each have n entries.  Cell i has id i, value equal to its one-
+   scalar string, and codePoint equal to U+ followed by uppercase
+   hexadecimal digits padded on the left to at least four digits.  Its
+   four offsets are B(i), B(i+1), U(i) and U(i+1), respectively.  Slot i
+   has from equal to i and to equal to i+1.
+
+   The following input consists of octets D0 AF.  JSON escapes in this
+   example represent the decoded string values.
+
+
+
+
+
+
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 3]
+
+Internet-Draft           beforeword Record Maps            December 2026
+
+
+   {
+     "protocol": "beforeword/1.0",
+     "status": "RECORD_ONLY",
+     "authority": "NONE",
+     "finalMeaningAllowed": false,
+     "encoding": "UTF-8",
+     "source": "\u042F",
+     "cells": [
+       {
+         "id": 0, "value": "\u042F", "codePoint": "U+042F",
+         "byteStart": 0, "byteEnd": 2,
+         "utf16Start": 0, "utf16End": 1
+       }
+     ],
+     "slots": [{"from": 0, "to": 1}]
+   }
+
+3.2.  Structure map
+
+   Omit source, value and codePoint.  Retain every index, offset and
+   slot.  The same input gives this object.
+
+   {
+     "protocol": "beforeword/1.0",
+     "status": "RECORD_ONLY",
+     "authority": "NONE",
+     "finalMeaningAllowed": false,
+     "encoding": "UTF-8",
+     "cells": [
+       {
+         "id": 0, "byteStart": 0, "byteEnd": 2,
+         "utf16Start": 0, "utf16End": 1
+       }
+     ],
+     "slots": [{"from": 0, "to": 1}]
+   }
+
+3.3.  Compact map
+
+   After the five common fields include only widths, a string of n ASCII
+   digits from 1 through 4.  Each digit gives the UTF-8 width of one
+   scalar in order.  The empty string encodes empty geometry.  The
+   octets D0 AF 20 F0 9F 8D 80 0D 0A give this map.
+
+
+
+
+
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 4]
+
+Internet-Draft           beforeword Record Maps            December 2026
+
+
+   {
+     "protocol": "beforeword/1.0",
+     "status": "RECORD_ONLY",
+     "authority": "NONE",
+     "finalMeaningAllowed": false,
+     "encoding": "UTF-8",
+     "widths": "21411"
+   }
+
+   To expand, generate consecutive cells and slots from zero.  Add the
+   digit to the byte offset and add two UTF-16 units for digit 4 or one
+   unit otherwise.  The resulting structure has the following cells.
+
+   id   scalar in original   bytes     UTF-16
+    0   U+042F               [0,2)     [0,1)
+    1   U+0020               [2,3)     [1,2)
+    2   U+1F340              [3,7)     [2,4)
+    3   U+000D               [7,8)     [4,5)
+    4   U+000A               [8,9)     [5,6)
+
+   Cell 2 occupies four bytes.  Byte offset 4 and UTF-16 offset 3 are
+   both invalid boundaries.  The empty scalar span [5,5) maps to byte
+   span [9,9) and UTF-16 span [6,6).
+
+4.  Validation and recovery
+
+   Check the exact member sets, types and constants before use.  For
+   expanded maps verify both lengths, each consecutive id and slot, both
+   zero origins and every adjoining endpoint.  Each byte width must be 1
+   through 4 with its corresponding UTF-16 width.  For a compact map
+   check every digit.
+
+   For a record map, independently decode source.  Recompute and compare
+   every scalar, label and extent.  The last cell must consume the
+   entire source.  Empty input requires both arrays to be empty.  On any
+   inconsistency reject the whole map.  Recover an accepted record by
+   encoding all cell values in order as strict UTF-8.
+
+   Compare decoded JSON values.  Member order and the JSON escape used
+   to represent a character do not change those values.  To reproduce
+   reference serialization, use the example member order with ECMAScript
+   JSON.stringify, no replacer and no extra whitespace.  Encode the
+   result as UTF-8 without a leading byte order mark or trailing
+   newline.  U+FEFF inside a source string remains intact.
+
+
+
+
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 5]
+
+Internet-Draft           beforeword Record Maps            December 2026
+
+
+5.  Additional test cases
+
+   The first list pairs hexadecimal inputs with expected widths.  The
+   second list pairs malformed inputs with the zero-based byte offset of
+   the first ill-formed sequence.
+
+   {
+     "valid": [
+       ["", ""],
+       ["EFBBBF000D0A", "3111"],
+       ["C3A9", "2"],
+       ["65CC81", "12"],
+       ["6265666F7265776F7264", "1111111111"]
+     ],
+     "invalid": [
+       ["C080", 0],
+       ["41EDA080", 1],
+       ["4142F09F8D", 2],
+       ["F4908080", 0]
+     ]
+   }
+
+   For a negative map test, change byteEnd from 2 to 1 in the record
+   example.  Reject the result even though every required key remains
+   present.
+
+6.  Security Considerations
+
+   A record map reproduces the full input, including any secrets.
+   Structural maps disclose length patterns and can distinguish some
+   inputs.  Many different inputs have identical widths.  For example,
+   octets 21 and 2E both give widths equal to "1".
+
+   Validate before allocating from untrusted lengths.  Limit total input
+   size and expanded cell counts to available resources.  Check
+   arithmetic for overflow.  Treat controls, bidirectional marks and
+   embedded instructions as data.  Render content safely for its
+   destination.  A valid map can describe a different source.  Compare
+   recovered bytes with a separately retained original when identity
+   matters.
+
+7.  IANA Considerations
+
+   This document requests no IANA action.
+
+8.  Normative References
+
+
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 6]
+
+Internet-Draft           beforeword Record Maps            December 2026
+
+
+   [RFC3629]  Yergeau, F., "UTF-8, a transformation format of ISO
+              10646", STD 63, RFC 3629, DOI 10.17487/RFC3629, November
+              2003, <https://www.rfc-editor.org/rfc/rfc3629>.
+
+   [RFC8259]  Bray, T., Ed., "The JavaScript Object Notation (JSON) Data
+              Interchange Format", STD 90, RFC 8259,
+              DOI 10.17487/RFC8259, December 2017,
+              <https://www.rfc-editor.org/rfc/rfc8259>.
+
+Author's Address
+
+   Kirill Shebetov
+   beforeword
+   Email: beforeword.xyz@gmail.com
+   URI:   https://beforeword.xyz/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shebetov                   Expires 3 July 2027                  [Page 7]

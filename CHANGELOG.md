@@ -1,5 +1,9 @@
 # Release history
 
+## 3.0.0-rc.6 · 2026-12-30
+
+Adds [pre-authorized exact extraction](integrations/host-extract/) and the [closed comparison and public regression](research/action-31/). Retains the 2.9 baseline after testing the English candidate on four models. Includes [the submitted RFCXML](integrations/standards/submission/) and a [Go implementation from the draft](integrations/standards/implementations/).
+
 ## 3.0.0-rc.5 · 2026-12-30
 
 Four models produced 39,000 responses across 1,000 new English tasks and 1,500 two-turn paths per condition. The application supplement gained 479 correct paths over Reading Instruction 2.9 and increased ineligible RESUME proposals by 163. It remains experimental. Replaying the same proposals through WebAssembly Core and the host's receipt checks yielded 5,411 correct paths out of 6,000. The host withheld all 3,000 ineligible transfers and 589 eligible ones on the supplied test records.

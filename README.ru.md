@@ -8,6 +8,14 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## 3.0.0-rc.6 · Где остановились 589 разрешённых извлечений?
+
+[Сравнить результаты](https://beforeword.xyz/ru/protocol/ai-labs/extraction/) · [Открыть любой случай](https://beforeword.xyz/protocol/ai-labs/extraction/cases.html#ru) · [52 000 новых ответов](research/action-31/) · [Node и Python](integrations/host-extract/README.ru.md) · [Проект в IETF](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/)
+
+Каждый HALT модели сохранён. На новом закрытом наборе строгая проверка не пропустила ни одного запрещённого продолжения. На прежнем открытом наборе потери кандидата 2.10 выросли с 589 до 867. Основной остаётся инструкция 2.9.
+
+Для извлечения с отдельным разрешением до обращения к модели приложение точно вернуло 750 фрагментов, удержало все 750 запрещённых и отклонило 1 500 повторных попыток. Остановка модели не даёт разрешения на эту операцию.
+
 ## **3.0.0-rc.5** · «Я проверил файл». В какой букве находится проверка?
 
 [Открыть лабораторию](https://beforeword.xyz/ru/protocol/ai-labs/) · [Все ответы](https://beforeword.xyz/protocol/ai-labs/results.html#ru) · [Проверить подсчёт](research/action-30/#ru) · [Независимая реализация](integrations/standards/CHALLENGE.ru.md)

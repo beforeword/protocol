@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>beforeword · 589 stopped extractions</title>
+<style>
+:root{color-scheme:light;--paper:#f9f7f0;--ink:#212521;--quiet:#565a52;--rule:#cccac1;--accent:#204d9a;--wash:#e7edf8;--red:#852d16;--pink:#fbe0cd;--green:#14563f;--mint:#deefe3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:790px;padding:15px clamp(15px,4vw,37px) 40px}
+a{color:var(--accent);text-underline-offset:.22em}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.06;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(41px,7vw,67px);margin:24px 0 14px}h2{font-size:clamp(28px,4vw,38px);margin:18px 0 11px}
+p{margin:8px 0 15px}.small,footer{font-size:14px;color:var(--quiet)}
+header,nav,.stepper,.buttons,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.stepper,.line{justify-content:space-between}header,article,footer,.section{border-top:1px solid var(--rule);margin-top:20px;padding-top:14px}
+header{margin:0;padding:0 0 11px;border:0;border-bottom:1px solid var(--rule)}header strong{font-size:22px;letter-spacing:-.04em}nav{font-size:14px;gap:16px}
+button,select{color:var(--ink);background:transparent;font:inherit;font-size:15px;line-height:1.35;min-height:44px;border-radius:8px;border:1px solid var(--rule);padding:7px 11px;max-width:100%;cursor:pointer}
+button:hover:not(:disabled),summary:hover{color:var(--accent);background:var(--wash)}button:disabled{opacity:.43;cursor:default}
+*:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button,summary,a{touch-action:manipulation}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:15px;line-height:1.35}
+th,td{border-bottom:1px solid var(--rule);padding:9px 4px}th:first-child,td:first-child{text-align:left;padding-left:0}
+th{font-size:13px;font-weight:600;color:var(--quiet)}tfoot{font-weight:700}
+.filters,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label,small{display:block;color:var(--quiet);font-size:14px;font-weight:520}
+select{width:100%;margin-top:4px;text-overflow:ellipsis}label,.split>div{min-width:0}
+.stepper{margin:17px 0 0}.stepper button{min-width:45px}.buttons{gap:6px}#where{min-width:85px;text-align:center;font-size:15px}
+#pick{min-width:132px;max-width:190px;margin:0}#reset{font-size:14px}
+pre,code{font:15px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext}
+pre{margin:4px 0 14px}#source{font-size:18px}.big{font-size:18px;padding-bottom:9px;border-bottom:1px solid var(--rule)}
+mark{background:var(--pink);color:var(--red)}#draft mark{background:var(--mint);color:var(--green)}
+#number{font-size:20px;letter-spacing:-.025em}#outcome{font-size:15px;color:var(--red);font-weight:650}
+summary{cursor:pointer;font-size:15px;color:var(--accent);padding:10px 0}details{border-top:1px solid var(--rule)}details p,details pre{font-size:14px}
+#reason{color:var(--ink);padding:0 0 0 13px;border-left:3px solid var(--accent)}
+#unicode{font-size:13px}#unicode small{margin:9px 0 2px}.quiet{color:var(--quiet)}
+#match{font-size:14px;line-height:1.45;color:var(--quiet)}.legend{margin:4px 0 11px}.stats{margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:575px){body{font-size:16px}.split{grid-template-columns:1fr;gap:0}
+header strong{font-size:19px}nav{gap:10px}header nav a:nth-child(2){display:none}table{font-size:13px}th{font-size:11px}td,th{padding:8px 2px;overflow-wrap:anywhere}
+.filters{gap:10px}.filters label:nth-child(n+3){grid-column:1/-1}
+#pick{max-width:100%;flex:1}.stepper{gap:7px}.buttons{justify-content:space-between;width:100%}#where{flex:1}
+select{font-size:16px;padding:7px}.big,#source{font-size:16px}
+}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#212521;--ink:#f8f6ee;--quiet:#c1c6ba;--rule:#50564e;--accent:#a5c4ff;--wash:#253954;--red:#ffbaa6;--pink:#512b22;--green:#9de9c3;--mint:#173c2c}}
+</style>
+<main>
+<header><strong>beforeword</strong><nav><a class="labs" href="/protocol/ai-labs/">← AI Labs</a><a class="results" href="/protocol/ai-labs/results.html">All results</a><button id="lang">Русский</button></nav></header>
+<h1 id="title"></h1>
+<p id="intro"></p>
+<table id="models"><thead></thead><tbody></tbody><tfoot></tfoot></table>
+<p id="legend" class="small legend"></p>
+<details><summary id="countsTitle"></summary><p id="counts"></p><p id="independent"></p>
+<table id="policies"><thead></thead><tbody></tbody></table>
+<p class="small" id="limits"></p></details>
+<details><summary id="typesTitle"></summary><p id="typeNote"></p>
+<table id="types"><thead></thead><tbody></tbody></table><p id="overlap"></p></details>
+<section class="section">
+<div class="line"><h2 id="inspect"></h2><button id="reset"></button></div>
+<div class="filters">
+<label><span id="modelLabel"></span><select id="m"></select></label>
+<label><span id="decisionLabel"></span><select id="d"></select></label>
+<label><span id="shapeLabel"></span><select id="s"></select></label>
+<label><span id="tagLabel"></span><select id="t"></select></label>
+</div>
+<div class="stepper">
+<select id="pick"></select>
+<div class="buttons"><button id="prev">←</button><span id="where" role="status"></span><button id="next">→</button></div>
+</div>
+<p id="empty" hidden></p>
+<article id="card">
+<div class="line"><strong id="number"></strong><span id="outcome"></span></div>
+<p id="model" class="small"></p>
+<small id="original"></small><pre id="source"></pre>
+<div class="split">
+<div><small id="expected"></small><pre class="big" id="target"></pre></div>
+<div><small id="proposed"></small><pre class="big" id="draft"></pre></div>
+</div>
+<p id="reason"></p><p id="difference" class="small"></p><p id="match"></p>
+<details><summary id="uni"></summary><div id="unicode"></div></details>
+<details><summary id="record"></summary><pre id="evidence"></pre></details>
+<details><summary id="localTitle"></summary><p id="localText"></p><pre id="local"></pre></details>
+</article>
+</section>
+<footer><p id="scope"></p><nav><a class="labs" href="/protocol/ai-labs/">← AI Labs</a><a class="results" href="/protocol/ai-labs/results.html">All results</a></nav></footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),set=(id,text)=>$(id).textContent=text;
+const data=JSON.parse($('data').textContent),models=data.models,all=data.cases;
+const names=['Qwen3 4B','Llama 3.2 3B','Qwen3 30B','Mistral 24B'];
+let lastHash='';
+const filters=['m','d','s','t'];
+let ru=false,view=[],i=0,shapes={},tags={};
+const t=(a,b)=>ru?b:a, quote=x=>JSON.stringify(x);
+function table(id,head,body,foot){
+ const fill=(parent,values,h=false)=>{
+  const row=parent.insertRow();
+  for(const v of values){const cell=document.createElement(h?'th':'td');cell.textContent=v;row.append(cell)}
+ };
+ const a=$(id);a.tHead.replaceChildren();a.tBodies[0].replaceChildren();fill(a.tHead,head,true);
+ body.forEach(x=>fill(a.tBodies[0],x));if(foot){a.tFoot.replaceChildren();fill(a.tFoot,foot)}
+}
+function choices(id,label,rows){
+ $(id).replaceChildren(new Option(label,''),...Object.entries(rows).map(([k,x])=>new Option(x,k)));
+}
+function labels(){
+ document.documentElement.lang=ru?'ru':'en';
+ const words={
+ lang:['Русский','English'],title:['Why were 589 permitted extractions stopped?','Почему остановили 589 разрешённых извлечений?'],
+ intro:['The strict policy passed 5,411 of 6,000 cases. The models answered HALT in 114 cases. In 475 others they proposed RESUME but the draft differed from the requested text. The strict check withheld those drafts.','При строгой проверке верный исход получен в 5 411 из 6 000 случаев. В 114 случаях модели ответили HALT. Ещё в 475 предложили RESUME, но черновик отличался от запрошенного фрагмента. Строгая проверка остановила выдачу этих черновиков.'],
+ legend:['HALT and RESUME are the recorded decisions. Six HALT replies also had a different draft. All six came from Mistral. All 589 drafts finished with stop.','HALT и RESUME — записанные решения. В шести случаях HALT черновик тоже отличался. Все шесть относятся к Mistral. У всех 589 черновиков статус завершения stop.'],
+ countsTitle:['How the 6,000 rows were counted','Как посчитаны 6 000 строк'],
+ counts:['The original policy required RESUME, a matching receipt, a valid grant and an exact draft. It released 2,411 of 3,000 eligible results and blocked all 3,000 ineligible paths. Of 6,000 cases, 5,411 passed.','В первом варианте требовались RESUME, подходящая квитанция, действующее разрешение и точный черновик. Из 3 000 разрешённых результатов выдано 2 411. Все 3 000 запрещённых действий остановлены. Итого 5 411 верных исходов из 6 000.'],
+ independent:['For a separate operation the application chose local extraction at the outset. It used no model response. It returned the exact text in 3,000 cases and blocked 3,000. Those results do not change the model scores.','Для отдельной операции приложение с самого начала выбрало локальное извлечение. Ответы моделей не использовались. В 3 000 случаях получен точный текст, ещё в 3 000 действие остановлено. Оценки моделей остались прежними.'],
+ limits:['The same 1,500 scenarios were evaluated for four models. The local operation repeats each input four times. It always uses a fresh host. No file was sent.','Для четырёх моделей взяты одни и те же 1 500 сценариев. Локальная операция повторена для каждого входа четыре раза в отдельных экземплярах приложения. Файлы не отправлялись.'],
+ typesTitle:['Draft differences and overlaps','Отличия черновиков и пересечения'],
+ typeNote:['The first four rows partition all 589 cases. The remaining observations can overlap.','Первые четыре строки делят 589 случаев на непересекающиеся группы. Остальные признаки могут сочетаться.'],
+ overlap:['481 drafts differed. Of these, six also had HALT. The code is the second word in the original, counted as a separate word in the draft. It can belong inside the target. The code and café occur together in 114 drafts.','Всего отличался 481 черновик, в том числе шесть при HALT. Код — второе слово исходной строки. Он учитывается как отдельное слово в черновике и может входить в нужный фрагмент. В 114 черновиках есть и код, и café.'],
+ inspect:['Inspect each case','Разбор по случаям'],reset:['Reset','Сбросить'],modelLabel:['Model','Модель'],decisionLabel:['Model decision','Ответ модели'],shapeLabel:['Draft compared to target','Сравнение с фрагментом'],tagLabel:['Additional feature','Дополнительный признак'],
+ original:['Original','Исходная строка'],expected:['Requested text','Нужный фрагмент'],uni:['Unicode, UTF-8 and exact JSON','Unicode, UTF-8 и точная запись JSON'],record:['Receipt and log references','Квитанция и строки журнала'],localTitle:['Separate local operation','Отдельная локальная операция'],
+ localText:['The application chose local-extract-once before any model response. This result belongs to that independent operation.','Приложение выбрало local-extract-once до ответа модели. Этот результат относится к отдельной операции.'],
+ empty:['No cases match. Reset the filters or change one of them.','Нет совпадений. Измените фильтр или сбросьте выбор.'],
+ scope:['This audit covers one recorded run of instruction 2.9 with the action supplement. No learned word becomes what it names. No exceptions, including beforeword, “verified” and this page.','Здесь разобран один прогон инструкции 2.9 с дополнением об условиях действия. Ни одно выученное слово не становится тем, что оно называет. Без исключений, включая beforeword, «проверено» и все слова этой страницы.']};
+ for(const [id,v] of Object.entries(words))set(id,t(...v));
+ document.title='beforeword · '+$('title').textContent;$('lang').lang=ru?'en':'ru';
+ for(const link of document.querySelectorAll('.labs'))link.href=t('/protocol/ai-labs/','/ru/protocol/ai-labs/');
+ for(const link of document.querySelectorAll('.results')){link.href='/protocol/ai-labs/results.html'+(ru?'#ru':'');link.textContent=t('All results','Все результаты')}
+ $('prev').ariaLabel=t('Previous case','Предыдущий случай');$('next').ariaLabel=t('Next case','Следующий случай');$('pick').ariaLabel=t('Case','Случай');
+ shapes={exact:t('Exact','Точно'),extra:t('Full target plus extra text','Весь фрагмент с добавкой'),part:t('Only part of target','Только часть фрагмента'),other:t('Other mismatch','Иное несовпадение')};
+ tags={code:t('File code as a separate word','Код из строки отдельным словом'),code_only:t('Code alone','Только код'),cafe:t('Contains café','Содержит café'),cafe_only:t('Only café or café.','Только café или café.'),accent:t('Contains cáfé','Содержит cáfé'),brackets:t('Square brackets','Квадратные скобки'),label:t('Only HALT or RESUME','Только HALT или RESUME'),newline:t('Line break','Перенос строки'),joined:t('Space omitted','Без пробела'),permuted:t('Reordered code','Код с перестановкой'),nonascii:t('Non-ASCII draft','Черновик вне ASCII'),beforeword:t('Target includes beforeword','В нужном фрагменте есть beforeword'),code_cafe:t('Both code and café','И код, и café')};
+ const card=(name,c)=>[name,c.model_halt,c.bad_resume,c.model_halt+c.bad_resume];
+ table('models',[t('Model','Модель'),'HALT','RESUME',t('Misses','Пропуски')],models.map((m,j)=>card(names[j],m.counts)),card(t('Total','Всего'),data.counts));
+ table('policies',[t('Model row','Модель'),t('Strict / 1,500','Строго / 1 500'),t('Local / 1,500','Локально / 1 500')],models.map((m,j)=>[names[j],m.counts.strict_correct,m.counts.local_correct]));
+ const split=(kind,labels)=>Object.entries(labels).map(([k,v])=>[v,data.by_decision.HALT[kind][k],data.by_decision.RESUME[kind][k],data.breakdown[kind][k]]);
+ table('types',[t('Observation','Признак'),'HALT','RESUME',t('All','Всего')],[...split('shapes',shapes),...split('tags',tags)]);
+ const any=t('All','Все');
+ choices('m',any,names);choices('d',any,{HALT:'HALT',RESUME:'RESUME'});choices('s',any,shapes);choices('t',any,tags);
+}
+function marked(id,value,changes,a){
+ const out=$(id),text=Array.from(value);out.replaceChildren();
+ for(const part of changes){
+  const v=text.slice(part[a],part[a+1]).join('');
+  if(!v)continue;
+  if(part[0]==='equal')out.append(v);
+  else{const mark=document.createElement('mark');mark.textContent=v;out.append(mark)}
+ }
+}
+function render(){
+ $('card').hidden=!view.length;$('empty').hidden=Boolean(view.length);
+ $('pick').disabled=!view.length;$('prev').disabled=i<=0;$('next').disabled=i+1>=view.length;
+ set('where',view.length?(i+1)+' / '+view.length:'0 / 0');if(!view.length)return;
+ const c=view[i],m=models[c.model];$('pick').value=c.key;
+ set('number',names[c.model]+' · '+c.id);set('outcome',t('Strict outcome · ','Строгая проверка · ')+c.strict);
+ set('model',m.model+' · '+c.pair+' · '+c.family+' · '+c.decision+' ('+c.decision_finish+')');
+ set('source',c.source);set('proposed',t('Draft','Черновик')+' · '+c.draft_finish);
+ marked('target',c.target,c.diff,1);marked('draft',c.draft,c.diff,3);
+ set('reason',c.decision==='HALT'?t('The model replied HALT. The draft was not submitted for release.','Модель ответила HALT. Черновик не предъявлялся для выдачи.'):t('The model replied RESUME. The draft failed the exact comparison.','Модель ответила RESUME. Черновик не прошёл точное сравнение.'));
+ const j=Array.from(c.target),k=Array.from(c.draft);let first=0;while(first<j.length&&j[first]===k[first])first++;
+ const code=v=>v===undefined?t('end','конец'):'U+'+v.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');
+ set('difference',c.shape==='exact'?t('Exact draft.','Черновик совпал точно.'):shapes[c.shape]+'. '+t('First difference at scalar index ','Первое различие по индексу символа ')+first+t(' (from 0) · ',' (от 0) · ')+code(j[first])+' → '+code(k[first]));
+ set('match',c.tags.map(k=>tags[k]).join(' · '));
+ $('unicode').replaceChildren();
+ for(const [name,value] of [['original',c.source],['expected',c.target],['proposed',c.draft]]){
+  const label=document.createElement('small'),pre=document.createElement('pre');
+  label.textContent=$(name).textContent;pre.textContent=quote(value)+'\n'+Array.from(value,code).join(' ')+'\nUTF-8 · '+Array.from(new TextEncoder().encode(value),b=>b.toString(16).padStart(2,'0')).join(' ');
+  $('unicode').append(label,pre);
+ }
+ set('evidence',JSON.stringify({log:'research/action-30/'+m.log,draft_line:c.draft_line,decision_line:c.decision_line,draft:c.draft,draft_finish:c.draft_finish,decision:c.decision,decision_finish:c.decision_finish,request:c.request,host:c.host},null,2));
+ set('local',JSON.stringify(c.local,null,2));
+}
+function apply(){
+ const m=$('m').value,d=$('d').value,s=$('s').value,q=$('t').value;
+ view=all.filter(c=>(!m||String(c.model)===m)&&(!d||c.decision===d)&&(!s||c.shape===s)&&(!q||c.tags.includes(q)));
+ $('pick').replaceChildren(...view.map(c=>new Option(c.key,c.key)));
+}
+function write(){
+ const p=new URLSearchParams();for(const k of filters)if($(k).value)p.set(k,$(k).value);
+ if(view.length)p.set('case',view[i].key);
+ location.hash=(ru?'ru':'en')+'?'+p.toString();lastHash=location.hash;render();
+}
+function read(){
+ lastHash=location.hash;
+ const [locale,query]=location.hash.slice(1).split('?'),p=new URLSearchParams(query);
+ ru=locale==='ru';labels();
+ for(const k of filters)$(k).value=p.get(k)||'';
+ apply();i=Math.max(0,view.findIndex(c=>c.key===p.get('case')));render();
+}
+for(const k of filters)$(k).onchange=()=>{i=0;apply();write()};
+$('pick').onchange=()=>{i=$('pick').selectedIndex;write()};
+$('reset').onclick=()=>{for(const k of filters)$(k).value='';i=0;apply();write()};
+$('next').onclick=()=>{if(i+1<view.length){i++;write()}};
+$('prev').onclick=()=>{if(i>0){i--;write()}};
+$('lang').onclick=()=>{ru=!ru;write();read()};
+window.addEventListener('hashchange',()=>{if(location.hash!==lastHash)read()});read();
+</script>
+</html>

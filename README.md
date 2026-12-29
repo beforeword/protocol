@@ -8,6 +8,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## 3.0.0-rc.6 · Where did 589 extractions stop?
+
+[Explore the results](https://beforeword.xyz/protocol/ai-labs/extraction/) · [Inspect each case](research/action-31/audit/) · [52,000 new replies](research/action-31/) · [Node and Python](integrations/host-extract/) · [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/)
+
+The model route kept every HALT. The strict check passed zero prohibited continuations on the new set. The 2.10 candidate lost 867 permitted paths on the original public test, up from 589. The baseline stays at 2.9.
+
+With separate permission granted before any generation, local extraction returned all 750 eligible fragments exactly, withheld all 750 prohibited fragments and refused 1,500 repeat attempts. This operation cannot replace a model veto.
+
 ## **3.0.0-rc.5** · “I checked the file.” Which letter contains the check?
 
 [Try it](https://beforeword.xyz/protocol/ai-labs/) · [Every response](https://beforeword.xyz/protocol/ai-labs/results.html) · [Recount the results](research/action-30/) · [Independent implementation challenge](integrations/standards/CHALLENGE.md)

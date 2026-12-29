@@ -1,8 +1,8 @@
-# beforeword/1.0 · Draft for discussion
+# beforeword/1.0 · UTF-8 Record Maps
 
 [Русский](#ru) · [RFCXML v3](draft-shebetov-beforeword-protocol-00.xml) · [Wire specification](../../specification/en-spec.md) · [Reference code](../../core/dist/record.js)
 
-**29 December 2026.** This repository contains an author's technical draft. No submission has been made to the IETF or W3C. No group, adoption, endorsement or standards status is claimed.
+**30 December 2026.** [Individual Internet-Draft 00](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Submitted XML](submission/draft-shebetov-beforeword-protocol-00.xml) · [Go implementation](implementations/) · [Community Group proposal text](community/). This is an individual contribution without IETF endorsement or standards status.
 
 ## Public implementation challenge
 
@@ -35,9 +35,9 @@ xml2rfc --no-network --date 2026-12-29 --cache preview --path preview \
   --text --html draft-shebetov-beforeword-protocol-00.xml
 ```
 
-## What a formal submission would involve
+## Published draft and reproducible inputs
 
-The source uses `ipr="none"` for local review. The proposed filename and the stream setting are formatting choices. A formal Internet-Draft submission is a separate action. Before uploading anything, the author would review the [IETF author guidance](https://authors.ietf.org/submitting-your-internet-draft), select the applicable IPR declaration and stream, confirm the date, choose a public verification address and run submission checks. The [Datatracker submission tool](https://datatracker.ietf.org/submit/) requests confirmation by email. Local rendering cannot complete that process. Posting an Internet-Draft would still leave adoption and publication as an RFC undecided.
+The original local review file above retains its historical metadata so the fixtures remain reproducible. The [submitted edition](submission/) uses trust200902 and includes the public author address. The technical examples are unchanged. The group proposal below has a separate scope.
 
 ## Suggested W3C Community Group description
 
@@ -55,7 +55,7 @@ This is proposed text for discussion. An organizer would first check for existin
 
 [Исходный XML](draft-shebetov-beforeword-protocol-00.xml) · [Спецификация](../../specification/ru-spec.md)
 
-**29 декабря 2026 года.** Здесь размещён авторский технический проект. Заявки в IETF и W3C не подавались. Создание группы, одобрение проекта и статус стандарта не заявлены.
+**30 декабря 2026 года.** [Авторский Internet-Draft 00](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Опубликованный XML](submission/draft-shebetov-beforeword-protocol-00.xml) · [Программа на Go](implementations/) · [Текст предложения группы](community/). Статус документа в Datatracker — индивидуальный проект. Одобрение IETF и статус стандарта не присвоены.
 
 ### Открытое задание для разработчиков
 
@@ -71,9 +71,9 @@ This is proposed text for discussion. An organizer would first check for existin
 
 Команда `python3 -IB integrations/standards/check.py --render` дополнительно создаёт текст и HTML во временном каталоге без сети. Нужен доступный в PATH `xml2rfc`. Проверено с версией 3.35.0. Для сохранения файлов выполни приведённую выше команду с каталогом `preview`.
 
-### Что потребуется для официальной подачи
+### Опубликованный документ и исходные примеры
 
-В локальном исходнике указан режим `ipr="none"`. Имя файла и параметр потока используются при оформлении. Перед подачей автору нужно сверить [правила IETF](https://authors.ietf.org/submitting-your-internet-draft), выбрать применимые условия о правах и поток, уточнить дату, определить публичный адрес для подтверждения и пройти проверку подачи. [Datatracker](https://datatracker.ietf.org/submit/) запрашивает подтверждение по электронной почте. Локальная сборка этого не выполняет. Даже публикация в качестве Internet-Draft сама по себе не означает принятия проекта или выхода RFC.
+В исходном проекте сохранены прежние метаданные для повторной проверки примеров. В [поданной редакции](submission/) указаны условия trust200902 и публичный адрес автора. Технические примеры совпадают.
 
 ### Проект описания W3C Community Group
 

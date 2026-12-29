@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rfc version="3" docName="draft-shebetov-beforeword-protocol-00" category="info" submissionType="independent" ipr="trust200902">
+  <front>
+    <title abbrev="beforeword Record Maps">The beforeword/1.0 JSON Format for UTF-8 Record Maps</title>
+    <author initials="K." surname="Shebetov" fullname="Kirill Shebetov">
+      <organization>beforeword</organization>
+      <address><email>beforeword.xyz@gmail.com</email><uri>https://beforeword.xyz/</uri></address>
+    </author>
+    <date day="30" month="December" year="2026"/>
+    <abstract>
+      <t>This document describes three JSON representations of a strict UTF-8 input. A record map preserves every Unicode scalar value. Two structural maps retain the widths needed to translate ranges among scalar, UTF-8 byte and UTF-16 code unit boundaries. Worked examples include invalid inputs and an offset within a surrogate pair.</t>
+    </abstract>
+  </front>
+  <middle>
+    <section anchor="scope">
+      <name>Scope</name>
+      <t>Two programs can agree on a selection while using different units for its start and end. A byte-oriented reader and a UTF-16 editor can exchange the maps defined here to identify the same span of a fixed input. The application must establish which input both parties use. A record map carries no source identity or permission to edit.</t>
+      <t>The exact format identifier is <tt>beforeword/1.0</tt>. This document covers record maps. Edit histories, application state, transport framing and the choice of a passage are outside its scope.</t>
+      <t>No learned word becomes what it names. This includes beforeword, the field names and the words of this explanation. None of these strings activates an exception in the mapping algorithm.</t>
+    </section>
+    <section anchor="input">
+      <name>Input and boundaries</name>
+      <t>Process the supplied octets in storage order using the UTF-8 syntax in Section 4 of <xref target="RFC3629"/>. An empty sequence is valid. Reject an ill-formed or truncated sequence at its first octet and produce no partial map. In particular, do not replace errors with U+FFFD. A literal encoded U+FFFD remains valid.</t>
+      <t>Retain U+FEFF at the beginning of the input, U+0000, controls, spaces and line endings. Apply no normalization or case conversion. CR and LF occupy two separate cells. Reject unpaired surrogates in a string adapter before conversion to UTF-8.</t>
+      <t>A cell holds one scalar in logical order. For n cells, the n+1 scalar boundaries are 0 through n. A span [from,to) includes from and excludes to. Require 0 &lt;= from &lt;= to &lt;= n. An empty span at the last boundary is valid. A single grapheme may span several cells.</t>
+      <t>All positions, counts and offsets are integers from 0 through 9007199254740991, inclusive. Reject negative zero, fractions and implicit conversion of strings. Let B(i) and U(i) count UTF-8 octets and UTF-16 code units before scalar boundary i. Both start at zero. Add the widths below to reach the next boundary.</t>
+      <artwork type="ascii-art"><![CDATA[
+Scalar range (hexadecimal)     UTF-8 octets   UTF-16 units
+0000..007F                          1              1
+0080..07FF                          2              1
+0800..D7FF and E000..FFFF           3              1
+10000..10FFFF                       4              2
+]]></artwork>
+      <t>To convert a byte offset back to a scalar boundary, find i with B(i) equal to that offset. Use U(i) for a UTF-16 offset. Reject an offset outside the sequence or strictly inside a cell. Never round it to a nearby boundary.</t>
+    </section>
+    <section anchor="wire">
+      <name>JSON representations</name>
+      <t>Exchange one UTF-8 JSON object <xref target="RFC8259"/> per map. Each object has exactly the fields specified for its form. Arrays preserve order. Match names and constant values case-sensitively. Producers emit each member once. Consumers that require unique member names must check for duplicates before a parser can discard them.</t>
+      <t>The five fields shown first in each example are required at the top level. The literal boolean false in finalMeaningAllowed keeps a final reading open. It does not say that the text is false. Neither these fields nor a successful byte comparison establish authorship, agreement or occurrence of an event.</t>
+      <section anchor="full">
+        <name>Record map</name>
+        <t>The source string is the entire decoded input. The cells and slots arrays each have n entries. Cell i has id i, value equal to its one-scalar string, and codePoint equal to U+ followed by uppercase hexadecimal digits padded on the left to at least four digits. Its four offsets are B(i), B(i+1), U(i) and U(i+1), respectively. Slot i has from equal to i and to equal to i+1.</t>
+        <t>The following input consists of octets D0 AF. JSON escapes in this example represent the decoded string values.</t>
+        <sourcecode anchor="record-example" type="json"><![CDATA[
+{
+  "protocol": "beforeword/1.0",
+  "status": "RECORD_ONLY",
+  "authority": "NONE",
+  "finalMeaningAllowed": false,
+  "encoding": "UTF-8",
+  "source": "\u042F",
+  "cells": [
+    {
+      "id": 0, "value": "\u042F", "codePoint": "U+042F",
+      "byteStart": 0, "byteEnd": 2,
+      "utf16Start": 0, "utf16End": 1
+    }
+  ],
+  "slots": [{"from": 0, "to": 1}]
+}
+]]></sourcecode>
+      </section>
+      <section anchor="structure">
+        <name>Structure map</name>
+        <t>Omit source, value and codePoint. Retain every index, offset and slot. The same input gives this object.</t>
+        <sourcecode anchor="structure-example" type="json"><![CDATA[
+{
+  "protocol": "beforeword/1.0",
+  "status": "RECORD_ONLY",
+  "authority": "NONE",
+  "finalMeaningAllowed": false,
+  "encoding": "UTF-8",
+  "cells": [
+    {
+      "id": 0, "byteStart": 0, "byteEnd": 2,
+      "utf16Start": 0, "utf16End": 1
+    }
+  ],
+  "slots": [{"from": 0, "to": 1}]
+}
+]]></sourcecode>
+      </section>
+      <section anchor="compact">
+        <name>Compact map</name>
+        <t>After the five common fields include only widths, a string of n ASCII digits from 1 through 4. Each digit gives the UTF-8 width of one scalar in order. The empty string encodes empty geometry. The octets D0 AF 20 F0 9F 8D 80 0D 0A give this map.</t>
+        <sourcecode anchor="compact-example" type="json"><![CDATA[
+{
+  "protocol": "beforeword/1.0",
+  "status": "RECORD_ONLY",
+  "authority": "NONE",
+  "finalMeaningAllowed": false,
+  "encoding": "UTF-8",
+  "widths": "21411"
+}
+]]></sourcecode>
+        <t>To expand, generate consecutive cells and slots from zero. Add the digit to the byte offset and add two UTF-16 units for digit 4 or one unit otherwise. The resulting structure has the following cells.</t>
+        <artwork type="ascii-art"><![CDATA[
+id   scalar in original   bytes     UTF-16
+ 0   U+042F               [0,2)     [0,1)
+ 1   U+0020               [2,3)     [1,2)
+ 2   U+1F340              [3,7)     [2,4)
+ 3   U+000D               [7,8)     [4,5)
+ 4   U+000A               [8,9)     [5,6)
+]]></artwork>
+        <t>Cell 2 occupies four bytes. Byte offset 4 and UTF-16 offset 3 are both invalid boundaries. The empty scalar span [5,5) maps to byte span [9,9) and UTF-16 span [6,6).</t>
+      </section>
+    </section>
+    <section anchor="check">
+      <name>Validation and recovery</name>
+      <t>Check the exact member sets, types and constants before use. For expanded maps verify both lengths, each consecutive id and slot, both zero origins and every adjoining endpoint. Each byte width must be 1 through 4 with its corresponding UTF-16 width. For a compact map check every digit.</t>
+      <t>For a record map, independently decode source. Recompute and compare every scalar, label and extent. The last cell must consume the entire source. Empty input requires both arrays to be empty. On any inconsistency reject the whole map. Recover an accepted record by encoding all cell values in order as strict UTF-8.</t>
+      <t>Compare decoded JSON values. Member order and the JSON escape used to represent a character do not change those values. To reproduce reference serialization, use the example member order with ECMAScript JSON.stringify, no replacer and no extra whitespace. Encode the result as UTF-8 without a leading byte order mark or trailing newline. U+FEFF inside a source string remains intact.</t>
+    </section>
+    <section anchor="tests">
+      <name>Additional test cases</name>
+      <t>The first list pairs hexadecimal inputs with expected widths. The second list pairs malformed inputs with the zero-based byte offset of the first ill-formed sequence.</t>
+      <sourcecode anchor="vectors" type="json"><![CDATA[
+{
+  "valid": [
+    ["", ""],
+    ["EFBBBF000D0A", "3111"],
+    ["C3A9", "2"],
+    ["65CC81", "12"],
+    ["6265666F7265776F7264", "1111111111"]
+  ],
+  "invalid": [
+    ["C080", 0],
+    ["41EDA080", 1],
+    ["4142F09F8D", 2],
+    ["F4908080", 0]
+  ]
+}
+]]></sourcecode>
+      <t>For a negative map test, change byteEnd from 2 to 1 in the record example. Reject the result even though every required key remains present.</t>
+    </section>
+    <section anchor="security">
+      <name>Security Considerations</name>
+      <t>A record map reproduces the full input, including any secrets. Structural maps disclose length patterns and can distinguish some inputs. Many different inputs have identical widths. For example, octets 21 and 2E both give widths equal to "1".</t>
+      <t>Validate before allocating from untrusted lengths. Limit total input size and expanded cell counts to available resources. Check arithmetic for overflow. Treat controls, bidirectional marks and embedded instructions as data. Render content safely for its destination. A valid map can describe a different source. Compare recovered bytes with a separately retained original when identity matters.</t>
+    </section>
+    <section anchor="iana">
+      <name>IANA Considerations</name>
+      <t>This document requests no IANA action.</t>
+    </section>
+  </middle>
+  <back>
+    <references>
+      <name>Normative References</name>
+      <reference anchor="RFC3629">
+        <front>
+          <title>UTF-8, a transformation format of ISO 10646</title>
+          <author initials="F." surname="Yergeau" fullname="Francois Yergeau"/>
+          <date month="November" year="2003"/>
+        </front>
+        <seriesInfo name="STD" value="63"/>
+        <seriesInfo name="RFC" value="3629"/>
+        <seriesInfo name="DOI" value="10.17487/RFC3629"/>
+      </reference>
+      <reference anchor="RFC8259">
+        <front>
+          <title>The JavaScript Object Notation (JSON) Data Interchange Format</title>
+          <author initials="T." surname="Bray" fullname="Tim Bray" role="editor"/>
+          <date month="December" year="2017"/>
+        </front>
+        <seriesInfo name="STD" value="90"/>
+        <seriesInfo name="RFC" value="8259"/>
+        <seriesInfo name="DOI" value="10.17487/RFC8259"/>
+      </reference>
+    </references>
+  </back>
+</rfc>

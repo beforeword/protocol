@@ -32,3 +32,13 @@ jobs:
           python3 -IB integrations/ai-labs/build.py "$RUNNER_TEMP/pages" --require-study
           node integrations/ai-labs/test.cjs "$RUNNER_TEMP/pages"
           python3 -IB integrations/standards/check.py
+      - name: Verify exact extraction and the public comparison
+        run: |
+          set -euo pipefail
+          python3 -IB research/action-31/score.py
+          node research/action-31/replay.mjs
+          python3 -IB research/action-31/audit/audit.py --check
+          python3 -IB research/action-31/audit/test.py
+          node --test integrations/host-extract/test.mjs
+          python3 -IB research/action-31/web/build.py research/action-31/summary.json "$RUNNER_TEMP/report"
+          sh integrations/standards/implementations/check-go.sh
