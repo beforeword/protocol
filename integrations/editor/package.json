@@ -1,0 +1,33 @@
+{
+  "name": "beforeword-selection",
+  "displayName": "beforeword · Selection",
+  "publisher": "beforeword",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ask about one selected passage or export a local Web Annotation.",
+  "engines": { "vscode": "^1.93.0", "node": ">=22" },
+  "main": "./extension.cjs",
+  "categories": ["Other"],
+  "contributes": {
+    "commands": [
+      { "command": "beforewordSelection.ask", "title": "%ask%", "category": "beforeword" },
+      { "command": "beforewordSelection.export", "title": "%export%", "category": "beforeword" }
+    ],
+    "menus": {
+      "editor/context": [
+        { "command": "beforewordSelection.ask", "when": "editorHasSelection", "group": "beforeword@1" },
+        { "command": "beforewordSelection.export", "when": "editorHasSelection", "group": "beforeword@2" }
+      ]
+    },
+    "configuration": {
+      "title": "beforeword",
+      "properties": {
+        "beforewordSelection.language": {
+          "type": "string", "enum": ["auto", "en", "ru"], "default": "auto",
+          "description": "%language%"
+        }
+      }
+    }
+  },
+  "scripts": { "test": "node check.mjs" }
+}

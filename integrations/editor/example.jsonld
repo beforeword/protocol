@@ -1,0 +1,31 @@
+{
+  "id": "urn:uuid:32c7fff8-dd19-812b-a4da-d5f42906c999",
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "type": "Annotation",
+  "motivation": "questioning",
+  "body": {
+    "type": "TextualBody",
+    "language": "ru",
+    "format": "text/plain",
+    "value": "Что написано в выделенном фрагменте? Какую связь добавляет прочтение, если добавляет? На чём она основана? Ни одно выученное слово не становится тем, что называет. Это относится к слову «связь», к beforeword и к каждому слову этого вопроса."
+  },
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "ni:///sha-256;fVyDQUpPyjeQ94Bf9K2a6V4R7ikHQWrFmYFbcedot1Y",
+      "type": "Text",
+      "format": "text/plain"
+    },
+    "selector": [
+      {
+        "type": "TextQuoteSelector",
+        "exact": "beforeword"
+      },
+      {
+        "type": "TextPositionSelector",
+        "start": 8,
+        "end": 18
+      }
+    ]
+  }
+}

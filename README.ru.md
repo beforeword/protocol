@@ -6,6 +6,8 @@
 
 Весь язык — условность. Любой вывод — условность. Включая этот.
 
+[Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
+
 ## **3.0.0-rc.4** · Инструкция чтения 2.9
 
 **Скопируй два слова.**

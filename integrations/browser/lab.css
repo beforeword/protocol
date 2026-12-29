@@ -1,0 +1,42 @@
+#main.bwp #try{container:lab / inline-size;display:block;margin:1.4em 0 1.8em;min-width:0;max-width:100%;padding:1em 0 .65em;border-block:1px solid var(--line);scroll-margin-block-start:max(150px,var(--bwp-stop,0px));text-align:start}
+#main.bwp #try [hidden]{display:none!important}
+#main.bwp #try *{box-sizing:border-box;min-width:0;max-width:100%;overflow-wrap:anywhere}
+#main.bwp #try :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#main.bwp #try h2{margin:0 0 .45em;font-size:1.68em;letter-spacing:-.035em}
+#main.bwp #try h3{font:600 1em/1.4 var(--sans);margin:.75em 0;color:var(--accent)}
+#main.bwp #try p{margin:.55em 0;line-height:1.43}
+#main.bwp #try .lab-note,#main.bwp #try .lab-sub,#main.bwp #try .lab-examples{font:450 .85em/1.48 var(--sans);color:var(--quiet)}
+#main.bwp #try #lab-board{margin:1em 0}
+#main.bwp #try .lab-trail{display:flex;gap:.55em;color:var(--quiet);margin:1em 0 1.4em;font:540 clamp(12px,3.25cqi,15px)/1.36 var(--sans);letter-spacing:.035em}
+#main.bwp #try .lab-trail span{flex:1;border-top:2px solid var(--line);padding-top:.52em}
+#main.bwp #try .lab-trail span:is(.lab-done,[aria-current]){border-color:var(--accent);color:var(--accent)}
+#main.bwp #try .lab-trail [aria-current]{font-weight:760}
+#main.bwp #try :is(.lab-actions,.lab-sub,.lab-examples,.lab-pair){display:flex;gap:.25em .75em;align-items:center;flex-wrap:wrap}
+#main.bwp #try .lab-pair label{flex:1 1 7em}
+#main.bwp #try .lab-sub{justify-content:space-between}
+#main.bwp #try label{display:block;font:550 .88em/1.45 var(--sans);margin:.7em 0 .35em}
+#main.bwp #try label.lab-check{display:flex;align-items:start;gap:.62em;cursor:pointer}
+#main.bwp #try :is(textarea,input,select,button){display:block;width:100%;border:1px solid var(--line);border-radius:.4em;box-shadow:none;background:var(--note);padding:.58em .65em;color:var(--ink);font:480 max(16px,.92em)/1.45 var(--sans);min-height:45px;letter-spacing:0;margin:.25em 0;text-transform:none;text-align:start}
+#main.bwp #try textarea{resize:vertical;white-space:pre-wrap;hyphens:none;font-size:max(17px,1.04em)}
+#main.bwp #try input[type=checkbox]{appearance:auto;width:1.2em;height:1.2em;min-height:0;margin:.12em 0;flex:none;cursor:pointer;accent-color:var(--accent)}
+#main.bwp #try :is(select,input[type=file]){appearance:auto;cursor:pointer}
+#main.bwp #try button{width:auto;color:var(--accent);font-weight:580;background:none;padding-inline:.95em;text-align:center;cursor:pointer}
+#main.bwp #try button.lab-primary{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+#main.bwp #try button.lab-text{font-size:1em;min-height:40px;margin:0;border:none;padding:.12em 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+#main.bwp #try button:hover:not(:disabled){border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+#main.bwp #try button.lab-text:hover{box-shadow:none;color:var(--red)}
+#main.bwp #try :disabled{opacity:.58;cursor:default}
+#main.bwp #try details{background:none;border:0;padding:0;margin:.35em 0}
+#main.bwp #try summary{display:list-item;list-style-position:inside;min-height:44px;padding:.6em 0;font:520 .9em/1.4 var(--sans);color:var(--accent);cursor:pointer}
+#main.bwp #try summary:after{display:none}
+#main.bwp #try :is(code,pre){display:block;white-space:break-spaces;unicode-bidi:plaintext;overflow:auto;word-break:normal;max-height:14em;border:0;background:var(--note);color:var(--ink);border-radius:0;padding:.8em;border-inline-start:2px solid var(--accent);font:480 .96em/1.46 var(--sans);font-variant-ligatures:none;hyphens:none;margin:.25em 0}
+#main.bwp #try :is(pre,#lab-meta){font:430 max(13px,.74em)/1.45 monospace;color:var(--quiet)}
+#main.bwp #try #lab-compare{border-block-start:1px solid var(--line);margin-top:1em}
+#main.bwp #try [role=status]{color:var(--accent);font:520 .92em/1.42 var(--sans);margin:.72em 0}
+#main.bwp #try [role=status]:empty{display:none}
+#main.bwp #try [role=status].lab-fail{color:var(--red)}
+@container lab (max-width:25rem){
+ #main.bwp #try .lab-actions .lab-primary{flex:1 1 100%}
+ #main.bwp #try .lab-trail{gap:.35em;font-size:clamp(10px,3.7cqi,13px);letter-spacing:0}
+ #main.bwp #try .lab-examples{gap:0 .85em}
+}

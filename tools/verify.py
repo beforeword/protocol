@@ -186,6 +186,11 @@ def main():
     run("node", "core/reading/test.mjs")
     run(*PY, "reading/check.py", "--study", "../research/reading-29", at="core")
     run(*PY, "verify.py", at="research/reading-29")
+    run("node", "check.mjs", at="integrations/mcp")
+    run("node", "check.mjs", at="integrations/editor")
+    run(*PY, "test_suite.py", at="integrations/evals")
+    run(*PY, "check.py", at="integrations/standards")
+
     reading = "research/reading-28"
     run(*PY, "novelty.py", at=reading)
     run(*PY, "restore.py", at=reading)

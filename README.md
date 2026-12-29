@@ -6,6 +6,8 @@
 
 All language is convention. Every conclusion is a convention. Including this one.
 
+[Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
+
 ## **3.0.0-rc.4** · Reading instruction 2.9
 
 **Copy two words.**

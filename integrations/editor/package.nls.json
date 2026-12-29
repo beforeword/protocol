@@ -1,0 +1,5 @@
+{
+  "ask": "Ask about the selection",
+  "export": "Export selection as Web Annotation",
+  "language": "Question language. Auto uses the editor language."
+}
