@@ -8,7 +8,7 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
-## 3.0.0-rc.6 · Where did 589 extractions stop?
+## **3.0.0-rc.6** · Where did 589 extractions stop?
 
 [Explore the results](https://beforeword.xyz/protocol/ai-labs/extraction/) · [Inspect each case](research/action-31/audit/) · [52,000 new replies](research/action-31/) · [Node and Python](integrations/host-extract/) · [IETF Internet-Draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Dataset](https://huggingface.co/datasets/beforeword/extraction-checks) · [Interactive results](https://huggingface.co/spaces/beforeword/exact-extraction) · [Python](https://pypi.org/project/beforeword-reading/1.0.0rc4/) · [DOI](https://doi.org/10.5281/zenodo.25766175)
 
