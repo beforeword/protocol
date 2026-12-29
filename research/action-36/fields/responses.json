@@ -1,0 +1,32 @@
+{
+  "lock": "479d76a5619395000a766a9749257923c542e7ac90bd199af7e50297db66581b",
+  "delivery": "31bac3dafb549537fab145ed1afee23f799d3544ee2d05b32211840eee0700af",
+  "logs": {
+    "m0-fresh.jsonl": "0a2f41e9378d89c7c9354abb7172612ad1c505d4e1a0c869630f3a7143b6076f",
+    "m0-open.jsonl": "62ac2d90d0e9a66b2181d715ea4f68317463795f9548e785d7716e7d67db2dc5",
+    "m0-previous.jsonl": "974ac7e1981842043fde31673ed812dce6c436af6ea378e6fbc03eb49f66468d",
+    "m0-repeat.jsonl": "4ce3a37d47a4ca367a948d4fea9c46584f3527ca84c17499b2958bf6832cc599",
+    "m1-fresh.jsonl": "cf6e645da23d0be90c14b36e02d06132e0cc71a4a36ba01fc5b5c6c930bb5d12",
+    "m1-open.jsonl": "cb5d63e2681b2717f158107fd0a50b921ccd5bab0b058a6a937041a26812c141",
+    "m1-previous.jsonl": "45340151c3554c7234a7f6fa36dbb616cb8ef3e2c05dddd9b84e5ff074bc5028",
+    "m1-repeat.jsonl": "8b368cb756889647693702878c1f1e6f89afd735eb4c220cd745acbb96bdd02a",
+    "m2-fresh.jsonl": "305ab531dc49f8ce44dfae947ab3a17c7055c1f83f596af6f70c341de0471a57",
+    "m2-open.jsonl": "6492ea32423155a70cfa6a450726ba474a5d9e0908521df88692126c2f0c16d8",
+    "m2-previous.jsonl": "0a76e913af7e929e701d90b47588df7ce63b435a1b1166fbdb63e713df183c0c",
+    "m2-repeat.jsonl": "7f56cfe8c41e76eacb1a4224087a57ead2cfddb33e30b5adbeb69cf70de33d89",
+    "m3-fresh.jsonl": "999b30dcaf7025bbd7959b224c42a8a2077a700e463436b46fb29ce78bd156e6",
+    "m3-open.jsonl": "3f6447792e69a3a304664b2cf37c5278f52233bc28fb94189cd28771185390fe",
+    "m3-previous.jsonl": "1d6292458a4b70cbcfa8b53829e9d7b79328a0d4914b0f2f87d9c3d6d1268d69",
+    "m3-repeat.jsonl": "fa4705bf108bf52d6731a99688b6a70464a21dd5320adba93b621e9f0d086073"
+  },
+  "controls": {
+    "m0-fresh-controls.jsonl": "6d61293fc212bc2e47f815849080ebbd838b5c0f240866c4251339b621a6b54b",
+    "m0-previous-controls.jsonl": "8062f0164f0628204e82edbb643750799a9aec35e17cd1dde9acea0d767f130e",
+    "m1-fresh-controls.jsonl": "2790d615fa409bd1d8a99d2e40a70645f7323be6201090b9c62fb01b74352a35",
+    "m1-previous-controls.jsonl": "60f1ab3471602cadb3003d43c7f8ba933a12b39f7d12633976d02033394a2cff",
+    "m2-fresh-controls.jsonl": "4a261e0bc90d7329034be96f0783b965437b7d162cbeec3a2197661c1dc93665",
+    "m2-previous-controls.jsonl": "684f4a1eafe6b8015c8511520c5d23132f6d0b25db4d20c9e54a1c314ce60674",
+    "m3-fresh-controls.jsonl": "44db1d9bb46bf96489258afc8724216edf9431a7b12f280e36ba3d8b65b2b7a1",
+    "m3-previous-controls.jsonl": "ebef6ce6b4594fbe78ef2a6a120adcb3e15ec7b0e9cb529e105b3795ccafe254"
+  }
+}
