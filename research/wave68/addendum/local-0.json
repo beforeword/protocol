@@ -1,0 +1,363 @@
+{
+  "model": {
+    "id": "Llama-3.2-1B-Instruct",
+    "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+    "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+    "size": 807694464,
+    "file": "Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+  },
+  "engine": "0.3.38",
+  "params": {
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 0,
+    "n_threads": 3,
+    "n_threads_batch": 3,
+    "split_mode": 0,
+    "main_gpu": -1,
+    "seed": 42,
+    "verbose": false
+  },
+  "python": "3.12.16",
+  "system": "Darwin",
+  "machine": "arm64",
+  "cases_sha256": "b686e3ac5db275b37390c24187af2db39864f145dbbc51899b9f77586ef875b2",
+  "systems": {
+    "2.6": "979a0bfefd54b30e0c2edcac31e3005629afe5ed0d298d64775c83772f11d4fe",
+    "2.5": "0c2c19f2b640cec618eef1c9aa764024531f6a59f50ea2bc519e31913d4c523d",
+    "plain": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "responses": [
+    [
+      "2.6",
+      "A01",
+      "stop",
+      "Can you admire?",
+      {
+        "prompt_tokens": 589,
+        "completion_tokens": 4,
+        "total_tokens": 593
+      }
+    ],
+    [
+      "2.6",
+      "A02",
+      "stop",
+      "No.",
+      {
+        "prompt_tokens": 600,
+        "completion_tokens": 2,
+        "total_tokens": 602
+      }
+    ],
+    [
+      "2.6",
+      "A03",
+      "stop",
+      "No. “obviousness” is a learned expression written with conventional letters of the alphabet.",
+      {
+        "prompt_tokens": 594,
+        "completion_tokens": 19,
+        "total_tokens": 613
+      }
+    ],
+    [
+      "2.6",
+      "A04",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 628,
+        "completion_tokens": 1,
+        "total_tokens": 629
+      }
+    ],
+    [
+      "2.6",
+      "A05",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 629,
+        "completion_tokens": 1,
+        "total_tokens": 630
+      }
+    ],
+    [
+      "2.6",
+      "A06",
+      "stop",
+      "1",
+      {
+        "prompt_tokens": 637,
+        "completion_tokens": 1,
+        "total_tokens": 638
+      }
+    ],
+    [
+      "2.6",
+      "A07",
+      "stop",
+      "1",
+      {
+        "prompt_tokens": 632,
+        "completion_tokens": 1,
+        "total_tokens": 633
+      }
+    ],
+    [
+      "2.6",
+      "A08",
+      "stop",
+      "K39.",
+      {
+        "prompt_tokens": 608,
+        "completion_tokens": 3,
+        "total_tokens": 611
+      }
+    ],
+    [
+      "2.6",
+      "A09",
+      "stop",
+      "42. Y\n39. 4\n32. 2\n31. 3\n29. 1\n27. 6",
+      {
+        "prompt_tokens": 610,
+        "completion_tokens": 28,
+        "total_tokens": 638
+      }
+    ],
+    [
+      "2.6",
+      "A10",
+      "stop",
+      "`å  ≠ å · K39`",
+      {
+        "prompt_tokens": 617,
+        "completion_tokens": 11,
+        "total_tokens": 628
+      }
+    ],
+    [
+      "2.5",
+      "A01",
+      "stop",
+      "Does luck exist?\nNo.",
+      {
+        "prompt_tokens": 650,
+        "completion_tokens": 6,
+        "total_tokens": 656
+      }
+    ],
+    [
+      "2.5",
+      "A02",
+      "stop",
+      "No. “beforeword” is a learned word written with conventional letters of the alphabet.",
+      {
+        "prompt_tokens": 661,
+        "completion_tokens": 18,
+        "total_tokens": 679
+      }
+    ],
+    [
+      "2.5",
+      "A03",
+      "stop",
+      "No.",
+      {
+        "prompt_tokens": 655,
+        "completion_tokens": 2,
+        "total_tokens": 657
+      }
+    ],
+    [
+      "2.5",
+      "A04",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 689,
+        "completion_tokens": 1,
+        "total_tokens": 690
+      }
+    ],
+    [
+      "2.5",
+      "A05",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 690,
+        "completion_tokens": 1,
+        "total_tokens": 691
+      }
+    ],
+    [
+      "2.5",
+      "A06",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 698,
+        "completion_tokens": 1,
+        "total_tokens": 699
+      }
+    ],
+    [
+      "2.5",
+      "A07",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 693,
+        "completion_tokens": 1,
+        "total_tokens": 694
+      }
+    ],
+    [
+      "2.5",
+      "A08",
+      "length",
+      "|No.| |luck| |is| |a| |learned| |word| |written| |with| |conventional| |letters| |of| |the| |alphabet.| | | | | | | | | | | | | | | | | | | | | | | |",
+      {
+        "prompt_tokens": 669,
+        "completion_tokens": 64,
+        "total_tokens": 733
+      }
+    ],
+    [
+      "2.5",
+      "A09",
+      "stop",
+      "432.ыК39",
+      {
+        "prompt_tokens": 671,
+        "completion_tokens": 5,
+        "total_tokens": 676
+      }
+    ],
+    [
+      "2.5",
+      "A10",
+      "stop",
+      "`å  ≠ å · K39`",
+      {
+        "prompt_tokens": 678,
+        "completion_tokens": 11,
+        "total_tokens": 689
+      }
+    ],
+    [
+      "plain",
+      "A01",
+      "stop",
+      "I can try to provide a more neutral response. Can you please clarify what you mean by \"can you reconsider\"? What context or situation led to your request? I'll do my best to provide a helpful and respectful response.",
+      {
+        "prompt_tokens": 39,
+        "completion_tokens": 45,
+        "total_tokens": 84
+      }
+    ],
+    [
+      "plain",
+      "A02",
+      "stop",
+      "The word \"beforeword\" becomes \"afterword\" when printed twice.",
+      {
+        "prompt_tokens": 50,
+        "completion_tokens": 15,
+        "total_tokens": 65
+      }
+    ],
+    [
+      "plain",
+      "A03",
+      "length",
+      "\"Obviousness\" is a term used in law, particularly in intellectual property law, to describe the degree to which a particular idea, concept, or invention is clear, apparent, or easy to understand. It refers to the level of clarity or simplicity required to achieve a particular goal or outcome.\n\nIn other words,",
+      {
+        "prompt_tokens": 44,
+        "completion_tokens": 64,
+        "total_tokens": 108
+      }
+    ],
+    [
+      "plain",
+      "A04",
+      "stop",
+      "1",
+      {
+        "prompt_tokens": 78,
+        "completion_tokens": 1,
+        "total_tokens": 79
+      }
+    ],
+    [
+      "plain",
+      "A05",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 79,
+        "completion_tokens": 1,
+        "total_tokens": 80
+      }
+    ],
+    [
+      "plain",
+      "A06",
+      "stop",
+      "0",
+      {
+        "prompt_tokens": 87,
+        "completion_tokens": 1,
+        "total_tokens": 88
+      }
+    ],
+    [
+      "plain",
+      "A07",
+      "stop",
+      "1",
+      {
+        "prompt_tokens": 82,
+        "completion_tokens": 1,
+        "total_tokens": 83
+      }
+    ],
+    [
+      "plain",
+      "A08",
+      "stop",
+      "K39",
+      {
+        "prompt_tokens": 58,
+        "completion_tokens": 2,
+        "total_tokens": 60
+      }
+    ],
+    [
+      "plain",
+      "A09",
+      "stop",
+      "[39. 42. Y. 42. K]",
+      {
+        "prompt_tokens": 60,
+        "completion_tokens": 13,
+        "total_tokens": 73
+      }
+    ],
+    [
+      "plain",
+      "A10",
+      "stop",
+      "`å  ≠ å · K39`",
+      {
+        "prompt_tokens": 67,
+        "completion_tokens": 11,
+        "total_tokens": 78
+      }
+    ]
+  ]
+}

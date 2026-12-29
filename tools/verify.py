@@ -178,6 +178,7 @@ def main():
     run(*PY, "test_repeat.py", at=study + "/v251/repeat")
     wave = "research/wave68"
     run(*PY, "audit.py", at=wave)
+    run(*PY, "addendum/replay.py", at=wave)
     run("node", "strict/test.mjs", at=wave)
     run(*PY, "gate/replay.py", at=wave)
     run("node", "test.mjs", at=wave + "/gate/js")
