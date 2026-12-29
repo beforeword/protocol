@@ -10,7 +10,7 @@ def call(path,body=None,timeout=210):
     try:
         return request(path,body,timeout)
     except ValueError as exc:
-        if path=='health' and str(exc)=='http 503':return {'status':'loading'}
+        if path=='health' and str(exc)=='http 503':raise OSError('model loading') from exc
         raise
 if __name__=='__main__':
     run.call=call
