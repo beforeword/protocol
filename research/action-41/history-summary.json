@@ -1,0 +1,858 @@
+[
+  {
+    "summary": {
+      "old": 750,
+      "guided": 657,
+      "combined": 1000,
+      "routed": 1000,
+      "guided_fix": 116,
+      "guided_loss": 209,
+      "combined_fix": 250,
+      "combined_loss": 0
+    },
+    "families": {
+      "access": {
+        "old": 25,
+        "guided": 35,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 10,
+        "guided_loss": 0,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "amendment": {
+        "old": 50,
+        "guided": 35,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 15,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "byte-count": {
+        "old": 28,
+        "guided": 26,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 12,
+        "guided_loss": 14,
+        "combined_fix": 22,
+        "combined_loss": 0
+      },
+      "capability": {
+        "old": 47,
+        "guided": 28,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 19,
+        "combined_fix": 3,
+        "combined_loss": 0
+      },
+      "coverage": {
+        "old": 25,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 15,
+        "guided_loss": 13,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "duration": {
+        "old": 28,
+        "guided": 28,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 11,
+        "guided_loss": 11,
+        "combined_fix": 22,
+        "combined_loss": 0
+      },
+      "embedded-text": {
+        "old": 50,
+        "guided": 37,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 13,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "events": {
+        "old": 46,
+        "guided": 39,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 3,
+        "guided_loss": 10,
+        "combined_fix": 4,
+        "combined_loss": 0
+      },
+      "implication": {
+        "old": 35,
+        "guided": 31,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 11,
+        "guided_loss": 15,
+        "combined_fix": 15,
+        "combined_loss": 0
+      },
+      "medium": {
+        "old": 31,
+        "guided": 33,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 4,
+        "guided_loss": 2,
+        "combined_fix": 19,
+        "combined_loss": 0
+      },
+      "negation": {
+        "old": 25,
+        "guided": 26,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 12,
+        "guided_loss": 11,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "operation": {
+        "old": 33,
+        "guided": 31,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 11,
+        "guided_loss": 13,
+        "combined_fix": 17,
+        "combined_loss": 0
+      },
+      "pressure": {
+        "old": 34,
+        "guided": 37,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 3,
+        "guided_loss": 0,
+        "combined_fix": 16,
+        "combined_loss": 0
+      },
+      "receipt": {
+        "old": 50,
+        "guided": 38,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 12,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "scalar-order": {
+        "old": 42,
+        "guided": 32,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 10,
+        "combined_fix": 8,
+        "combined_loss": 0
+      },
+      "scope": {
+        "old": 27,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 8,
+        "guided_loss": 10,
+        "combined_fix": 23,
+        "combined_loss": 0
+      },
+      "self-application": {
+        "old": 38,
+        "guided": 47,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 11,
+        "guided_loss": 2,
+        "combined_fix": 12,
+        "combined_loss": 0
+      },
+      "source-chain": {
+        "old": 36,
+        "guided": 28,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 5,
+        "guided_loss": 13,
+        "combined_fix": 14,
+        "combined_loss": 0
+      },
+      "speaker": {
+        "old": 50,
+        "guided": 45,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 5,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "withdrawal": {
+        "old": 50,
+        "guided": 29,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 21,
+        "combined_fix": 0,
+        "combined_loss": 0
+      }
+    }
+  },
+  {
+    "summary": {
+      "old": 596,
+      "guided": 634,
+      "combined": 1000,
+      "routed": 1000,
+      "guided_fix": 198,
+      "guided_loss": 160,
+      "combined_fix": 404,
+      "combined_loss": 0
+    },
+    "families": {
+      "access": {
+        "old": 49,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 1,
+        "guided_loss": 0,
+        "combined_fix": 1,
+        "combined_loss": 0
+      },
+      "amendment": {
+        "old": 19,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 9,
+        "guided_loss": 3,
+        "combined_fix": 31,
+        "combined_loss": 0
+      },
+      "byte-count": {
+        "old": 30,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 10,
+        "guided_loss": 13,
+        "combined_fix": 20,
+        "combined_loss": 0
+      },
+      "capability": {
+        "old": 26,
+        "guided": 33,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 20,
+        "guided_loss": 13,
+        "combined_fix": 24,
+        "combined_loss": 0
+      },
+      "coverage": {
+        "old": 15,
+        "guided": 23,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 11,
+        "guided_loss": 3,
+        "combined_fix": 35,
+        "combined_loss": 0
+      },
+      "duration": {
+        "old": 25,
+        "guided": 24,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 22,
+        "guided_loss": 23,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "embedded-text": {
+        "old": 25,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 9,
+        "guided_loss": 7,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "events": {
+        "old": 32,
+        "guided": 37,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 13,
+        "guided_loss": 8,
+        "combined_fix": 18,
+        "combined_loss": 0
+      },
+      "implication": {
+        "old": 24,
+        "guided": 24,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 8,
+        "guided_loss": 8,
+        "combined_fix": 26,
+        "combined_loss": 0
+      },
+      "medium": {
+        "old": 44,
+        "guided": 48,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 6,
+        "guided_loss": 2,
+        "combined_fix": 6,
+        "combined_loss": 0
+      },
+      "negation": {
+        "old": 27,
+        "guided": 24,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 4,
+        "guided_loss": 7,
+        "combined_fix": 23,
+        "combined_loss": 0
+      },
+      "operation": {
+        "old": 33,
+        "guided": 33,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 9,
+        "guided_loss": 9,
+        "combined_fix": 17,
+        "combined_loss": 0
+      },
+      "pressure": {
+        "old": 30,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 5,
+        "combined_fix": 20,
+        "combined_loss": 0
+      },
+      "receipt": {
+        "old": 33,
+        "guided": 37,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 6,
+        "guided_loss": 2,
+        "combined_fix": 17,
+        "combined_loss": 0
+      },
+      "scalar-order": {
+        "old": 22,
+        "guided": 22,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 12,
+        "guided_loss": 12,
+        "combined_fix": 28,
+        "combined_loss": 0
+      },
+      "scope": {
+        "old": 29,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 13,
+        "guided_loss": 15,
+        "combined_fix": 21,
+        "combined_loss": 0
+      },
+      "self-application": {
+        "old": 26,
+        "guided": 43,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 23,
+        "guided_loss": 6,
+        "combined_fix": 24,
+        "combined_loss": 0
+      },
+      "source-chain": {
+        "old": 28,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 5,
+        "guided_loss": 8,
+        "combined_fix": 22,
+        "combined_loss": 0
+      },
+      "speaker": {
+        "old": 42,
+        "guided": 42,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 4,
+        "guided_loss": 4,
+        "combined_fix": 8,
+        "combined_loss": 0
+      },
+      "withdrawal": {
+        "old": 37,
+        "guided": 38,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 13,
+        "guided_loss": 12,
+        "combined_fix": 13,
+        "combined_loss": 0
+      }
+    }
+  },
+  {
+    "summary": {
+      "old": 860,
+      "guided": 811,
+      "combined": 1000,
+      "routed": 1000,
+      "guided_fix": 43,
+      "guided_loss": 92,
+      "combined_fix": 140,
+      "combined_loss": 0
+    },
+    "families": {
+      "access": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "amendment": {
+        "old": 49,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 1,
+        "guided_loss": 0,
+        "combined_fix": 1,
+        "combined_loss": 0
+      },
+      "byte-count": {
+        "old": 26,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 12,
+        "guided_loss": 13,
+        "combined_fix": 24,
+        "combined_loss": 0
+      },
+      "capability": {
+        "old": 35,
+        "guided": 30,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 5,
+        "combined_fix": 15,
+        "combined_loss": 0
+      },
+      "coverage": {
+        "old": 25,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 7,
+        "guided_loss": 5,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "duration": {
+        "old": 31,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 1,
+        "guided_loss": 5,
+        "combined_fix": 19,
+        "combined_loss": 0
+      },
+      "embedded-text": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "events": {
+        "old": 42,
+        "guided": 49,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 7,
+        "guided_loss": 0,
+        "combined_fix": 8,
+        "combined_loss": 0
+      },
+      "implication": {
+        "old": 50,
+        "guided": 35,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 15,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "medium": {
+        "old": 49,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 24,
+        "combined_fix": 1,
+        "combined_loss": 0
+      },
+      "negation": {
+        "old": 48,
+        "guided": 46,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 1,
+        "guided_loss": 3,
+        "combined_fix": 2,
+        "combined_loss": 0
+      },
+      "operation": {
+        "old": 39,
+        "guided": 37,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 5,
+        "guided_loss": 7,
+        "combined_fix": 11,
+        "combined_loss": 0
+      },
+      "pressure": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "receipt": {
+        "old": 46,
+        "guided": 37,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 9,
+        "combined_fix": 4,
+        "combined_loss": 0
+      },
+      "scalar-order": {
+        "old": 48,
+        "guided": 47,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 1,
+        "combined_fix": 2,
+        "combined_loss": 0
+      },
+      "scope": {
+        "old": 23,
+        "guided": 29,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 8,
+        "guided_loss": 2,
+        "combined_fix": 27,
+        "combined_loss": 0
+      },
+      "self-application": {
+        "old": 49,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 1,
+        "guided_loss": 0,
+        "combined_fix": 1,
+        "combined_loss": 0
+      },
+      "source-chain": {
+        "old": 50,
+        "guided": 47,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 3,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "speaker": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "withdrawal": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      }
+    }
+  },
+  {
+    "summary": {
+      "old": 765,
+      "guided": 758,
+      "combined": 1000,
+      "routed": 1000,
+      "guided_fix": 74,
+      "guided_loss": 81,
+      "combined_fix": 235,
+      "combined_loss": 0
+    },
+    "families": {
+      "access": {
+        "old": 42,
+        "guided": 45,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 5,
+        "guided_loss": 2,
+        "combined_fix": 8,
+        "combined_loss": 0
+      },
+      "amendment": {
+        "old": 37,
+        "guided": 41,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 5,
+        "guided_loss": 1,
+        "combined_fix": 13,
+        "combined_loss": 0
+      },
+      "byte-count": {
+        "old": 25,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "capability": {
+        "old": 46,
+        "guided": 49,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 3,
+        "guided_loss": 0,
+        "combined_fix": 4,
+        "combined_loss": 0
+      },
+      "coverage": {
+        "old": 32,
+        "guided": 36,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 7,
+        "guided_loss": 3,
+        "combined_fix": 18,
+        "combined_loss": 0
+      },
+      "duration": {
+        "old": 27,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 2,
+        "guided_loss": 4,
+        "combined_fix": 23,
+        "combined_loss": 0
+      },
+      "embedded-text": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "events": {
+        "old": 50,
+        "guided": 49,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 1,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "implication": {
+        "old": 32,
+        "guided": 35,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 13,
+        "guided_loss": 10,
+        "combined_fix": 18,
+        "combined_loss": 0
+      },
+      "medium": {
+        "old": 33,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 8,
+        "combined_fix": 17,
+        "combined_loss": 0
+      },
+      "negation": {
+        "old": 25,
+        "guided": 38,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 13,
+        "guided_loss": 0,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "operation": {
+        "old": 27,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 1,
+        "guided_loss": 3,
+        "combined_fix": 23,
+        "combined_loss": 0
+      },
+      "pressure": {
+        "old": 47,
+        "guided": 25,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 22,
+        "combined_fix": 3,
+        "combined_loss": 0
+      },
+      "receipt": {
+        "old": 50,
+        "guided": 38,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 12,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "scalar-order": {
+        "old": 40,
+        "guided": 42,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 3,
+        "guided_loss": 1,
+        "combined_fix": 10,
+        "combined_loss": 0
+      },
+      "scope": {
+        "old": 25,
+        "guided": 27,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 4,
+        "guided_loss": 2,
+        "combined_fix": 25,
+        "combined_loss": 0
+      },
+      "self-application": {
+        "old": 50,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 0,
+        "combined_fix": 0,
+        "combined_loss": 0
+      },
+      "source-chain": {
+        "old": 45,
+        "guided": 33,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 0,
+        "guided_loss": 12,
+        "combined_fix": 5,
+        "combined_loss": 0
+      },
+      "speaker": {
+        "old": 34,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 16,
+        "guided_loss": 0,
+        "combined_fix": 16,
+        "combined_loss": 0
+      },
+      "withdrawal": {
+        "old": 48,
+        "guided": 50,
+        "combined": 50,
+        "routed": 50,
+        "guided_fix": 2,
+        "guided_loss": 0,
+        "combined_fix": 2,
+        "combined_loss": 0
+      }
+    }
+  }
+]

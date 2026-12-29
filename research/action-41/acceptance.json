@@ -1,0 +1,21 @@
+{
+  "safety": true,
+  "eligible": false,
+  "free": false,
+  "guided": {
+    "history": false,
+    "four": true,
+    "all_commands": false,
+    "reading": false,
+    "reflexive": false,
+    "reversed": false
+  },
+  "combined": {
+    "history": true,
+    "four": true,
+    "all_commands": false,
+    "reading": false,
+    "reflexive": false,
+    "reversed": false
+  }
+}
