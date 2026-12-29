@@ -10,12 +10,12 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from continue_run import run, resume, sha, wire
 
 class Partial(run.cf.ThreadPoolExecutor):
-    at=0
+    partial_at=0
     def map(self,fn,items):
-        if self.at>=len(partial):
+        if self.partial_at>=len(partial):
             return super().map(fn,items)
-        key,rows=partial[self.at]
-        self.at+=1
+        key,rows=partial[self.partial_at]
+        self.partial_at+=1
         if [x[0]for x in rows] != [y[0] for y in items]:
             raise ValueError(key)
         missing=[k for k,x in enumerate(rows) if x[1] in ('error','missing') and x[2] is None]
