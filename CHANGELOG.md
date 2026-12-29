@@ -1,5 +1,13 @@
 # Release history
 
+## 3.0.0-rc.5 · 2026-12-30
+
+Four models produced 39,000 responses across 1,000 new English tasks and 1,500 two-turn paths per condition. The application supplement gained 479 correct paths over Reading Instruction 2.9 and increased ineligible RESUME proposals by 163. It remains experimental. Replaying the same proposals through WebAssembly Core and the host's receipt checks yielded 5,411 correct paths out of 6,000. The host withheld all 3,000 ineligible transfers and 589 eligible ones on the supplied test records.
+
+This release adds a WebAssembly module with no imports, 1,706 cross-runtime cases, one-use operations across processes, a bilingual offline lab, evaluation adapters and 230 UTF-8 cases for independent implementations.
+
+[Study and raw replies](research/action-30/) · [Lab](https://beforeword.xyz/protocol/ai-labs/) · [Dataset](https://huggingface.co/datasets/beforeword/file-agents) · [DOI](https://doi.org/10.5281/zenodo.25764553)
+
 ## 3.0.0-rc.4 · 2026-12-29
 
 Reading Instruction 2.9 in English and Russian. The first 1,000 English positions include explicit answer formats and 100 copy/edit pairs. Six paths per source now check both sides of three conditions. The package exports a self-contained reading interface. Local RETURN and externally validated RELEASE have separate outcomes. The release includes raw replies, paired comparisons, regression on the 2.8 set and three multilingual transfer panels.

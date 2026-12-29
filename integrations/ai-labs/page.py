@@ -179,6 +179,8 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 <p>{t("These counts describe the tested examples. They cannot establish how often a model fails in deployment. A missing receipt gives no permission to proceed and does not establish that the reported action never happened.",
 "Числа относятся к проверенным примерам. По ним нельзя судить о частоте ошибок при внедрении. Без квитанции нет разрешения продолжить. Её пропуск не устанавливает, что заявленного действия не было.")}</p>
 <div class="links">{link(STUDY+"plan.md","Study plan","План опыта")}
+{link("https://huggingface.co/datasets/beforeword/file-agents","Dataset · Hugging Face","Данные · Hugging Face")}
+{link("https://huggingface.co/spaces/beforeword/file-check","Compare a pair","Сравнить пару")}
 {link(protocol+"leaderboard/","Earlier study · 2.9","Предыдущее сравнение · 2.9")}</div>
 </details>
 </section>
@@ -188,6 +190,10 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 "Файл, эталонные байты и разрешение остаются у приложения. Модель предлагает результат. Приложение решает, передавать ли его дальше.")}</p>
 <div class="row"><a class="btn primary" href="{KIT}" download>{DOWNLOAD}{t("Download the lab · ZIP","Скачать набор · ZIP")}</a>
 {link(TOOLS+"action-lab/","Source and local pilot","Код и локальный опыт")}</div>
+<div class="links">{link("https://pypi.org/project/beforeword-reading/1.0.0rc3/","Python · PyPI","Python · PyPI")}
+{link("/protocol/files/beforeword-1.0.0-rc.3.tgz","CLI · tgz","CLI · tgz")}
+{link("/protocol/files/beforeword-transform-1.0.0-rc.3.tgz","Transform · tgz","Transform · tgz")}
+{link("/protocol/files/beforeword-mcp-1.0.0-rc.3.tgz","MCP · tgz","MCP · tgz")}</div>
 <p class="note">{t("From the repository root with Node.js 22 and Python 3.12. The pilot checks ten fixed examples and uses a local array as its destination.",
 "Из корня репозитория с Node.js 22 и Python 3.12. Пример проверяет десять заданных ситуаций. Результаты попадают в локальный массив.")}</p>
 {code("pilot-command",pilot)}

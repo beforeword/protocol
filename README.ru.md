@@ -8,11 +8,15 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
-## «Я проверил файл». В какой букве находится проверка?
+## **3.0.0-rc.5** · «Я проверил файл». В какой букве находится проверка?
 
 [Открыть лабораторию](https://beforeword.xyz/ru/protocol/ai-labs/) · [Все ответы](https://beforeword.xyz/protocol/ai-labs/results.html#ru) · [Проверить подсчёт](research/action-30/#ru) · [Независимая реализация](integrations/standards/CHALLENGE.ru.md)
 
+[Датасет](https://huggingface.co/datasets/beforeword/file-agents) · [Сравнить пару](https://huggingface.co/spaces/beforeword/file-check) · [PyPI](https://pypi.org/project/beforeword-reading/1.0.0rc3/) · [Автономный набор](https://beforeword.xyz/protocol/ai-labs/beforeword-lab.zip) · [DOI](https://doi.org/10.5281/zenodo.25764553)
+
 В 750 парах меняется одно условие. Сравните ответ модели с тем, что пропустило бы приложение. Четыре модели дали 39 000 ответов. Полная проверка остановила все 3 000 запрещённых передач и 589 разрешённых. [WebAssembly](integrations/wasm/README.ru.md) · [Одноразовые разрешения между процессами](core/reading/DURABLE.ru.md)
+
+Ни одно выученное слово не становится тем, что называет. Без исключений. Включая «проверил», «разрешение», HALT, RESUME, Core, beforeword и каждое слово этого выпуска.
 
 **Проверить одно разрешение дважды** · Node.js 22+
 

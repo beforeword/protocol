@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Cite the software version and language edition used. Cite the retrospective OSF registration separately when referring to the study."
 type: software
 title: "beforeword: Reading Protocol"
-version: "3.0.0-rc.4"
-date-released: 2026-12-29
-doi: "10.5281/zenodo.25760665"
+version: "3.0.0-rc.5"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25764553"
 authors:
   - family-names: Shebetov
     given-names: Kirill

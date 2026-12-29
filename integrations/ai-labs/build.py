@@ -90,6 +90,7 @@ def navigation(body, ru):
     require(body.count(anchor) == 1, "Existing navigation changed")
     href = f'{prefix}/protocol/ai-labs/'
     require(f'href="{href}"' not in body, "Lab navigation already present")
+    body = body.replace("1.0.0rc2", "1.0.0rc3")
     return body.replace(anchor, f'<p class="lab-note"><a href="{href}">{text}</a> · <a href="#install29">')
 
 
