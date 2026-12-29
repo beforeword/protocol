@@ -50,7 +50,7 @@ The first request is rejected because `3` proposes uppercase. The second release
 
 Every operand is one Unicode scalar. Use valid UTF-8. The command line cannot carry NUL. For that case use the library. Each value occupies its own argument. JSON inside a value stays literal text. Use an argument array when launching from code. Never concatenate untrusted input into a shell command. Command lines may be visible to other processes or retained in history. Use only public examples.
 
-A copy returns an accepted HALT. An edit without an external answer returns the host's computed RETURN. With an external answer, an edit can return an accepted RELEASE. An optional answer on a copy must also match exactly and end normally. Read the receipt and check `accepted` and `step`. A rejection is a valid receipt and exits normally.
+A copy returns an accepted HALT. An edit without an external answer returns the host's computed RETURN. With an external answer, an edit can return an accepted RELEASE. An optional answer on a copy must also match exactly and end normally. Read the receipt and check `accepted` and `step`. A rejection is a valid receipt and exits normally. If Node.js lacks `String.prototype.isWellFormed`, the command writes a setup error to standard error and exits with code 2 without issuing a receipt.
 
 Each invocation starts a new session under the caller's control. This local example does not authenticate the caller. Keep the host arguments under independent control. Never let a model supply the entire command. Use the [session API](../operations/README.md) to enforce one-use grants across multiple calls.
 

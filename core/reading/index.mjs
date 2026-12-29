@@ -38,6 +38,13 @@ function receipt(raw, captured) {
 }
 
 export class ByteReading {
+  constructor() {
+    // The locked reader treats a missing Unicode API like malformed input.
+    if (typeof String.prototype.isWellFormed !== "function") {
+      throw new Error("Use Node.js 22+ with String.prototype.isWellFormed.");
+    }
+  }
+
   #host = new Reading();
   #source = null;
   #ticket = null;

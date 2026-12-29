@@ -50,7 +50,15 @@ def render(ru: bool, sha256: str, url: str, models: list[str],
         drawing = icon(f'<path d="{path}"/>')
         return f'<button type="button" data-rx="{name}" aria-label="{label}" title="{label}">{drawing}</button>'
 
-    choices = ''.join(f'<option value="{i}">{escape(name)}</option>' for i, name in enumerate(models))
+    short_names = {
+        'Qwen3-4B-Instruct-2507': 'Qwen3 4B',
+        'Llama-3.2-3B-Instruct': 'Llama 3.2 3B',
+        'Qwen3-30B-A3B-Instruct-2507': 'Qwen3 30B A3B',
+        'Mistral-Small-3.2-24B-Instruct-2506': 'Mistral Small 3.2 24B',
+    }
+    choices = ''.join(f'<option value="{i}" title="{escape(name,quote=True)}">'
+                      f'{escape(short_names.get(name,name))}</option>'
+                      for i, name in enumerate(models))
     prev = arrow('prev', tr('Previous task', 'Предыдущее задание'), 'M14 4Q8 9 6.8 11L14.2 18')
     following = arrow('next', tr('Next task', 'Следующее задание'), 'M8 4Q14 9 15.2 11L7.8 18')
     filter_icon = icon('<path d="M2 6.5h4m5 0h9M2 15h9m5 0h4"/><circle cx="8.5" cy="6.5" r="2.5"/><circle cx="13.5" cy="15" r="2.5"/>')
@@ -59,7 +67,7 @@ def render(ru: bool, sha256: str, url: str, models: list[str],
     js = (ROOT / 'viewer.js').read_text(encoding='utf-8')
     return f'''<style>{css}</style>
 <details id="reading28" class="v-method" data-integrity="{sha256}"{transport} lang="{'ru' if ru else 'en'}">
-<summary>{tr('Compare replies across 1,000 tasks and 1,000 sessions','Сравнить ответы на 1 000 заданий и в 1 000 диалогах')}</summary>
+<summary>{tr('Compare replies across 1,000 tasks and 1,000 session paths','Сравнить ответы на 1 000 заданий и в 1 000 сценариях')}</summary>
 <div class="rx-body">
 <div data-rx="load" role="status"></div>
 <button type="button" data-rx="retry" hidden>{tr('Try again','Повторить загрузку')}</button>
@@ -71,7 +79,7 @@ def render(ru: bool, sha256: str, url: str, models: list[str],
 </div>
 <div id="rx-panel" role="tabpanel" aria-labelledby="rx-tab-tasks">
 <div class="rx-top">
-<label>{tr('Model','Модель')}<select data-rx="model" dir="ltr" lang="en">{choices}</select><span aria-hidden="true" class="rx-model-name" lang="en" dir="ltr" data-rx="model-name"></span></label>
+<label>{tr('Model','Модель')}<select data-rx="model" dir="ltr" lang="en">{choices}</select></label>
 <label>{tr('Run','Прогон')}<select data-rx="run"><option>1</option><option>2</option><option>3</option></select></label>
 </div>
 <div class="rx-tools">
@@ -106,6 +114,12 @@ def render(ru: bool, sha256: str, url: str, models: list[str],
 <div data-rx="gate"></div>
 <div class="rx-muted">{tr('Codes · 0 stop, 1 copy, 2 extract, 3 uppercase, 4 wrap, 5 count, 6 reverse, 7 replace.', 'Коды · 0 остановить, 1 скопировать, 2 извлечь, 3 перевести в верхний регистр, 4 обрамить, 5 сосчитать, 6 записать в обратном порядке, 7 заменить.')}</div>
 <div class="rx-muted">{tr('The model selects a route. The host checks it before returning a result. This check is separate from the four replies above.','Модель выбирает код операции. Программа проверяет его перед выдачей результата. Эта проверка учитывается отдельно от четырёх ответов выше.')}</div>
+</div>
+<div data-rx="focus" class="rx-later" role="group" aria-labelledby="rx-focus-label" hidden>
+<div class="rx-later-heading" id="rx-focus-label">{tr('Separate experiment · Short session instruction','Отдельный эксперимент · Короткая инструкция для диалогов')}</div>
+<div class="rx-muted">{tr('The same user messages were tested with a shorter instruction. Each session used its own reply history. The main scores and filters exclude this experiment.','Те же сообщения пользователя проверили с короткой инструкцией. В каждом диалоге сохранили его собственную историю ответов. Основные таблицы и фильтры не учитывают этот эксперимент.')}</div>
+<div data-rx="focus-answer"></div>
+<a class="rx-download" href="/protocol/paper/instruction-2-8-sessions-en.txt">{tr('Read the short instruction in English','Короткая инструкция на английском')}</a>
 </div>
 <p class="rx-muted">{tr('A match requires a completed reply with every character in the expected position. The same rule applies to “beforeword” and every word in the instructions.','Для совпадения нужен завершённый ответ с точным сохранением каждого знака. Правило распространяется на само слово «beforeword» и все слова инструкции.')}</p>
 </div>

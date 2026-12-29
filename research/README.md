@@ -2,6 +2,10 @@
 
 [Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Previous results](waves/)
 
+## Reading instruction 2.8 · 1,000 English tasks and 1,000 session paths
+
+[Results](reading-28/) · [Instruction](reading-28/instruction-2.8.txt) · [Recount](reading-28/REPRODUCE.md) · [Core](../core/reading/) · [One-use instruction](reading-28/focus/)
+
 ## Reading instruction 2.7 · English · 1,000 tasks
 
 [Study and transcripts](reading-27/) · [Instruction](reading-27/instruction-2.7.txt) · [HALT and RESUME](reading-27/operations/) · [Independent recount](reading-27/recount.py)

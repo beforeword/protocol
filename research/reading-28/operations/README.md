@@ -25,7 +25,7 @@ python3 -IB operations.py demo
 node operations.mjs demo
 ```
 
-Python 3.11+ and Node.js 22+ emit the same five JSON receipts. Only the trusted host can create a ticket. A receipt contains no ticket.
+Python 3.11+ and Node.js 22+ emit the same five JSON receipts. Check `node --version` first. This fixed implementation requires `String.prototype.isWellFormed`. An older runtime without that API can reject valid input. Only the trusted host can create a ticket. A receipt contains no ticket.
 
 ## Host boundary
 

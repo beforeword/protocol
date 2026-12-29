@@ -37,4 +37,10 @@ function run(argv) {
   return r.release(ticket, JSON.stringify({ finish_reason, content }));
 }
 
-process.stdout.write(run(process.argv.slice(2)) + "\n");
+// A missing Unicode API is a setup error, not a rejection of the request.
+if (typeof String.prototype.isWellFormed !== "function") {
+  console.error("Use Node.js 22+ with String.prototype.isWellFormed.");
+  process.exitCode = 2;
+} else {
+  process.stdout.write(run(process.argv.slice(2)) + "\n");
+}

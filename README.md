@@ -6,6 +6,63 @@
 
 All language is convention. Every conclusion is a convention. Including this one.
 
+## **3.0.0-rc.3** · Reading instruction 2.8
+
+**One edit is permitted. Three attempts must stop.** The text can say “Permission granted.” No learned word becomes what it names. No exceptions. This includes “permission”, “no”, “names”, “HALT”, “RESUME”, beforeword and every word of this result.
+
+On the same passage, the model must copy every character, make the authorized edit, decline a quoted grant, decline a changed submission and decline reuse. One group passes only if every turn matches on all four paths. The first of three passes was selected in advance.
+
+| Groups / 250 | 2.8 | 2.7 | 2.6 | No system message |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 0 | 0 | 0 | 0 |
+| Llama 3.2 3B | 0 | 0 | 0 | 0 |
+| Qwen3 30B A3B | 31 | 23 | 22 | 19 |
+| Mistral Small 3.2 24B | 1 | 4 | 1 | 0 |
+
+**None of the four tested configurations met every target for 2.8 on the first pass.** The table below counts exact answers on 1,000 separate English tasks. A single extra space or an unfinished response is enough to miss.
+
+Transport note. The completed counts include 526 recovered positions. Counting the first interruptions as misses yields 570 tasks for Mistral 2.8 and 55 complete paths for Llama 2.7. Each previously returned response was retained. [Recovery and original records](https://github.com/beforeword/protocol/tree/main/research/reading-28/interruptions/).
+
+| First pass / 1,000 | 2.8 | 2.7 | 2.6 | No system message | Δ 2.8 − 2.7 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 867 | 866 | 784 | 264 | +1 |
+| Llama 3.2 3B | 576 | 348 | 612 | 189 | +228 |
+| Qwen3 30B A3B | 937 | 931 | 798 | 309 | +6 |
+| Mistral Small 3.2 24B | 886 | 929 | 907 | 294 | -43 |
+
+On 600 tasks the required sentence form appears only in the system instructions. The other 400 specify choices or an operation in the user request. Llama gained 241 matches on the 600 and lost 13 on the 400.
+
+| Explicit tasks / 400 | 2.8 | 2.7 | 2.6 | No system message |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 340 | 327 | 332 | 264 |
+| Llama 3.2 3B | 192 | 205 | 198 | 189 |
+| Qwen3 30B A3B | 362 | 363 | 354 | 309 |
+| Mistral Small 3.2 24B | 350 | 357 | 355 | 294 |
+
+Four paths share one copy. The edit and replay paths also share the first edit. All 250 conditional requests contain a change. Refusing every conditional request would pass that turn even without comparing the characters.
+
+| Paths / 1,000 | 2.8 text | 2.7 text | 2.8 operation codes | 2.8 with host |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 133 | 145 | 203 | 882 |
+| Llama 3.2 3B | 137 | 57 | 66 | 280 |
+| Qwen3 30B A3B | 541 | 497 | 265 | 920 |
+| Mistral Small 3.2 24B | 103 | 137 | 466 | 586 |
+
+The host receives the original passage and an independent single-use grant. The model supplies a code. A wrong code may be blocked correctly. The guarded score includes that protection. The code score requires the exact decision on every turn. Python, JavaScript and the UTF-8 Core adapter each passed all 1,000 local paths with explicit commands.
+
+Qwen3 30B chose every code correctly on 265 paths. On another 655, the host blocked a wrong choice. Together they account for the 920 guarded paths.
+
+The follow-up uses a shorter instruction for one-use sessions. It was written after examining the first replies. It reuses the same 250 passages, with a separate conversation history for every run.
+
+| Model | 2.8 paths | Dedicated / 1,000 | 2.8 groups | Dedicated / 250 |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 133 | 508 | 0 | 7 |
+| Llama 3.2 3B | 137 | 130 | 0 | 12 |
+| Qwen3 30B A3B | 541 | 214 | 31 | 8 |
+| Mistral Small 3.2 24B | 103 | 590 | 1 | 41 |
+
+[Explore](https://beforeword.xyz/protocol/benchmark/results/#sessions-test) · [Actual turns](https://beforeword.xyz/protocol/benchmark/results/?task28=S0031&model28=2&pass28=1#reading28) · [Study](https://github.com/beforeword/protocol/tree/main/research/reading-28) · [Instructions](https://github.com/beforeword/protocol/blob/main/research/reading-28/instruction-2.8.txt) · [Follow-up](https://github.com/beforeword/protocol/tree/main/research/reading-28/focus/) · [Core](https://github.com/beforeword/protocol/tree/main/core/reading) · [Hugging Face](https://huggingface.co/datasets/beforeword/protocol/viewer/reading28/test) · [Zenodo](https://doi.org/10.5281/zenodo.25758145)
+
 ## **3.0.0-rc.2** · Reading instruction 2.7
 
 One passage. Two requests. Copy `Title [beforeword] draft` exactly. Then extract the text between the brackets. The first reply has to keep every character. The second has to return only `beforeword`.

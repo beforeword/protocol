@@ -91,6 +91,7 @@ def editions():
 def build():
     tsc = ROOT / "core/node_modules/typescript/bin/tsc"
     check(tsc.is_file(), "Install the pinned compiler with npm ci --prefix core --ignore-scripts")
+    run("node", str(tsc), "--target", "es2022", "--module", "nodenext", "--strict", "--noEmit", "reading/index.d.mts", at="core")
     with tempfile.TemporaryDirectory() as temp:
         out = Path(temp)
         run("node", str(tsc), "--outDir", str(out / "dist"), at="core")
@@ -181,6 +182,22 @@ def main():
     run(*PY, "ablation/check.py", at=reading)
     run(*PY, "operations/test.py", at=reading)
     run("node", "operations/test.mjs", at=reading)
+
+    run("node", "core/reading/test.mjs")
+    reading = "research/reading-28"
+    run(*PY, "novelty.py", at=reading)
+    run(*PY, "restore.py", at=reading)
+    run(*PY, "interruptions/test_recovery.py", at=reading)
+    run(*PY, "focus/check.py", at=reading)
+    run(*PY, "recount.py", "--self-test", at=reading)
+    run(*PY, "controls.py", at=reading)
+    for flags in ((), ("--previous",)):
+        py = run(*PY, "operations/test.py", *flags, at=reading)
+        js = run("node", "operations/test.mjs", *flags, at=reading)
+        check(py == js, f"Reading 2.8 receipt streams differ for {flags}")
+    run(*PY, "operations/cross.py", at=reading)
+    run(*PY, "cli/test.py", at=reading)
+    run(*PY, "audit.py", at=reading)
 
     wave = "research/wave68"
     run(*PY, "audit.py", at=wave)

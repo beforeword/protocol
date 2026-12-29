@@ -115,3 +115,19 @@ python3 -IB recount.py capture/logs/*.jsonl
 ```
 
 The [decoder](decode.py) checks the worker identity lines, transport digests, row IDs and block counts. It refuses to replace a different existing transcript. For an interrupted capture that reached the ready state, `--include-incomplete` retains missing positions explicitly. Keep new transcripts separate from the published comparison and preserve the exact runtime details alongside them.
+
+## Additional 2.8 checks
+
+Run these from this directory for the local UTF-8 adapter, the independent overlap index, the interrupted requests and the dedicated session follow-up.
+
+```sh
+node ../../core/reading/test.mjs
+python3 -IB novelty.py
+python3 -IB restore.py
+python3 -IB interruptions/test_recovery.py
+python3 -IB focus/check.py
+```
+
+The [prompt check](novelty.py) compares NFKC, case-folded and whitespace-collapsed strings to 8,182 previous digests. This tests exact reuse of normalized strings. It cannot rule out similarities or exposure during model training. To rebuild the index, run `python3 -B novelty.py FOLDER` with PyArrow 27 and the Parquet files from the [previous Hub snapshot](https://huggingface.co/datasets/beforeword/protocol/tree/2cdad9f802a6498f5298c8860a8d8a95f8a8d41f) in FOLDER and the full repository checked out.
+
+The [interruption report](interruptions/README.md) distinguishes initial and completed denominators. The study keeps original rows for each resumed block, including length stops. For the final concurrency profile use `python3 -IB bounded.py start.py 0`. This limits the number of server slots, keeping 1,280 tokens per slot. Run the [dedicated follow-up](focus/README.md) with `python3 -IB focus/run_focus.py 0`. Use a separate working copy for fresh output. A run includes its own chat history. A fresh result may differ even under fixed decoding settings.

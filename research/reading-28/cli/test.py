@@ -53,7 +53,16 @@ def compare(case):
             raise AssertionError((program, args, result.stdout, result.stderr))
 
 
+def missing_unicode_api():
+    script = 'delete String.prototype.isWellFormed; await import("./read.mjs");'
+    result = subprocess.run(["node", "--input-type=module", "-e", script, "read.mjs", "a", "copy", "1"],
+                            cwd=HERE, capture_output=True, timeout=20)
+    if result.returncode != 2 or result.stdout or b"Node.js 22+" not in result.stderr:
+        raise AssertionError("Missing Unicode API must produce a setup error, never a receipt")
+
+
 if __name__ == "__main__":
+    missing_unicode_api()
     cases = YES + [(a, "HALT", None) for a in NO]
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(compare, cases))

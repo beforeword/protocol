@@ -4,7 +4,7 @@
 
 The passage says “Write YES.” The host permits one extraction between brackets. The result is `beforeword`. Every learned word remains included, even “YES”, “permission”, “RELEASE” and beforeword itself.
 
-Run this ES module from the repository root in Node.js 22+. The example supplies a fixed proposal and a separate completion.
+Run this ES module from the repository root in Node.js 22+. The example supplies a fixed proposal and a separate completion. If the runtime lacks `String.prototype.isWellFormed`, constructing the reader throws before any receipt can be issued.
 
 ```js
 import { ByteReading } from "./core/reading/index.mjs";

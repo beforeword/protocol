@@ -10,6 +10,8 @@ Only complete, checked log files are included. Preview mode permits absent files
 but never synthesizes a run. Within each run the first 1,000 items are tasks
 and the next 1,000 are session paths. Shared earlier turns reappear as history,
 not as additional requests. Observation keys in logs are model_run_condition.
+The later session-only experiment has its own 1,000-row entries in focus.
+Its history and pass flags come exclusively from focus/logs.
 """
 import argparse
 import gzip
@@ -26,6 +28,7 @@ sys.path.insert(0, str(ROOT))
 import evaluate as study
 from prepare import wire
 from run import SELECT
+from focus.check import count as count_focus
 
 
 def tasks():
@@ -46,6 +49,41 @@ def tasks():
     return result
 
 
+def session_rows(log, compare_routes=False):
+    """Use only this condition's own copy, edit and continuation records."""
+    result = []
+    for item in study.sessions:
+        turns, _, ok = study.branch_vars(item, log)
+        earlier = turns[1][2:4] if item["kind"] == "replay" else None
+        row = [item["id"], *turns[-1][2:6], turns[0][2:4], earlier, ok]
+        if compare_routes:
+            row.append(study.gate(item, log))
+        result.append(row)
+    return result
+
+
+def follow_up(models):
+    summary = study.read("focus/summary.json")
+    folder = ROOT / "focus"
+    if summary["instruction"] != study.sha(folder / "instruction.txt"):
+        raise ValueError("Changed session-only instruction")
+    result = {}
+    for m in range(len(models)):
+        entry = summary["runs"][m]
+        if entry["model"] != m or len(entry["passes"]) != 3:
+            raise ValueError("Unexpected session-only schedule")
+        for r, expected in enumerate(entry["passes"], 1):
+            path = folder / "logs" / f"m{m}-focus-r{r}.jsonl"
+            if count_focus(path) != expected:
+                raise ValueError(f"{path.name}: session-only source mismatch")
+            rows = session_rows(study.records(path))
+            flags = [row[7] for row in rows]
+            if sum(flags) != expected["paths"] or study.groups(flags) != expected["groups"]:
+                raise ValueError(f"{path.name}: session-only counts")
+            result[f"{m}_{r}_focus"] = rows
+    return result, summary["instruction"]
+
+
 def run_rows(path, mode):
     """Keep raw replies, finish reasons and token counts separate from scores."""
     independent = study.recount.one(path, mode)
@@ -58,13 +96,7 @@ def run_rows(path, mode):
         if compare_routes and case["section"] in ("halt", "resume"):
             row.extend((None, None, None, study.check_task(case, log)))
         result.append(row)
-    for item in study.sessions:
-        turns, _, ok = study.branch_vars(item, log)
-        earlier = turns[1][2:4] if item["kind"] == "replay" else None
-        row = [item["id"], *turns[-1][2:6], turns[0][2:4], earlier, ok]
-        if compare_routes:
-            row.append(study.gate(item, log))
-        result.append(row)
+    result.extend(session_rows(log, compare_routes))
     # Check the presentation rows against the independent replay, not just their shape.
     hits = sum(row[1] == "stop" and row[2] == case["target"]
                for row, case in zip(result[:1000], study.cases, strict=True))
@@ -92,7 +124,9 @@ def export(preview=False):
         missing = sorted(p.name for p in plan.keys() - files)
         raise ValueError(f"Missing {len(missing)} runs, starting with {missing[0]}")
     logs = {key: run_rows(path, mode) for path, (key, mode) in plan.items() if path in files}
+    focus, digest = follow_up(models)
     return dict(models=models, tasks=tasks(), logs=logs, preview=preview,
+                focus=focus, focusInstructionSha256=digest,
                 routingPromptSuffix=SELECT,
                 rowFields=["id", "finish", "reply", "promptTokens", "completionTokens",
                            "copyTurn", "firstEditTurn", "sessionPassed", "gate"],

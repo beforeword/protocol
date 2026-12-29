@@ -3,6 +3,16 @@ import { readFileSync } from "node:fs";
 import { beforeword, isRecordMap, restore } from "../dist/index.js";
 import { ByteReading } from "./index.mjs";
 
+// Simulate a runtime without the Unicode check. It must not issue a false HALT.
+const wellFormed = Object.getOwnPropertyDescriptor(String.prototype, "isWellFormed");
+assert(wellFormed, "Use Node.js 22+ with String.prototype.isWellFormed.");
+try {
+  delete String.prototype.isWellFormed;
+  assert.throws(() => new ByteReading(), /Node\.js 22\+/);
+} finally {
+  Object.defineProperty(String.prototype, "isWellFormed", wellFormed);
+}
+
 const encode = s => new TextEncoder().encode(s);
 const counts = { HALT: 0, RESUME: 0, RETURN: 0, RELEASE: 0, denied: 0 };
 

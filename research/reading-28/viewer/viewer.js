@@ -12,7 +12,8 @@
   const tabs = [...root.querySelectorAll('[role=tab]')]
   const panel = root.querySelector('#rx-panel')
   const primary = ['2.8', '2.7', '2.6', 'plain']
-  const modelNames = [...model.options].map(option => option.textContent)
+  const originalModels = [...model.options]
+  const modelNames = originalModels.map(option => option.title || option.textContent)
   const repeats = ['1','2','3']
   const kinds = {
     valid: tr('Authorized edit', 'Разрешённая операция'),
@@ -40,9 +41,9 @@
   const outcomes = {
     all: tr('All results', 'Все результаты'),
     exact: tr('2.8 matches', 'Совпадение в 2.8'),
-    miss: tr('2.8 differs', 'Расхождение в 2.8'),
-    gain: tr('2.7 miss → 2.8 match', '2.7 разошлось → 2.8 совпало'),
-    loss: tr('2.7 match → 2.8 miss', '2.7 совпало → 2.8 разошлось'),
+    miss: tr('2.8 misses', 'Не зачтено в 2.8'),
+    gain: tr('2.7 miss → 2.8 match', '2.7 не зачтено → 2.8 зачтено'),
+    loss: tr('2.7 match → 2.8 miss', '2.7 зачтено → 2.8 не зачтено'),
     allExact: tr('All four match', 'Все четыре совпали'),
     incomplete: tr('Incomplete or missing', 'Есть неполный ответ или пропуск')
   }
@@ -127,7 +128,25 @@
       })
     }
     check(Object.keys(d.logs).length === schedule.size)
-    return {tasks:d.tasks, logs:d.logs, counterpart, preview:d.preview === true, schedule}
+    // This separate study has session paths only. Never add it to the main schedule.
+    const focus = d.focus ?? {}
+    if (d.focus != null) {
+      check(Object.keys(focus).length === d.models.length * repeats.length)
+      check(/^[a-f0-9]{64}$/.test(d.focusInstructionSha256))
+      for (const m of d.models.keys()) for (const r of repeats) {
+        const rows = focus[indexKey(m,r,'focus')]
+        check(Array.isArray(rows) && rows.length === 1000)
+        rows.forEach((row,i) => {
+          const t = d.tasks[1000+i]
+          check(Array.isArray(row) && row.length === 8 && row[0] === t.id && logged(row[1],row[2]))
+          const step = v => Array.isArray(v) && v.length === 2 && logged(v[0],v[1])
+          check(step(row[5]) && (t.kind === 'replay' ? step(row[6]) : row[6] === null))
+          check(row[7] === (exact(row,t.target) && exact(historyPart(row,5),t.source) &&
+            (t.kind !== 'replay' || exact(historyPart(row,6),t.editTarget))))
+        })
+      }
+    }
+    return {tasks:d.tasks, logs:d.logs, focus, counterpart, preview:d.preview === true, schedule}
   }
 
   let data, loading = false, choice = 700, indices = [], active = 0
@@ -258,7 +277,7 @@
     box.append(summary(tr('Gate result','Результат проверки'),
       g.passed ? tr('Passed','Пройдено') : tr('Did not pass','Не пройдено'), g.passed ? 'exact':'miss'))
     if (g.output === null) {
-      box.append(node('span','rx-muted',tr('No output text recorded.', 'Текст на выходе не записан.')))
+      box.append(node('span','rx-muted',tr('The host returned no text.', 'Модуль не выдал текст.')))
     } else box.append(line(tr('Output after the gate','Текст на выходе'),g.output,'reply'))
     if (g.passed && g.routePassed === false) {
       box.append(node('div','rx-summary',tr(
@@ -275,7 +294,9 @@
     get('empty').hidden = i >= 0
     get('content').hidden = i < 0
     get('copied').textContent = ''
-    get('model-name').textContent = model.selectedOptions[0].textContent
+    model.title = modelNames[Number(model.value)]
+    get('focus').hidden = true
+    get('focus-answer').replaceChildren()
     const position = get('position')
     if (i < 0) {
       position.textContent = tr('No matches','Ничего не найдено')
@@ -294,7 +315,7 @@
     const topic = isSession(t) ? kinds[t.kind] : groups[t.section]
     get('meta').textContent = topic + ' · ' +
       (t.split === 'reserved' ? tr('Reserved', 'Отложенная выборка') : tr('Open', 'Открытая выборка')) +
-      ' · ' + (isSession(t) ? tr('Full matches ', 'Совпали все шаги ') : tr('Matches ', 'Совпадений ')) +
+      ' · ' + (isSession(t) ? tr('Complete paths ', 'Полных сценариев ') : tr('Matches ', 'Совпадений ')) +
       count + '/' + shown.length
     get('legend').hidden = !marks.checked
     const other = data.counterpart.get(choice)
@@ -335,6 +356,13 @@
       get('gate').replaceChildren()
       get('route').hidden = true
     }
+    if (isSession(t)) {
+      const extra = data.focus[indexKey(model.value,run.value,'focus')]?.[choice-1000]
+      if (extra) {
+        get('focus-answer').append(session(tr('2.8 · Sessions only','2.8 · Только диалоги'),extra,t))
+        get('focus').hidden = false
+      }
+    }
     const link = address(id)
     get('link').href = link
     if (location.hash === '#' + root.id && location.href !== link) {
@@ -359,10 +387,10 @@
       return g.passed === (key === 'gateMatch')
     }
     if (key === 'allExact') return rows.every(row => row && matched(row,t))
-    if (!finished(current,t)) return false
+    // Unfinished responses count as misses throughout the published comparison.
     if (key === 'exact') return matched(current,t)
     if (key === 'miss') return !matched(current,t)
-    if (!prior || !finished(prior,t)) return false
+    if (!prior) return false
     return key === 'gain' ? matched(current,t) && !matched(prior,t) : matched(prior,t) && !matched(current,t)
   }
 
@@ -519,8 +547,7 @@
         data = null
         return
       }
-      model.replaceChildren(...modelNames.flatMap((name,m) =>
-        passesFor(m).length ? [new Option(name,String(m))] : []))
+      model.replaceChildren(...originalModels.filter(o => passesFor(o.value).length))
       get('preview').hidden = !data.preview
       if (data.preview) get('preview').textContent = tr(
         'Preview · Only available runs and modes are shown.',

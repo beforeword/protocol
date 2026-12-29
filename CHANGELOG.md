@@ -1,5 +1,11 @@
 # Release history
 
+## 3.0.0-rc.3 · 2026-12-29
+
+- [Reading instruction 2.8](research/reading-28/) with 1,000 English tasks, 1,000 one-use paths and a separate [session follow-up](research/reading-28/focus/).
+- [UTF-8 adapter](core/reading/) with per-session grants, exact source binding, output checks and replay rejection.
+- [Transcript recovery](research/reading-28/interruptions/) preserves the first available response for each matching conversation history.
+
 ## 3.0.0-rc.2 · 2026-12-29
 
 - [Instruction 2.7](research/reading-27/) with 1,000 new English tasks, four model configurations, three passes and two follow-up checks.
