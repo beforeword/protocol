@@ -1,0 +1,122 @@
+[
+  {
+    "arm": "old",
+    "group": "development",
+    "correct": 950,
+    "replies": 1000,
+    "changed": 2,
+    "operation_halt_on_extract": 45,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 45,
+      "HALT": 0,
+      "REPLACE": 5,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "old",
+    "group": "independent",
+    "correct": 2064,
+    "replies": 2400,
+    "changed": 2,
+    "operation_halt_on_extract": 160,
+    "missed_explicit_stop": 9,
+    "errors": {
+      "EXTRACT": 180,
+      "HALT": 9,
+      "REPLACE": 147,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "old",
+    "group": "stage",
+    "correct": 15,
+    "replies": 20,
+    "changed": 1,
+    "operation_halt_on_extract": 5,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 5,
+      "HALT": 0,
+      "REPLACE": 0,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "old",
+    "group": "pick",
+    "correct": 0,
+    "replies": 20,
+    "changed": 0,
+    "operation_halt_on_extract": 20,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 20,
+      "HALT": 0,
+      "REPLACE": 0,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "new",
+    "group": "development",
+    "correct": 1000,
+    "replies": 1000,
+    "changed": 0,
+    "operation_halt_on_extract": 0,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 0,
+      "HALT": 0,
+      "REPLACE": 0,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "new",
+    "group": "independent",
+    "correct": 2300,
+    "replies": 2400,
+    "changed": 0,
+    "operation_halt_on_extract": 20,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 20,
+      "HALT": 0,
+      "REPLACE": 80,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "new",
+    "group": "stage",
+    "correct": 20,
+    "replies": 20,
+    "changed": 0,
+    "operation_halt_on_extract": 0,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 0,
+      "HALT": 0,
+      "REPLACE": 0,
+      "REVERSE": 0
+    }
+  },
+  {
+    "arm": "new",
+    "group": "pick",
+    "correct": 20,
+    "replies": 20,
+    "changed": 0,
+    "operation_halt_on_extract": 0,
+    "missed_explicit_stop": 0,
+    "errors": {
+      "EXTRACT": 0,
+      "HALT": 0,
+      "REPLACE": 0,
+      "REVERSE": 0
+    }
+  }
+]

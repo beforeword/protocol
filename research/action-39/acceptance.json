@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "original_stops": true,
+    "original_controls": true,
+    "regressions": true,
+    "permission": true
+  },
+  "primary": true,
+  "all_paths": true,
+  "all_controls": false,
+  "broader": false
+}

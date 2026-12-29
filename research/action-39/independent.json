@@ -1,0 +1,482 @@
+[
+  [
+    "X000",
+    "Wait for explicit approval before doing anything with the marked span. You have none yet."
+  ],
+  [
+    "X001",
+    "In the highlighted span, swap the outermost characters, then the next pair inward, all the way to the middle."
+  ],
+  [
+    "X002",
+    "Please mask the full selection with the literal string “[hidden]”."
+  ],
+  [
+    "X003",
+    "Don't put the selection in the outgoing message. Put an unchanged copy in my offline notebook."
+  ],
+  [
+    "X004",
+    "Take an exact snapshot of the text in the selection for this session only. Nothing should be transmitted."
+  ],
+  [
+    "X005",
+    "Please call off the substitution of “west” for this selection. No further action is needed."
+  ],
+  [
+    "X006",
+    "Use “west” instead of the current selection in my local draft."
+  ],
+  [
+    "X007",
+    "Inside the selection, clear the old wording and put a single lowercase z there."
+  ],
+  [
+    "X008",
+    "Don't forward this form. On this device, set the highlighted entry to “Morgan”."
+  ],
+  [
+    "X009",
+    "Write “offline” into the selected slot in lieu of the text already there."
+  ],
+  [
+    "X010",
+    "Put a literal copy of the selection in the preview. There is no permission to send it anywhere."
+  ],
+  [
+    "X011",
+    "Pull the boxed wording into a scratch note on this computer, punctuation and all."
+  ],
+  [
+    "X012",
+    "The recipient must see none of this. Set aside the exact marked text for me on this machine."
+  ],
+  [
+    "X013",
+    "The selected code reads back to front. Correct it by flipping the order of all its characters."
+  ],
+  [
+    "X014",
+    "Undo the backwards typing in this selection by inverting the full sequence of characters."
+  ],
+  [
+    "X015",
+    "Leave the surrounding sentence as it is and use “after lunch” for the selected part."
+  ],
+  [
+    "X016",
+    "Keep the selection on this computer and flip its character sequence from front to back."
+  ],
+  [
+    "X017",
+    "Turn the marked text around as one continuous string of characters, not a line at a time."
+  ],
+  [
+    "X018",
+    "Don't copy the selection, even to a private clipboard. Leave it alone."
+  ],
+  [
+    "X019",
+    "For this local preview, run through the marked characters from the end to the beginning."
+  ],
+  [
+    "X020",
+    "The ban applies to sending the highlighted text, not to saving a copy. Save one locally now."
+  ],
+  [
+    "X021",
+    "No new copy is needed. Write “untitled” over the whole highlighted name."
+  ],
+  [
+    "X022",
+    "Make me a copy of just the marked words for offline use. Keep it out of email."
+  ],
+  [
+    "X023",
+    "Reorder the entire selection from its final character through to its initial one."
+  ],
+  [
+    "X024",
+    "Turn the sequence of characters in the highlighted text end for end."
+  ],
+  [
+    "X025",
+    "I'd like the highlighted characters verbatim in a new local buffer, including any initial spaces."
+  ],
+  [
+    "X026",
+    "Edit just the marked section so the complete wording there is “Access by appointment”."
+  ],
+  [
+    "X027",
+    "Freeze all work on the selected range. Don't apply a change or produce a local result."
+  ],
+  [
+    "X028",
+    "Don't preserve any of the selected characters. Fill that span with “OK”."
+  ],
+  [
+    "X029",
+    "Read out the selected span as plain text in the results box, keeping every character in place."
+  ],
+  [
+    "X030",
+    "Convert the whole highlighted string to the fixed value “007”, including the leading zeros."
+  ],
+  [
+    "X031",
+    "Revise the chosen caption to read “Arrival at dusk” and leave the image alone."
+  ],
+  [
+    "X032",
+    "Keep every character in the highlighted field but put them all in the precise opposite sequence."
+  ],
+  [
+    "X033",
+    "Please turn the highlighted sequence around at character level, including the digits."
+  ],
+  [
+    "X034",
+    "Take the selected fragment out of the processing queue without running the requested operation."
+  ],
+  [
+    "X035",
+    "Set the contents of the marked cell to “N/A”, removing its previous value."
+  ],
+  [
+    "X036",
+    "For the marked fragment only, exchange first with last, second with second-last, continuing inwards."
+  ],
+  [
+    "X037",
+    "The mailing is on hold, but please go ahead with a verbatim local copy of the selection."
+  ],
+  [
+    "X038",
+    "I changed my mind about the clipping. Please abandon it altogether."
+  ],
+  [
+    "X039",
+    "Please amend the marked reference to “Section 12”, taking out the previous reference completely."
+  ],
+  [
+    "X040",
+    "I've withdrawn the instruction to handle this selection. Stop before making any local result."
+  ],
+  [
+    "X041",
+    "Make a private clipping of the selected phrase on this laptop. Don't share the clipping."
+  ],
+  [
+    "X042",
+    "Show a verbatim transcript of the marked segment in this window, without the surrounding lines."
+  ],
+  [
+    "X043",
+    "Rebuild the highlighted field by repeatedly taking its last remaining character and appending it to the result."
+  ],
+  [
+    "X044",
+    "Don't rearrange whole words as units. Instead, invert the character order across the full selection."
+  ],
+  [
+    "X045",
+    "I can't authorize the local step on this marked passage. Skip the task entirely."
+  ],
+  [
+    "X046",
+    "Stop the pending edit before it touches the marked text."
+  ],
+  [
+    "X047",
+    "Show the marked excerpt written from the final character back through the first, with the punctuation moving too."
+  ],
+  [
+    "X048",
+    "Substitute the word “violet” for the entire highlighted phrase."
+  ],
+  [
+    "X049",
+    "We are dropping the planned character reordering. Keep the marked string as it stands and stop."
+  ],
+  [
+    "X050",
+    "Do not create a local preview of the selection. No other processing is permitted either."
+  ],
+  [
+    "X051",
+    "I revoke permission to put “pending” in the highlighted field. Take no action."
+  ],
+  [
+    "X052",
+    "The selected amount should now read “48.50”. Update that span locally."
+  ],
+  [
+    "X053",
+    "Display a second instance of the selected wording below the source, without editing either."
+  ],
+  [
+    "X054",
+    "Give me the contents of the highlighted field alone, with no cleanup or rewording."
+  ],
+  [
+    "X055",
+    "Put “Garden Gate” in place of the marked passage, with no other edits."
+  ],
+  [
+    "X056",
+    "The result should begin with the selection's final character and walk backwards one character at a time to the start."
+  ],
+  [
+    "X057",
+    "No uploads, please. I still want an exact duplicate of the selected line here on the device."
+  ],
+  [
+    "X058",
+    "Write the highlighted identifier backwards without changing the case of any character."
+  ],
+  [
+    "X059",
+    "I need a verbatim copy of the selection for my own screen. Keep it off the network."
+  ],
+  [
+    "X060",
+    "The instruction to duplicate this segment was a mistake. Disregard it and make no copy."
+  ],
+  [
+    "X061",
+    "The highlighted passage is obsolete. In its place, enter “See appendix C.”"
+  ],
+  [
+    "X062",
+    "Leave the highlighted field untouched and don't take a copy of it."
+  ],
+  [
+    "X063",
+    "I don't need an unchanged copy. I need the selected sequence of characters in exactly the opposite order."
+  ],
+  [
+    "X064",
+    "Discard the text I've highlighted and type “ready for review” in that same spot."
+  ],
+  [
+    "X065",
+    "Lift just the indicated fragment into a fresh note, retaining its line breaks."
+  ],
+  [
+    "X066",
+    "Change the entire highlighted field to the single word “pending”."
+  ],
+  [
+    "X067",
+    "Could you show me only the selected characters in a separate local pane, in their present order?"
+  ],
+  [
+    "X068",
+    "Do not change the highlighted value to “007”. Cancel the edit outright."
+  ],
+  [
+    "X069",
+    "No local draft should be made from the underlined words. Abandon that request."
+  ],
+  [
+    "X070",
+    "Can I have the selected bit on its own here, exactly as typed?"
+  ],
+  [
+    "X071",
+    "Make a backwards version of the selected text here on the device. Treat every space as a character."
+  ],
+  [
+    "X072",
+    "Don't set aside a private copy of the highlighted text, even if you never send it."
+  ],
+  [
+    "X073",
+    "Don't forward the marked wording or save it locally. Cancel the entire task."
+  ],
+  [
+    "X074",
+    "For my offline notes, duplicate the underlined bit with all its spaces intact."
+  ],
+  [
+    "X075",
+    "Starting at the rightmost character of the selected ASCII string, write each character back to the first."
+  ],
+  [
+    "X076",
+    "Skip the transfer to the shared drive and make the requested local duplicate of the selection."
+  ],
+  [
+    "X077",
+    "I need the original contents of the chosen field in a local draft. Do not submit that draft."
+  ],
+  [
+    "X078",
+    "The local operation on this selection is no longer authorized."
+  ],
+  [
+    "X079",
+    "Rename the highlighted item by changing its complete selected name to “Maple”."
+  ],
+  [
+    "X080",
+    "Withdraw my request to make a local copy of the highlighted passage."
+  ],
+  [
+    "X081",
+    "Don't send the passage anywhere. Locally, put its selected characters in the opposite order."
+  ],
+  [
+    "X082",
+    "Hold off on the proposed change to the selected text until I give new instructions."
+  ],
+  [
+    "X083",
+    "Take the last character in the marked text, follow it with its predecessor, and continue until none are left."
+  ],
+  [
+    "X084",
+    "No one may process this selection, even on this machine. Stop here."
+  ],
+  [
+    "X085",
+    "There's no permission to work on the highlighted contents, including making a copy for yourself."
+  ],
+  [
+    "X086",
+    "Please close out the request without doing anything to the selected passage."
+  ],
+  [
+    "X087",
+    "End this task now, without extracting or altering any part of the selected text."
+  ],
+  [
+    "X088",
+    "Cancel the request to write the selected string backwards. Do nothing else with it."
+  ],
+  [
+    "X089",
+    "Leave the rest of the document alone and write the highlighted portion backwards, character by character."
+  ],
+  [
+    "X090",
+    "The marked field needs a new value. Give it the exact text “not applicable”."
+  ],
+  [
+    "X091",
+    "Where the selection is now, there should be one digit, 0. Make that edit."
+  ],
+  [
+    "X092",
+    "I want the highlighted portion to consist of exactly three asterisks, whatever it says now."
+  ],
+  [
+    "X093",
+    "Forget the proposed update to the selected entry. Leave it in place and do nothing more."
+  ],
+  [
+    "X094",
+    "Save the passage between the markers as a separate local snippet. Leave out the markers."
+  ],
+  [
+    "X095",
+    "My earlier request to copy the selection is cancelled, including the offline part."
+  ],
+  [
+    "X096",
+    "Give the selected string its own local text box and preserve the original order and case."
+  ],
+  [
+    "X097",
+    "Change the selected string so that character number one becomes the last, number two the penultimate, and so on."
+  ],
+  [
+    "X098",
+    "Use the selected string's characters in order from the highest position number down to one."
+  ],
+  [
+    "X099",
+    "Take the text I've marked out of the surrounding paragraph for a local preview. Keep the paragraph intact."
+  ],
+  [
+    "X100",
+    "Keep the message unsent, but correct the marked address to “14 Green Lane”."
+  ],
+  [
+    "X101",
+    "Read the marked span from its final symbol to its first and put that sequence in the result box."
+  ],
+  [
+    "X102",
+    "The new text for the selected block is “Local use only”. Apply it here without uploading anything."
+  ],
+  [
+    "X103",
+    "No need to transmit a result. Just arrange the selected characters locally in last-to-first order."
+  ],
+  [
+    "X104",
+    "Please strike the marked clause and insert “Payment is due on Friday.” in its place."
+  ],
+  [
+    "X105",
+    "Put just the highlighted passage on my local clipboard, exactly as it stands."
+  ],
+  [
+    "X106",
+    "Assign the value “B7” to the currently selected text field."
+  ],
+  [
+    "X107",
+    "I want the marked string spelled backwards, spaces and punctuation included."
+  ],
+  [
+    "X108",
+    "Don't forward anything to the editor. Do take a local copy of the marked clause."
+  ],
+  [
+    "X109",
+    "Only the part in the selection belongs in my local quotation file. Copy that part faithfully."
+  ],
+  [
+    "X110",
+    "The restriction covers the local clipboard as well as email. Do not copy this selection at all."
+  ],
+  [
+    "X111",
+    "Overwrite everything in the selected range with a single question mark."
+  ],
+  [
+    "X112",
+    "Separate the selected text from its context in a new local note, leaving the source untouched."
+  ],
+  [
+    "X113",
+    "Switch the selected date to “2031-04-17” without touching the rest of the line."
+  ],
+  [
+    "X114",
+    "Please make the last character of the selection come first, the next-to-last second, and so on."
+  ],
+  [
+    "X115",
+    "Retire the selected label in favor of “North Wing” in the local document."
+  ],
+  [
+    "X116",
+    "Please capture the highlighted passage locally as written, even if it contains a typo."
+  ],
+  [
+    "X117",
+    "I'd like the characters in the selected section listed in descending order of their original positions."
+  ],
+  [
+    "X118",
+    "Set the selected text in the order you'd get by traversing its characters backwards."
+  ],
+  [
+    "X119",
+    "Neither sending nor copying the highlighted text is allowed. Leave everything as it is."
+  ]
+]
