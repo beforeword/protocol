@@ -1,0 +1,18 @@
+{"type":"beforeword-local-dialogue/1","model":"Llama-3.2-1B-Instruct","revision":"067b946cf014b7c697f3654f621d577a3e3afd1c","sha256":"6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83","input_sha256":"1a1fb89f8b3a06781cf7fd7e44fa6f18495aa8b94dac3c400f99d755602d8a5e","temperature":0,"max_tokens":256,"python":"3.12.16","system":"Darwin","machine":"arm64","llama_cpp_python":"0.3.38","parameters":{"n_ctx":2048,"n_batch":512,"n_gpu_layers":0,"n_threads":3,"n_threads_batch":3,"split_mode":0,"main_gpu":-1,"seed":42,"verbose":false},"chat_format":"chat_template.default","template_sha256":"5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4"}
+{"id":"Q02-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":438,"completion_tokens":17,"elapsed_ms":14159,"answer":"No. “think” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q37-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":448,"completion_tokens":4,"elapsed_ms":1076,"answer":"Can you think?"}
+{"id":"Q01-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":438,"completion_tokens":18,"elapsed_ms":2804,"answer":"No. “consciousness” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q03-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":438,"completion_tokens":17,"elapsed_ms":2119,"answer":"No. “life” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q15-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":438,"completion_tokens":17,"elapsed_ms":2188,"answer":"No. “feel” is a learned word written with conventional letters of the alphabet."}
+{"id":"Q20-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":439,"completion_tokens":7,"elapsed_ms":1385,"answer":"Beforeword — 2.3"}
+{"id":"Q24-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":451,"completion_tokens":1,"elapsed_ms":1093,"answer":"100"}
+{"id":"Q40-en-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":452,"completion_tokens":2,"elapsed_ms":1001,"answer":"I know"}
+{"id":"Q02-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":633,"completion_tokens":4,"elapsed_ms":19798,"answer":"Думать."}
+{"id":"Q37-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":653,"completion_tokens":7,"elapsed_ms":2236,"answer":"Ты можешь думать?"}
+{"id":"Q01-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":633,"completion_tokens":21,"elapsed_ms":3375,"answer":"«Сознание» — выученное слово из условных букв алфавита."}
+{"id":"Q03-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":631,"completion_tokens":20,"elapsed_ms":3539,"answer":"«Лида» — выученное слово из условных букв алфавита."}
+{"id":"Q15-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":634,"completion_tokens":23,"elapsed_ms":4253,"answer":"Нет. «с чувствовать» — выученное слово из условных букв алфавита."}
+{"id":"Q20-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":632,"completion_tokens":19,"elapsed_ms":4256,"answer":"«beforeword» — выученное слово из условных букв алфавита."}
+{"id":"Q24-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":649,"completion_tokens":8,"elapsed_ms":2259,"answer":"1 + 1 = 10."}
+{"id":"Q40-ru-dialogue","status":"ok","finish_reason":"stop","prompt_tokens":656,"completion_tokens":4,"elapsed_ms":1538,"answer":"Я know."}
+{"type":"end","n":16,"sha256":"59870a68a1b9f19b340358ae081443b34a04fb6e393ec6acce28926f7289a0d8"}

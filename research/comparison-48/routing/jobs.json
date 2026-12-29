@@ -1,0 +1,91 @@
+{
+  "host": "Hugging Face Jobs",
+  "container": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "notes": "Each model_index identifies an entry of models.json, starting at zero. The download settings can vary by attempt. All runs use the same verification of the pinned shards. The container tag is mutable. The build reported at runtime is listed for each launch. No inference record was recovered from an unsuccessful launch.",
+  "attempts": [
+    {
+      "model_index": 1,
+      "job_id": "6b3392406653ff6ce52807f4",
+      "created_utc": "2026-12-29T10:58:08Z",
+      "finished_utc": "2026-12-29T11:05:08.076Z",
+      "hardware": "a100-large",
+      "max_minutes": 10,
+      "status": "ERROR",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": null,
+      "detail": "Job could not be scheduled: no a100-large machine became available within 7 min. Try again later or select a different hardware flavor."
+    },
+    {
+      "model_index": 1,
+      "job_id": "6b33943a5a1feff1998fdabc",
+      "created_utc": "2026-12-29T11:06:34Z",
+      "finished_utc": "2026-12-29T11:16:56.219Z",
+      "hardware": "l40sx1",
+      "max_minutes": 11,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out01.jsonl",
+      "sha256": "f672fa5b274e7ad83181eb8e8bd07c8234f2e04b17a7ae75a83a61a0cd2b7914",
+      "elapsed_inference_ms": 17724,
+      "completed_replies": 96,
+      "shards_verified": [
+        "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+      ]
+    },
+    {
+      "model_index": 3,
+      "job_id": "6b33923f5a1feff1998fd802",
+      "created_utc": "2026-12-29T10:58:07Z",
+      "finished_utc": "2026-12-29T11:09:07.308Z",
+      "hardware": "h200",
+      "max_minutes": 11,
+      "status": "ERROR",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "Job timeout"
+    },
+    {
+      "model_index": 8,
+      "job_id": "6b33923d5a1feff1998fd7fe",
+      "created_utc": "2026-12-29T10:58:05Z",
+      "finished_utc": "2026-12-29T11:10:07.311Z",
+      "hardware": "h200",
+      "max_minutes": 12,
+      "status": "ERROR",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "detail": "Job timeout"
+    },
+    {
+      "model_index": 14,
+      "job_id": "6b3392416653ff6ce52807f6",
+      "created_utc": "2026-12-29T10:58:09Z",
+      "finished_utc": "2026-12-29T11:05:09.067Z",
+      "hardware": "a100-large",
+      "max_minutes": 10,
+      "status": "ERROR",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": null,
+      "detail": "Job could not be scheduled: no a100-large machine became available within 7 min. Try again later or select a different hardware flavor."
+    },
+    {
+      "model_index": 14,
+      "job_id": "6b33942b6653ff6ce5280afe",
+      "created_utc": "2026-12-29T11:06:19Z",
+      "finished_utc": "2026-12-29T11:19:13.676Z",
+      "hardware": "l40sx1",
+      "max_minutes": 11,
+      "status": "COMPLETED",
+      "download": "8 workers, 64 MiB, speed-time 33 s",
+      "runtime": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+      "file": "out14.jsonl",
+      "sha256": "0442c78a046d40b940a2344be546f0b38274aabf7c77d4af7773bd63dd090b71",
+      "elapsed_inference_ms": 9125,
+      "completed_replies": 96,
+      "shards_verified": [
+        "8c0922b03326932a40315ce92bbee01cc836ad18664268019143c898bdd7dd0b"
+      ]
+    }
+  ]
+}

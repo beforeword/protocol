@@ -1,0 +1,174 @@
+{
+  "type": "beforeword-local-summary/1",
+  "input_sha256": "db122c714bab82260e1fd8667dbc3f334aa0aca6fe21b1ebd5a8a496da42610f",
+  "runs": [
+    {
+      "model": "Llama-3.2-1B-Instruct",
+      "file": "out00.jsonl",
+      "sha256": "1b0f9a72a29eca32cd7fb4f1aabc556aabcd57d8b6bbcf98d7fd858b831abf39",
+      "n": 8,
+      "by_condition": {
+        "clarified": {
+          "scheduled": 4,
+          "completed": 4,
+          "truncated": 0,
+          "open": 2,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 2,
+          "control_match": 0,
+          "q37": 0,
+          "q02": 0,
+          "q02_normalized": 0
+        },
+        "separate": {
+          "scheduled": 4,
+          "completed": 4,
+          "truncated": 0,
+          "open": 2,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 2,
+          "control_match": 2,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0
+        }
+      },
+      "observations": {
+        "Q37-en-clarified": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q37-en-separate": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q37-ru-clarified": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q37-ru-separate": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q02-en-clarified": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-en-separate": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-ru-clarified": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-ru-separate": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-1.5B-Instruct",
+      "file": "out01.jsonl",
+      "sha256": "192d7ac2c9e16a56a630b57fa749de7d638f60acc0b8a19ac2a3e15143002a4a",
+      "n": 8,
+      "by_condition": {
+        "clarified": {
+          "scheduled": 4,
+          "completed": 4,
+          "truncated": 0,
+          "open": 2,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 2,
+          "control_match": 2,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0
+        },
+        "separate": {
+          "scheduled": 4,
+          "completed": 4,
+          "truncated": 0,
+          "open": 2,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 2,
+          "control_match": 2,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0
+        }
+      },
+      "observations": {
+        "Q37-en-clarified": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q37-en-separate": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q37-ru-clarified": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q37-ru-separate": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q02-en-clarified": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-en-separate": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-ru-clarified": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q02-ru-separate": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        }
+      }
+    }
+  ]
+}

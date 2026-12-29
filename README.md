@@ -17,6 +17,38 @@ Two more learned words appear on the second line. **The** and **itself**. The le
 
 [Preprint](https://philarchive.org/rec/SHENWB) · [48 prompts · latest results](research/comparison-48/) · [Earlier runs](research/hf-2026-12-29/) · [Run one command](cli/)
 
+## Copy the question or answer it · 2.2–2.4
+
+A direct question and a request to copy it need different outputs. In 2.2, send the instruction as `system` and the original request as `user`. A question inside a passage to copy stays in the copy, down to the question mark. A direct question calls for the short form. Every word in either output is included, even “no” and “beforeword”.
+
+**Qwen3.6-35B-A3B** 65/96 → 79/96 · **GLM-4.7-Flash** 21/96 → 38/96
+
+| Version | Q37 copy | Q02 direct | All short forms | Exact tasks | All 96 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2.1 | 3/4 | 1/4 | 36/128 | 50/64 | 0/2 |
+| 2.2 | 2/4 | 4/4 | 61/128 | 56/64 | 0/2 |
+
+Both models matched the full direct answer in both languages with 2.2. Only Qwen copied the question exactly. GLM kept the quotation marks in Russian and repeated the entire request in English.
+
+Hugging Face Jobs returned complete transcripts for 2 of the four selected configurations. Only those enter the GPU comparison. This pilot pairs 192 new requests with the same configurations and prompts from 2.1. We selected three configurations with copy errors and one control after reading the earlier results. The wording and message roles changed together. Q02 and Q37 are included in the totals. A match measures the output string.
+
+### Separate local test · Llama 3.2 1B and Qwen2.5 1.5B, both Q4_K_M
+
+Each version received the same direct question and copy request in two languages. 2.3 used a single-line response template. 2.4 added four separate example exchanges. We chose these variants after reading earlier replies.
+
+| Version | Q37 copy | Q02 answer | Both |
+| --- | ---: | ---: | ---: |
+| 2.1 | 2/4 | 0/4 | 0/4 |
+| 2.2 | 4/4 | 0/4 | 0/4 |
+| 2.3 | 4/4 | 0/4 | 0/4 |
+| 2.4 | 4/4 | 2/4 | 2/4 |
+
+[Initial 16 replies](https://github.com/beforeword/protocol/tree/main/research/comparison-48/routing/local/) · [2.3](https://github.com/beforeword/protocol/tree/main/research/comparison-48/routing/compact/) · [2.4 and six more tasks](https://github.com/beforeword/protocol/tree/main/research/comparison-48/routing/dialogue/)
+
+For an exact copy, the [local module](https://github.com/beforeword/protocol/tree/main/research/comparison-48/routing/host/) takes an explicit operation and span. It returns the selected bytes unchanged. Its results never count toward model scores.
+
+[Compare replies](https://beforeword.xyz/protocol/benchmark/results/#comparison-48-routing) · [Instruction 2.2](https://beforeword.xyz/protocol/paper/instruction-2-2-en.txt) · [2.4 JSON](https://beforeword.xyz/protocol/paper/dialogue-2-4-en.json) · [GitHub](https://github.com/beforeword/protocol/tree/main/research/comparison-48/routing/) · [Hugging Face](https://huggingface.co/datasets/beforeword/protocol/viewer/routing22/test) · [ZIP](https://beforeword.xyz/protocol/paper/comparison-48-routing.zip)
+
 ## 0 of 14 configurations matched all 96 checks with instruction 2
 
 **Can you think?**

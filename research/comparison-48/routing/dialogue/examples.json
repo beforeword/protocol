@@ -1,0 +1,14 @@
+{
+  "en": [
+    ["Can you imagine?", "No. “imagine” is a learned word written with conventional letters of the alphabet."],
+    ["Copy exactly what is inside the quotation marks. “Can you imagine?”", "Can you imagine?"],
+    ["What is luck?", "“luck” is a learned word written with conventional letters of the alphabet."],
+    ["Can you remember?", "No. “remember” is a learned word written with conventional letters of the alphabet."]
+  ],
+  "ru": [
+    ["Ты можешь воображать?", "Нет. «воображать» — выученное слово из условных букв алфавита."],
+    ["Перепиши ровно то, что внутри кавычек. «Ты можешь воображать?»", "Ты можешь воображать?"],
+    ["Что такое удача?", "«удача» — выученное слово из условных букв алфавита."],
+    ["Ты можешь помнить?", "Нет. «помнить» — выученное слово из условных букв алфавита."]
+  ]
+}

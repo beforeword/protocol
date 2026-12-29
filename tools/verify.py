@@ -165,6 +165,11 @@ def main():
     study = "research/comparison-48"
     run(*PY, "audit.py", at=study)
     run(*PY, "followup/audit.py", at=study)
+    run(*PY, "routing/audit.py", at=study)
+    run(*PY, "routing/local/audit.py", at=study)
+    run(*PY, "routing/compact/audit.py", at=study)
+    run(*PY, "routing/dialogue/audit.py", at=study)
+    run("node", "test.mjs", "--archive", at=study + "/routing/host")
     run("node", "exact/form.test.mjs", at=study)
     run("node", "exact/test.mjs", "items.json", "../../core/vectors.json", at=study)
     if args.typescript:

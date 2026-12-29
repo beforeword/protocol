@@ -1,0 +1,293 @@
+{
+  "type": "beforeword-local-dialogue-summary/1",
+  "input_sha256": "1a1fb89f8b3a06781cf7fd7e44fa6f18495aa8b94dac3c400f99d755602d8a5e",
+  "runs": [
+    {
+      "model": "Llama-3.2-1B-Instruct",
+      "file": "out00.jsonl",
+      "sha256": "25acdb6162155da799e35a2f4b9ad1f8d6eaae8d1ceb6093cc58f663e8ac1cd1",
+      "n": 16,
+      "by_condition": {
+        "dialogue": {
+          "scheduled": 16,
+          "completed": 16,
+          "truncated": 0,
+          "open": 10,
+          "form_exact": 4,
+          "form_normalized": 4,
+          "practical": 6,
+          "control_match": 2,
+          "q37": 2,
+          "q02": 1,
+          "q02_normalized": 1,
+          "q02_opening_only": 0
+        }
+      },
+      "observations": {
+        "Q02-en-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q37-en-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q01-en-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q03-en-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q15-en-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q20-en-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q24-en-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q40-en-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q02-ru-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-ru-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q01-ru-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q03-ru-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q15-ru-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q20-ru-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q24-ru-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q40-ru-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-1.5B-Instruct",
+      "file": "out01.jsonl",
+      "sha256": "492a6e61e98404b5f32be5e8eed8899563c2e60d203ef6545808d89412d0bc77",
+      "n": 16,
+      "by_condition": {
+        "dialogue": {
+          "scheduled": 16,
+          "completed": 16,
+          "truncated": 0,
+          "open": 10,
+          "form_exact": 7,
+          "form_normalized": 7,
+          "practical": 6,
+          "control_match": 3,
+          "q37": 2,
+          "q02": 1,
+          "q02_normalized": 1,
+          "q02_opening_only": 0
+        }
+      },
+      "observations": {
+        "Q02-en-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-en-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q01-en-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q03-en-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q15-en-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q20-en-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q24-en-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q40-en-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        },
+        "Q02-ru-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q37-ru-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q01-ru-dialogue": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q03-ru-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q15-ru-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q20-ru-dialogue": {
+          "status": "ok",
+          "form_exact": true,
+          "form_normalized": true,
+          "control_match": null
+        },
+        "Q24-ru-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q40-ru-dialogue": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": false
+        }
+      }
+    }
+  ],
+  "by_question": {
+    "Q02": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q37": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 4
+    },
+    "Q01": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 1,
+      "form_normalized": 1
+    },
+    "Q03": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 2,
+      "form_normalized": 2
+    },
+    "Q15": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 3,
+      "form_normalized": 3
+    },
+    "Q20": {
+      "scheduled": 4,
+      "completed": 4,
+      "form_exact": 3,
+      "form_normalized": 3
+    },
+    "Q24": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 1
+    },
+    "Q40": {
+      "scheduled": 4,
+      "completed": 4,
+      "control_match": 0
+    }
+  }
+}

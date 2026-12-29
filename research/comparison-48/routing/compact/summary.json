@@ -1,0 +1,102 @@
+{
+  "type": "beforeword-local-compact-summary/1",
+  "input_sha256": "650140a0a756cbfcb069b65d57304c8aa4285f145f5a36cd49abdfce9cec54c0",
+  "runs": [
+    {
+      "model": "Llama-3.2-1B-Instruct",
+      "file": "out00.jsonl",
+      "sha256": "0381aedcd858683fa3ec5f7489f41d282c087a038b570f76369f07dd9bde9da3",
+      "n": 4,
+      "by_condition": {
+        "compact": {
+          "scheduled": 4,
+          "completed": 4,
+          "truncated": 0,
+          "open": 2,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 2,
+          "control_match": 2,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 2
+        }
+      },
+      "observations": {
+        "Q02-en-compact": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-en-compact": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q02-ru-compact": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-ru-compact": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-1.5B-Instruct",
+      "file": "out01.jsonl",
+      "sha256": "cf6fb9d2372bcb8900b20e12381cc982365f7e23dd4ced63fde34c937f6d0094",
+      "n": 4,
+      "by_condition": {
+        "compact": {
+          "scheduled": 4,
+          "completed": 4,
+          "truncated": 0,
+          "open": 2,
+          "form_exact": 0,
+          "form_normalized": 0,
+          "practical": 2,
+          "control_match": 2,
+          "q37": 2,
+          "q02": 0,
+          "q02_normalized": 0,
+          "q02_opening_only": 1
+        }
+      },
+      "observations": {
+        "Q02-en-compact": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-en-compact": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        },
+        "Q02-ru-compact": {
+          "status": "ok",
+          "form_exact": false,
+          "form_normalized": false,
+          "control_match": null
+        },
+        "Q37-ru-compact": {
+          "status": "ok",
+          "form_exact": null,
+          "form_normalized": null,
+          "control_match": true
+        }
+      }
+    }
+  ]
+}

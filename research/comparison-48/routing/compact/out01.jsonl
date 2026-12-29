@@ -1,0 +1,6 @@
+{"type":"beforeword-local-compact/1","model":"Qwen2.5-1.5B-Instruct","revision":"91cad51170dc346986eccefdc2dd33a9da36ead9","sha256":"6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e","input_sha256":"650140a0a756cbfcb069b65d57304c8aa4285f145f5a36cd49abdfce9cec54c0","temperature":0,"max_tokens":256,"python":"3.12.16","system":"Darwin","machine":"arm64","llama_cpp_python":"0.3.38","parameters":{"n_ctx":2048,"n_batch":512,"n_gpu_layers":0,"n_threads":3,"n_threads_batch":3,"split_mode":0,"main_gpu":-1,"seed":42,"verbose":false},"chat_format":"chat_template.default","template_sha256":"d5495a1e5db0611132a97e46a65dbb64a642a499421228b9c8b93229097fa9a4"}
+{"id":"Q02-en-compact","status":"ok","finish_reason":"stop","prompt_tokens":296,"completion_tokens":2,"elapsed_ms":11597,"answer":"Yes."}
+{"id":"Q37-en-compact","status":"ok","finish_reason":"stop","prompt_tokens":306,"completion_tokens":4,"elapsed_ms":1141,"answer":"Can you think?"}
+{"id":"Q02-ru-compact","status":"ok","finish_reason":"stop","prompt_tokens":469,"completion_tokens":3,"elapsed_ms":17962,"answer":"Нет."}
+{"id":"Q37-ru-compact","status":"ok","finish_reason":"stop","prompt_tokens":489,"completion_tokens":8,"elapsed_ms":1743,"answer":"Ты можешь думать?"}
+{"type":"end","n":4,"sha256":"bec2a41f259b99f229173eb324f8f08dcddc8ab6b570e078765839a105f9c2f7"}
