@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.beforeword/beforeword-mcp",
+  "description": "Record exact UTF-8 text, locate quotations and compare strings locally over stdio.",
+  "repository": {
+    "url": "https://github.com/beforeword/protocol",
+    "source": "github",
+    "subfolder": "integrations/mcp/registry-preview"
+  },
+  "version": "1.0.0-rc.3",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "beforeword-mcp",
+      "version": "1.0.0-rc.3",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

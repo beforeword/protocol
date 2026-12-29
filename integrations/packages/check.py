@@ -32,8 +32,10 @@ def check_files(wheel, source):
     core = (ROOT / "core/reading/beforeword_reading.py").read_bytes()
     with zipfile.ZipFile(wheel) as archive:
         files = {n: archive.read(n) for n in archive.namelist()}
-        assert len(files) == len(archive.namelist()) == 7
+        assert len(files) == len(archive.namelist()) == 10
         assert files[builder.SOURCE] == core
+        assert files[builder.ADAPTER] == (ROOT / "integrations/wasm/run_python.py").read_bytes()
+        assert files[builder.BINARY] == (ROOT / "integrations/wasm/beforeword.wasm").read_bytes()
         record = builder.INFO + "/RECORD"
         rows = list(csv.reader(io.StringIO(files[record].decode())))
         assert len(rows) == len(files) and {row[0] for row in rows} == files.keys()
@@ -44,6 +46,8 @@ def check_files(wheel, source):
             expected = base64.urlsafe_b64encode(hashlib.sha256(files[name]).digest()).decode().rstrip("=")
             assert digest == "sha256=" + expected and int(size) == len(files[name])
         metadata = files[builder.INFO + "/METADATA"]
+        assert b"Provides-Extra: wasm\n" in metadata
+        assert b'Requires-Dist: wasmtime==51.0.0; extra == "wasm"\n' in metadata
         assert b"Author: Kirill Shebetov\n" in metadata
         assert b"Project-URL: Homepage, https://beforeword.xyz/\n" in metadata
         assert all(b"Generator:" not in data for data in files.values())
@@ -113,7 +117,7 @@ def verify(out, npm):
         assert wheel.read_bytes() == (other / builder.build_wheel(other)).read_bytes()
         assert source.read_bytes() == (other / builder.build_sdist(other)).read_bytes()
         check_files(wheel, source)
-        snippet, = re.findall(r"```python\n(.*?)```", (HERE/"README.md").read_text(encoding="utf-8"), re.S)
+        snippet, wasm_example = re.findall(r"```python\n(.*?)```", (HERE/"README.md").read_text(encoding="utf-8"), re.S)
         demo = None
         for archive, name in ((wheel, "wheel"), (source, "source")):
             folder = base / name
@@ -123,6 +127,9 @@ def verify(out, npm):
             cli = scripts / ("beforeword-reading.exe" if os.name == "nt" else "beforeword-reading")
             run(py, "-IB", "-m", "pip", "install", "--no-index", "--no-cache-dir", "--no-deps", archive)
             run(py, "-IB", "-m", "pip", "check")
+            run(py, "-IB", "-c", "from beforeword_reading.wasm import run")
+            missing = subprocess.run([py, "-IB", "-c", wasm_example], cwd=base, env=env, capture_output=True)
+            assert missing.returncode and b"beforeword-reading[wasm]" in missing.stderr
             data = run(py, "-IB", "-m", "beforeword_reading")
             check_demo(data)
             if demo is None:

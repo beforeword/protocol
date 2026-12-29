@@ -4,6 +4,20 @@
 
 **29 December 2026.** This repository contains an author's technical draft. No submission has been made to the IETF or W3C. No group, adoption, endorsement or standards status is claimed.
 
+## Public implementation challenge
+
+[Implement from the draft](CHALLENGE.md) · [Inputs](lab/inputs.jsonl) · [Expected outputs](lab/expected.jsonl) · [Lab report](REPORT.md) · [Separate session tests](../interop/README.md)
+
+An outside team can implement the maps from the document and 230 public input rows without using project code. The test checks UTF-8 rejection offsets, UTF-16 input, three map forms, scalar spans, inverse boundaries, map validation and exact byte recovery. A new counterexample is welcome even when the team implements only one operation.
+
+For a project-side check, run these commands in this directory. The Python fixture generator reads the XML examples. The Node adapter exercises the local reference implementation. Agreement between those two programs is an internal check. No outside reproduction is claimed.
+
+```sh
+python3 -IB lab/vectors.py
+python3 -IB lab/verify.py --self-test
+node lab/reference.mjs < lab/inputs.jsonl | python3 -IB lab/verify.py -
+```
+
 ## Check the examples
 
 Run these commands from the repository root. Python 3.11+ and Node.js 22+ suffice for the first check. The second also needs `xml2rfc` on PATH. Tested with 3.35.0.
@@ -42,6 +56,14 @@ This is proposed text for discussion. An organizer would first check for existin
 [Исходный XML](draft-shebetov-beforeword-protocol-00.xml) · [Спецификация](../../specification/ru-spec.md)
 
 **29 декабря 2026 года.** Здесь размещён авторский технический проект. Заявки в IETF и W3C не подавались. Создание группы, одобрение проекта и статус стандарта не заявлены.
+
+### Открытое задание для разработчиков
+
+[Реализовать по проекту](CHALLENGE.ru.md) · [Входные данные](lab/inputs.jsonl) · [Ожидаемые ответы](lab/expected.jsonl) · [Отчёт лаборатории](REPORT.md) · [Отдельная проверка сеансов](../interop/README.ru.md)
+
+Сторонняя команда может реализовать карты по описанию и 230 открытым входным строкам без кода проекта. Проверяются смещения ошибок UTF-8, вход UTF-16, три вида карт, интервалы, обратный поиск границ, проверка карт и точное восстановление байтов. Можно представить контрпример и для одной операции.
+
+Команды в английском разделе выше запускаются из этого каталога. Генератор Python читает примеры из XML. Адаптер Node вызывает реализацию проекта. Совпадение результатов двух программ относится к внутренней проверке. Внешнее воспроизведение не заявлено.
 
 ### Как проверить
 

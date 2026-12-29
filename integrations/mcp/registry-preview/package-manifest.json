@@ -1,0 +1,17 @@
+{
+  "name": "beforeword-mcp",
+  "version": "1.0.0-rc.3",
+  "mcpName": "io.github.beforeword/beforeword-mcp",
+  "description": "Record exact UTF-8 text, locate quotations and compare strings locally over stdio.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "beforeword-mcp": "integrations/mcp/server.mjs" },
+  "license": "MIT",
+  "author": "Kirill Shebetov",
+  "homepage": "https://beforeword.xyz/protocol/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beforeword/protocol.git",
+    "directory": "integrations/mcp/registry-preview"
+  }
+}

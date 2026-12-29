@@ -1,4 +1,4 @@
-"""Small offline PEP 517 backend for the single Core reading module."""
+"""Small offline PEP 517 backend for the native and optional Wasmtime readers."""
 
 import base64
 import gzip
@@ -18,19 +18,25 @@ BASE = f"{NAME}-{VERSION}"
 INFO = BASE + ".dist-info"
 SOURCE = NAME + "/__init__.py"
 CLI = NAME + "/__main__.py"
+WASM = NAME + "/wasm.py"
+ADAPTER = NAME + "/_bridge.py"
+BINARY = NAME + "/beforeword.wasm"
+PACKAGE_FILES = (SOURCE, CLI, WASM, ADAPTER, BINARY)
 
 
 def contents(name):
-    if name == SOURCE and not (HERE / SOURCE).exists():
+    if name in (SOURCE, ADAPTER, BINARY) and not (HERE / name).exists():
         # In the checkout keep a single implementation. The source archive
         # carries a byte-for-byte copy and builds independently of the checkout.
         core = HERE.parents[1] / "core"
         npm = json.loads((core / "package.json").read_bytes())
-        if npm["version"].replace("-rc.", "rc") != VERSION:
-            raise ValueError("Core versions disagree")
+        if npm["version"] != "1.0.0-rc.2" or VERSION != "1.0.0rc3":
+            raise ValueError("Review the native Core version before packaging")
         if (core / "LICENSE").read_bytes() != contents("LICENSE"):
             raise ValueError("License differs from Core")
-        return (core / "reading/beforeword_reading.py").read_bytes()
+        if name == SOURCE:
+            return (core / "reading/beforeword_reading.py").read_bytes()
+        return (HERE.parent / "wasm" / ("run_python.py" if name == ADAPTER else "beforeword.wasm")).read_bytes()
     return (HERE / name).read_bytes()
 
 
@@ -43,13 +49,17 @@ def metadata():
         ("License-Expression", PROJECT["license"]), ("License-File", "LICENSE"),
         ("Description-Content-Type", "text/markdown"),
     ]
+    for extra, requirements in PROJECT["optional-dependencies"].items():
+        headers.append(("Provides-Extra", extra))
+        for requirement in requirements:
+            headers.append(("Requires-Dist", f'{requirement}; extra == "{extra}"'))
     return ("".join(f"{k}: {v}\n" for k, v in headers) + "\n").encode() + contents(PROJECT["readme"])
 
 
 def build_sdist(sdist_directory, config_settings=None):
     filename = BASE + ".tar.gz"
     entries = {name: contents(name) for name in
-               ("pyproject.toml", "package_builder.py", "README.md", "LICENSE", SOURCE, CLI)}
+               ("pyproject.toml", "package_builder.py", "README.md", "LICENSE", *PACKAGE_FILES)}
     entries["PKG-INFO"] = metadata()
     with (Path(sdist_directory) / filename).open("wb") as raw:
         with gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as stream:
@@ -65,7 +75,7 @@ def build_wheel(wheel_directory, config_settings=None, metadata_directory=None):
     filename = BASE + "-py3-none-any.whl"
     scripts = "".join(f"{k} = {v}\n" for k, v in PROJECT["scripts"].items())
     entries = {
-        SOURCE: contents(SOURCE), CLI: contents(CLI),
+        **{name: contents(name) for name in PACKAGE_FILES},
         f"{INFO}/licenses/LICENSE": contents("LICENSE"),
         f"{INFO}/METADATA": metadata(),
         f"{INFO}/WHEEL": b"Wheel-Version: 1.0\nRoot-Is-Purelib: true\nTag: py3-none-any\n",

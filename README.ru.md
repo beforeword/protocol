@@ -8,6 +8,12 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## «Я проверил файл». В какой букве находится проверка?
+
+[Открыть лабораторию](https://beforeword.xyz/ru/protocol/ai-labs/) · [Все ответы](https://beforeword.xyz/protocol/ai-labs/results.html#ru) · [Проверить подсчёт](research/action-30/#ru) · [Независимая реализация](integrations/standards/CHALLENGE.ru.md)
+
+В 750 парах меняется одно условие. Сравните ответ модели с тем, что пропустило бы приложение. Четыре модели дали 39 000 ответов. Полная проверка остановила все 3 000 запрещённых передач и 589 разрешённых. [WebAssembly](integrations/wasm/README.ru.md) · [Одноразовые разрешения между процессами](core/reading/DURABLE.ru.md)
+
 **Проверить одно разрешение дважды** · Node.js 22+
 
 ~~~sh

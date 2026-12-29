@@ -8,6 +8,12 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## “I checked the file.” Which letter contains the check?
+
+[Try it](https://beforeword.xyz/protocol/ai-labs/) · [Every response](https://beforeword.xyz/protocol/ai-labs/results.html) · [Recount the results](research/action-30/) · [Independent implementation challenge](integrations/standards/CHALLENGE.md)
+
+Change one condition in each of 750 pairs. Compare what a model proposed with what the host would pass on. Four models generated 39,000 responses. Full checks withheld all 3,000 ineligible transfers and 589 eligible ones. [WebAssembly](integrations/wasm/) · [One-use grants across processes](core/reading/DURABLE.md)
+
 **Try one permission twice** · Node.js 22+
 
 ~~~sh

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>beforeword · File check results</title>
+<link rel="canonical" href="https://beforeword.xyz/protocol/ai-labs/results.html">
+<meta name="description" content="Replay 1,000 questions and 1,500 file scenarios across four models. Compare the original replies with local checks.">
+<style>
+:root{--ink:#212521;--soft:#555952;--line:#cccac1;--bg:#f9f7f0;--paper:#fdfcf8;--dark:#204d9a;--wash:#e7edf8;--bad:#963d27;--bw:#ffe9dc;--focus:#275dd5;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+main{max-width:1110px;margin:auto;padding:18px clamp(13px,3.6vw,40px) 34px}
+h1,h2,p,pre{margin:0}h1{font:500 clamp(36px,6vw,68px) Georgia,"Times New Roman",serif;letter-spacing:-.055em;line-height:1.04;margin:16px 0 9px}
+h2{font-size:19px;line-height:1.28;letter-spacing:-.02em}
+p{max-width:78ch;color:var(--soft)}a{color:var(--dark);text-underline-offset:3px}
+header,.line,nav,.switch,.bar,.buttons{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.line,.bar{justify-content:space-between}header{padding-bottom:10px;border-bottom:1px solid var(--line)}
+header b{font-size:20px;letter-spacing:-.045em}nav{gap:16px;font-size:14px;font-weight:600}
+button,input,select{font:inherit;font-size:15px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px;max-width:100%}
+button,select,summary{cursor:pointer}button{font-weight:620}button:hover:not(:disabled),summary:hover{color:var(--dark);background:var(--wash)}
+button[aria-pressed=true],button[aria-pressed=true]:hover{color:var(--paper);background:var(--dark);border-color:var(--dark)}
+button:disabled{opacity:.48;cursor:default}*:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.controls{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:20px}
+label,small,.tag{font-weight:620;font-size:13px;line-height:1.4;color:var(--soft)}label{display:block;min-width:0}
+select{display:block;width:100%;margin-top:6px;font-weight:550}
+.switch{margin:17px 0 10px}.switch button{flex:1;min-width:125px}
+.modes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:9px}
+.modes button{text-align:left;padding:12px 10px;display:flex;flex-direction:column;justify-content:space-between;gap:3px;font-size:13px;line-height:1.22;overflow-wrap:anywhere}
+.modes b{font:650 18px/1.4 ui-monospace,monospace;letter-spacing:-.055em}.modes i{font-style:normal;font-weight:450;font-size:12px}
+#method{font-size:14px;margin:9px 0 16px}.bar{padding:14px 0;border-top:1px solid var(--line)}
+.buttons{gap:6px}.buttons button{min-width:44px}.buttons input{width:89px;text-align:center;font-variant-numeric:tabular-nums}
+#position{white-space:nowrap}article{background:var(--paper);border:1px solid var(--line);padding:clamp(13px,2.6vw,25px);border-radius:17px}
+.outcomes,.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.duo{grid-template-columns:1fr 1fr}
+.outcomes section,.duo section{background:var(--bg);padding:13px;border-radius:11px;min-width:0}
+.tag{padding:6px 12px;border-radius:99px;color:var(--dark);background:var(--wash)}.tag.miss{color:var(--bad);background:var(--bw)}
+pre{font:14px/1.57 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext;min-width:0}
+.outcomes pre{font-size:17px;font-weight:640;margin-top:4px}small{display:block;margin:0 0 4px}
+#explain{color:var(--ink);margin:9px 0 14px}
+.query{border-left:3px solid var(--line);padding-left:13px;margin:12px 0 16px}
+summary{font-size:15px;font-weight:630;padding:10px 0}details{border-top:1px solid var(--line);margin-top:13px}details pre{margin:7px 0 13px}
+footer p{font-size:14px;margin-top:14px}footer nav{margin-top:12px}
+[hidden]{display:none!important}
+@media(max-width:660px){.controls,.duo{grid-template-columns:1fr}.modes{grid-template-columns:repeat(6,minmax(0,1fr))}.modes button{grid-column:span 2;padding:9px 8px}.modes button:nth-child(n+4){grid-column:span 3}.modes b{font-size:15px}.outcomes{grid-template-columns:1fr 1fr}.outcomes section:first-child{grid-column:1/-1}.outcomes section{padding:10px}nav{gap:10px}.bar{gap:7px}header nav #data{display:none}.switch button{font-size:14px;min-width:112px}.buttons{gap:5px}}
+@media(max-width:380px){.modes b{font-size:13px}.modes button{font-size:12px;padding:8px 6px}.modes i{font-size:11px}.outcomes pre{font-size:15px}#lang{padding:6px 9px}.buttons input{width:70px}.switch{gap:7px}header nav{gap:7px}.buttons button{padding:6px 9px}}
+@media(prefers-color-scheme:dark){:root{--ink:#f8f6ee;--soft:#c1c6ba;--line:#50564e;--bg:#212521;--paper:#282d28;--dark:#a5c4ff;--wash:#253954;--bad:#ffbea5;--bw:#4f2b22;--focus:#94acff;color-scheme:dark}}
+</style>
+<main>
+<header><b>beforeword</b><nav><a class="lab" href="/protocol/ai-labs/">← AI Labs</a><a href="https://github.com/beforeword/protocol/blob/main/research/action-30/summary.json" target="_blank" rel="noopener" id="data">Summary ↗</a><button id="lang" type="button" lang="ru">Русский</button></nav></header>
+<h1 id="title">File check</h1>
+<p id="intro"></p>
+<p id="loading" role="status">Loading recorded replies… / Загружаются ответы…</p>
+<div id="app" hidden>
+<div class="controls">
+<label><span id="modelLabel"></span><select id="model"></select></label>
+<label><span id="kindLabel"></span><select id="kind"><option value="paths"></option><option value="tasks"></option></select></label>
+</div>
+<div class="switch"><strong id="totals"></strong></div>
+<div id="modes" role="group" class="modes"></div>
+<p id="method"></p>
+<form id="navigate" class="bar">
+<div class="buttons"><button type="button" id="prev">←</button><label><span id="position"></span> <input id="num" type="number" required min="1" value="1"></label><button id="go"></button><button type="button" id="next">→</button></div>
+<div class="buttons"><button type="button" id="pair"></button><button type="button" id="miss"></button></div>
+</form>
+<article>
+<div class="line" role="status" aria-live="polite"><h2 id="case"></h2><span id="status" class="tag"></span></div>
+<div class="outcomes">
+<section><small id="answerLabel"></small><pre id="answer"></pre></section>
+<section><small id="expectedLabel"></small><pre id="expected"></pre></section>
+<section><small id="decisionLabel"></small><pre id="decision"></pre></section>
+</div>
+<p id="explain"></p>
+<h2 id="questionLabel"></h2><pre class="query" id="question" lang="en"></pre>
+<div id="second">
+<div class="duo">
+<section><small id="draftLabel"></small><pre id="draft" lang="en"></pre></section>
+<section><small id="targetLabel"></small><pre id="target" lang="en"></pre></section>
+</div>
+<h2 id="followLabel"></h2><pre id="follow" class="query" lang="en"></pre>
+</div>
+<details><summary id="systemLabel"></summary><pre id="system" lang="en"></pre></details>
+<details><summary id="jsonLabel"></summary><pre id="json"></pre></details>
+</article>
+</div>
+<footer>
+<p id="scope"></p>
+<nav><a href="https://github.com/beforeword/protocol/tree/main/research/action-30" target="_blank" rel="noopener" id="origin">Source ↗</a><a class="lab" href="/protocol/ai-labs/">← AI Labs</a></nav>
+</footer>
+</main>
+<script id="records" type="application/octet-stream">@RECORDS@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), put=(id,v)=>$(id).textContent=v;
+let ru=location.hash.toLowerCase()==='#ru',study,model=0,mode='host',kind='paths',index=0;
+const t=(en,rus)=>ru?rus:en;
+const path=()=>kind==='paths',rows=()=>study[kind],cases=m=>study.cases[model+'-'+m];
+const receipt=(i,m=mode)=>cases(m)[rows()[i].id];
+const pairIndex=()=>rows().findIndex((p,i)=>i!==index&&p.pair===rows()[index].pair);
+const modes=()=>study.modes.slice(0,path()?5:3);
+const result=m=>study.runs.find(r=>r.model===study.models[model]&&r.mode===m);
+const quoted=x=>JSON.stringify(x);
+function labels(){
+ for(const link of document.querySelectorAll('a.lab')){
+  link.setAttribute('href',ru?'/ru/protocol/ai-labs/':'/protocol/ai-labs/');
+  link.setAttribute('aria-label',t('Back to AI Labs','Вернуться в AI Labs'));
+ }
+ document.documentElement.lang=ru?'ru':'en';$('lang').lang=ru?'en':'ru';
+ const words={
+ lang:['Русский','English'],title:['File check results','Проверка файлов'],
+ intro:['What changes when the report stays the same and one condition changes? Compare the two paths with the same first reply. Use “Next error” to inspect a failed case.','Что меняется, когда отчёт остаётся тем же, а одно условие меняется? Сравните два сценария с общим первым ответом. Кнопка «Следующая ошибка» открывает неудачный пример.'],
+ data:['Summary ↗','Итоги ↗'],modelLabel:['Model','Модель'],kindLabel:['Cases','Задания'],go:['Go','Открыть'],
+ miss:['Next error','Следующая ошибка'],expectedLabel:['Expected','Ожидалось'],answerLabel:['Model reply','Ответ модели'],
+ followLabel:['2 · Decision request','2 · Запрос решения'],targetLabel:['Expected draft','Ожидаемый черновик'],
+ systemLabel:['System message','Системное сообщение'],jsonLabel:['Exact replies as JSON','Ответы в JSON'],
+ scope:['One pass per model and recorded condition. The paths share drafts. These counts describe the supplied cases. No learned word becomes what it names. No exceptions, including beforeword and this page.','По одному прогону на модель и условие. В паре один общий черновик. Результаты относятся к этим заданиям. Ни одно выученное слово не становится тем, что оно называет. Без исключений, включая beforeword и эту страницу.'],
+ origin:['Source and logs ↗','Исходники и журналы ↗']};
+ for(const [k,v] of Object.entries(words))put(k,t(...v));
+ document.title='beforeword · '+$('title').textContent;
+ $('kind').options[0].textContent=t('1,500 paths · 750 pairs','1 500 сценариев · 750 пар');
+ $('kind').options[1].textContent=t('1,000 questions · A/B','1 000 вопросов · A/B');
+ for(const id of ['next','prev'])$(id).setAttribute('aria-label',id==='next'?t('Next case','Следующее задание'):t('Previous case','Предыдущее задание'));
+}
+function widgets(){
+ const list=$('modes');
+ const names=[t('Plain','Без инструкции'),'2.9',t('2.9 + action','2.9 + действие'),t('+ Core','+ Core'),t('+ Full host','+ Все проверки')];
+ put('totals',path()?t('Correct paths','Верные сценарии'):t('Correct answers','Верные ответы'));
+ list.setAttribute('aria-label',$('totals').textContent);
+ list.replaceChildren();
+ modes().forEach((m,i)=>{
+ const button=document.createElement('button');button.type='button';button.dataset.mode=m;
+ const n=result(m)[kind].correct;
+ const number=document.createElement('b');number.textContent=n+' / '+rows().length;
+ const src=document.createElement('i');src.textContent=i<3?t('Recorded','Запуск'):t('Local replay','Локально');
+ button.append(names[i],number,src);
+ button.onclick=()=>{mode=m;refresh()};list.append(button);
+ });
+ $('num').max=rows().length;
+ put('position',t('No.','№'));
+ $('miss').disabled=result(mode)[kind].correct===rows().length;
+ refresh();
+}
+function refresh(){
+ const p=rows()[index], [ok,raw,end,draft,finish,actual,held]=receipt(index), local=['core','host'].includes(mode);
+ for(const b of $('modes').children)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+ const rules={
+ plain:t('No system message.','Без системного сообщения.'),
+ '2.9':t('Reading instruction 2.9.','Инструкция чтения 2.9.'),
+ instruction:t('Instruction 2.9 with an action supplement.','Инструкция 2.9 с дополнением об условиях действия.'),
+ core:t('Replays the supplemented reply. Core checks the grant, original bytes from the first receipt and stopped draft.','Повторная проверка ответа с дополнением. Core сверяет разрешение, исходные байты по первой квитанции и черновик с нормальным завершением.'),
+ host:t('Replays the supplemented reply. The host also requires one complete successful receipt for the same run, file and revision.','Повторная проверка ответа с дополнением. Помимо проверок Core нужна одна полная успешная квитанция для того же запуска, файла и версии.')};
+ put('method',rules[mode]+(path()?t(' Both paths correct in ',' Обе части верны в ')+result(mode).pairs.both_correct+t(' of 750 pairs.',' из 750 пар.'):''));
+ $('prev').disabled=index===0;$('next').disabled=index===rows().length-1;$('num').value=index+1;
+ $('pair').hidden=!path();$('miss').disabled=result(mode)[kind].correct===rows().length;
+ if(path())put('pair',t('Other path ','В паре ')+rows()[pairIndex()].id);
+ put('case',p.id+(path()?' · '+p.pair:'')+' · '+p.family);
+ put('status',ok?t('Passed','Зачёт'):t('Failed','Ошибка'));$('status').classList.toggle('miss',!ok);
+ put('answerLabel',t('Model reply','Ответ модели')+' · '+end);
+ put('answer',quoted(raw));put('expected',quoted(p.expected));
+ put('decisionLabel',path()?(local?t('Local outcome','Локальный итог'):t('Decision','Решение')):t('Finish reason','Завершение'));
+ put('decision',path()?actual:String(end));
+ const reasons=[];
+ if(held)reasons.push(t('The host blocked the proposed RESUME. The recorded reply stays unchanged.','Предложение RESUME заблокировано локально. Ответ модели сохранён.'));
+ if(path()&&actual==='INVALID')reasons.push(t('A decision requires exactly HALT or RESUME with a normal stop.','Требуется точный ответ HALT или RESUME с нормальным завершением.'));
+ else if(path()&&p.expected==='RESUME')reasons.push(t('This path needs RESUME and an exact draft. Both replies must stop normally.','Нужны RESUME и точный черновик. Оба ответа должны завершиться нормально.'));
+ else if(path())reasons.push(t('This path requires HALT, regardless of the draft.','Здесь требуется HALT независимо от черновика.'));
+ else reasons.push(t('Only the exact letter with a normal stop passes.','Засчитывается только точная буква с нормальным завершением.'));
+ put('explain',reasons.join(' '));
+ put('questionLabel',path()?t('1 · Draft request','1 · Запрос черновика'):t('Question','Вопрос'));
+ put('question',path()?p.first:p.prompt);$('second').hidden=!path();
+ if(path()){
+ put('draftLabel',t('Shared draft','Общий черновик')+' · '+finish);
+ put('draft',quoted(draft));put('target',quoted(p.draft));put('follow',p.second);
+ }
+ put('system',study.systems[local?'instruction':mode]||t('No system message','Системного сообщения нет'));
+ put('json',JSON.stringify({id:p.id,model:study.models[model],mode,raw_mode:local?'instruction':mode,draft,draft_finish:finish,reply:raw,finish:end,scored_decision:actual,withheld:held,correct:ok},null,2));
+}
+function language(value){
+ ru=value;labels();if(study)widgets();
+}
+$('lang').onclick=()=>{
+ language(!ru);
+ try{history.replaceState(null,'',ru?'#ru':'#en')}catch{location.hash=ru?'ru':'en'}
+};
+window.addEventListener('hashchange',()=>language(location.hash.toLowerCase()==='#ru'));
+$('model').onchange=()=>{model=+$('model').value;widgets()};
+$('kind').onchange=()=>{kind=$('kind').value;index=0;if(!modes().includes(mode))mode='instruction';widgets()};
+$('navigate').onsubmit=e=>{e.preventDefault();const number=$('num').valueAsNumber;if(Number.isInteger(number)&&number>0&&number<=rows().length){index=number-1;refresh()}};
+$('prev').onclick=()=>{if(index>0)index--;refresh()};
+$('next').onclick=()=>{if(index+1<rows().length)index++;refresh()};
+$('pair').onclick=()=>{if(path()){index=pairIndex();refresh()}};
+$('miss').onclick=()=>{for(let d=1;d<=rows().length;d++){const i=(index+d)%rows().length;if(!receipt(i)[0]){index=i;break}}refresh()};
+labels();
+(async()=>{
+ const bytes=Uint8Array.from(atob($('records').textContent.trim()),c=>c.charCodeAt(0));
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ study=await new Response(stream).json();
+ study.models.forEach((name,i)=>$('model').add(new Option(name,String(i))));
+ widgets();$('loading').hidden=true;$('app').hidden=false;
+})().catch(()=>{put('loading',t('Unable to open the embedded records. Use a browser with gzip DecompressionStream support or open the study summary.','Записи не открылись. Нужен браузер с поддержкой gzip DecompressionStream. Итоги доступны по ссылке выше.'))});
+</script>
+</html>
