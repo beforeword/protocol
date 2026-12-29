@@ -1,0 +1,51 @@
+#main.bwp #install29{container:connect / inline-size;--code:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--shade:color-mix(in srgb,var(--accent) 5%,var(--paper));font-family:var(--sans);text-align:start;max-width:100%;min-width:0}
+#main.bwp #install29 [hidden]{display:none!important}
+#main.bwp #install29 *{box-sizing:border-box}
+#main.bwp #install29 .pkg-tabs{display:flex;gap:min(1.4em,4cqi);border-bottom:1px solid var(--line);margin:1.25em 0 .75em;align-items:stretch}
+#main.bwp #install29 button{appearance:none;cursor:pointer;width:auto;min-width:0;min-height:46px;border:0;border-radius:0;box-shadow:none;background:transparent;margin:0;padding:0;color:var(--accent);font:570 17px/1.35 var(--sans);letter-spacing:0;text-align:start;text-transform:none}
+#main.bwp #install29 .pkg-tabs button{display:flex;align-items:center;gap:.46em;padding:.56em .12em .6em;font-size:clamp(15px,3.35cqi,19px);border-bottom:3px solid transparent;margin:0 0 -1px;color:var(--quiet)}
+#main.bwp #install29 .pkg-tabs button[aria-selected=true]{border-color:currentColor;color:var(--accent);font-weight:690}
+#main.bwp #install29 .pkg-tabs button:hover{color:var(--ink)}
+#main.bwp #install29 :is(button,a,summary,pre):focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+#main.bwp #install29 .pkg-tabs svg{width:1.1em;height:1.1em}
+#main.bwp #install29 [data-bw-pkg]{min-width:0;margin:0;padding:0;border:0}
+#main.bwp #install29 .pkg-kicker{color:var(--quiet);font:540 14px/1.55 var(--sans);margin:.7em 0 .28em}
+#main.bwp #install29 .pkg-task{font:600 clamp(19px,4.6cqi,24px)/1.28 var(--sans);letter-spacing:-.025em;color:var(--ink);margin:0}
+#main.bwp #install29 .pkg-intro{max-width:56ch;margin:.48em 0 0}
+#main.bwp #install29 .pkg-detail{font:430 clamp(16px,3.45cqi,18px)/1.5 var(--sans);margin:.45em 0 .95em;color:var(--ink);max-width:66ch}
+#main.bwp #install29 .pkg-commands{border:1px solid var(--line);border-radius:9px;background:var(--note);background:var(--shade);overflow:hidden}
+#main.bwp #install29 .pkg-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.25em;font:560 14px/1.45 var(--sans);padding:0 1.1em;border-bottom:1px solid var(--line)}
+#main.bwp #install29 .pkg-head a{display:inline-flex;align-items:center;gap:.25em;min-height:44px;text-decoration-thickness:1px}
+#main.bwp #install29 [data-bw-copy]{display:inline-flex;align-items:center;gap:.42em;font-size:15px;min-height:44px}
+#main.bwp #install29 [data-bw-copy] svg{width:18px;height:18px}
+#main.bwp #install29 [data-bw-copy]:hover{text-decoration:underline;text-underline-offset:.18em}
+#main.bwp #install29 pre{display:block;max-width:100%;padding:1.05em 1.1em;margin:0;border:0;border-radius:0;background:none;color:var(--ink);font:450 clamp(14px,2.58cqi,16px)/1.62 var(--code);font-variant-ligatures:none;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;hyphens:none;text-align:left;text-transform:none;letter-spacing:0;user-select:text;-webkit-user-select:text}
+#main.bwp #install29 .pkg-commands pre{tab-size:2}
+#main.bwp #install29 .pkg-commands pre span{display:inline-block;max-width:100%;vertical-align:top;overflow-wrap:anywhere;word-break:normal;font:inherit;letter-spacing:inherit}
+#main.bwp #install29 .pkg-commands pre:focus-visible{outline-offset:-3px}
+#main.bwp #install29 [role=status]{font:550 15px/1.45 var(--sans);color:var(--accent);padding:0 1em .8em;margin:0}
+#main.bwp #install29 [role=status]:empty{padding:0}
+#main.bwp #install29 details{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;box-shadow:none;padding:0;margin:0}
+#main.bwp #install29 summary{list-style:none;display:flex;min-height:48px;align-items:center;justify-content:space-between;gap:1em;font:570 clamp(16px,3.35cqi,18px)/1.42 var(--sans);letter-spacing:0;text-transform:none;padding:.74em 0;color:var(--accent);text-align:left;cursor:pointer}
+#main.bwp #install29 summary::-webkit-details-marker{display:none}
+#main.bwp #install29 summary::after{content:"+";position:static;inset:auto;transform:none;font:450 22px/1 var(--sans);color:currentColor;padding:0;margin:0}
+#main.bwp #install29 details[open]>summary::after{content:"−"}
+#main.bwp #install29 details>pre{padding:.7em .95em;background:var(--note);margin:0 0 1em;font-size:14px}
+#main.bwp #install29 details p{font:420 17px/1.5 var(--sans);margin:.1em 0 .9em}
+#main.bwp #install29 .pkg-foot{display:flex;gap:.3em 1.1em;flex-wrap:wrap;align-items:center;margin:1em 0 .3em;font:550 16px/1.45 var(--sans)}
+#main.bwp #install29 .pkg-foot a{display:inline-flex;align-items:center;min-height:44px}
+#main.bwp #install29 .pkg-foot a:first-child{color:var(--paper);background:var(--accent);padding:.68em 1.06em;border-radius:7px;text-decoration:none}
+#main.bwp #install29 .pkg-foot a:first-child:hover{text-decoration:underline}
+@container connect (max-width:26rem){
+#main.bwp #install29 .pkg-tabs{gap:0;justify-content:space-between}
+#main.bwp #install29 .pkg-tabs svg{display:none}
+#main.bwp #install29 .pkg-tabs button{min-width:44px;justify-content:center;padding-inline:.3em}
+#main.bwp #install29 .pkg-head{padding-inline:.72em;font-size:13px}
+#main.bwp #install29 [data-bw-copy]{font-size:14px}
+#main.bwp #install29 pre{padding:.84em .76em}
+#main.bwp #install29 .pkg-foot a:first-child{width:100%;justify-content:center}
+}
+@container connect (max-width:18rem){
+#main.bwp #install29 [data-bw-copy] svg{display:none}
+#main.bwp #install29 .pkg-tabs button{font-size:14px;padding-inline:.13em}
+}

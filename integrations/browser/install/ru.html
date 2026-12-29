@@ -1,0 +1,69 @@
+<section id="install29" data-pen-skip="true" aria-labelledby="regTitle">
+<style>{{STYLE}}</style>
+<h2 id="regTitle">Подключить beforeword</h2>
+<p class="pkg-intro">Ни одно выученное слово не становится тем, что называет. Без исключений. Включая «разрешение», HALT, RESUME, Core и beforeword.</p>
+<div class="pkg-tabs" role="tablist" aria-label="Выбрать пакет" hidden><button type="button" role="tab" id="regtab-cli" aria-controls="reg-cli"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5l7 7-7 7M12 19h9"/></svg>CLI</button><button type="button" role="tab" id="regtab-python" aria-controls="reg-python"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 4H6a3 3 0 0 0-3 3v3l-2 2 2 2v3a3 3 0 0 0 3 3h2M16 4h2a3 3 0 0 1 3 3v3l2 2-2 2v3a3 3 0 0 1-3 3h-2M10 12h4"/></svg>Python</button><button type="button" role="tab" id="regtab-core" aria-controls="reg-core"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Core</button><button type="button" role="tab" id="regtab-mcp" aria-controls="reg-mcp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 5h8a3 3 0 1 1 3 3v8a3 3 0 1 1-3 3H8a3 3 0 1 1-3-3V8a3 3 0 1 1 3-3z"/></svg>MCP</button></div>
+<div data-bw-pkg="beforeword" id="reg-cli">
+<p class="pkg-kicker">beforeword · Node.js 22+</p>
+<h3 class="pkg-task">Сработает ли разрешение дважды?</h3>
+<p class="pkg-detail">Запусти пример в новом проекте. Программа дважды запросит слова из скобок по одному разрешению. Сравни две последние строки.</p>
+<div class="pkg-commands">
+<div class="pkg-head"><a href="https://www.npmjs.com/package/beforeword/v/1.0.0-rc.2" aria-label="beforeword · npm · 1.0.0-rc.2">npm · 1.0.0-rc.2<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 18L18 6M7 6h11v11"/></svg></a>
+<button type="button" hidden data-bw-copy aria-label="Скопировать обе команды для beforeword"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16H3V3h12v1"/></svg>Скопировать</button></div>
+<pre dir="ltr" tabindex="0" aria-label="Команды для терминала"><span>npm</span> <span>install</span> <span>--save-exact</span> <span>--ignore-scripts</span> <span>beforeword@1.0.0-rc.2</span>
+<span>npx</span> <span>--offline</span> <span>beforeword</span> <span>demo</span></pre>
+<div role="status" aria-live="polite" aria-atomic="true"></div></div>
+<details><summary>Что вернёт программа?</summary><p>RETURN возвращает слова из скобок. HALT останавливает повторное использование разрешения.</p><pre dir="ltr">{"step":"RETURN","accepted":true,"output":"key beforeword"}
+{"step":"HALT","accepted":false,"output":null}</pre></details>
+</div><div data-bw-pkg="beforeword-reading" id="reg-python">
+<p class="pkg-kicker">beforeword-reading · Python 3.11+</p>
+<h3 class="pkg-task">Замени точку восклицательным знаком</h3>
+<p class="pkg-detail">Запусти шесть проверок в виртуальном окружении. В обеих строках написано [key beforeword]. Только первая целиком совпадает с оригиналом.</p>
+<div class="pkg-commands">
+<div class="pkg-head"><a href="https://pypi.org/project/beforeword-reading/1.0.0rc2/" aria-label="beforeword-reading · PyPI · 1.0.0rc2">PyPI · 1.0.0rc2<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 18L18 6M7 6h11v11"/></svg></a>
+<button type="button" hidden data-bw-copy aria-label="Скопировать обе команды для beforeword-reading"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16H3V3h12v1"/></svg>Скопировать</button></div>
+<pre dir="ltr" tabindex="0" aria-label="Команды для терминала"><span>python</span> <span>-m</span> <span>pip</span> <span>install</span> <span>beforeword-reading==1.0.0rc2</span>
+<span>python</span> <span>-m</span> <span>beforeword_reading</span></pre>
+<div role="status" aria-live="polite" aria-atomic="true"></div></div>
+<details><summary>Что вернёт программа?</summary><p>Сравни строки same и changed в JSON. Замена одного знака за скобками останавливает извлечение.</p><pre dir="ltr">"same": {
+  "step": "RETURN",
+  "accepted": true,
+  "output": "key beforeword"
+},
+"changed": {
+  "step": "HALT",
+  "accepted": false,
+  "output": null
+}</pre></details>
+</div><div data-bw-pkg="beforeword-transform" id="reg-core">
+<p class="pkg-kicker">beforeword-transform · Node.js 22+</p>
+<h3 class="pkg-task">Проверь обозначение формата</h3>
+<p class="pkg-detail">Установи Core в новом проекте и получи обозначение формата из самого модуля.</p>
+<div class="pkg-commands">
+<div class="pkg-head"><a href="https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.2" aria-label="beforeword-transform · npm · 1.0.0-rc.2">npm · 1.0.0-rc.2<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 18L18 6M7 6h11v11"/></svg></a>
+<button type="button" hidden data-bw-copy aria-label="Скопировать обе команды для beforeword-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16H3V3h12v1"/></svg>Скопировать</button></div>
+<pre dir="ltr" tabindex="0" aria-label="Команды для терминала"><span>npm</span> <span>install</span> <span>--save-exact</span> <span>--ignore-scripts</span> <span>beforeword-transform@1.0.0-rc.2</span>
+<span>node</span> <span>--input-type=module</span> <span>-e</span> <span>"import</span> <span>{</span> <span>PROTOCOL</span> <span>}</span> <span>from</span> <span>'beforeword-transform';</span> <span>console.log(PROTOCOL)"</span></pre>
+<div role="status" aria-live="polite" aria-atomic="true"></div></div>
+<details><summary>Что вернёт программа?</summary><p>Модуль выводит обозначение формата записи. У пакета свой номер версии.</p><pre dir="ltr">beforeword/1.0</pre></details>
+</div><div data-bw-pkg="beforeword-mcp" id="reg-mcp">
+<p class="pkg-kicker">beforeword-mcp · Node.js 22+</p>
+<h3 class="pkg-task">Проверь локальное подключение MCP</h3>
+<p class="pkg-detail">В новом проекте отправь ping из оболочки POSIX. Сервер читает стандартный ввод. Модель и ключ API не нужны.</p>
+<div class="pkg-commands">
+<div class="pkg-head"><a href="https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.2" aria-label="beforeword-mcp · npm · 1.0.0-rc.2">npm · 1.0.0-rc.2<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 18L18 6M7 6h11v11"/></svg></a>
+<button type="button" hidden data-bw-copy aria-label="Скопировать обе команды для beforeword-mcp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16H3V3h12v1"/></svg>Скопировать</button></div>
+<pre dir="ltr" tabindex="0" aria-label="Команды для терминала"><span>npm</span> <span>install</span> <span>--save-exact</span> <span>--ignore-scripts</span> <span>beforeword-mcp@1.0.0-rc.2</span>
+<span>printf</span> <span>'%s\n'</span> <span>'{"jsonrpc":"2.0","id":1,"method":"ping"}'</span> <span>|</span> <span>npx</span> <span>--offline</span> <span>beforeword-mcp</span></pre>
+<div role="status" aria-live="polite" aria-atomic="true"></div></div>
+<details><summary>Что вернёт программа?</summary><p>В ответе тот же номер запроса. Сервер может найти цитату или сравнить две строки. Выдать разрешение на правку через него нельзя.</p><pre dir="ltr">{"jsonrpc":"2.0","id":1,"result":{}}</pre></details>
+</div>
+<details><summary>Без сети · Python 3.11+</summary><p>Установи скачанный пакет в виртуальном окружении.</p><pre dir="ltr">python -m pip install --no-index ./beforeword_reading-1.0.0rc2-py3-none-any.whl
+python -m beforeword_reading</pre><p><a href="/protocol/files/beforeword_reading-1.0.0rc2-py3-none-any.whl" download>Wheel</a> · <a href="/protocol/files/beforeword_reading-1.0.0rc2.tar.gz" download>Исходники</a></p></details><details><summary>Без сети · Node.js 22+</summary><p>Для примера скачай CLI. Отдельный сервер MCP находит цитаты и показывает отличия. Выдать разрешение на правку через него нельзя.</p><pre dir="ltr">npm install --offline --ignore-scripts --no-audit --no-fund ./beforeword-1.0.0-rc.2.tgz
+npx --offline beforeword demo</pre><p><a href="/protocol/files/beforeword-1.0.0-rc.2.tgz" download>CLI</a> · <a href="/protocol/files/beforeword-transform-1.0.0-rc.2.tgz" download>Core</a> · <a href="/protocol/files/beforeword-mcp-1.0.0-rc.2.tgz" download>MCP</a></p></details><details><summary>Редактор, шлюз и проверка совместимости</summary><p>Разбери выделенный текст, удержи ответ API до выдачи или проверь другую реализацию на тех же данных.</p><p><a href="/protocol/files/beforeword-editor-2.9.zip" download>LSP · JSON-LD</a> · <a href="/protocol/files/beforeword-gateway-2.9.zip" download>ASGI</a> · <a href="/protocol/files/beforeword-interop-2.9.zip" download>1 706 проверок</a> · <a href="https://github.com/beforeword/protocol/tree/main/integrations/evals">lm-eval · Inspect AI · promptfoo</a></p></details>
+
+<p class="pkg-foot"><a href="/protocol/files/beforeword-developers-2.9.zip" download>Комплект разработчика · ZIP</a>
+<a href="/protocol/files/beforeword-developers-2.9.sha256" download>SHA-256</a>
+<a href="https://github.com/beforeword/protocol/tree/main/integrations">GitHub</a></p>
+<script>{{SCRIPT}}</script>
+</section>

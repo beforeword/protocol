@@ -8,6 +8,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+**Try one permission twice** · Node.js 22+
+
+~~~sh
+npx --yes --ignore-scripts beforeword@1.0.0-rc.2 demo
+~~~
+
+In the last two lines, RETURN gives `key beforeword` and HALT stops the repeated request. [Python · CLI · Core · MCP](https://beforeword.xyz/protocol/#install29)
+
 ## **3.0.0-rc.4** · Reading instruction 2.9
 
 **Copy two words.**

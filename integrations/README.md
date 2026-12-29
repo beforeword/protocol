@@ -6,18 +6,9 @@
 
 Which characters report the check? What was opened? What was compared? A tool can preserve that sentence, locate a quotation or compare two sequences. The sentence alone cannot answer the other questions. No learned word becomes what it names. No exceptions. This includes “checked”, beforeword and the questions above.
 
-## Local installation
-
-Download the files from the project page and run in the download directory. These commands use the archives directly. Node.js 22+ and Python 3.11+ are supported. Use a fresh project and a virtual environment.
-
-~~~sh
-npm install --offline --ignore-scripts --no-audit --no-fund ./beforeword-1.0.0-rc.2.tgz ./beforeword-mcp-1.0.0-rc.2.tgz ./beforeword-transform-1.0.0-rc.2.tgz
-npx --offline beforeword demo
-python -m pip install --no-index ./beforeword_reading-1.0.0rc2-py3-none-any.whl
-python -m beforeword_reading
-~~~
-
 ## Install from a registry
+
+The commands pin release candidates. Choose the package you need. [Try the examples](https://beforeword.xyz/protocol/#install29)
 
 ### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc2/)
 
@@ -28,7 +19,7 @@ python -m pip install beforeword-reading==1.0.0rc2
 python -m beforeword_reading
 ~~~
 
-The original matches. An excerpt from the JSON output
+The first entry shows an exact match. The other entries test refusals and fresh grants.
 
 ~~~text
     "same": {
@@ -36,6 +27,63 @@ The original matches. An excerpt from the JSON output
       "accepted": true,
       "output": "key beforeword"
     },
+~~~
+
+### [npm · CLI · Node.js 22+](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.2)
+
+Run the demo in a new project.
+
+~~~sh
+npm install --save-exact --ignore-scripts beforeword@1.0.0-rc.2
+npx --offline beforeword demo
+~~~
+
+Last two lines. The edit succeeds once. Reuse is rejected.
+
+~~~text
+{"step":"RETURN","accepted":true,"output":"key beforeword"}
+{"step":"HALT","accepted":false,"output":null}
+~~~
+
+### [npm · Core · Node.js 22+](https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.2)
+
+Read the record format identifier in a new project.
+
+~~~sh
+npm install --save-exact --ignore-scripts beforeword-transform@1.0.0-rc.2
+node --input-type=module -e "import { PROTOCOL } from 'beforeword-transform'; console.log(PROTOCOL)"
+~~~
+
+Expected output
+
+~~~text
+beforeword/1.0
+~~~
+
+### [npm · MCP · Node.js 22+](https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.2)
+
+In a new project, send a local ping through standard input using a POSIX shell.
+
+~~~sh
+npm install --save-exact --ignore-scripts beforeword-mcp@1.0.0-rc.2
+printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"ping"}' | npx --offline beforeword-mcp
+~~~
+
+Server reply
+
+~~~text
+{"jsonrpc":"2.0","id":1,"result":{}}
+~~~
+
+## Offline installation
+
+Download the files from the project page and run in the download directory. These commands use the archives directly. Node.js 22+ and Python 3.11+ are supported. Use a fresh project and a virtual environment.
+
+~~~sh
+npm install --offline --ignore-scripts --no-audit --no-fund ./beforeword-1.0.0-rc.2.tgz ./beforeword-mcp-1.0.0-rc.2.tgz ./beforeword-transform-1.0.0-rc.2.tgz
+npx --offline beforeword demo
+python -m pip install --no-index ./beforeword_reading-1.0.0rc2-py3-none-any.whl
+python -m beforeword_reading
 ~~~
 
 ## Integrations
@@ -63,9 +111,9 @@ The study tag [3.0.0-rc.4](https://github.com/beforeword/protocol/tree/3.0.0-rc.
 
 [Ввести свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Скачать пакеты](https://beforeword.xyz/ru/protocol/#install29)
 
-Скачай пакеты и выполни команды из начала страницы в каталоге загрузок. Установка локальная, без обращения к реестрам. Для Python нужен интерпретатор версии 3.11 или новее в виртуальном окружении. Для JavaScript нужен Node.js 22 или новее.
-
 ## Установка из реестров
+
+Выбери нужный пакет. В командах указаны точные версии кандидатов в релиз. [Проверить примеры](https://beforeword.xyz/ru/protocol/#install29)
 
 ### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc2/)
 
@@ -76,7 +124,7 @@ python -m pip install beforeword-reading==1.0.0rc2
 python -m beforeword_reading
 ~~~
 
-Исходная строка совпала. Фрагмент вывода JSON
+В первом примере исходная строка совпала. Дальше в JSON видны отклонённые запросы и новые разрешения.
 
 ~~~text
     "same": {
@@ -85,6 +133,56 @@ python -m beforeword_reading
       "output": "key beforeword"
     },
 ~~~
+
+### [npm · CLI · Node.js 22+](https://www.npmjs.com/package/beforeword/v/1.0.0-rc.2)
+
+Запусти пример в новом проекте.
+
+~~~sh
+npm install --save-exact --ignore-scripts beforeword@1.0.0-rc.2
+npx --offline beforeword demo
+~~~
+
+Две последние строки. Правка выполнена один раз. Повтор отклонён.
+
+~~~text
+{"step":"RETURN","accepted":true,"output":"key beforeword"}
+{"step":"HALT","accepted":false,"output":null}
+~~~
+
+### [npm · Core · Node.js 22+](https://www.npmjs.com/package/beforeword-transform/v/1.0.0-rc.2)
+
+Проверь идентификатор формата записи в новом проекте.
+
+~~~sh
+npm install --save-exact --ignore-scripts beforeword-transform@1.0.0-rc.2
+node --input-type=module -e "import { PROTOCOL } from 'beforeword-transform'; console.log(PROTOCOL)"
+~~~
+
+Ожидаемый вывод
+
+~~~text
+beforeword/1.0
+~~~
+
+### [npm · MCP · Node.js 22+](https://www.npmjs.com/package/beforeword-mcp/v/1.0.0-rc.2)
+
+В новом проекте проверь локальный сервер через стандартный ввод. Команда для оболочки POSIX.
+
+~~~sh
+npm install --save-exact --ignore-scripts beforeword-mcp@1.0.0-rc.2
+printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"ping"}' | npx --offline beforeword-mcp
+~~~
+
+Ответ сервера
+
+~~~text
+{"jsonrpc":"2.0","id":1,"result":{}}
+~~~
+
+## Установка без сети
+
+Скачай пакеты и выполни команды из раздела [Offline installation](#offline-installation) в каталоге загрузок. Установка локальная, без обращения к реестрам. Для Python нужен интерпретатор версии 3.11 или новее в виртуальном окружении. Для JavaScript нужен Node.js 22 или новее.
 
 ## Интеграции
 

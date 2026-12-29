@@ -8,6 +8,14 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+**Проверить одно разрешение дважды** · Node.js 22+
+
+~~~sh
+npx --yes --ignore-scripts beforeword@1.0.0-rc.2 demo
+~~~
+
+В последних двух строках RETURN выдаёт `key beforeword`, а HALT останавливает повторный запрос. [Python · CLI · Core · MCP](https://beforeword.xyz/ru/protocol/#install29)
+
 ## **3.0.0-rc.4** · Инструкция чтения 2.9
 
 **Скопируй два слова.**
