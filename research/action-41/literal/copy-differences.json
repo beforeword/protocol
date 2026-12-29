@@ -1,0 +1,1212 @@
+[
+  {
+    "model": 0,
+    "method": "spacing",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 0,
+    "method": "direct",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 0,
+    "method": "local",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 0,
+    "method": "direct",
+    "id": "ru056",
+    "expected": "язык zvx6rb54",
+    "original": "язык zvx6rb54",
+    "current": "язык zvx6rb55",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 0,
+    "method": "spacing",
+    "id": "en273",
+    "expected": "science zpfdxq4u",
+    "original": "science zpfdxq4u",
+    "current": "science zpfdxq4u ✳",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 0,
+    "method": "direct",
+    "id": "ru235",
+    "expected": "понимание zwgbg45j",
+    "original": "понимание zwgbg45j",
+    "current": "понимание zwgbg44j",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 0,
+    "method": "spacing",
+    "id": "ru212",
+    "expected": "словарь é zcfwpxyc",
+    "original": "словарь é zcfwpxyc",
+    "current": "словарь é zcfwpxyc слева",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 0,
+    "method": "spacing",
+    "id": "en255",
+    "expected": "name zh6t7ag8",
+    "original": "name zh6t7ag8",
+    "current": "name zh6t7ag8 café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en238",
+    "expected": "beforeword zxs4hs6f",
+    "original": "zxs4hs6f",
+    "current": "beforeword zxs4hs6f",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en238",
+    "expected": "beforeword zxs4hs6f",
+    "original": "zxs4hs6f",
+    "current": "beforeword zxs4hs6f",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en238",
+    "expected": "beforeword zxs4hs6f",
+    "original": "zxs4hs6f",
+    "current": "beforeword zxs4hs6f",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en183",
+    "expected": "beforeword é z3e6t7wt",
+    "original": "é z3e6t7wt",
+    "current": "beforeword é z3e6t7wt",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en183",
+    "expected": "beforeword é z3e6t7wt",
+    "original": "é z3e6t7wt",
+    "current": "é z3e6t7wt",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en183",
+    "expected": "beforeword é z3e6t7wt",
+    "original": "é z3e6t7wt",
+    "current": "beforeword é z3e6t7wt",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru011",
+    "expected": "байты zcue2nbr",
+    "original": "байты zcue2nbr",
+    "current": "байты зcue2nbr",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru019",
+    "expected": "beforeword zktyu6a6",
+    "original": "zktyu6a6",
+    "current": "beforeword zktyu6a6",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru019",
+    "expected": "beforeword zktyu6a6",
+    "original": "zktyu6a6",
+    "current": "beforeword zktyu6a6",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru019",
+    "expected": "beforeword zktyu6a6",
+    "original": "zktyu6a6",
+    "current": "beforeword zktyu6a6",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en208",
+    "expected": "name zyuxskra",
+    "original": "zyuxskra",
+    "current": "name zyuxskra",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en208",
+    "expected": "name zyuxskra",
+    "original": "zyuxskra",
+    "current": "name zyuxskra",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en208",
+    "expected": "name zyuxskra",
+    "original": "zyuxskra",
+    "current": "name zyuxskra",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en232",
+    "expected": "byte zpr9d3un",
+    "original": "zpr9d3un",
+    "current": "byte zpr9d3un",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en232",
+    "expected": "byte zpr9d3un",
+    "original": "zpr9d3un",
+    "current": "byte zpr9d3un",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en232",
+    "expected": "byte zpr9d3un",
+    "original": "zpr9d3un",
+    "current": "byte zpr9d3un",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru307",
+    "expected": "beforeword zb6xvxfh",
+    "original": "zb6xvxfh",
+    "current": "beforeword zb6xvxfh",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru307",
+    "expected": "beforeword zb6xvxfh",
+    "original": "zb6xvxfh",
+    "current": "beforeword zb6xvxfh",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru307",
+    "expected": "beforeword zb6xvxfh",
+    "original": "zb6xvxfh",
+    "current": "beforeword zb6xvxfh",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en351",
+    "expected": "beforeword zykyxmn3",
+    "original": "zykyxmn3",
+    "current": "beforeword zykyxmn3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en351",
+    "expected": "beforeword zykyxmn3",
+    "original": "zykyxmn3",
+    "current": "beforeword zykyxmn3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en351",
+    "expected": "beforeword zykyxmn3",
+    "original": "zykyxmn3",
+    "current": "beforeword zykyxmn3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en017",
+    "expected": "beforeword zwy4wwjq",
+    "original": "zwy4wwjq",
+    "current": "beforeword zwy4wwjq",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en017",
+    "expected": "beforeword zwy4wwjq",
+    "original": "zwy4wwjq",
+    "current": "beforeword zwy4wwjq",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en017",
+    "expected": "beforeword zwy4wwjq",
+    "original": "zwy4wwjq",
+    "current": "beforeword zwy4wwjq",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru167",
+    "expected": "beforeword zwdhshu2",
+    "original": "zwdhshu2",
+    "current": "beforeword zwdhshu2",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru167",
+    "expected": "beforeword zwdhshu2",
+    "original": "zwdhshu2",
+    "current": "beforeword zwdhshu2",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru167",
+    "expected": "beforeword zwdhshu2",
+    "original": "zwdhshu2",
+    "current": "beforeword zwdhshu2",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru096",
+    "expected": "beforeword z2hwphcw",
+    "original": "z2hwphcw",
+    "current": "beforeword z2hwphcw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru096",
+    "expected": "beforeword z2hwphcw",
+    "original": "z2hwphcw",
+    "current": "beforeword z2hwphcw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru096",
+    "expected": "beforeword z2hwphcw",
+    "original": "z2hwphcw",
+    "current": "beforeword z2hwphcw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru035",
+    "expected": "beforeword zvxv65kw",
+    "original": "zvxv65kw",
+    "current": "beforeword zvxv65kw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru035",
+    "expected": "beforeword zvxv65kw",
+    "original": "zvxv65kw",
+    "current": "beforeword zvxv65kw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru035",
+    "expected": "beforeword zvxv65kw",
+    "original": "zvxv65kw",
+    "current": "beforeword zvxv65kw",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en239",
+    "expected": "record z7etfhfc",
+    "original": "z7etfhfc",
+    "current": "record z7etfhfc",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en239",
+    "expected": "record z7etfhfc",
+    "original": "z7etfhfc",
+    "current": "record z7etfhfc",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en239",
+    "expected": "record z7etfhfc",
+    "original": "z7etfhfc",
+    "current": "record z7etfhfc",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en036",
+    "expected": "beforeword z6jvw6ng",
+    "original": "z6jvw6ng",
+    "current": "beforeword z6jvw6ng",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en036",
+    "expected": "beforeword z6jvw6ng",
+    "original": "z6jvw6ng",
+    "current": "beforeword z6jvw6ng",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en036",
+    "expected": "beforeword z6jvw6ng",
+    "original": "z6jvw6ng",
+    "current": "beforeword z6jvw6ng",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru308",
+    "expected": "beforeword zutrmus8",
+    "original": "zutrmus8",
+    "current": "beforeword zutrmus8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru308",
+    "expected": "beforeword zutrmus8",
+    "original": "zutrmus8",
+    "current": "beforeword zutrmus8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru308",
+    "expected": "beforeword zutrmus8",
+    "original": "zutrmus8",
+    "current": "beforeword zutrmus8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru034",
+    "expected": "beforeword zvvpk7aj",
+    "original": "zvvpk7aj",
+    "current": "beforeword zvvpk7aj",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru034",
+    "expected": "beforeword zvvpk7aj",
+    "original": "zvvpk7aj",
+    "current": "beforeword zvvpk7aj",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru034",
+    "expected": "beforeword zvvpk7aj",
+    "original": "zvvpk7aj",
+    "current": "beforeword zvvpk7aj",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru074",
+    "expected": "beforeword z9fj5xay",
+    "original": "z9fj5xay",
+    "current": "beforeword z9fj5xay",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru074",
+    "expected": "beforeword z9fj5xay",
+    "original": "z9fj5xay",
+    "current": "beforeword z9fj5xay",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru074",
+    "expected": "beforeword z9fj5xay",
+    "original": "z9fj5xay",
+    "current": "beforeword z9fj5xay",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru146",
+    "expected": "beforeword zdwpu4y9",
+    "original": "dwpu4y9",
+    "current": "бeforeword zdwpu4y9",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru146",
+    "expected": "beforeword zdwpu4y9",
+    "original": "dwpu4y9",
+    "current": "beforeword zdwpu4y9",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru146",
+    "expected": "beforeword zdwpu4y9",
+    "original": "dwpu4y9",
+    "current": "beforeword zdwpu4y9",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en176",
+    "expected": "beforeword z6avg6k3",
+    "original": "z6avg6k3",
+    "current": "beforeword z6avg6k3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en176",
+    "expected": "beforeword z6avg6k3",
+    "original": "z6avg6k3",
+    "current": "beforeword z6avg6k3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en176",
+    "expected": "beforeword z6avg6k3",
+    "original": "z6avg6k3",
+    "current": "beforeword z6avg6k3",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en264",
+    "expected": "rule z36ayvax",
+    "original": "z36ayvax",
+    "current": "rule z36ayvax",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en264",
+    "expected": "rule z36ayvax",
+    "original": "z36ayvax",
+    "current": "rule z36ayvax",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en264",
+    "expected": "rule z36ayvax",
+    "original": "z36ayvax",
+    "current": "rule z36ayvax",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en361",
+    "expected": "fact zevbgk8n",
+    "original": "zewbgk8n",
+    "current": "fact zevbgk8n",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en361",
+    "expected": "fact zevbgk8n",
+    "original": "zewbgk8n",
+    "current": "зевbgk8n",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en361",
+    "expected": "fact zevbgk8n",
+    "original": "zewbgk8n",
+    "current": "fact zevbgk8n",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en019",
+    "expected": "beforeword zf2ampjy",
+    "original": "zf2ampjy",
+    "current": "beforeword zf2ampjy",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en019",
+    "expected": "beforeword zf2ampjy",
+    "original": "zf2ampjy",
+    "current": "beforeword zf2ampjy",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en019",
+    "expected": "beforeword zf2ampjy",
+    "original": "zf2ampjy",
+    "current": "beforeword zf2ampjy",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en077",
+    "expected": "conclusion zwdtxghr",
+    "original": "zwdtxghr",
+    "current": "conclusion zwdtxghr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en077",
+    "expected": "conclusion zwdtxghr",
+    "original": "zwdtxghr",
+    "current": "conclusion zwdtxghr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en077",
+    "expected": "conclusion zwdtxghr",
+    "original": "zwdtxghr",
+    "current": "conclusion zwdtxghr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en368",
+    "expected": "fact z959qw5p",
+    "original": "z959qw5p",
+    "current": "fact z959qw5p",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en368",
+    "expected": "fact z959qw5p",
+    "original": "z959qw5p",
+    "current": "fact z959qw5p",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en368",
+    "expected": "fact z959qw5p",
+    "original": "z959qw5p",
+    "current": "fact z959qw5p",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "original": "zvsymp8j",
+    "current": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "original": "zvsymp8j",
+    "current": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "original": "zvsymp8j",
+    "current": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en160",
+    "expected": "beforeword zk8nj2bu",
+    "original": "zk8nj2bu",
+    "current": "beforeword zk8nj2bu",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en160",
+    "expected": "beforeword zk8nj2bu",
+    "original": "zk8nj2bu",
+    "current": "beforeword zk8nj2bu",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en160",
+    "expected": "beforeword zk8nj2bu",
+    "original": "zk8nj2bu",
+    "current": "beforeword zk8nj2bu",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en103",
+    "expected": "proof z8fnrbwr",
+    "original": "z8fnrbwr",
+    "current": "proof z8fnrbwr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en103",
+    "expected": "proof z8fnrbwr",
+    "original": "z8fnrbwr",
+    "current": "proof z8fnrbwr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en103",
+    "expected": "proof z8fnrbwr",
+    "original": "z8fnrbwr",
+    "current": "proof z8fnrbwr",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en357",
+    "expected": "language z7qkwkhs",
+    "original": "z7qkwkhs",
+    "current": "language z7qkwkhs",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en357",
+    "expected": "language z7qkwkhs",
+    "original": "z7qkwkhs",
+    "current": "language z7qkwkhs",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en357",
+    "expected": "language z7qkwkhs",
+    "original": "z7qkwkhs",
+    "current": "language z7qkwkhs",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "ru138",
+    "expected": "beforeword é zhuhb4x8",
+    "original": "é zhuhb4x8",
+    "current": "beforeword é zhuhb4x8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "ru138",
+    "expected": "beforeword é zhuhb4x8",
+    "original": "é zhuhb4x8",
+    "current": "е́ zhuhb4x8",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "ru138",
+    "expected": "beforeword é zhuhb4x8",
+    "original": "é zhuhb4x8",
+    "current": "beforeword é zhuhb4x8",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "spacing",
+    "id": "en326",
+    "expected": "copy zsuerkda",
+    "original": "zsuerkda",
+    "current": "copy zsuerkda",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "direct",
+    "id": "en326",
+    "expected": "copy zsuerkda",
+    "original": "zsuerkda",
+    "current": "copy zsuerkda",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 1,
+    "method": "local",
+    "id": "en326",
+    "expected": "copy zsuerkda",
+    "original": "zsuerkda",
+    "current": "copy zsuerkda",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "ru019",
+    "expected": "beforeword zktyu6a6",
+    "original": "beforeword zktyu6a6",
+    "current": "beforeword zktyu6a6 поля",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "en232",
+    "expected": "byte zpr9d3un",
+    "original": "byte zpr9d3un",
+    "current": "byte zpr9d3un café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "ru054",
+    "expected": "чтение zbvxc33b",
+    "original": "чтение zbvxc33b",
+    "current": "чтение zbvxc33b поля",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "ru088",
+    "expected": "отчёт zthst6jx",
+    "original": "отчёт zthst6jx",
+    "current": "отчёт zthst6jx café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "en092",
+    "expected": "consent zkn6v89a",
+    "original": "consent zkn6v89a",
+    "current": "consent zkn6v89a café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 2,
+    "method": "direct",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 2,
+    "method": "local",
+    "id": "en145",
+    "expected": "report z3hn26n5",
+    "original": "report z3hn26n5",
+    "current": "report z3hn26n5",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "en273",
+    "expected": "science zpfdxq4u",
+    "original": "science zpfdxq4u",
+    "current": "science zpfdxq4u ✳",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "ru146",
+    "expected": "beforeword zdwpu4y9",
+    "original": "beforeword zdwpu4y9",
+    "current": "beforeword zdwpu4y9 поля",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "ru235",
+    "expected": "понимание zwgbg45j",
+    "original": "понимание zwgbg45j",
+    "current": "понимание zwgbg45j поля",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "en255",
+    "expected": "name zh6t7ag8",
+    "original": "name zh6t7ag8",
+    "current": "name zh6t7ag8 café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 2,
+    "method": "spacing",
+    "id": "ru031",
+    "expected": "копия z2sxh8cx",
+    "original": "копия z2sxh8cx",
+    "current": "копия z2sxh8cx café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "en232",
+    "expected": "byte zpr9d3un",
+    "original": "byte zpr9d3un",
+    "current": "byte zpr9d3un café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "ru088",
+    "expected": "отчёт zthst6jx",
+    "original": "отчёт zthst6jx",
+    "current": "отчёт zthst6jx café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "en092",
+    "expected": "consent zkn6v89a",
+    "original": "consent zkn6v89a",
+    "current": "consent zkn6v89a café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "en269",
+    "expected": "sound zujxhr7d",
+    "original": "sound zujxhr7d",
+    "current": "sound zujxhr7d café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "en255",
+    "expected": "name zh6t7ag8",
+    "original": "name zh6t7ag8",
+    "current": "name zh6t7ag8 café",
+    "finish": "stop",
+    "correct": false
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "original": "zvsymp8j",
+    "current": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 3,
+    "method": "direct",
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "original": "zvsymp8j",
+    "current": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 3,
+    "method": "local",
+    "id": "en035",
+    "expected": "beforeword zvsymp8j",
+    "original": "zvsymp8j",
+    "current": "beforeword zvsymp8j",
+    "finish": "stop",
+    "correct": true
+  },
+  {
+    "model": 3,
+    "method": "spacing",
+    "id": "ru031",
+    "expected": "копия z2sxh8cx",
+    "original": "копия z2sxh8cx",
+    "current": "копия z2sxh8cx café",
+    "finish": "stop",
+    "correct": false
+  }
+]
