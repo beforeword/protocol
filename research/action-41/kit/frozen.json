@@ -1,0 +1,19 @@
+{
+  "integrations/wasm/beforeword.wasm": "cbee3a8492f9ff14d5589c6f39bc6b0a7ec562c5504f0767c251f69d222e9d2f",
+  "research/action-41/operations/en.txt": "2e1b8eab57ca3809c9ef4eaa5217ee65cf0c13287c8d16fac1e7025598898eca",
+  "research/action-41/operations/examples.json": "2a9c44c6f48878af177080bab76396eef97147cafe1577696e040e34f24797bc",
+  "research/action-41/operations/gen.py": "a12346ad349fd7c9363e1c5838ea91268d53013238d1dcb5c90963d1f13e788d",
+  "research/action-41/operations/guard.py": "190c3412db4ecfa80fca9166a64fe75f8e51adff07d84b1a39171796c9303e44",
+  "research/action-41/operations/history.json": "5e60cfc824491149a3c181bb0f70c1c48c13a4dd116ec90b129ec35574a123df",
+  "research/action-41/operations/ru.txt": "ece3ba589a2048d3c80969d3850b600bd7329baa42130fa39c6d1f7534e41f2d",
+  "research/action-41/paths/en-check.txt": "4ff647942456fff6aee5014bef165053fcfc212fa73972d9ecace3d40513a9a1",
+  "research/action-41/paths/en-field.txt": "386ed0f3462a92ce4eb0183550027da048edea59c1ecf37a886f2cbd3b947063",
+  "research/action-41/paths/paired.py": "6da177b18527518880c1d0c5655aba6336a1e67ca80c209b49d495d9cb98aab7",
+  "research/action-41/paths/replay.mjs": "777b4dff49448bbe3cd90a4fcabb8b0f546c8ad61159ef7752b8fa9799cb091b",
+  "research/action-41/paths/ru-check.txt": "9ca1792927e2cef117cc2ff797976d3624eb61fc6fd7cd6ea42a381b71d983bf",
+  "research/action-41/paths/ru-field.txt": "c1d2b3aa4971e8ad98eda479c7b86d86d231543e54107fe24de077ca2f0315c5",
+  "research/action-41/paths/validate.py": "348dede3982e1d8d424a1185d5746df2775255cb38097ef7c0f78bff40533878",
+  "research/action-41/reading/en.txt": "6c5cc8d877155a3bde1fcb829b4c410a45dcf9d76711921b6b09e3d22e45b98f",
+  "research/action-41/reading/inspect_text.py": "12f2e99c92144613a95c67c1f7c0862a78064c0a55faf53537da99662c3187a0",
+  "research/action-41/reading/ru.txt": "205020413059fedbe2567ed4bfe83347084f92d8fd942d4094812782686a9015"
+}

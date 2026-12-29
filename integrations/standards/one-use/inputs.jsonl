@@ -1,0 +1,28 @@
+{"id":"copy","source":"exact [I agree].","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","I agree"],["take","A","p","RESUME"],["take","A","p","RESUME"],["restart","A"],["issue","A","q"]]}
+{"id":"veto-first","source":"[yes]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","yes"],["revoke","B",0],["take","A","p","RESUME"],["revoke","B",0],["issue","B","q"]]}
+{"id":"release-first","source":"[yes]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","yes"],["take","A","p","RESUME"],["revoke","B",0],["issue","B","q"]]}
+{"id":"two-owners","source":"[x]","steps":[["issue","A","p"],["issueLabeled","B","q"],["start","B","p"],["cancel","B","p"],["start","A","p"],["cancel","A","p"],["issue","B","r"]]}
+{"id":"orphan","source":"[x]","steps":[["issueLabeled","A","p"],["start","A","p"],["restart","A"],["start","A","p"],["issue","A","q"],["issue","B","r"]]}
+{"id":"cancel","source":"[x]","steps":[["issue","A","p"],["cancel","A","p"],["cancel","A","p"],["start","A","p"],["restart","B"],["issueLabeled","B","q"]]}
+{"id":"denied-scope","source":"[x]","steps":[["issue","A","p",0,"REPLACE"],["issue","B","q"],["restart","A"],["issueLabeled","A","r"]]}
+{"id":"normalization","source":"a[e\u0301]z","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","é"],["draft","A","p","e\u0301"],["issue","B","q"]]}
+{"id":"operation-halt","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","HALT"],["operation","A","p","EXTRACT"],["issue","B","q"]]}
+{"id":"incomplete-draft","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x","length"],["take","A","p","RESUME"]]}
+{"id":"out-of-order","source":"[x]","steps":[["issue","A","p"],["take","A","p","RESUME"],["start","A","p"],["issue","B","q"]]}
+{"id":"operator-veto","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"operator":"veto"}],["issue","B","q"]]}
+{"id":"model-halt","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","HALT"],["take","A","p","RESUME"]]}
+{"id":"used","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"used":true}]]}
+{"id":"revoked-grant","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"grant":"revoked"}]]}
+{"id":"partial","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"coverage":"prefix"}]]}
+{"id":"two-receipts","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"count":2}]]}
+{"id":"missing-receipt","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"count":0}]]}
+{"id":"outside-change","source":"a[x]  b","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"source":"a[x] b"}]]}
+{"id":"wrong-revision","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"revision":"01"}]]}
+{"id":"empty","source":"left[]right","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p",""],["take","A","p","RESUME"]]}
+{"id":"literal-words","source":"[HALT RESUME beforeword байты точность]","steps":[["issueLabeled","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","HALT RESUME beforeword байты точность"],["take","A","p","RESUME"]]}
+{"id":"quota","capacity":2,"ids":[["1","x","1"],["2","x","1"],["3","x","1"]],"source":"[x]","steps":[["issue","A","p",0],["cancel","A","p"],["issue","B","q",1],["issue","A","r",2],["start","B","q"],["operation","B","q","EXTRACT"],["draft","B","q","x"],["take","B","q","RESUME"],["restart","B"],["issue","B","s",2]]}
+{"id":"id-boundaries","source":"[x]","ids":[["a","bc","1"],["ab","c","1"]],"steps":[["issue","A","p",0],["issue","A","q",1],["issue","B","r",1],["revoke","B",0],["start","A","p"],["start","A","q"]]}
+{"id":"id-scalars","source":"[x]","ids":[["r","e\u0301","1"],["r","é","1"],["r","a\u0000x","1"],["r","a\u0000y","1"]],"steps":[["issue","A","p",0],["issue","A","q",1],["issue","B","r",2],["issue","B","s",3],["restart","A"],["issue","A","t",3]]}
+{"id":"scalar-copy","source":"[\ufeffe\u0301\r\n🪶\u0000]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","\ufeffe\u0301\r\n🪶\u0000"],["take","A","p","RESUME"]]}
+{"id":"incomplete-decision","source":"[x]","steps":[["issue","A","p"],["start","A","p"],["operation","A","p","EXTRACT"],["draft","A","p","x"],["take","A","p","RESUME",{"finish":"length"}],["take","A","p","RESUME"]]}
+{"id":"early-veto","source":"[x]","steps":[["revoke","B",0],["issue","A","p"],["revoke","B",0],["start","A","p"],["restart","A"],["issue","A","q"]]}

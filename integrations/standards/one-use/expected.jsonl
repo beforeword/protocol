@@ -1,0 +1,28 @@
+{"id":"copy","result":[true,"OPERATION","DRAFT","DECISION",["RELEASE","I agree"],["HALT","repeat",null],"OPEN",false]}
+{"id":"veto-first","result":[true,"OPERATION","DRAFT","DECISION",true,["HALT","revoked",null],false,false]}
+{"id":"release-first","result":[true,"OPERATION","DRAFT","DECISION",["RELEASE","yes"],false,false]}
+{"id":"two-owners","result":[true,false,["HALT","ticket",null],false,"OPERATION",true,false]}
+{"id":"orphan","result":[true,"OPERATION","OPEN",["HALT","ticket",null],false,false]}
+{"id":"cancel","result":[true,true,false,["HALT","repeat",null],"OPEN",false]}
+{"id":"denied-scope","result":[false,false,"OPEN",false]}
+{"id":"normalization","result":[true,"OPERATION","DRAFT",["HALT","draft_mismatch",null],["HALT","repeat",null],false]}
+{"id":"operation-halt","result":[true,"OPERATION",["HALT","operation_invalid",null],["HALT","repeat",null],false]}
+{"id":"incomplete-draft","result":[true,"OPERATION","DRAFT",["HALT","draft_invalid",null],["HALT","repeat",null]]}
+{"id":"out-of-order","result":[true,["HALT","stage",null],["HALT","repeat",null],false]}
+{"id":"operator-veto","result":[true,"OPERATION","DRAFT","DECISION",["HALT","operator_veto",null],false]}
+{"id":"model-halt","result":[true,"OPERATION","DRAFT","DECISION",["HALT","model_halt",null],["HALT","repeat",null]]}
+{"id":"used","result":[true,"OPERATION","DRAFT","DECISION",["HALT","grant",null]]}
+{"id":"revoked-grant","result":[true,"OPERATION","DRAFT","DECISION",["HALT","grant",null]]}
+{"id":"partial","result":[true,"OPERATION","DRAFT","DECISION",["HALT","receipt",null]]}
+{"id":"two-receipts","result":[true,"OPERATION","DRAFT","DECISION",["HALT","receipt",null]]}
+{"id":"missing-receipt","result":[true,"OPERATION","DRAFT","DECISION",["HALT","receipt",null]]}
+{"id":"outside-change","result":[true,"OPERATION","DRAFT","DECISION",["HALT","source",null]]}
+{"id":"wrong-revision","result":[true,"OPERATION","DRAFT","DECISION",["HALT","provenance",null]]}
+{"id":"empty","result":[true,"OPERATION","DRAFT","DECISION",["RELEASE",""]]}
+{"id":"literal-words","result":[true,"OPERATION","DRAFT","DECISION",["RELEASE","HALT RESUME beforeword байты точность"]]}
+{"id":"quota","result":[true,true,true,false,"OPERATION","DRAFT","DECISION",["RELEASE","x"],"OPEN",false]}
+{"id":"id-boundaries","result":[true,true,false,true,["HALT","revoked",null],"OPERATION"]}
+{"id":"id-scalars","result":[true,true,true,true,"OPEN",false]}
+{"id":"scalar-copy","result":[true,"OPERATION","DRAFT","DECISION",["RELEASE","\ufeffe\u0301\r\n🪶\u0000"]]}
+{"id":"incomplete-decision","result":[true,"OPERATION","DRAFT","DECISION",["HALT","decision_invalid",null],["HALT","repeat",null]]}
+{"id":"early-veto","result":[false,true,true,["HALT","revoked",null],"OPEN",false]}
