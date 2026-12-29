@@ -17,6 +17,29 @@ python -m pip install --no-index ./beforeword_reading-1.0.0rc2-py3-none-any.whl
 python -m beforeword_reading
 ~~~
 
+## Install from a registry
+
+### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc2/)
+
+Use a virtual environment. The demo runs six local checks.
+
+~~~sh
+python -m pip install beforeword-reading==1.0.0rc2
+python -m beforeword_reading
+~~~
+
+The original matches. An excerpt from the JSON output
+
+~~~text
+    "same": {
+      "step": "RETURN",
+      "accepted": true,
+      "output": "key beforeword"
+    },
+~~~
+
+## Integrations
+
 | Goal | Implementation and limits |
 | --- | --- |
 | Inspect a source without sending it to a model | [Browser](browser/) · text or exact UTF-8 file |
@@ -41,6 +64,29 @@ The study tag [3.0.0-rc.4](https://github.com/beforeword/protocol/tree/3.0.0-rc.
 [Ввести свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Скачать пакеты](https://beforeword.xyz/ru/protocol/#install29)
 
 Скачай пакеты и выполни команды из начала страницы в каталоге загрузок. Установка локальная, без обращения к реестрам. Для Python нужен интерпретатор версии 3.11 или новее в виртуальном окружении. Для JavaScript нужен Node.js 22 или новее.
+
+## Установка из реестров
+
+### [PyPI · Python 3.11+](https://pypi.org/project/beforeword-reading/1.0.0rc2/)
+
+Выполни в виртуальном окружении. Пример запускает шесть локальных проверок.
+
+~~~sh
+python -m pip install beforeword-reading==1.0.0rc2
+python -m beforeword_reading
+~~~
+
+Исходная строка совпала. Фрагмент вывода JSON
+
+~~~text
+    "same": {
+      "step": "RETURN",
+      "accepted": true,
+      "output": "key beforeword"
+    },
+~~~
+
+## Интеграции
 
 - [Python](packages/) и [JavaScript](../core/reading/README.ru.md) сохраняют оригинал. Разрешение выдаёт управляющая программа. Локальный результат и проверка внешнего ответа разделены.
 - [MCP](mcp/) позволяет найти точную цитату и первое отличие. [Редактор](editor/README.ru.md) работает с выделением и экспортирует аннотацию JSON-LD.
