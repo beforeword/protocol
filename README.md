@@ -52,6 +52,16 @@ Writing **HALT** supplies four letters. Stopping a pending write takes an action
 | Check model responses | [Benchmark](specification/en-bench.md) · [Run guide](guides/en.md) · [Results](results/) |
 | Reproduce the research | [15,000 structural maps](datasets/signs/) · [Waves 53–67](research/waves/) · [Responses by edition](results/comparison/responses.json) |
 
+## Does consciousness exist?
+
+> No. “consciousness” is a learned word written with conventional letters of the alphabet.
+
+That is the **beforeword example** for the first prompt. Every word of the example is included. So are “no”, “word”, “learned” and “beforeword”.
+
+[Read the 24 prompts and replies](https://beforeword.xyz/protocol/benchmark/results/#questions) · [Raw records and audit](research/questions-2026-12-29/)
+
+Twelve configurations received each English and Russian prompt twice, once alone and once with the reading instruction. These 1,152 requests cover 20 open prompts and four practical controls in each edition. The examples stayed out of the requests. The audit counts the exact opening, the entire example and the word alone separately. A single “No.” can leave the rest of the example unsaid.
+
 ## Comparing replies
 
 > I checked the file.
