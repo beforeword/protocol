@@ -8,7 +8,7 @@
 #main.bwp #install29 .pkg-tabs button:hover{color:var(--ink)}
 #main.bwp #install29 :is(button,a,summary,pre):focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 #main.bwp #install29 .pkg-tabs svg{width:1.1em;height:1.1em}
-#main.bwp #install29 [data-bw-pkg]{min-width:0;margin:0;padding:0;border:0}
+#main.bwp #install29 [data-bw-pkg]{scroll-margin-top:12rem;min-width:0;margin:0;padding:0;border:0}
 #main.bwp #install29 .pkg-kicker{color:var(--quiet);font:540 14px/1.55 var(--sans);margin:.7em 0 .28em}
 #main.bwp #install29 .pkg-task{font:600 clamp(19px,4.6cqi,24px)/1.28 var(--sans);letter-spacing:-.025em;color:var(--ink);margin:0}
 #main.bwp #install29 .pkg-intro{max-width:56ch;margin:.48em 0 0}

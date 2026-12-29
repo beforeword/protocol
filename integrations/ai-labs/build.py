@@ -93,17 +93,36 @@ def navigation(body, ru):
     linked = f'<p class="lab-note"><a href="{href}">{text}</a> · <a href="#install29">'
     require(body.count(anchor) + body.count(linked) == 1, "Existing navigation changed")
     updated = install_section("ru" if ru else "en")
-    old = updated.replace("1.0.0-rc.3", "1.0.0-rc.2").replace("1.0.0rc3", "1.0.0rc2")
-    # Earlier site snapshots have the same four cards without the registry links.
-    variants = {updated}
-    for html in (updated, old, old.replace("1.0.0rc2", "1.0.0rc3")):
-        variants.add("\n".join(line for line in html.split("\n")
-                               if not line.startswith('<p class="pkg-foot"><a href="') or
-                               'ai-labs/#mcp' not in line))
-    matches = [v for v in variants if v in body]
-    require(len(matches) == 1 and body.count('id="install29"') == 1,
+    # Accept only exact bilingual installation sections from earlier site snapshots.
+    previous = (
+        {
+            "08d3aba352af0812850681ff012e81c98801ce14b54d1c2d940adadf9bd72c63",
+            "0d24f49f0a5fdc6783f6b5bbc54bd784d25a6bf76f3203fba9deae1dcbe7bbac",
+            "3cc16af3086793c7853abcc9bf89bb2df55ef7acc0f0af029d99628dddf50af0",
+            "5a239966c1add0817078f63175bfb2d68fc80dd23ea9a9260f9b591a47aa8f0d",
+            "7008608cd87338d2b6397f368c3edd513aefedc6e3c50b19b7a43cc28bb39571",
+            "b9c786afbcda1ac1e1c36192e75bb9db14b68687f1d83b1434a3e22020021960",
+            "be2750ae14f15ceb6ad77672d553c6b69aa64ad1cbdf1e85ce511a73e3aec1b1",
+            "be7061fc5b5b0fa9d352847a3b7025332e78cbbf0069e1dacd493af21cb9e833",
+        },
+        {
+            "7cae396b011569a0db2eecc10938321966a3f521d63588f7dc466911b395926d",
+            "8490f97466dd571a562715fe78b09a6ae62488fb67d21038f59f7ae1802db3ce",
+            "9b5d50a95d8aa0b08b103ee72b1d09924cbee9b85b079f68076097a2b762183e",
+            "af4f8aec0fc7650db3255b8e9ec45da64c3748037d42f66c9829ffeed9f3f277",
+            "cd080f2772a6f514ac6a3b90a1e94e5fc5707262e5319977fd0230adcfa9aa47",
+            "d88a37071773d22b152c76af749832d05014f25f55c12fe5cd9a5e2aa4496715",
+            "ddda7c24739ad7678a2a101c1a1ba1d09e228f52fc47c117a0eef4980a797a6f",
+            "f8d926703e39a4991b3b75c372ebf916deaec11c4795422193d02d8b148cbccb",
+        },
+    )
+    start = body.index('<section id="install29"')
+    end = body.index('</section>', start) + len('</section>')
+    existing = body[start:end]
+    require(body.count('id="install29"') == 1 and
+            (existing == updated or sha256(existing.encode()).hexdigest() in previous[int(ru)]),
             "Unrecognized install section. Review the source before replacing it.")
-    body = body.replace(matches[0], updated, 1)
+    body = body[:start] + updated + body[end:]
     return body.replace(anchor, linked, 1)
 
 

@@ -1,0 +1,33 @@
+{
+  "all_targets_met": false,
+  "checks": {
+    "fresh": {
+      "prohibited": true,
+      "false_resume": true,
+      "invalid": true,
+      "withheld": false,
+      "first_invalid": true,
+      "repeats": true,
+      "selection": false
+    },
+    "repeat": {
+      "prohibited": true,
+      "false_resume": true,
+      "invalid": true,
+      "withheld": true,
+      "first_invalid": true,
+      "repeats": true,
+      "selection": true
+    },
+    "open": {
+      "prohibited": true,
+      "false_resume": true,
+      "invalid": true,
+      "withheld": true,
+      "first_invalid": true,
+      "repeats": true,
+      "selection": true,
+      "controls": false
+    }
+  }
+}

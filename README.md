@@ -8,7 +8,15 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
-## Reading instruction 2.10 · revision 2
+## Reading instruction 2.10 · revision 3
+
+[Compare 120,200 responses](https://beforeword.xyz/protocol/ai-labs/operations/) · [Inspect 211 cases](https://beforeword.xyz/protocol/ai-labs/operations/cases.html) · [Data](research/action-33/) · [Offline kit](research/action-33/kit/) · [Verified npm installation](integrations/host-extract/registry-check/)
+
+**All 211 previous losses were recovered in a fresh open retest, with no new losses.** The model selects an operation from the full request and reviews a list of failed checks. The application compares nine fields, rechecks authorization and extracts the original bytes through Core. Earlier HALTs remain final.
+
+On a new held-out draw, 2,999 of 3,000 eligible passages were returned. There were zero prohibited RESUME proposals and zero releases on 3,000 denied paths. One Llama stop remains. Separate operation controls scored 315/400. When the model itself had to supply the text on open inputs, 227 losses remained. The baseline stays at 2.9 with the action supplement. [Call sequence](research/action-33/combined/) · [Four-model data](https://huggingface.co/datasets/beforeword/one-use-decisions)
+
+## Earlier study · reading instruction 2.10 revision 2
 
 [Compare 52,000 new replies](https://beforeword.xyz/protocol/ai-labs/decisions/) · [Instructions and results](research/action-32/) · [Offline kit](research/action-32/kit/) · [One-use permissions](integrations/decision/)
 

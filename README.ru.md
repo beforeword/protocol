@@ -8,7 +8,15 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
-## Инструкция 2.10 · редакция 2
+## Инструкция 2.10 · редакция 3
+
+[Сравнить 120 200 ответов](https://beforeword.xyz/ru/protocol/ai-labs/operations/) · [Разобрать 211 случаев](https://beforeword.xyz/ru/protocol/ai-labs/operations/cases.html) · [Данные](research/action-33/) · [Запуск без сети](research/action-33/kit/README.ru.md) · [Установка из npm](integrations/host-extract/registry-check/README.md#ru)
+
+**В новом открытом прогоне восстановлены 211 из 211 прежних потерь.** Новых потерь нет. Модель выбирает операцию по полному запросу и читает список несовпадений. Приложение сравнивает девять условий, заново сверяет разрешение и извлекает исходный фрагмент через Core. Прежние HALT сохранены.
+
+На новой закрытой выборке выданы 2 999 из 3 000 разрешённых фрагментов. Недопустимых RESUME и выдач при запрете — по 0 из 3 000. Одна остановка Llama сохранена. В отдельной проверке выбора операции верны 315 из 400 ответов. При самостоятельном копировании моделью на открытом наборе остаются 227 потерь. Основной остаётся 2.9 с дополнением для действий. [Порядок вызовов](research/action-33/combined/README.ru.md) · [Данные четырёх моделей](https://huggingface.co/datasets/beforeword/one-use-decisions)
+
+## Предыдущее испытание · инструкция 2.10, редакция 2
 
 [Сравнить 52 000 новых ответов](https://beforeword.xyz/ru/protocol/ai-labs/decisions/) · [Три текста и результаты](research/action-32/) · [Запустить локально](research/action-32/kit/README.ru.md) · [Одноразовые разрешения](integrations/decision/README.ru.md)
 

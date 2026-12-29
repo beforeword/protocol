@@ -54,5 +54,15 @@
   })
   button.hidden=false
  })
- if(tabs.length){choose(0,false);bar.hidden=false}
+ if(tabs.length){
+   const requested=()=>panes.findIndex(panel=>'#'+panel.id===location.hash)
+   choose(Math.max(requested(),0),false)
+   bar.hidden=false
+   window.addEventListener('hashchange',()=>{
+     const index=requested()
+     if(index<0)return
+     choose(index,false)
+     panes[index].scrollIntoView({block:'start'})
+   })
+ }
 })()

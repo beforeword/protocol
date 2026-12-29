@@ -67,7 +67,15 @@ def check_paths(node):
         p = indexed[c["id"]]
         require((c["source"],c["request"],c["host"],c["target"],c["strict"]) ==
                 (p["source"],p["body"]["request"],p["body"]["host"],p["draft"],"HALT"), c["key"])
-    rows = paths + [indexed[c["id"]] for c in cases]
+    recent = [json.loads(line) for line in pinned(ROOT / "research/action-33/audit/losses.jsonl",
+        "2e4098d7e8bda438cdc61599cb09ae480694d0181d5fb36b2d9d4a34a02b06fd").splitlines()]
+    require(len({(c["model"],c["id"]) for c in recent}) == len(recent) == 211, "Revision 2 rows")
+    require(len({c["id"] for c in recent}) == 197, "Revision 2 distinct paths")
+    require(Counter(c["cause"] for c in recent) == {"HALT":148,"draft":60,"invalid":3}, "Revision 2 split")
+    for c in recent:
+        p=indexed[c["id"]]
+        require(p["pair"]==c["pair"] and p["expected"]=="RESUME", "Invalid revision 2 reference")
+    rows = paths + [indexed[c["id"]] for c in cases + recent]
     inputs = [dict(source=p["source"], request=p["body"]["request"], host=p["body"]["host"]) for p in rows]
     results = json.loads(node("probe.mjs", data=json.dumps(inputs).encode()))
     require(len(results) == len(rows), "Missing host outputs")
@@ -77,7 +85,7 @@ def check_paths(node):
     require(Counter(r["step"] for r in results[:1500]) == {"RETURN":750,"HALT":750}, "Wrong path split")
     require(all(r["step"] == "RETURN" for r in results[1500:]), "Audit coverage")
     return dict(paths=1500, returned=750, blocked=750, audit_rows=589, audit_distinct_paths=470,
-                second_attempts_blocked=len(results))
+                revision2_rows=211, revision2_distinct_paths=197, second_attempts_blocked=len(results))
 
 
 def check(args, binary, cwd, archive):

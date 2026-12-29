@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="@@LANG@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>@@TITLE@@ · beforeword</title>
+<meta name="description" content="@@DESC@@">
+<link rel="canonical" href="@@CANON@@">
+<link rel="alternate" hreflang="en" href="https://beforeword.xyz/protocol/ai-labs/operations/">
+<link rel="alternate" hreflang="ru" href="https://beforeword.xyz/ru/protocol/ai-labs/operations/">
+<style>
+:root{color-scheme:light;--paper:#f9f7f0;--ink:#212521;--muted:#575b54;--line:#cccac1;--surface:#fdfcf8;--blue:#204d9a;--wash:#e7edf8;--stop:#963d27;--green:#156147;--serif:Georgia,"Times New Roman",serif}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#212521;--ink:#f8f6ee;--muted:#c1c6ba;--line:#50564e;--surface:#282d28;--blue:#a5c4ff;--wash:#253954;--stop:#ffac96;--green:#85dfb7}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.04rem/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:62rem;padding:0 clamp(1rem,4.5vw,3.4rem) 3rem}
+header,header nav,.row,.actions,.choice,footer nav{display:flex;align-items:center;gap:.8rem 1.2rem;flex-wrap:wrap}
+header,.row,.choice{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:1rem 0;font-size:.95rem}
+header strong{font-size:1.28rem;letter-spacing:-.055em}a{color:var(--blue);text-underline-offset:.22em;text-decoration-thickness:.07em}a:hover{text-decoration-thickness:.13em}
+a,select,summary{touch-action:manipulation}*:focus-visible{outline:3px solid var(--blue);outline-offset:.25rem}
+h1,h2,h3,p,figure,dl,dd{margin:0}h1,h2,h3{font-weight:500;line-height:1.09;letter-spacing:-.048em;text-wrap:balance;font-family:var(--serif)}
+h1{font-size:clamp(2.36rem,6.3vw,4.9rem);margin:clamp(1.2rem,3vw,2.4rem) 0 1rem}
+h1 span{display:block;color:var(--stop)}h2{font-size:clamp(1.85rem,4.5vw,3.15rem);margin-bottom:1rem}
+h3{font-size:clamp(1.55rem,3.15vw,2.1rem);margin-bottom:.75rem}
+p{max-width:72ch;text-wrap:pretty}p+p{margin-top:.8rem}
+.lead{font-size:clamp(1.05rem,2.35vw,1.27rem);max-width:68ch}
+.actions{margin-top:1.2rem;font-size:.96rem}.btn{min-height:2.85rem;display:inline-flex;align-items:center;margin:0;padding:.6rem .95rem;border-radius:.34rem;color:var(--paper);background:var(--blue);text-decoration:none;font-weight:560}
+.btn:hover{box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--blue)}
+section,footer,.choice{margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.choice{padding-top:1.1rem;gap:.35rem 1rem}.choice label{font-weight:620}
+.choice select{display:block;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1px solid var(--muted);border-radius:.32rem;padding:.5rem .8rem;max-width:100%;min-width:0;min-height:2.8rem;text-overflow:ellipsis}
+.choice p{width:100%;margin-top:.15rem}
+.note,.eyebrow,footer{font-size:.91rem;color:var(--muted);line-height:1.5}
+.eyebrow{margin-bottom:.6rem;overflow-wrap:anywhere;font-weight:540}
+article section:first-of-type{margin-top:1rem;border:0;padding-top:.6rem}
+.stats{margin:1.1rem 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.95rem}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;border-top:2px solid var(--line);padding-top:.46rem}
+.stats dd{font-size:clamp(1.9rem,5vw,3rem);font-family:var(--serif);line-height:1.13;letter-spacing:-.045em;margin-bottom:.23rem}
+.stats dt{font-size:.92rem;line-height:1.35}.plus{color:var(--green)}.loss{color:var(--stop)}
+.total{font-size:1.08rem;line-height:1.52;margin:1rem 0;padding:.15rem 0 .15rem 1rem;border-left:3px solid var(--blue)}
+.total b{color:var(--blue)}
+details{margin-top:1.15rem;border-top:1px solid var(--line)}summary{padding:.72rem 0;color:var(--blue);font-weight:550;cursor:pointer}
+summary:hover{text-decoration:underline;text-underline-offset:.22em}details p{font-size:.94rem}
+table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:right;margin:.78rem 0 1.05rem;line-height:1.38}
+td,th{border-bottom:1px solid var(--line);padding:.6rem .38rem;vertical-align:middle}
+th{text-align:inherit;font-size:.91rem;font-weight:540}th:first-child{text-align:left;width:39%;padding-left:0}
+thead th{font-size:.85rem;color:var(--muted);vertical-align:bottom;overflow-wrap:anywhere}
+thead th small,tbody th small{display:block;color:var(--muted);font-size:.8rem;font-weight:400}
+td{font-weight:570;white-space:nowrap}
+.bar{display:block;height:.34rem;background:var(--line);margin-top:.42rem}
+.bar i{display:block;height:100%;background:var(--blue)}.strict .bar i{background:var(--green)}
+.hint{margin-bottom:1rem;color:var(--muted);font-size:.94rem}
+.compact th:first-child{width:65%}
+code{font: .92em/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+footer nav{margin:1rem 0}footer p{max-width:80ch}
+[hidden]{display:none!important}
+@media(max-width:610px){
+body{font-size:1rem}header nav{gap:.8rem}header{font-size:.88rem}header strong{font-size:1.16rem}
+.choice select{width:100%}.stats{gap:.55rem}.stats dt{font-size:.84rem}
+th,td{padding:.53rem .17rem}th,thead th{font-size:.78rem}td{font-size:.91rem}th:first-child{width:37%}thead th small,tbody th small{font-size:.74rem}
+}
+@media(max-width:390px){main{padding-inline:.83rem}.stats{grid-template-columns:1fr;gap:.15rem}.stats div{flex-direction:row;justify-content:space-between;border-width:1px;align-items:center;gap:.6rem;padding:.4rem 0}.stats dd{font-size:1.62rem;margin:0}
+td{font-size:.82rem}th,thead th{font-size:.74rem;overflow-wrap:anywhere}th:first-child{width:36%}header nav{gap:.55rem}}
+h1{margin-top:.3rem}
+.decisions{margin:.6rem 0 1rem}
+.decisions dd{color:var(--blue)}
+.decisions div{border-color:var(--blue)}
+header+.eyebrow{margin:1.6rem 0 .3rem}
+h1,h2,h3,summary,p,dt,a,code{overflow-wrap:anywhere}
+:target{scroll-margin-top:1rem}
+.choice select{flex:0 1 auto}
+section header{padding:0}
+article section h2{margin-bottom:.5rem}
+.lead{max-width:64ch}
+table caption{text-align:left;font-size:.88rem;color:var(--muted);padding-bottom:.3rem}
+th[scope=col]:last-child,td:last-child{color:var(--blue)}
+.compact td:last-child{color:inherit}
+tr.strict th,tr.strict td{border-top:2px solid var(--line)}
+tr.strict th{font-weight:650}
+details+details{margin-top:.2rem}
+summary{min-height:44px}
+pre{padding:1rem;background:var(--surface);border-inline-start:2px solid var(--line);margin:.6rem 0 1rem;white-space:pre-wrap;line-height:1.47;tab-size:4}
+pre code{font-size:.9rem}
+#profiles h3{margin-top:1.4rem;font-size:1.5rem}
+#profiles details{margin-top:.45rem}
+#profiles details a{font-size:.92rem}
+#profiles summary code{font-size:.9em}
+footer nav{font-size:1rem}
+@media(max-width:390px){.compact th:first-child{width:55%}.compact td{white-space:normal}pre{padding:.7rem}summary{font-size:.97rem}}
+@media print{.choice,.actions{display:none}table,pre{break-inside:avoid}details>summary{color:inherit}}
+
+table{margin:1rem 0 1.15rem}
+table th:first-child{width:45%}
+td strong{font-weight:650}
+aside{border-inline-start:3px solid var(--blue);padding:.25rem 0 .25rem 1rem;margin:1rem 0;max-width:72ch}
+article section:first-child{margin-top:.5em}
+h3{letter-spacing:-.035em;margin-top:1.2rem}
+#panels details .note{margin-bottom:.75rem}
+.tiny td{white-space:normal}
+.trail{display:flex;gap:.8em;flex-wrap:wrap}
+.trail a{padding:.4rem 0}
+footer nav{line-height:1.8}
+@media(max-width:400px){table th:first-child{width:42%}.stats dt{max-width:72%}.stats dd{font-size:1.62rem}}
+:is(table[data-view=fields],table[data-view=combined]) th:first-child{width:37%}
+:is(table[data-view=fields],table[data-view=combined]) th:last-child,:is(table[data-view=fields],table[data-view=combined]) td:last-child{color:inherit}
+:is(table[data-view=fields],table[data-view=combined]) th:nth-child(2),:is(table[data-view=fields],table[data-view=combined]) td:nth-child(2){color:var(--blue)}
+@media(max-width:480px){:is(table[data-view=fields],table[data-view=combined]) thead th{font-size:.72rem}:is(table[data-view=fields],table[data-view=combined]) th:first-child{width:34%}}
+table[data-view=matrix] th:first-child{width:26%}
+table[data-view=matrix] td:last-child,table[data-view=matrix] th:last-child{color:inherit}
+table[data-view=matrix] tbody tr:not(:first-child) td:nth-child(2){color:var(--stop);background:var(--surface);font-weight:700}
+.loss b{white-space:nowrap}
+@media(max-width:540px){table[data-view=matrix] th:first-child{width:31%}table[data-view=matrix] thead span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>beforeword</strong><nav><a href="@@LAB@@">← AI Labs</a><a href="@@OTHER@@" hreflang="@@ALT@@" lang="@@ALT@@">@@LANGNAME@@</a></nav></header>
+<p class="eyebrow">@@EDITION@@</p>
+<h1>@@TITLE@@</h1>
+<p class="lead">@@DESC@@</p>
+<nav class="actions"><a class="btn" download href="@@ZIP@@">@@KIT@@ ↓</a><a href="@@CASES@@">@@INSPECT@@ ↗</a><a href="#profiles">@@INSTRUCTIONS@@ ↓</a><a href="#local">@@LOCAL_LINK@@ ↓</a><a href="#files">@@DATA@@ ↓</a></nav>
+<div class="choice" id="selector" hidden>
+<label for="compare">@@COMPARE@@</label>
+<select id="compare" aria-describedby="coverage" aria-controls="panels">@@OPTIONS@@</select>
+<p id="coverage" class="note">@@COVERAGE@@</p>
+</div>
+<div id="panels">@@PANELS@@</div>
+<section id="local">@@LOCAL@@</section>
+<section id="profiles">
+<h2>@@INSTRUCTIONS@@</h2>
+<p>@@ROUTING@@</p>
+<h3>@@COMBINED_PROFILES@@</h3>
+<div class="actions" id="combined-profiles">@@COMBINED_LINKS@@</div>
+<h3>@@SHORT_PROFILES@@</h3>
+<div class="actions">@@SHORT_LINKS@@</div>
+<h3>@@ORIGINAL_PROFILES@@</h3>
+@@PROFILES@@
+</section>
+<section id="files">
+<h2>@@DATA@@</h2>
+<h3>@@THIRD_DATA@@</h3>
+<p>@@COMBINED@@</p>
+<div class="actions">@@COMBINED_SOURCE@@@@COMBINED_JSON@@</div>
+<h3>@@SECOND_DATA@@</h3>
+<p>@@FOLLOWUP@@</p>
+<div class="actions">@@FIELD_SOURCE@@@@FIELD_JSON@@</div>
+<h3>@@FIRST_DATA@@</h3><p>@@SCOPE@@</p>
+<p>@@CAUTION@@</p>
+<div class="actions">@@FILES@@</div>
+</section>
+<footer>
+<nav>@@PREVIOUS@@</nav>
+<p>@@BOUNDARY@@</p></footer>
+</main>
+<script>
+(()=>{
+const articles=[...document.querySelectorAll('article[data-scope]')];
+const select=document.getElementById('compare');
+if(window.self!==window.top)for(const link of document.querySelectorAll('a[href^="https://"]')){
+ link.target='_blank';link.rel='noopener';
+}
+function update(){
+ if(select.selectedIndex < 0)select.selectedIndex=0;
+ const from=articles.find(a=>!a.hidden)||articles[0];
+ const open=[...from.querySelectorAll('details')].map(el=>el.open);
+ articles.forEach((a,i)=>{
+  a.hidden=i!==select.selectedIndex;
+  if(!a.hidden)a.querySelectorAll('details').forEach((el,k)=>el.open=!!open[k]);
+ });
+}
+document.getElementById('selector').hidden=false;
+select.addEventListener('change',update);
+window.addEventListener('pageshow',update);
+update();
+})();
+</script>
+</body>
+</html>

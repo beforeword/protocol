@@ -105,8 +105,8 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 <a lang="{other}" hreflang="{other}" href="{t('/ru'+LAB,LAB)}">{t('Русский','English')}</a>
 <a class="btn" href="{KIT}" download>{DOWNLOAD}{t("Lab kit · ZIP","Набор · ZIP")}</a></div></header>
 <nav aria-label="{t('Experiments and resources','Опыты и материалы')}">{navigation}</nav>
-<p class="case-note"><a href="{route}decisions/"><strong>{t("2.10 · Revision 2", "2.10 · Вторая редакция")}</strong> {t("Compare 52,000 new replies and test when a model’s RESUME must stop.", "Сравнить 52 000 новых ответов и проверить, когда после RESUME модели приложение обязано остановиться.")} →</a></p>
-<p class="case-note"><a href="{extraction}"><strong>{t("589 stops with 2.9.", "589 остановок с инструкцией 2.9.")}</strong> {t("What changed in the new trial with 2.10?", "Что изменилось в новом опыте с 2.10?")} →</a></p>
+<p class="case-note"><a href="{route}operations/"><strong>{t("What happened to the 211 missed extractions?", "Что стало с 211 пропущенными извлечениями?")}</strong> {t("Compare literal replies with operation selection.", "Сравнить дословный ответ с выбором операции.")} →</a></p>
+<p class="case-note"><a href="{route}decisions/">{t("Revision 2 · 52,000 replies", "Вторая редакция · 52 000 ответов")}</a> · <a href="{extraction}">{t("The original 589 cases", "Исходные 589 случаев")}</a></p>
 <main>
 <section id="try">
 <div class="hero">
@@ -194,10 +194,12 @@ document.documentElement.dataset.theme=dark?'dark':'light'}})();
 "Файл, эталонные байты и разрешение остаются у приложения. Модель предлагает результат. Приложение решает, передавать ли его дальше.")}</p>
 <div class="row"><a class="btn primary" href="{KIT}" download>{DOWNLOAD}{t("Download the lab · ZIP","Скачать набор · ZIP")}</a>
 {link(TOOLS+"action-lab/","Source and local pilot","Код и локальный опыт")}</div>
-<div class="links">{link("https://pypi.org/project/beforeword-reading/1.0.0rc3/","Python · PyPI","Python · PyPI")}
-{link("/protocol/files/beforeword-1.0.0-rc.3.tgz","CLI · tgz","CLI · tgz")}
-{link("/protocol/files/beforeword-transform-1.0.0-rc.3.tgz","Transform · tgz","Transform · tgz")}
-{link("/protocol/files/beforeword-mcp-1.0.0-rc.3.tgz","MCP · tgz","MCP · tgz")}</div>
+<div class="links">{link(protocol+"#reg-core","Install beforeword-transform · rc.4","Установить beforeword-transform · rc.4")}
+{link("https://pypi.org/project/beforeword-reading/1.0.0rc4/","Python · PyPI · rc4","Python · PyPI · rc4")}
+{link("/protocol/files/beforeword-1.0.0-rc.3.tgz","CLI · rc.3 · tgz","CLI · rc.3 · tgz")}
+{link("/protocol/files/beforeword-transform-1.0.0-rc.4.tgz","Transform · rc.4 · tgz","Transform · rc.4 · tgz")}
+{link("/protocol/files/beforeword-mcp-1.0.0-rc.3.tgz","MCP · rc.3 · tgz","MCP · rc.3 · tgz")}</div>
+<p class="note">{link(LAB+"decisions/beforeword-decision.zip","Separate research kit for model decisions · EN + RU · ZIP","Отдельный набор для проверки решений модели · EN + RU · ZIP")}</p>
 <p class="note">{t("From the repository root with Node.js 22 and Python 3.12. The pilot checks ten fixed examples and uses a local array as its destination.",
 "Из корня репозитория с Node.js 22 и Python 3.12. Пример проверяет десять заданных ситуаций. Результаты попадают в локальный массив.")}</p>
 {code("pilot-command",pilot)}

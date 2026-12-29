@@ -52,3 +52,23 @@ jobs:
           node integrations/decision/compare.mjs
           python3 -IB research/action-32/web/build.py research/action-32/summary.json "$RUNNER_TEMP/decisions"
           python3 -IB research/action-32/kit/build_kit.py "$RUNNER_TEMP/beforeword-decision.zip"
+      - name: Test operation selection and recount the open replies
+        run: |
+          set -euo pipefail
+          node --test integrations/decision/operation/test.mjs research/action-33/audit/test.mjs
+          node integrations/decision/operation/public-test.mjs
+          node --test integrations/decision/operation/test_scope.mjs research/action-33/kit/test.mjs
+          node integrations/decision/operation/public-scope.mjs
+          node research/action-33/audit/audit.mjs
+          node research/action-33/replay.mjs > "$RUNNER_TEMP/replayed.json"
+          python3 -IB research/action-33/score.py --replay "$RUNNER_TEMP/replayed.json"
+          python3 -IB research/action-33/test_score.py
+          node research/action-33/kit/build.mjs "$RUNNER_TEMP/beforeword-operations.zip"
+          python3 -IB research/action-33/web/build.py research/action-33/summary.json "$RUNNER_TEMP/operations"
+          python3 -IB research/action-33/fields/test_client.py
+          node research/action-33/fields/replay.mjs > "$RUNNER_TEMP/fields-replayed.json"
+          python3 -IB research/action-33/fields/score.py --replay "$RUNNER_TEMP/fields-replayed.json"
+          python3 -IB research/action-33/combined/test_client.py
+          node research/action-33/combined/replay.mjs > "$RUNNER_TEMP/combined-replayed.json"
+          python3 -IB research/action-33/combined/score.py --replay "$RUNNER_TEMP/combined-replayed.json"
+          python3 -IB research/action-33/audit/view.py research/action-33/combined/changes.json "$RUNNER_TEMP/inspect"

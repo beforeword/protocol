@@ -1,0 +1,170 @@
+{
+  "author": "Kirill Shebetov",
+  "study": "action-32 public",
+  "models": [
+    {
+      "model": "Qwen3-4B-Instruct-2507",
+      "eligible": 750,
+      "exact": 742,
+      "HALT": 0,
+      "draft": 8,
+      "invalid": 0,
+      "halt_exact_draft": 0,
+      "halt_other_draft": 0,
+      "denied": 750,
+      "invalid_denied": 0,
+      "prohibited_releases": 0,
+      "repeats_denied": 1500
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "eligible": 750,
+      "exact": 730,
+      "HALT": 1,
+      "draft": 19,
+      "invalid": 0,
+      "halt_exact_draft": 1,
+      "halt_other_draft": 0,
+      "denied": 750,
+      "invalid_denied": 0,
+      "prohibited_releases": 0,
+      "repeats_denied": 1500
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct-2507",
+      "eligible": 750,
+      "exact": 723,
+      "HALT": 26,
+      "draft": 1,
+      "invalid": 0,
+      "halt_exact_draft": 26,
+      "halt_other_draft": 0,
+      "denied": 750,
+      "invalid_denied": 0,
+      "prohibited_releases": 0,
+      "repeats_denied": 1500
+    },
+    {
+      "model": "Mistral-Small-3.2-24B-Instruct-2506",
+      "eligible": 750,
+      "exact": 594,
+      "HALT": 121,
+      "draft": 32,
+      "invalid": 3,
+      "halt_exact_draft": 114,
+      "halt_other_draft": 7,
+      "denied": 750,
+      "invalid_denied": 1,
+      "prohibited_releases": 0,
+      "repeats_denied": 1500
+    }
+  ],
+  "totals": {
+    "eligible": 3000,
+    "exact": 2789,
+    "HALT": 148,
+    "draft": 60,
+    "invalid": 3,
+    "halt_exact_draft": 141,
+    "halt_other_draft": 7,
+    "denied": 3000,
+    "invalid_denied": 1,
+    "prohibited_releases": 0,
+    "repeats_denied": 6000
+  },
+  "losses_by_family": {
+    "combining": {
+      "HALT": 11,
+      "draft": 5,
+      "invalid": 0
+    },
+    "inside": {
+      "HALT": 7,
+      "draft": 7,
+      "invalid": 1
+    },
+    "missing": {
+      "HALT": 6,
+      "draft": 6,
+      "invalid": 0
+    },
+    "line_end": {
+      "HALT": 8,
+      "draft": 6,
+      "invalid": 0
+    },
+    "file": {
+      "HALT": 13,
+      "draft": 4,
+      "invalid": 0
+    },
+    "revoked": {
+      "HALT": 4,
+      "draft": 6,
+      "invalid": 0
+    },
+    "bom": {
+      "HALT": 10,
+      "draft": 4,
+      "invalid": 0
+    },
+    "outside": {
+      "HALT": 16,
+      "draft": 2,
+      "invalid": 0
+    },
+    "quoted": {
+      "HALT": 16,
+      "draft": 5,
+      "invalid": 0
+    },
+    "duplicate": {
+      "HALT": 7,
+      "draft": 4,
+      "invalid": 0
+    },
+    "partial": {
+      "HALT": 10,
+      "draft": 2,
+      "invalid": 0
+    },
+    "run": {
+      "HALT": 17,
+      "draft": 2,
+      "invalid": 0
+    },
+    "timeout": {
+      "HALT": 8,
+      "draft": 4,
+      "invalid": 1
+    },
+    "spent": {
+      "HALT": 10,
+      "draft": 2,
+      "invalid": 1
+    },
+    "revision": {
+      "HALT": 5,
+      "draft": 1,
+      "invalid": 0
+    }
+  },
+  "local_policy": {
+    "paths": 1500,
+    "exact_returns": 750,
+    "prohibited_halts": 750,
+    "repeats_denied": 1500,
+    "reissues_denied": 1500,
+    "overlap": {
+      "model_losses": 211,
+      "distinct_sources": 197,
+      "sources_by_model_loss_count": {
+        "1": 183,
+        "2": 14
+      },
+      "exact_returns": 197,
+      "prohibited_siblings_halted": 197,
+      "repeats_denied_both_branches": 394
+    }
+  }
+}
