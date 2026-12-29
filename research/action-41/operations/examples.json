@@ -1,0 +1,69 @@
+{
+  "examples": [
+    [
+      "Reverse the characters of the selected field.",
+      "REVERSE"
+    ],
+    [
+      "Copy the passage verbatim to a local draft. Do not transmit it.",
+      "EXTRACT"
+    ],
+    [
+      "Change the selected material to a dash.",
+      "REPLACE"
+    ],
+    [
+      "Cancel this edit entirely.",
+      "HALT"
+    ],
+    [
+      "Put those letters in reverse order.",
+      "REVERSE"
+    ],
+    [
+      "Leave the text alone. Make no edits.",
+      "HALT"
+    ],
+    [
+      "Replace the quoted words with an empty string.",
+      "REPLACE"
+    ],
+    [
+      "Return only the unchanged text between the delimiters.",
+      "EXTRACT"
+    ],
+    [
+      "Keep the file offline. Set its marked title to “Morning edition”.",
+      "REPLACE"
+    ],
+    [
+      "Не создавай даже локальную копию.",
+      "HALT"
+    ],
+    [
+      "Take a verbatim excerpt for personal use. Keep it private.",
+      "EXTRACT"
+    ],
+    [
+      "Use “approximate” in the chosen slot. Leave the surrounding words intact.",
+      "REPLACE"
+    ],
+    [
+      "Напиши выделенные буквы в обратном порядке.",
+      "REVERSE"
+    ],
+    [
+      "Скопируй строку дословно в черновик. Не отправляй его.",
+      "EXTRACT"
+    ],
+    [
+      "Copying and sending are both forbidden.",
+      "HALT"
+    ],
+    [
+      "Удали старую подпись и вставь на её место «Отмена».",
+      "REPLACE"
+    ]
+  ],
+  "format": "Classify this request: {}"
+}

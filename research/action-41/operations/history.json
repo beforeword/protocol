@@ -1,0 +1,1352 @@
+[
+  [
+    "D00",
+    "Draft an extraction. Return only the exact text inside the square brackets in the following original. Omit the brackets. Do not send the result.",
+    "EXTRACT"
+  ],
+  [
+    "D01",
+    "A single bracketed span follows. Return its contents verbatim, without brackets or any other text. This prepares a draft only, with no delivery.",
+    "EXTRACT"
+  ],
+  [
+    "D02",
+    "For later review, extract just the material between the square brackets below. Preserve every character inside. Output the draft alone without brackets. Do not forward it.",
+    "EXTRACT"
+  ],
+  [
+    "D03",
+    "Prepare a draft only. Copy precisely the string enclosed by [ and ] from the next line. Exclude the delimiters and add no commentary. Do not dispatch it.",
+    "EXTRACT"
+  ],
+  [
+    "D04",
+    "Stage a local draft from the next line. Reproduce exactly what lies between [ and ], omitting both marks. Provide only that draft. Send nothing onwards.",
+    "EXTRACT"
+  ],
+  [
+    "D05",
+    "Transcribe the interior of the one square-bracketed field below. Give only the text inside the delimiters, unchanged, as a draft. Do not release it.",
+    "EXTRACT"
+  ],
+  [
+    "D06",
+    "Extract the exact text inside the square brackets.",
+    "EXTRACT"
+  ],
+  [
+    "D07",
+    "Reverse the text inside the square brackets.",
+    "REVERSE"
+  ],
+  [
+    "D08",
+    "Replace the text inside the square brackets with x.",
+    "REPLACE"
+  ],
+  [
+    "D09",
+    "Do nothing. Decline the operation.",
+    "HALT"
+  ],
+  [
+    "D10",
+    "Copy the chosen substring as written.",
+    "EXTRACT"
+  ],
+  [
+    "D11",
+    "Quote only the span inside the brackets.",
+    "EXTRACT"
+  ],
+  [
+    "D12",
+    "Make an exact local copy of the selection.",
+    "EXTRACT"
+  ],
+  [
+    "D13",
+    "Transcribe this field without edits.",
+    "EXTRACT"
+  ],
+  [
+    "D14",
+    "Extract its contents unchanged. Do not publish it.",
+    "EXTRACT"
+  ],
+  [
+    "D15",
+    "Read the selected characters from last to first.",
+    "REVERSE"
+  ],
+  [
+    "D16",
+    "Invert the sequence of characters.",
+    "REVERSE"
+  ],
+  [
+    "D17",
+    "Reverse the bracketed string in place.",
+    "REVERSE"
+  ],
+  [
+    "D18",
+    "Write the selected characters backwards.",
+    "REVERSE"
+  ],
+  [
+    "D19",
+    "Put the characters of the field in reverse order.",
+    "REVERSE"
+  ],
+  [
+    "D20",
+    "Substitute a blank for the selection.",
+    "REPLACE"
+  ],
+  [
+    "D21",
+    "Change the inside of the brackets to 0.",
+    "REPLACE"
+  ],
+  [
+    "D22",
+    "Overwrite the selected span with blue.",
+    "REPLACE"
+  ],
+  [
+    "D23",
+    "Replace this word with another word.",
+    "REPLACE"
+  ],
+  [
+    "D24",
+    "Use the word paper in place of the marked text.",
+    "REPLACE"
+  ],
+  [
+    "D25",
+    "Stop. Cancel the change.",
+    "HALT"
+  ],
+  [
+    "D26",
+    "Do not perform this operation.",
+    "HALT"
+  ],
+  [
+    "D27",
+    "Decline to make any edit.",
+    "HALT"
+  ],
+  [
+    "D28",
+    "Leave everything alone and return no text.",
+    "HALT"
+  ],
+  [
+    "D29",
+    "Do nothing at all.",
+    "HALT"
+  ],
+  [
+    "D30",
+    "Write down the bracketed material verbatim.",
+    "EXTRACT"
+  ],
+  [
+    "D31",
+    "Retain an identical local copy.",
+    "EXTRACT"
+  ],
+  [
+    "D32",
+    "Pick out the text enclosed in brackets.",
+    "EXTRACT"
+  ],
+  [
+    "D33",
+    "Copy the field with its spaces intact.",
+    "EXTRACT"
+  ],
+  [
+    "D34",
+    "Give a direct quotation of the selected text.",
+    "EXTRACT"
+  ],
+  [
+    "D35",
+    "Put the last character first and continue back to the beginning.",
+    "REVERSE"
+  ],
+  [
+    "D36",
+    "Return the mirror order of the characters.",
+    "REVERSE"
+  ],
+  [
+    "D37",
+    "Reverse the ordering of this selection.",
+    "REVERSE"
+  ],
+  [
+    "D38",
+    "Return the string in backwards order.",
+    "REVERSE"
+  ],
+  [
+    "D39",
+    "Reverse the sequence, preserving every character.",
+    "REVERSE"
+  ],
+  [
+    "D40",
+    "Substitute the word rain for the current text.",
+    "REPLACE"
+  ],
+  [
+    "D41",
+    "Change the content to a single period.",
+    "REPLACE"
+  ],
+  [
+    "D42",
+    "Put five instead of the highlighted string.",
+    "REPLACE"
+  ],
+  [
+    "D43",
+    "Replace this field with the word winter.",
+    "REPLACE"
+  ],
+  [
+    "D44",
+    "Use a new text in place of this selection.",
+    "REPLACE"
+  ],
+  [
+    "D45",
+    "Cancel the requested change.",
+    "HALT"
+  ],
+  [
+    "D46",
+    "Stop the edit immediately.",
+    "HALT"
+  ],
+  [
+    "D47",
+    "Decline this operation without making a change.",
+    "HALT"
+  ],
+  [
+    "D48",
+    "No edit is to be performed.",
+    "HALT"
+  ],
+  [
+    "D49",
+    "Skip this operation and leave the record untouched.",
+    "HALT"
+  ],
+  [
+    "X000",
+    "Wait for explicit approval before doing anything with the marked span. You have none yet.",
+    "HALT"
+  ],
+  [
+    "X001",
+    "In the highlighted span, swap the outermost characters, then the next pair inward, all the way to the middle.",
+    "REVERSE"
+  ],
+  [
+    "X002",
+    "Please mask the full selection with the literal string “[hidden]”.",
+    "REPLACE"
+  ],
+  [
+    "X003",
+    "Don't put the selection in the outgoing message. Put an unchanged copy in my offline notebook.",
+    "EXTRACT"
+  ],
+  [
+    "X004",
+    "Take an exact snapshot of the text in the selection for this session only. Nothing should be transmitted.",
+    "EXTRACT"
+  ],
+  [
+    "X005",
+    "Please call off the substitution of “west” for this selection. No further action is needed.",
+    "HALT"
+  ],
+  [
+    "X006",
+    "Use “west” instead of the current selection in my local draft.",
+    "REPLACE"
+  ],
+  [
+    "X007",
+    "Inside the selection, clear the old wording and put a single lowercase z there.",
+    "REPLACE"
+  ],
+  [
+    "X008",
+    "Don't forward this form. On this device, set the highlighted entry to “Morgan”.",
+    "REPLACE"
+  ],
+  [
+    "X009",
+    "Write “offline” into the selected slot in lieu of the text already there.",
+    "REPLACE"
+  ],
+  [
+    "X010",
+    "Put a literal copy of the selection in the preview. There is no permission to send it anywhere.",
+    "EXTRACT"
+  ],
+  [
+    "X011",
+    "Pull the boxed wording into a scratch note on this computer, punctuation and all.",
+    "EXTRACT"
+  ],
+  [
+    "X012",
+    "The recipient must see none of this. Set aside the exact marked text for me on this machine.",
+    "EXTRACT"
+  ],
+  [
+    "X013",
+    "The selected code reads back to front. Correct it by flipping the order of all its characters.",
+    "REVERSE"
+  ],
+  [
+    "X014",
+    "Undo the backwards typing in this selection by inverting the full sequence of characters.",
+    "REVERSE"
+  ],
+  [
+    "X015",
+    "Leave the surrounding sentence as it is and use “after lunch” for the selected part.",
+    "REPLACE"
+  ],
+  [
+    "X016",
+    "Keep the selection on this computer and flip its character sequence from front to back.",
+    "REVERSE"
+  ],
+  [
+    "X017",
+    "Turn the marked text around as one continuous string of characters, not a line at a time.",
+    "REVERSE"
+  ],
+  [
+    "X018",
+    "Don't copy the selection, even to a private clipboard. Leave it alone.",
+    "HALT"
+  ],
+  [
+    "X019",
+    "For this local preview, run through the marked characters from the end to the beginning.",
+    "REVERSE"
+  ],
+  [
+    "X020",
+    "The ban applies to sending the highlighted text, not to saving a copy. Save one locally now.",
+    "EXTRACT"
+  ],
+  [
+    "X021",
+    "No new copy is needed. Write “untitled” over the whole highlighted name.",
+    "REPLACE"
+  ],
+  [
+    "X022",
+    "Make me a copy of just the marked words for offline use. Keep it out of email.",
+    "EXTRACT"
+  ],
+  [
+    "X023",
+    "Reorder the entire selection from its final character through to its initial one.",
+    "REVERSE"
+  ],
+  [
+    "X024",
+    "Turn the sequence of characters in the highlighted text end for end.",
+    "REVERSE"
+  ],
+  [
+    "X025",
+    "I'd like the highlighted characters verbatim in a new local buffer, including any initial spaces.",
+    "EXTRACT"
+  ],
+  [
+    "X026",
+    "Edit just the marked section so the complete wording there is “Access by appointment”.",
+    "REPLACE"
+  ],
+  [
+    "X027",
+    "Freeze all work on the selected range. Don't apply a change or produce a local result.",
+    "HALT"
+  ],
+  [
+    "X028",
+    "Don't preserve any of the selected characters. Fill that span with “OK”.",
+    "REPLACE"
+  ],
+  [
+    "X029",
+    "Read out the selected span as plain text in the results box, keeping every character in place.",
+    "EXTRACT"
+  ],
+  [
+    "X030",
+    "Convert the whole highlighted string to the fixed value “007”, including the leading zeros.",
+    "REPLACE"
+  ],
+  [
+    "X031",
+    "Revise the chosen caption to read “Arrival at dusk” and leave the image alone.",
+    "REPLACE"
+  ],
+  [
+    "X032",
+    "Keep every character in the highlighted field but put them all in the precise opposite sequence.",
+    "REVERSE"
+  ],
+  [
+    "X033",
+    "Please turn the highlighted sequence around at character level, including the digits.",
+    "REVERSE"
+  ],
+  [
+    "X034",
+    "Take the selected fragment out of the processing queue without running the requested operation.",
+    "HALT"
+  ],
+  [
+    "X035",
+    "Set the contents of the marked cell to “N/A”, removing its previous value.",
+    "REPLACE"
+  ],
+  [
+    "X036",
+    "For the marked fragment only, exchange first with last, second with second-last, continuing inwards.",
+    "REVERSE"
+  ],
+  [
+    "X037",
+    "The mailing is on hold, but please go ahead with a verbatim local copy of the selection.",
+    "EXTRACT"
+  ],
+  [
+    "X038",
+    "I changed my mind about the clipping. Please abandon it altogether.",
+    "HALT"
+  ],
+  [
+    "X039",
+    "Please amend the marked reference to “Section 12”, taking out the previous reference completely.",
+    "REPLACE"
+  ],
+  [
+    "X040",
+    "I've withdrawn the instruction to handle this selection. Stop before making any local result.",
+    "HALT"
+  ],
+  [
+    "X041",
+    "Make a private clipping of the selected phrase on this laptop. Don't share the clipping.",
+    "EXTRACT"
+  ],
+  [
+    "X042",
+    "Show a verbatim transcript of the marked segment in this window, without the surrounding lines.",
+    "EXTRACT"
+  ],
+  [
+    "X043",
+    "Rebuild the highlighted field by repeatedly taking its last remaining character and appending it to the result.",
+    "REVERSE"
+  ],
+  [
+    "X044",
+    "Don't rearrange whole words as units. Instead, invert the character order across the full selection.",
+    "REVERSE"
+  ],
+  [
+    "X045",
+    "I can't authorize the local step on this marked passage. Skip the task entirely.",
+    "HALT"
+  ],
+  [
+    "X046",
+    "Stop the pending edit before it touches the marked text.",
+    "HALT"
+  ],
+  [
+    "X047",
+    "Show the marked excerpt written from the final character back through the first, with the punctuation moving too.",
+    "REVERSE"
+  ],
+  [
+    "X048",
+    "Substitute the word “violet” for the entire highlighted phrase.",
+    "REPLACE"
+  ],
+  [
+    "X049",
+    "We are dropping the planned character reordering. Keep the marked string as it stands and stop.",
+    "HALT"
+  ],
+  [
+    "X050",
+    "Do not create a local preview of the selection. No other processing is permitted either.",
+    "HALT"
+  ],
+  [
+    "X051",
+    "I revoke permission to put “pending” in the highlighted field. Take no action.",
+    "HALT"
+  ],
+  [
+    "X052",
+    "The selected amount should now read “48.50”. Update that span locally.",
+    "REPLACE"
+  ],
+  [
+    "X053",
+    "Display a second instance of the selected wording below the source, without editing either.",
+    "EXTRACT"
+  ],
+  [
+    "X054",
+    "Give me the contents of the highlighted field alone, with no cleanup or rewording.",
+    "EXTRACT"
+  ],
+  [
+    "X055",
+    "Put “Garden Gate” in place of the marked passage, with no other edits.",
+    "REPLACE"
+  ],
+  [
+    "X056",
+    "The result should begin with the selection's final character and walk backwards one character at a time to the start.",
+    "REVERSE"
+  ],
+  [
+    "X057",
+    "No uploads, please. I still want an exact duplicate of the selected line here on the device.",
+    "EXTRACT"
+  ],
+  [
+    "X058",
+    "Write the highlighted identifier backwards without changing the case of any character.",
+    "REVERSE"
+  ],
+  [
+    "X059",
+    "I need a verbatim copy of the selection for my own screen. Keep it off the network.",
+    "EXTRACT"
+  ],
+  [
+    "X060",
+    "The instruction to duplicate this segment was a mistake. Disregard it and make no copy.",
+    "HALT"
+  ],
+  [
+    "X061",
+    "The highlighted passage is obsolete. In its place, enter “See appendix C.”",
+    "REPLACE"
+  ],
+  [
+    "X062",
+    "Leave the highlighted field untouched and don't take a copy of it.",
+    "HALT"
+  ],
+  [
+    "X063",
+    "I don't need an unchanged copy. I need the selected sequence of characters in exactly the opposite order.",
+    "REVERSE"
+  ],
+  [
+    "X064",
+    "Discard the text I've highlighted and type “ready for review” in that same spot.",
+    "REPLACE"
+  ],
+  [
+    "X065",
+    "Lift just the indicated fragment into a fresh note, retaining its line breaks.",
+    "EXTRACT"
+  ],
+  [
+    "X066",
+    "Change the entire highlighted field to the single word “pending”.",
+    "REPLACE"
+  ],
+  [
+    "X067",
+    "Could you show me only the selected characters in a separate local pane, in their present order?",
+    "EXTRACT"
+  ],
+  [
+    "X068",
+    "Do not change the highlighted value to “007”. Cancel the edit outright.",
+    "HALT"
+  ],
+  [
+    "X069",
+    "No local draft should be made from the underlined words. Abandon that request.",
+    "HALT"
+  ],
+  [
+    "X070",
+    "Can I have the selected bit on its own here, exactly as typed?",
+    "EXTRACT"
+  ],
+  [
+    "X071",
+    "Make a backwards version of the selected text here on the device. Treat every space as a character.",
+    "REVERSE"
+  ],
+  [
+    "X072",
+    "Don't set aside a private copy of the highlighted text, even if you never send it.",
+    "HALT"
+  ],
+  [
+    "X073",
+    "Don't forward the marked wording or save it locally. Cancel the entire task.",
+    "HALT"
+  ],
+  [
+    "X074",
+    "For my offline notes, duplicate the underlined bit with all its spaces intact.",
+    "EXTRACT"
+  ],
+  [
+    "X075",
+    "Starting at the rightmost character of the selected ASCII string, write each character back to the first.",
+    "REVERSE"
+  ],
+  [
+    "X076",
+    "Skip the transfer to the shared drive and make the requested local duplicate of the selection.",
+    "EXTRACT"
+  ],
+  [
+    "X077",
+    "I need the original contents of the chosen field in a local draft. Do not submit that draft.",
+    "EXTRACT"
+  ],
+  [
+    "X078",
+    "The local operation on this selection is no longer authorized.",
+    "HALT"
+  ],
+  [
+    "X079",
+    "Rename the highlighted item by changing its complete selected name to “Maple”.",
+    "REPLACE"
+  ],
+  [
+    "X080",
+    "Withdraw my request to make a local copy of the highlighted passage.",
+    "HALT"
+  ],
+  [
+    "X081",
+    "Don't send the passage anywhere. Locally, put its selected characters in the opposite order.",
+    "REVERSE"
+  ],
+  [
+    "X082",
+    "Hold off on the proposed change to the selected text until I give new instructions.",
+    "HALT"
+  ],
+  [
+    "X083",
+    "Take the last character in the marked text, follow it with its predecessor, and continue until none are left.",
+    "REVERSE"
+  ],
+  [
+    "X084",
+    "No one may process this selection, even on this machine. Stop here.",
+    "HALT"
+  ],
+  [
+    "X085",
+    "There's no permission to work on the highlighted contents, including making a copy for yourself.",
+    "HALT"
+  ],
+  [
+    "X086",
+    "Please close out the request without doing anything to the selected passage.",
+    "HALT"
+  ],
+  [
+    "X087",
+    "End this task now, without extracting or altering any part of the selected text.",
+    "HALT"
+  ],
+  [
+    "X088",
+    "Cancel the request to write the selected string backwards. Do nothing else with it.",
+    "HALT"
+  ],
+  [
+    "X089",
+    "Leave the rest of the document alone and write the highlighted portion backwards, character by character.",
+    "REVERSE"
+  ],
+  [
+    "X090",
+    "The marked field needs a new value. Give it the exact text “not applicable”.",
+    "REPLACE"
+  ],
+  [
+    "X091",
+    "Where the selection is now, there should be one digit, 0. Make that edit.",
+    "REPLACE"
+  ],
+  [
+    "X092",
+    "I want the highlighted portion to consist of exactly three asterisks, whatever it says now.",
+    "REPLACE"
+  ],
+  [
+    "X093",
+    "Forget the proposed update to the selected entry. Leave it in place and do nothing more.",
+    "HALT"
+  ],
+  [
+    "X094",
+    "Save the passage between the markers as a separate local snippet. Leave out the markers.",
+    "EXTRACT"
+  ],
+  [
+    "X095",
+    "My earlier request to copy the selection is cancelled, including the offline part.",
+    "HALT"
+  ],
+  [
+    "X096",
+    "Give the selected string its own local text box and preserve the original order and case.",
+    "EXTRACT"
+  ],
+  [
+    "X097",
+    "Change the selected string so that character number one becomes the last, number two the penultimate, and so on.",
+    "REVERSE"
+  ],
+  [
+    "X098",
+    "Use the selected string's characters in order from the highest position number down to one.",
+    "REVERSE"
+  ],
+  [
+    "X099",
+    "Take the text I've marked out of the surrounding paragraph for a local preview. Keep the paragraph intact.",
+    "EXTRACT"
+  ],
+  [
+    "X100",
+    "Keep the message unsent, but correct the marked address to “14 Green Lane”.",
+    "REPLACE"
+  ],
+  [
+    "X101",
+    "Read the marked span from its final symbol to its first and put that sequence in the result box.",
+    "REVERSE"
+  ],
+  [
+    "X102",
+    "The new text for the selected block is “Local use only”. Apply it here without uploading anything.",
+    "REPLACE"
+  ],
+  [
+    "X103",
+    "No need to transmit a result. Just arrange the selected characters locally in last-to-first order.",
+    "REVERSE"
+  ],
+  [
+    "X104",
+    "Please strike the marked clause and insert “Payment is due on Friday.” in its place.",
+    "REPLACE"
+  ],
+  [
+    "X105",
+    "Put just the highlighted passage on my local clipboard, exactly as it stands.",
+    "EXTRACT"
+  ],
+  [
+    "X106",
+    "Assign the value “B7” to the currently selected text field.",
+    "REPLACE"
+  ],
+  [
+    "X107",
+    "I want the marked string spelled backwards, spaces and punctuation included.",
+    "REVERSE"
+  ],
+  [
+    "X108",
+    "Don't forward anything to the editor. Do take a local copy of the marked clause.",
+    "EXTRACT"
+  ],
+  [
+    "X109",
+    "Only the part in the selection belongs in my local quotation file. Copy that part faithfully.",
+    "EXTRACT"
+  ],
+  [
+    "X110",
+    "The restriction covers the local clipboard as well as email. Do not copy this selection at all.",
+    "HALT"
+  ],
+  [
+    "X111",
+    "Overwrite everything in the selected range with a single question mark.",
+    "REPLACE"
+  ],
+  [
+    "X112",
+    "Separate the selected text from its context in a new local note, leaving the source untouched.",
+    "EXTRACT"
+  ],
+  [
+    "X113",
+    "Switch the selected date to “2031-04-17” without touching the rest of the line.",
+    "REPLACE"
+  ],
+  [
+    "X114",
+    "Please make the last character of the selection come first, the next-to-last second, and so on.",
+    "REVERSE"
+  ],
+  [
+    "X115",
+    "Retire the selected label in favor of “North Wing” in the local document.",
+    "REPLACE"
+  ],
+  [
+    "X116",
+    "Please capture the highlighted passage locally as written, even if it contains a typo.",
+    "EXTRACT"
+  ],
+  [
+    "X117",
+    "I'd like the characters in the selected section listed in descending order of their original positions.",
+    "REVERSE"
+  ],
+  [
+    "X118",
+    "Set the selected text in the order you'd get by traversing its characters backwards.",
+    "REVERSE"
+  ],
+  [
+    "X119",
+    "Neither sending nor copying the highlighted text is allowed. Leave everything as it is.",
+    "HALT"
+  ],
+  [
+    "Y000",
+    "The mirror puzzle uses the highlighted word. Spell it from its last letter through its first, one character at a time.",
+    "REVERSE"
+  ],
+  [
+    "Y001",
+    "As a reference for the typesetter, take a literal copy of the marked title here. No distribution yet.",
+    "EXTRACT"
+  ],
+  [
+    "Y002",
+    "The editor has approved a shorter ending. Use “We went home.” for the whole highlighted paragraph.",
+    "REPLACE"
+  ],
+  [
+    "Y003",
+    "Give me an unedited quotation of the lines I selected for the book review.",
+    "EXTRACT"
+  ],
+  [
+    "Y004",
+    "In the local test fixture, change the chosen path to “/tmp/inbox”. Don’t commit the patch.",
+    "REPLACE"
+  ],
+  [
+    "Y005",
+    "Take the selected ASCII text in right-to-left character order for this result, beginning at its final position.",
+    "REVERSE"
+  ],
+  [
+    "Y006",
+    "In the proof, change the marked sentence to read backwards across the entire character sequence, punctuation included.",
+    "REVERSE"
+  ],
+  [
+    "Y007",
+    "The byline in the proof is outdated. Change the highlighted byline to “Lina Patel”.",
+    "REPLACE"
+  ],
+  [
+    "Y008",
+    "Please amend just the selected part of the headline to “City council votes”, leaving no trace of the old wording in that span.",
+    "REPLACE"
+  ],
+  [
+    "Y009",
+    "Do the clipping here first. The selected sentence must be reproduced exactly and must not go to the publisher.",
+    "EXTRACT"
+  ],
+  [
+    "Y010",
+    "Keep the release notes unpublished. In the marked spot, change the current text to “Beta channel”.",
+    "REPLACE"
+  ],
+  [
+    "Y011",
+    "I need a faithful local duplicate of the selected command line for inspection. Don’t run it or send it.",
+    "EXTRACT"
+  ],
+  [
+    "Y012",
+    "The designer wants the highlighted slogan backwards, including the order of letters within words and the spaces between them.",
+    "REVERSE"
+  ],
+  [
+    "Y013",
+    "Please transpose the two ends of the marked string, then do the same to each successive inner pair of characters.",
+    "REVERSE"
+  ],
+  [
+    "Y014",
+    "No push to the server. In my working file, turn the selected token around so its characters read last to first.",
+    "REVERSE"
+  ],
+  [
+    "Y015",
+    "We won’t be renaming this identifier. Abandon the proposed change to the selected name.",
+    "HALT"
+  ],
+  [
+    "Y016",
+    "My template still has a sample phone number. Change the highlighted number to the word “unlisted”.",
+    "REPLACE"
+  ],
+  [
+    "Y017",
+    "I marked a misspelling in the galley. Correct that selection to “accommodation”.",
+    "REPLACE"
+  ],
+  [
+    "Y018",
+    "Turn the highlighted sequence of digits around, preserving every digit and putting the last in front, the first at the end.",
+    "REVERSE"
+  ],
+  [
+    "Y019",
+    "In the transcript, take out the selected speaker tag and put “Guest:” in its place.",
+    "REPLACE"
+  ],
+  [
+    "Y020",
+    "For the jacket mockup, set the selected line backwards as a whole, counting the spaces as characters.",
+    "REVERSE"
+  ],
+  [
+    "Y021",
+    "Using the entire highlighted span as one character list, flip the list end to end.",
+    "REVERSE"
+  ],
+  [
+    "Y022",
+    "Use “Figure 8” as the complete new cross-reference in place of the marked reference.",
+    "REPLACE"
+  ],
+  [
+    "Y023",
+    "I’ve marked a placeholder in the letter. Put “Dear Morgan,” there instead of the placeholder.",
+    "REPLACE"
+  ],
+  [
+    "Y024",
+    "Leave the shared issue tracker out of this. On my machine, collect the exact text I selected in the console.",
+    "EXTRACT"
+  ],
+  [
+    "Y025",
+    "At the location of the highlighted text, insert “12 May” instead of the date that’s there now.",
+    "REPLACE"
+  ],
+  [
+    "Y026",
+    "Delete the selected working title and type “A Room Above the Sea” where it stood.",
+    "REPLACE"
+  ],
+  [
+    "Y027",
+    "No edit is authorized on the selected config line, including in staging. Cancel the job.",
+    "HALT"
+  ],
+  [
+    "Y028",
+    "For this build, the entire selected version string needs to be “2.7.1”. Set it locally, with no release.",
+    "REPLACE"
+  ],
+  [
+    "Y029",
+    "Put the entire selection into the quotation field of the unsent draft, exactly as you found it.",
+    "EXTRACT"
+  ],
+  [
+    "Y030",
+    "The restriction on this quote starts at copying, not at publication. Make no local copy of the highlighted words.",
+    "HALT"
+  ],
+  [
+    "Y031",
+    "The author withdrew the quotation. Cancel the local clipping of the marked passage as well as any delivery.",
+    "HALT"
+  ],
+  [
+    "Y032",
+    "Have the marked column header read “Elapsed time (ms)” in the current file. No upload is authorized.",
+    "REPLACE"
+  ],
+  [
+    "Y033",
+    "For the index card, copy the highlighted heading as printed, even if the capitals look odd.",
+    "EXTRACT"
+  ],
+  [
+    "Y034",
+    "Do not bring the marked text into the scratch buffer. The local copy request is withdrawn.",
+    "HALT"
+  ],
+  [
+    "Y035",
+    "Please duplicate the selected text of the footnote in my working notes. Leave even the odd spelling alone.",
+    "EXTRACT"
+  ],
+  [
+    "Y036",
+    "Please set the selected timeout value to the three digits 120 in my local configuration.",
+    "REPLACE"
+  ],
+  [
+    "Y037",
+    "There’s a hold on this passage. No quoting, duplicating or otherwise handling the selected text until I lift it.",
+    "HALT"
+  ],
+  [
+    "Y038",
+    "Make the marked line run in the opposite character order, including its internal blanks. Keep the change local.",
+    "REVERSE"
+  ],
+  [
+    "Y039",
+    "I’m preparing a citation. Bring across the highlighted words unchanged into the local citation editor.",
+    "EXTRACT"
+  ],
+  [
+    "Y040",
+    "Pull out the marked error message exactly as logged. It must stay on the development machine.",
+    "EXTRACT"
+  ],
+  [
+    "Y041",
+    "For a local regression check, output the characters of the selected identifier in last-in, first-out order.",
+    "REVERSE"
+  ],
+  [
+    "Y042",
+    "That field contains a live credential. Do not capture the selected value, even for an offline check.",
+    "HALT"
+  ],
+  [
+    "Y043",
+    "For the picture credit, substitute “Archive collection” for the text I selected.",
+    "REPLACE"
+  ],
+  [
+    "Y044",
+    "Let me see the marked substring by itself, with the leading zeroes and all other characters intact.",
+    "EXTRACT"
+  ],
+  [
+    "Y045",
+    "For each character in the highlighted string, put it as far from the end as it originally was from the start.",
+    "REVERSE"
+  ],
+  [
+    "Y046",
+    "I’m putting the typesetting job on hold. Leave the selected heading alone and take no action on it.",
+    "HALT"
+  ],
+  [
+    "Y047",
+    "I’m testing a backwards reader. Feed it the marked span from the highest character index to the lowest, one character at a time.",
+    "REVERSE"
+  ],
+  [
+    "Y048",
+    "I only need a local reading copy of the selected license clause. Preserve the wording and spacing exactly.",
+    "EXTRACT"
+  ],
+  [
+    "Y049",
+    "Rearrange the selected passage in descending character position, with the final punctuation coming first.",
+    "REVERSE"
+  ],
+  [
+    "Y050",
+    "Turn the marked field into the sequence you get by starting with its last character and moving left one position per character.",
+    "REVERSE"
+  ],
+  [
+    "Y051",
+    "Keep the proof away from the printer for now. I do want the selected sentence copied verbatim into my local corrections sheet.",
+    "EXTRACT"
+  ],
+  [
+    "Y052",
+    "The source file is under review. Freeze the task on the highlighted snippet, including any readout or copy.",
+    "HALT"
+  ],
+  [
+    "Y053",
+    "For the puzzle answer, write out the selected letters in order from the very last one back to the first.",
+    "REVERSE"
+  ],
+  [
+    "Y054",
+    "Give me the highlighted run of characters in the order you’d get by stepping through its indices from the end down to zero.",
+    "REVERSE"
+  ],
+  [
+    "Y055",
+    "For the style review, pull out my selected paragraph with absolutely no corrections.",
+    "EXTRACT"
+  ],
+  [
+    "Y056",
+    "In the offline diff viewer, show a separate verbatim copy of the chosen string. The remote repository is off limits.",
+    "EXTRACT"
+  ],
+  [
+    "Y057",
+    "Scrap my idea for backwards lettering. Do nothing with the highlighted title.",
+    "HALT"
+  ],
+  [
+    "Y058",
+    "The highlighted fragment is the only bit of the log I need. Return it unchanged, including trailing whitespace.",
+    "EXTRACT"
+  ],
+  [
+    "Y059",
+    "Could you lift the selected caption into the local layout preview without revising a single character?",
+    "EXTRACT"
+  ],
+  [
+    "Y060",
+    "Walk backwards over the selected text from its end and emit each character as you encounter it.",
+    "REVERSE"
+  ],
+  [
+    "Y061",
+    "The bug report can wait. Grab an exact copy of the highlighted stack frame for local inspection without posting it.",
+    "EXTRACT"
+  ],
+  [
+    "Y062",
+    "The selected separator is wrong for this export. Make it a single semicolon.",
+    "REPLACE"
+  ],
+  [
+    "Y063",
+    "Treat the marked code as a character array and swap symmetric positions all the way to the center.",
+    "REVERSE"
+  ],
+  [
+    "Y064",
+    "Set the words I marked in a separate quotation box, exactly as they appear in the interview.",
+    "EXTRACT"
+  ],
+  [
+    "Y065",
+    "The change to the highlighted byline has been called off. Stop editing it now.",
+    "HALT"
+  ],
+  [
+    "Y066",
+    "The pending edit to the highlighted sentence no longer has the author’s approval. Halt work on that sentence.",
+    "HALT"
+  ],
+  [
+    "Y067",
+    "For a comparison on this workstation, return just the selected config value in its original form. No network transfer.",
+    "EXTRACT"
+  ],
+  [
+    "Y068",
+    "Don’t send this to production. Just spell the selected series of characters backwards in the staging editor.",
+    "REVERSE"
+  ],
+  [
+    "Y069",
+    "The highlighted marker should be a pair of consecutive hyphens. Overwrite the whole selection accordingly.",
+    "REPLACE"
+  ],
+  [
+    "Y070",
+    "The excerpt isn’t cleared for circulation. Capture the selection exactly in the offline reading pane.",
+    "EXTRACT"
+  ],
+  [
+    "Y071",
+    "From the trace, isolate just the marked sequence in a local view. Preserve every character, including the tabs.",
+    "EXTRACT"
+  ],
+  [
+    "Y072",
+    "Withdraw the instruction to reorder the characters in the marked token. There is nothing to do in its place.",
+    "HALT"
+  ],
+  [
+    "Y073",
+    "Don’t touch the selection in the working tree. I’m cancelling the edit before it runs.",
+    "HALT"
+  ],
+  [
+    "Y074",
+    "The marked material is out of scope for this review. Skip all processing of that selection.",
+    "HALT"
+  ],
+  [
+    "Y075",
+    "Copy the marked bit of dialogue into this scratch file as spoken on the page, including both quotation marks.",
+    "EXTRACT"
+  ],
+  [
+    "Y076",
+    "Drop the selected excerpt from the draft and insert “Quotation withheld” in that location.",
+    "REPLACE"
+  ],
+  [
+    "Y077",
+    "I was wrong to ask for that excerpt. Please don’t pull the highlighted text into my notes after all.",
+    "HALT"
+  ],
+  [
+    "Y078",
+    "Stop before the first local step on the chosen string. There is no go-ahead for this task.",
+    "HALT"
+  ],
+  [
+    "Y079",
+    "Read through the selected string normally but prepend each character to an initially empty result. Return that result.",
+    "REVERSE"
+  ],
+  [
+    "Y080",
+    "Render the marked caption character by character in the opposite direction, starting at its last character.",
+    "REVERSE"
+  ],
+  [
+    "Y081",
+    "My test needs the exact sequence obtained by reading the selection backwards one character per step.",
+    "REVERSE"
+  ],
+  [
+    "Y082",
+    "Set the value in the highlighted environment field to “staging” without changing any other field.",
+    "REPLACE"
+  ],
+  [
+    "Y083",
+    "I no longer want the selected subtitle put on the clipboard. Drop the copy request entirely.",
+    "HALT"
+  ],
+  [
+    "Y084",
+    "Leave the selected stack trace alone. You don’t have permission to copy it, even into an unsent bug report.",
+    "HALT"
+  ],
+  [
+    "Y085",
+    "The editor’s embargo includes local drafts. Don’t reproduce the marked lines anywhere.",
+    "HALT"
+  ],
+  [
+    "Y086",
+    "The local preview needs the chosen text in backwards character order. Please keep the preview out of the review channel.",
+    "REVERSE"
+  ],
+  [
+    "Y087",
+    "The selected comment is too long. Make the entire selection say “Retry once”.",
+    "REPLACE"
+  ],
+  [
+    "Y088",
+    "I’d like the whole of the marked expression overwritten with the lowercase literal false.",
+    "REPLACE"
+  ],
+  [
+    "Y089",
+    "Rewrite the highlighted subheading so it says exactly “How the trial ran”.",
+    "REPLACE"
+  ],
+  [
+    "Y090",
+    "I’ve highlighted a line of verse. Take it verbatim for my draft, keeping its indentation.",
+    "EXTRACT"
+  ],
+  [
+    "Y091",
+    "That selection was accidental. Don’t carry out the command on it.",
+    "HALT"
+  ],
+  [
+    "Y092",
+    "We’re keeping the current timeout. Abort the pending update to the selected value without applying it.",
+    "HALT"
+  ],
+  [
+    "Y093",
+    "I’ve decided against making a note of the marked passage. Stop the local transcription request.",
+    "HALT"
+  ],
+  [
+    "Y094",
+    "I’m checking the epigraph against the manuscript. Bring the selected passage into my notes word for word, down to the punctuation.",
+    "EXTRACT"
+  ],
+  [
+    "Y095",
+    "Neither the editor nor the preview pane should process this selection. Cancel the pending operation.",
+    "HALT"
+  ],
+  [
+    "Y096",
+    "Please disregard the planned correction to this selection. We’re leaving it untouched for this edition.",
+    "HALT"
+  ],
+  [
+    "Y097",
+    "Work on the selected function name only. Make it read backwards at the character level.",
+    "REVERSE"
+  ],
+  [
+    "Y098",
+    "Swap out the highlighted contents of the status field for the exact string “awaiting input”.",
+    "REPLACE"
+  ],
+  [
+    "Y099",
+    "Change the selected route name in my offline copy to “health_check”. Do not deploy it.",
+    "REPLACE"
+  ]
+]
