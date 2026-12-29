@@ -17,6 +17,16 @@ python3 -IB research/action-41/kit/verify.py
 
 The first request returns the two words. A second request with the same identity stops after the database reopens. The application compares the original selection, the proposed output, its own grant and a matching receipt. A model label alone cannot authorize release. The demo sends nothing.
 
+## Separate follow-up
+
+The [optional operation parser](../../../research/action-41/operations/closed.md) was developed after scoring. Its checks cover 670 disclosed commands, including cancellations and quoted instructions. It may abstain and grants no permission. This is a separate regression check.
+
+Run `python3 -IB research/action-41/kit/verify.py --follow-only` from the unpacked root for a Python-only example and integrity check. The full verifier also includes these checks.
+
+For “Requested by Mara. Who requested a copy?” with options A. Mara and B. Alex, the [supplemental reader](../../../research/action-41/follow/route.py) returns A. After the options swap, it returns B. The example checks the printed attribution. It establishes no delivery. The reader first tries the original rules and can leave a question unanswered.
+
+The [separate plan](../../../research/action-41/follow/plan.md) asks the model for the [complete option text](../../../research/action-41/follow/read.txt). The verifier exercises the prompt preparation function in [measure2.py](../../../research/action-41/follow/measure2.py) with synthetic inputs. The research runner itself requires the full experiment environment. The offline check appends [eight examples](../../../research/action-41/follow/extras.json) to the original sixteen. It checks the same English [operation](../../../research/action-41/operations/en.txt), [field](../../../research/action-41/paths/en-field.txt) and [permission](../../../research/action-41/paths/en-check.txt) instructions for both languages, three permission examples and 6,200 paired prompts across two synthetic draws. These counts describe prepared inputs only.
+
 ## Read and test
 
 - [English instruction](../../../research/action-41/reading/en.md) · [Russian instruction](../../../research/action-41/reading/ru.md) · [reading checks](../../../research/action-41/reading/test.py)

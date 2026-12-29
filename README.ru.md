@@ -8,6 +8,14 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## Beforeword 2.11
+
+**Скопируй «я согласен». Чьё согласие ты сейчас скопировал?**
+
+[Инструкция](research/action-41/reading/ru.md) · [Сравнение четырёх моделей](https://beforeword.xyz/ru/protocol/ai-labs/reading-211/) · [Core с постоянным журналом](integrations/decision/durable/README.ru.md) · [Автономный комплект](https://beforeword.xyz/protocol/ai-labs/reading-211/beforeword-211.zip) · [Данные](https://huggingface.co/datasets/beforeword/one-use-decisions)
+
+В двух испытаниях получено 93 240 ответов. Правила закрыли 1 029 ошибок на знакомых вопросах. На 400 дополнительных вопросах четыре модели вместе с правилами дали 1600 из 1 600 верных ответов. Ответы только моделей показаны отдельно.
+
 ## Инструкция 2.10 · редакция 5
 
 [Сравнение моделей](https://beforeword.xyz/ru/protocol/ai-labs/decisions-5/) · [Инструкция](research/action-39/ru/reading.md) · [Автономный комплект](research/action-39/kit/README.ru.md) · [Данные](https://huggingface.co/datasets/beforeword/one-use-decisions)

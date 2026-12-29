@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="@@LANG@@"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Kirill Shebetov">
+<title>@@TITLE@@ · beforeword 2.11</title>
+<meta name="description" content="@@DESC@@">
+<link rel="canonical" href="@@SELF@@">
+<link rel="alternate" hreflang="ru" href="https://beforeword.xyz/ru/protocol/ai-labs/reading-211/">
+<link rel="alternate" hreflang="en" href="https://beforeword.xyz/protocol/ai-labs/reading-211/">
+<style>
+:root{color-scheme:light;--page:#f9f8f2;--ink:#1d241f;--blue:#183e88;--quiet:#525c50;--rule:#c6c9bb;--shade:#edf1e6;--rust:#97371c;--offset:#eceff6;--book:Georgia,"Times New Roman",serif}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#191d1b;--ink:#f6f4e8;--blue:#a7c6ff;--quiet:#c1c8bd;--rule:#515952;--shade:#293129;--rust:#ffb194;--offset:#242e3d}}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font:1.05rem/1.55 system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main{max-width:62rem;margin:auto;padding:0 clamp(1rem,5vw,3rem) 3rem}
+nav,header,.actions,.controls{display:flex;gap:.7rem 1.15rem;flex-wrap:wrap;align-items:center}
+a{color:var(--blue);text-underline-offset:.24em;text-decoration-thickness:.07em}
+a:hover{text-decoration-thickness:.15em}
+header{border-bottom:1px solid var(--rule);justify-content:space-between;padding:1.1rem 0;font-size:.95rem}
+header b{font-size:1.25rem;letter-spacing:-.05em}
+button,select,.get{box-sizing:border-box;max-width:100%;border:1px solid var(--blue);padding:.6rem .85rem;border-radius:.33rem;background:var(--page);color:var(--blue);font:inherit;cursor:pointer;min-height:44px}
+.get,button[aria-pressed=true]{background:var(--blue);color:var(--page);text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+h1,h2{font-family:var(--book);font-weight:400;line-height:1.09;letter-spacing:-.035em;text-wrap:balance;margin:.3em 0}
+h1{font-size:clamp(2.45rem,6vw,4.65rem);max-width:22ch}
+h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:.55em}
+h3{font-size:1.23rem;margin:1.6em 0 .3em}
+section{margin-top:2.75rem;border-top:1px solid var(--rule);padding-top:1.6rem;scroll-margin-top:1em}
+p{max-width:70ch;margin:.78em 0}
+.kicker{letter-spacing:.105em;font-weight:650;color:var(--quiet);font-size:.8rem;text-transform:uppercase;margin-top:2.35rem}
+.intro{font-size:clamp(1.05rem,2.5vw,1.28rem);max-width:60ch}
+.actions{margin-top:1.4rem;font-size:.98rem}
+dl{margin:2.25rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:.85rem}
+dl div{border-top:2px solid var(--ink);padding-top:1em}
+dt{font-size:.95rem;line-height:1.32}
+dd{color:var(--blue);font:normal clamp(1.9rem,4.6vw,2.8rem)/1.35 var(--book);margin:.3rem 0 0}
+dl div:last-child dd{color:var(--rust)}
+.n{font-size:.92rem;color:var(--quiet)}
+.sample{background:var(--offset);padding:clamp(1rem,4vw,2rem);border-left:3px solid var(--blue)}
+.sample h3{margin:0;font:normal 1.5rem/1.3 var(--book)}
+.sample p{margin:.9em 0}.sample .answer{font-size:1.16em}
+[hidden]{display:none!important}
+table{border-collapse:collapse;table-layout:fixed;width:100%;margin:1.2rem 0;font-size:.97rem;text-align:right}
+caption{text-align:left;font-weight:600;margin-bottom:.5rem}
+th,td{vertical-align:top;font-weight:500;text-align:inherit;border-bottom:1px solid var(--rule);padding:.64rem .5rem}
+th:first-child{text-align:left;padding-left:0;width:30%}
+th:last-child,td:last-child{padding-right:0}
+thead th{color:var(--quiet);font-size:.93em;line-height:1.26}
+tfoot{font-weight:600;color:var(--blue)}
+tr:hover{background:var(--shade)}
+details{padding:.85em 0;border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;color:var(--blue);font-weight:560}
+summary::marker{color:var(--blue)}
+ol{padding-left:1.3em}li{margin:.72em 0}
+li p{margin:.2em 0}
+#why p:last-child{margin-bottom:0}
+footer{margin-top:2.5rem;padding-top:1.3rem;border-top:1px solid var(--rule)}
+nav a{display:inline-flex;align-items:center;min-height:42px}
+@media(max-width:660px){
+body{font-size:1rem}header{gap:.15em .75em;padding:.55rem 0}nav{gap:.15rem .8rem}
+h1{font-size:clamp(2.3rem,9vw,3.5rem)}dl{display:block;margin-top:1.5rem}
+dl div{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.85em 0;border-width:1px}
+dd{margin:0;flex:none;font-size:clamp(1.34rem,6vw,1.95rem)}
+dt{font-size:.9rem}.kicker{margin-top:1.7em}
+table{font-size:clamp(.8rem,3.6vw,.94rem)}th,td{padding:.6rem .19rem}th:first-child{width:28%}
+table.narrow thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+table.narrow,table.narrow :is(tbody,tr,tfoot){display:block}
+table.narrow :is(th,td){display:flex;width:100%;justify-content:space-between;padding:.37rem 0;gap:.4rem;font-size:.96rem}
+table.narrow th{margin-top:1rem;font-weight:650}table.narrow td:before{content:attr(data-label);color:var(--quiet);text-align:left}
+}
+@media print{.actions,.controls,#pick,header nav{display:none}section{break-inside:auto}table,tr,li{break-inside:avoid}}
+</style></head><body><main>
+<header><b>beforeword</b><nav><a href="@@HOME@@">← @@PROTOCOL@@</a><a href="@@OTHER@@" lang="@@ALT@@">@@LANGNAME@@</a></nav></header>
+<p class="kicker">2.11 · @@BYLINE@@</p>
+<h1>@@TITLE@@</h1>
+<p class="intro">@@LEAD@@</p>
+<nav class="actions"><a class="get" href="@@READER@@">@@READ@@</a><a href="#second">@@NEW@@ ↓</a><a href="#compare">@@COMPARE@@ ↓</a><a href="#permission">HALT / RESUME ↓</a><a href="#files">@@DATA@@ ↓</a></nav>
+<dl>@@HEADLINE@@</dl>
+<p class="n">@@LIMITS@@</p>
+<section id="why"><h2>@@DEMO@@</h2>@@QUESTION@@
+<div class="sample"><h3>@@SAME@@</h3>
+<div id="toggle" class="controls" hidden><button type="button" aria-pressed="true">@@FIRST@@</button><button type="button" aria-pressed="false">@@SECOND@@</button></div>
+<div aria-live="polite"><div data-state>@@P1@@</div><div data-state>@@P2@@</div></div></div>
+<p>@@ENDDEMO@@</p></section>
+@@EXTRA@@
+<section id="compare"><h2>@@COMPARE@@</h2>
+@@CONDITIONS@@
+<div class="controls" id="pick" hidden><label for="scope">@@CHOICE@@</label><select id="scope"><option value="both">@@TOTAL@@</option><option value="en">English</option><option value="ru">Русский</option></select></div>
+<div aria-live="polite">@@TABLES@@</div></section>
+<section id="previous"><h2>@@EARLY@@</h2>@@HIST@@</section>
+<section id="permission"><h2>@@PERM@@</h2>@@PERMISSION@@</section>
+<section id="boundary"><h2>@@CHALLENGE@@</h2>@@WORDS@@</section>
+<section id="files"><h2>@@DATA@@</h2>@@FILES@@</section>
+<footer><nav><a href="@@HOME@@">← @@PROTOCOL@@</a><a href="@@PREVIOUS@@">2.10</a><a href="@@OTHER@@">@@LANGNAME@@</a></nav>Kirill Shebetov · beforeword.xyz</footer>
+</main>
+<script>
+(()=>{const all=s=>Array.from(document.querySelectorAll(s)),by=s=>document.getElementById(s);
+const buttons=all('#toggle button'),states=all('[data-state]');
+function choose(i){buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));states.forEach((s,k)=>s.hidden=i!==k)}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>choose(i)));choose(0);by('toggle').hidden=false;
+const scope=by('scope'),panels=all('[data-scope]');
+function show(){panels.forEach(p=>p.hidden=p.dataset.scope!==scope.value)}
+scope.addEventListener('change',show);show();by('pick').hidden=false;
+})();
+</script></body></html>

@@ -32,8 +32,10 @@ SECTIONS = {
     "research/action-39/en": "operation.txt field.txt check.txt",
     "research/action-39/ru": "operation.txt field.txt check.txt",
     STUDY+"/reading": "inspect_text.py test.py en.txt ru.txt en.md ru.md",
-    STUDY+"/operations": "check.py gen.py guard.py selector.py history.json examples.json en.txt ru.txt README.md README.ru.md",
+    STUDY+"/public": "commands.json",
+    STUDY+"/operations": "closed.py closed.md test_closed.py check.py gen.py guard.py selector.py history.json examples.json en.txt ru.txt README.md README.ru.md",
     STUDY+"/paths": "validate.py paired.py replay.mjs test.py en-check.txt ru-check.txt en-field.txt ru-field.txt README.md",
+    STUDY+"/follow": "route.py read.txt extras.json measure2.py plan.md",
     KIT: "build.py verify.py frozen.json README.md README.ru.md",
 }
 

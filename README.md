@@ -8,6 +8,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Beforeword 2.11
+
+**Copy “I agree”. Whose agreement did you just copy?**
+
+[Instruction](research/action-41/reading/en.md) · [Four models](https://beforeword.xyz/protocol/ai-labs/reading-211/) · [Persistent Core](integrations/decision/durable/) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/reading-211/beforeword-211.zip) · [Data](https://huggingface.co/datasets/beforeword/one-use-decisions)
+
+Two trials, 93,240 model replies. Rules repaired 1,029 errors on familiar questions. On 400 more questions the four models with rules returned 1,600 of 1,600 correct answers. The model-only results appear separately.
+
 ## Reading 2.10 · revision 5
 
 [Try the comparison](https://beforeword.xyz/protocol/ai-labs/decisions-5/) · [Instructions](research/action-39/en/reading.md) · [Offline kit](research/action-39/kit/) · [Study](research/action-39/) · [Data](https://huggingface.co/datasets/beforeword/one-use-decisions)

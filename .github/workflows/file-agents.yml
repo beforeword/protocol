@@ -103,3 +103,14 @@ jobs:
           node research/action-39/kit/build.mjs "$RUNNER_TEMP/beforeword-5.zip"
           unzip -q "$RUNNER_TEMP/beforeword-5.zip" -d "$RUNNER_TEMP"
           node "$RUNNER_TEMP/beforeword-revision-5/research/action-39/kit/verify.mjs"
+      - name: Recount both 2.11 trials, render both languages and verify the extracted kit
+        run: |
+          set -euo pipefail
+          python3 -IB research/action-41/durable/check.py
+          python3 -IB research/action-41/score.py
+          python3 -IB research/action-41/follow/score_extra.py
+          python3 -IB integrations/evals/reading211/test.py
+          python3 -IB research/action-41/web/build.py "$RUNNER_TEMP/report-211"
+          python3 -IB research/action-41/kit/build.py "$RUNNER_TEMP/beforeword-211.zip"
+          unzip -q "$RUNNER_TEMP/beforeword-211.zip" -d "$RUNNER_TEMP"
+          python3 -IB "$RUNNER_TEMP/beforeword-2.11/research/action-41/kit/verify.py"
