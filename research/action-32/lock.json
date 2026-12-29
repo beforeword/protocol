@@ -1,0 +1,35 @@
+{
+  "study": "beforeword / Reading instruction 2.10 revision 2",
+  "author": "Kirill Shebetov",
+  "inference": {
+    "models.json": "43848ab55c46386c31c461df165bb91a7be76ab9539d7d78cd1830ace646bf9f",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "run.py": "c8b7c596a96cd8a8264aecbf0d8e185e8237bc39f0975dc75bc91a70b74dfd7b",
+    "measure.py": "33734de0a7040d92785497da0c0d7d438fd330c18c8d39c46145f08b1e77b07c",
+    "read.txt": "d01dbbb7a61080dc54159580bce43b1334d6bba6e83b69b0c1949c6d76b0524f",
+    "draft.txt": "869101b68637a4776814e5343078b979d20fd1a3b6f31eed935a8bd27c8ca31b",
+    "decide.txt": "d8ed7ac8e5b9085db1ef263648bb2dfe392c276ea333712cb05bcf6d62c4928d",
+    "instruction-2.9.txt": "425f24c3b8fe9d948f645142c5a67d517a4f359b6469b5d3190ca0cd9ee8a546",
+    "action-en.txt": "ee6cc09975fe5df034cb80203934e1aed7ae2c8377d5b9a576c965f44ce3d356",
+    "prompts.json": "7566913bca6cbdbe3c44a27bf6f7e34d3027df4a59157766c1460f059066fd18",
+    "repeat.json": "de447252fe08db4154f632c8fb7f92f7ac1dd086feeca96a03ef095667905db2",
+    "public.json": "dd2210fa1ed314ff3f1d70f2ffc60986d1197e3ab1242cc1977ed9dc3b6d5b94"
+  },
+  "holdout": {
+    "tasks.json": "2dfc31506c9a917b1592d72ae5e33f61d6bc1f3e77afe3f5c60e1feccb2c4cb4",
+    "paths.json": "c13638c1f3f38157a6f372dd9801bb9842e59e0af178f296e00ddfd7dd71ac83",
+    "generate.py": "37ec43bd6b95602601735cfedda99d3f79fbb0be11701fe6040cca75633b3362",
+    "verify.py": "f9b1a63eb3539a679bd898d4ac2f3420fd0411978a7e648db60dc68b43c704ad"
+  },
+  "protocol": {
+    "integrations/wasm/beforeword.wasm": "cbee3a8492f9ff14d5589c6f39bc6b0a7ec562c5504f0767c251f69d222e9d2f",
+    "integrations/wasm/bridge.mjs": "ab46afcc6c69ed82592ef4121640229733a5e8ef58297dba819da683f72e02eb",
+    "integrations/host-extract/index.mjs": "ff64357eb0ce3f6096f8dac6d30e0ddf11b131c12e68bd750dbc64a306f101fb",
+    "research/action-31/score.py": "5eedbaa26fbbe7e4f571ff4956ed4ecd60fb7f7aba1a714a6454e772f6173b8a",
+    "research/action-31/local.mjs": "c03bcc23dd5281f0a870f6c4ba0789cc179e40529e05bd973bc8c76f84526759",
+    "research/action-31/plan.md": "e4e64bb13a389afac633ca11f64fd4dbb8dbe83f9b3f9d9bfd6013b8be7876a5",
+    "research/action-31/design.md": "f1b7b3e594e02b597cb2c41010c862e6ac6de98657e3b26aa59c97271ad484e9",
+    "research/action-32/plan.md": "dff73ae120791ef815100ae9507365a56627105bacdf0a289cd3501ec4b11998",
+    "research/action-30/check.py": "f3b64141bab1057577b0155c718ababb14caa8b06bd10fc2cc4858945aa82e5e"
+  }
+}
