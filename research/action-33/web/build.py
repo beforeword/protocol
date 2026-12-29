@@ -431,12 +431,24 @@ f"В каждом столбце отдельную проверку сравн�
            (URL+"acceptance.json",t("Acceptance checks","Проверка критериев"))]
     pages=[(LAB+"decisions/","2.10 · Revision 2 · EN"),(RU+"decisions/","2.10 · Редакция 2 · RU"),
            (t(LAB,RU)+"extraction/",t("Earlier extraction study","Прежняя проверка извлечения"))]
+    public_change=final[1]["all","open"]
+    fresh_total=final[0]["all","fresh"]
+    recovered=ratio(public_change["fixed"],public_change["previous"])
+    exact=ratio(fresh_total["released"],3000)
+    unauthorized=ratio(fresh_total["false_resume"],3000)
     variables=dict(LANG=lang, ALT=t("ru","en"), LANGNAME=t("Русский","English"),
         LAB=t(LAB,RU), CANON=t(LAB,RU)+"operations/", OTHER=t(RU,LAB)+"operations/",
-        TITLE=t("Nine checks. Three trials.","Девять проверок. Три серии."),
+        TITLE=t("Which letter in RESUME gives permission?","В какой букве RESUME находится разрешение?"),
+        PRINCIPLE=t("No learned word becomes what it names. No exceptions. This includes beforeword.",
+                    "Ни одно выученное слово не становится тем, что называет. Без исключений. Включая beforeword."),
+        OUTCOMES=t("Four models · Third trial","Четыре модели · Третья серия"),
+        OVERVIEW="".join(f"<div><dt>{label}</dt><dd>{value}</dd></div>" for label,value in [
+            (t("Earlier losses recovered on the open set","Восстановлено из прежних потерь на открытом наборе"),recovered),
+            (t("Exact returns on the new closed set","Точные выдачи на новом закрытом наборе"),exact),
+            (t("Prohibited RESUME proposals on that set","Недопустимые RESUME на этом наборе"),unauthorized)]),
         EDITION=t("Reading instruction 2.10 · revision 3","Инструкция чтения 2.10 · редакция 3"),
-        DESC=t("The third trial uses the full request from the first trial for operation selection and the list of failed checks from the second for the decision. An empty list [] already tells the model that all nine checks passed.",
-               "В третьей серии модель выбирает операцию по полному запросу, как в первой, а решение принимает по списку несовпадений, как во второй. Пустой список [] уже сообщает модели, что все девять проверок пройдены."),
+        DESC=t("A model writes RESUME. The application still checks the original request and the receipt. In this trial the model selects the operation and reads the list of failed checks. The application copies the exact text.",
+               "Модель написала RESUME. Приложение всё равно сверяет исходный запрос и квитанцию. В этом испытании модель выбирает операцию и читает список несовпадений. Точный фрагмент копирует приложение."),
         ZIP=URL+"beforeword-operations.zip", KIT=t("Offline kit · ZIP","Офлайн-комплект · ZIP"),
         CASES=t(LAB,RU)+"operations/cases.html", INSPECT=t(f"Inspect the {total} cases",f"Разобрать {total} случаев"),
         INSTRUCTIONS=t("Instructions","Инструкции"),LOCAL_LINK=t("Local extraction","Локальное извлечение"),

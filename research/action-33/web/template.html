@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Kirill Shebetov">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>@@TITLE@@ · beforeword</title>
@@ -113,6 +114,12 @@ table[data-view=matrix] td:last-child,table[data-view=matrix] th:last-child{colo
 table[data-view=matrix] tbody tr:not(:first-child) td:nth-child(2){color:var(--stop);background:var(--surface);font-weight:700}
 .loss b{white-space:nowrap}
 @media(max-width:540px){table[data-view=matrix] th:first-child{width:31%}table[data-view=matrix] thead span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}}
+.principle{font:italic clamp(1.15rem,2.15vw,1.38rem)/1.4 var(--serif);max-width:60ch;color:var(--blue);margin:0 0 .9rem}
+.overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.45rem;margin:1.6rem 0 1.3rem}
+.overview div{border-top:1px solid var(--line);padding-top:.65rem;display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:.25rem}
+.overview dt{font-size:.91rem;line-height:1.4;color:var(--muted)}
+.overview dd{font:normal clamp(1.45rem,3.7vw,2.65rem)/1.15 var(--serif);letter-spacing:-.04em;white-space:nowrap}
+@media(max-width:650px){.overview{grid-template-columns:1fr;gap:.5rem}.overview div{flex-direction:row;align-items:center;justify-content:space-between;gap:1rem}.overview dt{max-width:62%;font-size:.86rem}.overview dd{font-size:clamp(1.15rem,5vw,1.55rem)}}
 </style>
 </head>
 <body>
@@ -120,7 +127,9 @@ table[data-view=matrix] tbody tr:not(:first-child) td:nth-child(2){color:var(--s
 <header><strong>beforeword</strong><nav><a href="@@LAB@@">← AI Labs</a><a href="@@OTHER@@" hreflang="@@ALT@@" lang="@@ALT@@">@@LANGNAME@@</a></nav></header>
 <p class="eyebrow">@@EDITION@@</p>
 <h1>@@TITLE@@</h1>
+<p class="principle">@@PRINCIPLE@@</p>
 <p class="lead">@@DESC@@</p>
+<dl class="overview" aria-label="@@OUTCOMES@@">@@OVERVIEW@@</dl>
 <nav class="actions"><a class="btn" download href="@@ZIP@@">@@KIT@@ ↓</a><a href="@@CASES@@">@@INSPECT@@ ↗</a><a href="#profiles">@@INSTRUCTIONS@@ ↓</a><a href="#local">@@LOCAL_LINK@@ ↓</a><a href="#files">@@DATA@@ ↓</a></nav>
 <div class="choice" id="selector" hidden>
 <label for="compare">@@COMPARE@@</label>
