@@ -1,5 +1,11 @@
 # Release history
 
+## 3.0.0-rc.2 · 2026-12-29
+
+- [Instruction 2.7](research/reading-27/) with 1,000 new English tasks, four model configurations, three passes and two follow-up checks.
+- [HALT and RESUME](research/reading-27/operations/) in Python and JavaScript with single-use host operations.
+- Public labels now describe the study or the operation. Archived paths remain valid.
+
 ## 3.0.0-rc.1 · 2026-12-29
 
 - [Reading instruction 2.6](research/wave68/) adds a frozen English reading instruction, 1,000 new paired and standalone tasks, a separate 48-item bridge, two pinned model configurations and three conditions.

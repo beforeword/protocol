@@ -176,6 +176,12 @@ def main():
     run("node", "test.mjs", at=study + "/v251/action")
     run(*PY, "test.py", at=study + "/v251/action")
     run(*PY, "test_repeat.py", at=study + "/v251/repeat")
+    reading = "research/reading-27"
+    run(*PY, "audit.py", at=reading)
+    run(*PY, "ablation/check.py", at=reading)
+    run(*PY, "operations/test.py", at=reading)
+    run("node", "operations/test.mjs", at=reading)
+
     wave = "research/wave68"
     run(*PY, "audit.py", at=wave)
     run(*PY, "addendum/replay.py", at=wave)

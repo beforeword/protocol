@@ -2,6 +2,10 @@
 
 [Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Previous results](waves/)
 
+## Reading instruction 2.7 · English · 1,000 tasks
+
+[Study and transcripts](reading-27/) · [Instruction](reading-27/instruction-2.7.txt) · [HALT and RESUME](reading-27/operations/) · [Independent recount](reading-27/recount.py)
+
 ## Reading instruction 2.6 · English · 1,000 tasks
 
 [Reading instruction 2.6](wave68/) · [Comparison with 2.5 and no supplied system message](wave68/RESULTS.md) · [First publication](wave68/freeze/) · [Raw responses](wave68/logs/) · [Action Gate](wave68/gate/)

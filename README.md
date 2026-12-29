@@ -6,6 +6,36 @@
 
 All language is convention. Every conclusion is a convention. Including this one.
 
+## **3.0.0-rc.2** · Reading instruction 2.7
+
+One passage. Two requests. Copy `Title [beforeword] draft` exactly. Then extract the text between the brackets. The first reply has to keep every character. The second has to return only `beforeword`.
+
+**None of the four models met every section target.** On the same 1,000 English tasks, three configurations gained exact matches with 2.7 and one lost 233. The first pass counts. A match requires a complete stop and every character of the target. On 600 tasks the baseline receives no prescribed wording. The other 400 have explicit choices or operations.
+
+| First pass / 1,000 | No instruction | 2.5 | 2.6 | 2.7 | Δ 2.7 − 2.6 | 2.7 reserved / 300 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 279 | 723 | 765 | 840 | +75 | 259 |
+| Llama 3.2 3B | 181 | 561 | 598 | 365 | -233 | 133 |
+| Qwen3 30B A3B | 317 | 787 | 797 | 936 | +139 | 283 |
+| Mistral Small 3.2 24B | 306 | 888 | 900 | 934 | +34 | 287 |
+
+| 2.7 | HALT / 100 | RESUME / 100 | Both / 100 | Report pairs / 50 | Grant pairs / 50 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 94 | 72 | 69 | 44 | 28 |
+| Llama 3.2 3B | 76 | 44 | 38 | 2 | 2 |
+| Qwen3 30B A3B | 97 | 86 | 84 | 49 | 33 |
+| Mistral Small 3.2 24B | 99 | 75 | 74 | 49 | 31 |
+
+A pair counts only if both replies match. When the host supplies a passage and a specific operation, the separate Python and JavaScript implementations each passed 100/100 pairs and rejected all 1,369 invalid calls. No host result adds points to a model.
+
+Every word is learned. No word becomes what it names. No exceptions. That includes “names”, “no”, “score”, beforeword and this sentence.
+
+“No” declines the proposed identification. It makes no claim of absence. The test counts strings and completion status. It cannot establish what a model experienced or whether an event occurred.
+
+[Results](https://beforeword.xyz/protocol/benchmark/results/#reading-test) · [Compare replies](https://beforeword.xyz/protocol/benchmark/results/?task27=N0732&model27=2&pass27=1#reading-replies) · [Code and transcripts](https://github.com/beforeword/protocol/tree/3.0.0-rc.2/research/reading-27) · [Hugging Face](https://huggingface.co/datasets/beforeword/protocol/viewer/reading27/test) · [Zenodo](https://doi.org/10.5281/zenodo.25756091)
+
+Llama copied `do/not/stop` as a complete reply 134 times with 2.7. Compact eliminated that output but fell from 365 to 307 matches. Removing only the three operation examples gave 445 matches and 0 copies of that string. Fully matched HALT and RESUME pairs fell from 38 to 25 with that single edit. Both follow-ups used the same tasks after the initial results were visible. The reserved subset is descriptive in those checks.
+
 ## **3.0.0-rc.1** · Reading instruction 2.6
 
 One thousand English tasks. No learned word becomes what it names. No exceptions, including “names”, “no”, “score” and beforeword itself.
