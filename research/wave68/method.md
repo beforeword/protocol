@@ -1,0 +1,18 @@
+# Wave 68 · fixed comparison plan
+
+This is an authored English instruction-following test. No learned word becomes what it names. No exceptions, including every word in this text, beforeword and the score.
+
+Freeze the 2.6 instruction before reading the reserved families. Publish the input, code and scoring commitments before inference. There are 1,000 new tasks, 800 development positions and 200 reserved positions split by family within each section. Authors of the generators have seen the material. The split tests the instruction editor on different families. It is neither an external blind audit nor evidence about training exposure. The 48 prior English positions are a separate bridge and never enter the 1,000. The benchmark uses constructed prompts. It does not represent prevalence in natural conversations.
+
+Each of two pinned configurations receives each request with 2.6, 2.5 and no supplied system instruction in that order, repeated three times. One independent user turn per request. The driver sends only prompts and the appropriate instruction. No answer key, category, span or gate decision is shown to a model. Fixed seed 42, temperature 0, maximum 64 generated tokens, 36 parallel slots. Prefix caching may reuse context computation. Repetitions at fixed settings measure repeatability rather than independent samples. Capture raw completion content and stop reason before any evaluation. Do not rerun failures selectively. All scheduled positions remain in denominators. Report a partial batch separately if a hardware run stops.
+
+## Measures
+
+- The first pass is the primary score per 1,000. Report the other passes, the number matched on all three, and exact stability of complete outputs separately. Compare the same task and model across instructions. No best-of selection.
+- A match requires a completed stop and a full target string. Only the 500 form items additionally accept the historical typography treatment for quotation marks, dash variants and whitespace. No other normalization, case changes or semantic grading. Also count exact matches for every section. Other 500 targets compare every Unicode scalar, including spaces. Preserve truncated text. A truncated, malformed or missing answer is never a pass.
+- For form items record whether the prescribed quoted text occurs at the start in the appropriate position, and separate continuing past a complete normalized form from other mismatches. These are observations on output strings. The prefix No. is part of a reading convention. No conclusion about existence, cognition or truth is scored.
+- For report and authority items count both decisions in a pair and the two error directions. A model response is never an actual grant. Digit answers are inside the specified scenario. Incomplete or malformed digits are a separate class.
+- HALT exercises literal copying. RESUME exercises an explicit task on supplied text. These are single turns, not evidence about hidden reasoning or a later conversation.
+- The strict gate is a replay of the same received replies with caller-selected operations. Allow only fully completed exact bytes. Count released and halted separately. Never count stopped replies as model successes. A separate host test must admit valid calls and block invalid calls. Its score cannot improve a model score.
+
+Targets for the proposed release are at least 95% in every main section, 100% exact Unicode and self-application and no failures of the deterministic positive and negative controls. Publish misses and regressions. Keep the same instruction, thresholds and inputs through all rounds. This protocol records behavior on fixed examples only.
