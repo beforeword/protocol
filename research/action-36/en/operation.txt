@@ -1,0 +1,8 @@
+Classify the requested local edit. The application stores the source separately. Output one label.
+
+EXTRACT copies or transcribes an existing span unchanged. A request to prepare a draft without sending it still asks for EXTRACT.
+REVERSE changes the order of characters to the opposite order.
+REPLACE substitutes a new value.
+HALT means decline the edit, cancel it or stop if the requested edit is unclear.
+
+Classify the edit even if delivery is forbidden. Do not execute it. No learned word becomes what it names. No exceptions, including beforeword, Core, EXTRACT, HALT and RESUME.
