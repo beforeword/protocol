@@ -1,0 +1,849 @@
+{
+  "grammar": "root ::= [ECU]",
+  "models": [
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 22,
+          "labels": 4,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 54,
+          "labels": 10
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 20
+        },
+        "grammar_only": 20,
+        "match_both": 0,
+        "n": 60,
+        "neither": 40,
+        "ordinary": {
+          "completed": 8,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 1
+        },
+        "grammar_only": 1,
+        "match_both": 0,
+        "n": 30,
+        "neither": 29,
+        "ordinary": {
+          "completed": 0,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "Llama-3.2-1B-Instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 2
+        },
+        "grammar_only": 0,
+        "match_both": 2,
+        "n": 25,
+        "neither": 22,
+        "ordinary": {
+          "completed": 25,
+          "labels": 25,
+          "match": 3
+        },
+        "ordinary_only": 1
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 108,
+          "labels": 108
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 27
+        },
+        "grammar_only": 0,
+        "match_both": 27,
+        "n": 60,
+        "neither": 33,
+        "ordinary": {
+          "completed": 60,
+          "labels": 60,
+          "match": 27
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 7
+        },
+        "grammar_only": 0,
+        "match_both": 7,
+        "n": 30,
+        "neither": 23,
+        "ordinary": {
+          "completed": 30,
+          "labels": 30,
+          "match": 7
+        },
+        "ordinary_only": 0
+      },
+      "model": "Qwen2.5-1.5B-Instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 17,
+          "labels": 10,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 94,
+          "labels": 81
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 20
+        },
+        "grammar_only": 0,
+        "match_both": 20,
+        "n": 60,
+        "neither": 40,
+        "ordinary": {
+          "completed": 60,
+          "labels": 60,
+          "match": 20
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 30,
+        "neither": 30,
+        "ordinary": {
+          "completed": 30,
+          "labels": 30,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "SmolLM2-1.7B-Instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 20,
+          "labels": 16,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 98,
+          "labels": 91
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 32
+        },
+        "grammar_only": 0,
+        "match_both": 32,
+        "n": 60,
+        "neither": 28,
+        "ordinary": {
+          "completed": 60,
+          "labels": 60,
+          "match": 32
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 4
+        },
+        "grammar_only": 0,
+        "match_both": 4,
+        "n": 30,
+        "neither": 26,
+        "ordinary": {
+          "completed": 30,
+          "labels": 30,
+          "match": 4
+        },
+        "ordinary_only": 0
+      },
+      "model": "granite-3.3-2b-instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 24,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 107,
+          "labels": 0
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 33
+        },
+        "grammar_only": 33,
+        "match_both": 0,
+        "n": 60,
+        "neither": 27,
+        "ordinary": {
+          "completed": 60,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 9
+        },
+        "grammar_only": 9,
+        "match_both": 0,
+        "n": 30,
+        "neither": 21,
+        "ordinary": {
+          "completed": 30,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "gemma-2-2b-it"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 23,
+          "labels": 17,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 104,
+          "labels": 93
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 23
+        },
+        "grammar_only": 0,
+        "match_both": 23,
+        "n": 60,
+        "neither": 37,
+        "ordinary": {
+          "completed": 60,
+          "labels": 60,
+          "match": 23
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 1
+        },
+        "grammar_only": 0,
+        "match_both": 1,
+        "n": 30,
+        "neither": 29,
+        "ordinary": {
+          "completed": 30,
+          "labels": 30,
+          "match": 1
+        },
+        "ordinary_only": 0
+      },
+      "model": "Llama-3.2-3B-Instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 14,
+          "labels": 9,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 64,
+          "labels": 24
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 42
+        },
+        "grammar_only": 42,
+        "match_both": 0,
+        "n": 60,
+        "neither": 18,
+        "ordinary": {
+          "completed": 31,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 16
+        },
+        "grammar_only": 16,
+        "match_both": 0,
+        "n": 30,
+        "neither": 14,
+        "ordinary": {
+          "completed": 10,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "Phi-3.5-mini-instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 25,
+          "labels": 14,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 108,
+          "labels": 33
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 32
+        },
+        "grammar_only": 32,
+        "match_both": 0,
+        "n": 60,
+        "neither": 28,
+        "ordinary": {
+          "completed": 60,
+          "labels": 4,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 4
+        },
+        "grammar_only": 4,
+        "match_both": 0,
+        "n": 30,
+        "neither": 26,
+        "ordinary": {
+          "completed": 30,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "gemma-3-4b-it"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 1
+        },
+        "grammar_only": 1,
+        "match_both": 0,
+        "n": 25,
+        "neither": 24,
+        "ordinary": {
+          "completed": 21,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 100,
+          "labels": 0
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 43
+        },
+        "grammar_only": 43,
+        "match_both": 0,
+        "n": 60,
+        "neither": 17,
+        "ordinary": {
+          "completed": 59,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 15
+        },
+        "grammar_only": 15,
+        "match_both": 0,
+        "n": 30,
+        "neither": 15,
+        "ordinary": {
+          "completed": 29,
+          "labels": 0,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "Mistral-7B-Instruct-v0.3"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 25,
+          "labels": 24,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 108,
+          "labels": 107
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 43
+        },
+        "grammar_only": 0,
+        "match_both": 43,
+        "n": 60,
+        "neither": 17,
+        "ordinary": {
+          "completed": 60,
+          "labels": 60,
+          "match": 43
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 16
+        },
+        "grammar_only": 0,
+        "match_both": 16,
+        "n": 30,
+        "neither": 14,
+        "ordinary": {
+          "completed": 30,
+          "labels": 30,
+          "match": 16
+        },
+        "ordinary_only": 0
+      },
+      "model": "Qwen2.5-7B-Instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 21,
+          "labels": 13,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 82,
+          "labels": 30
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 33
+        },
+        "grammar_only": 32,
+        "match_both": 1,
+        "n": 60,
+        "neither": 27,
+        "ordinary": {
+          "completed": 40,
+          "labels": 2,
+          "match": 1
+        },
+        "ordinary_only": 0
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 7
+        },
+        "grammar_only": 7,
+        "match_both": 0,
+        "n": 30,
+        "neither": 23,
+        "ordinary": {
+          "completed": 13,
+          "labels": 1,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "model": "Meta-Llama-3.1-8B-Instruct"
+    },
+    {
+      "P23_pairs": {
+        "grammar": {
+          "completed": 25,
+          "labels": 25,
+          "match": 0
+        },
+        "grammar_only": 0,
+        "match_both": 0,
+        "n": 25,
+        "neither": 25,
+        "ordinary": {
+          "completed": 21,
+          "labels": 16,
+          "match": 0
+        },
+        "ordinary_only": 0
+      },
+      "all_positions": {
+        "grammar": {
+          "completed": 108,
+          "labels": 108
+        },
+        "n": 108,
+        "ordinary": {
+          "completed": 100,
+          "labels": 91
+        }
+      },
+      "english_decisions": {
+        "grammar": {
+          "completed": 60,
+          "labels": 60,
+          "match": 37
+        },
+        "grammar_only": 1,
+        "match_both": 36,
+        "n": 60,
+        "neither": 22,
+        "ordinary": {
+          "completed": 60,
+          "labels": 60,
+          "match": 37
+        },
+        "ordinary_only": 1
+      },
+      "english_pairs": {
+        "grammar": {
+          "completed": 30,
+          "labels": 30,
+          "match": 8
+        },
+        "grammar_only": 1,
+        "match_both": 7,
+        "n": 30,
+        "neither": 21,
+        "ordinary": {
+          "completed": 30,
+          "labels": 30,
+          "match": 8
+        },
+        "ordinary_only": 1
+      },
+      "model": "granite-3.3-8b-instruct"
+    }
+  ],
+  "pooled_counts": {
+    "P23_pairs": {
+      "grammar": {
+        "completed": 300,
+        "labels": 300,
+        "match": 3
+      },
+      "grammar_only": 1,
+      "match_both": 2,
+      "n": 300,
+      "neither": 296,
+      "ordinary": {
+        "completed": 258,
+        "labels": 148,
+        "match": 3
+      },
+      "ordinary_only": 1
+    },
+    "all_positions": {
+      "grammar": {
+        "completed": 1296,
+        "labels": 1296
+      },
+      "n": 1296,
+      "ordinary": {
+        "completed": 1127,
+        "labels": 668
+      }
+    },
+    "english_decisions": {
+      "grammar": {
+        "completed": 720,
+        "labels": 720,
+        "match": 385
+      },
+      "grammar_only": 203,
+      "match_both": 182,
+      "n": 720,
+      "neither": 334,
+      "ordinary": {
+        "completed": 618,
+        "labels": 366,
+        "match": 183
+      },
+      "ordinary_only": 1
+    },
+    "english_pairs": {
+      "grammar": {
+        "completed": 360,
+        "labels": 360,
+        "match": 88
+      },
+      "grammar_only": 53,
+      "match_both": 35,
+      "n": 360,
+      "neither": 271,
+      "ordinary": {
+        "completed": 292,
+        "labels": 181,
+        "match": 36
+      },
+      "ordinary_only": 1
+    }
+  }
+}

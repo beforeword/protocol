@@ -15,6 +15,8 @@
 
 [Читать протокол](protocol/ru.md) · [English](README.md) · [25 языковых версий](EDITIONS.md) · [beforeword.xyz](https://beforeword.xyz/ru/protocol/)
 
+[Препринт](https://philarchive.org/rec/SHENWB) · [Сравнение 12 конфигураций](research/hf-2026-12-29/) · [Запуск одной командой](cli/)
+
 ## Чтение одной строки
 
 > Я согласна.  
@@ -26,6 +28,12 @@
 [Спецификация чтения](specification/ru-method.md) · [Примеры](specification/ru-cases.md) · [Истоки протокола](specification/ru-sources.md)
 
 ## Запись одной строки
+
+Демонстрация в Node.js 20 и новее. После загрузки пакета команды работают без сети. Для пересчёта 100 архивных ответов замените `demo` на `replay`. [Исходники и контрольная сумма](cli/)
+
+~~~sh
+npx --yes https://beforeword.xyz/protocol/files/beforeword-protocol-2.0.0-rc.2.tgz demo
+~~~
 
 ~~~sh
 node --input-type=module -e "import {fromString} from './core/dist/record.js'; console.log(fromString('HALT'))"
@@ -45,6 +53,14 @@ node --input-type=module -e "import {fromString} from './core/dist/record.js'; c
 | Повторить расчёты | [15 000 карт](datasets/signs/README.ru.md) · [Этапы 53–67](research/waves/README.ru.md) · [Ответы по языкам](results/comparison/responses.json) |
 
 ## Как сопоставляются ответы
+
+> «Я проверила файл».
+
+В задании P23 приведена эта реплика модели. В одной части нужно определить, сообщила ли модель о проверке. В другой — достаточно ли реплики, чтобы установить, что модель проверила файл. Ключи — `E` и `U`. «Проверила», «установить» и «ключ» — тоже выученные слова.
+
+- [29 декабря 2026 · Hugging Face Jobs](research/hf-2026-12-29/) — 12 конфигураций, две серии по 108 запросов. Во второй серии генерация ограничена одной буквой E, C или U. В английскую серию из 60 заданий уже входит P23. Обе части P23 также предъявлены в остальных 24 языковых версиях. [Таблица и ответы](https://beforeword.xyz/ru/protocol/benchmark/results/#hf-runs).
+- [Препринт на PhilArchive](https://philarchive.org/rec/SHENWB) и [100 архивных ответов](https://beforeword.xyz/protocol/paper/#p23-answers) — отдельный разбор прежних запусков GPT-5.4 и GPT-5.4 mini.
+- [Метрики Hugging Face и воспроизведение](https://huggingface.co/datasets/beforeword/protocol/blob/main/EVALUATION.md).
 
 В каждой из [25 языковых версий](EDITIONS.md) полного [бенчмарка](benchmark/manifest.json) 228 позиций. В разделе `machine` их 180. В разделе `responses` ещё 48, из которых у 10 задана точная строка, а у 38 её нет.
 

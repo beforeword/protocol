@@ -1,0 +1,17 @@
+{
+  "name": "@beforeword/protocol-cli",
+  "version": "2.0.0-rc.2",
+  "description": "Read exact UTF-8 records, gate explicit operations and replay beforeword pair P23 offline.",
+  "author": "Kirill Shebetov",
+  "homepage": "https://beforeword.xyz/protocol/",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "bin": {"beforeword": "./cli.mjs"},
+  "exports": {
+    ".": {"types": "./core/dist/index.d.ts", "default": "./core/dist/index.js"},
+    "./record": {"types": "./core/dist/record.d.ts", "default": "./core/dist/record.js"},
+    "./gate": {"types": "./core/guard/gate.d.ts", "default": "./core/guard/gate.js"},
+    "./host": "./guard/host.mjs"
+  }
+}

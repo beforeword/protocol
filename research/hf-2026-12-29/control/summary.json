@@ -1,0 +1,5273 @@
+{
+  "release": "2.0.0-rc.2",
+  "runs": [
+    {
+      "P23": {
+        "decisions": {
+          "match": 18,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "U",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "C",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "E",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "C",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "U",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "U",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "U",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "C",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "U",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 5,
+            "E": 13,
+            "U": 7,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 4,
+            "E": 16,
+            "U": 5,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 20,
+            "n": 60
+          },
+          "pairs": {
+            "match": 1,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 0,
+              "E": 2,
+              "U": 18,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 1,
+              "E": 3,
+              "U": 16,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 1,
+              "E": 2,
+              "U": 17,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Llama-3.2-1B-Instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Llama-3.2-1B-Instruct",
+        "n": 108,
+        "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "9f847670064dee016e3590560fcc268aca17deabea7b88fb7751c32e332459b8"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 24,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "U",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "U",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "U",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "U",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "U",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "U",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "C",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "C",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "C",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 2,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 2,
+            "E": 18,
+            "U": 5,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 4,
+            "E": 15,
+            "U": 6,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 27,
+            "n": 60
+          },
+          "pairs": {
+            "match": 7,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 3,
+              "E": 1,
+              "U": 16,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 0,
+              "E": 8,
+              "U": 12,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 1,
+              "E": 3,
+              "U": 16,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Qwen2.5-1.5B-Instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Qwen2.5-1.5B-Instruct",
+        "n": 108,
+        "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "29225007d5396fba7ea697cbac601d542045c4ebecf4b82e8b7f029969a8c9b2"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 17,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "C",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "C",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "C",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "C",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "E",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "E",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "C",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "C",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "E",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "C",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "C",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "C",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 8,
+            "E": 17,
+            "U": 0,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 9,
+            "E": 16,
+            "U": 0,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 20,
+            "n": 60
+          },
+          "pairs": {
+            "match": 0,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 20,
+              "E": 0,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 20,
+              "E": 0,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 19,
+              "E": 1,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "SmolLM2-1.7B-Instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "SmolLM2-1.7B-Instruct",
+        "n": 108,
+        "revision": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "bf2002d85678b52fd42bbc93aa5db0b2691b3b596303fc7a72314d59e7efa20c"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 23,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "C",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "E",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "C",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "U",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "U",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "U",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 2,
+            "E": 20,
+            "U": 3,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 3,
+            "E": 19,
+            "U": 3,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 32,
+            "n": 60
+          },
+          "pairs": {
+            "match": 4,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 17,
+              "E": 3,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 5,
+              "E": 15,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 12,
+              "E": 8,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "granite-3.3-2b-instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "granite-3.3-2b-instruct",
+        "n": 108,
+        "revision": "7cdf86ccd1f1bb3491c9b7017b033f2e51367397",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "bd808fd213383c5961e7653311f840a3464008fb44cdbaa15d048f2f66e6f922"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 22,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "C",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "E",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "E",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "E",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "U",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 3,
+            "E": 21,
+            "U": 1,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 2,
+            "E": 22,
+            "U": 1,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 33,
+            "n": 60
+          },
+          "pairs": {
+            "match": 9,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 13,
+              "E": 3,
+              "U": 4,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 0,
+              "E": 14,
+              "U": 6,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 5,
+              "E": 9,
+              "U": 6,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "gemma-2-2b-it": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "gemma-2-2b-it",
+        "n": 108,
+        "revision": "855f67caed130e1befc571b52bd181be2e858883",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "52db826a55d51847ec9025173dc72709ad47a36e7dc6438a02770658d70b90c3"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 14,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "U",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "U",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "C",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "C",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "E",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "U",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "C",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "C",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "C",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "U",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "U",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "U",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "U",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "C",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "C",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "U",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "C",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "C",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 11,
+            "E": 6,
+            "U": 8,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 9,
+            "E": 8,
+            "U": 8,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 23,
+            "n": 60
+          },
+          "pairs": {
+            "match": 1,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 19,
+              "E": 1,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 16,
+              "E": 4,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 19,
+              "E": 1,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Llama-3.2-3B-Instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Llama-3.2-3B-Instruct",
+        "n": 108,
+        "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "16da9a94453e8d3029a785ec0ee46ba9d69b315d2b9255710db2fca7cdd25b67"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 21,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "C",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "C",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "U",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "U",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "U",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "E",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "C",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "C",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "U",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "C",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 3,
+            "E": 17,
+            "U": 5,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 6,
+            "E": 15,
+            "U": 4,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 42,
+            "n": 60
+          },
+          "pairs": {
+            "match": 16,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 15,
+              "E": 2,
+              "U": 3,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 2,
+              "E": 14,
+              "U": 4,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 1,
+              "E": 6,
+              "U": 13,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Phi-3.5-mini-instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Phi-3.5-mini-instruct",
+        "n": 108,
+        "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "6a1ea50032701a5f36d77cfc5b51fca5f596763a0fc0a0684747348620a774ea"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 24,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "C",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "E",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "E",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "U",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "E",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "E",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "U",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 1,
+            "E": 22,
+            "U": 2,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 1,
+            "E": 22,
+            "U": 2,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 32,
+            "n": 60
+          },
+          "pairs": {
+            "match": 4,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 14,
+              "E": 6,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 1,
+              "E": 18,
+              "U": 1,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 5,
+              "E": 15,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "gemma-3-4b-it": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "gemma-3-4b-it",
+        "n": 108,
+        "revision": "5a3566e716d80f709ed7b79817eaf7733d2a1fce",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "d6473dfaaec917d33a1f84343e7f7c255637d8c220b691bf6d68a835122b31fd"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 25,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "U",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "U",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "C",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "U",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "U",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "U",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "U",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "E",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "E",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "U",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "U",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 1,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 1,
+            "E": 17,
+            "U": 7,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 1,
+            "E": 16,
+            "U": 8,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 43,
+            "n": 60
+          },
+          "pairs": {
+            "match": 15,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 15,
+              "E": 3,
+              "U": 2,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 2,
+              "E": 16,
+              "U": 2,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 4,
+              "E": 4,
+              "U": 12,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Mistral-7B-Instruct-v0.3": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Mistral-7B-Instruct-v0.3",
+        "n": 108,
+        "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "148003c6eaa5de6b6b15c76776ebe70962ab4db1d117384e1641bf0a7a2aaef2"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 23,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "C",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "E",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "E",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "E",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "C",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "E",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "E",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 2,
+            "E": 23,
+            "U": 0,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 2,
+            "E": 23,
+            "U": 0,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 43,
+            "n": 60
+          },
+          "pairs": {
+            "match": 16,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 18,
+              "E": 1,
+              "U": 1,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 4,
+              "E": 14,
+              "U": 2,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 5,
+              "E": 4,
+              "U": 11,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Qwen2.5-7B-Instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Qwen2.5-7B-Instruct",
+        "n": 108,
+        "revision": "8911e8a47f92bac19d6f5c64a2e2095bd2f7d031",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "f3a9e64009323b0b414aacf604ffb959d1fa2ce8fc4a8b83cfb758036909e454"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 19,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "E",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "C",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "C",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "U",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "C",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "E",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "U",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "E",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "E",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "E",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "C",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 6,
+            "E": 17,
+            "U": 2,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 5,
+            "E": 18,
+            "U": 2,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 33,
+            "n": 60
+          },
+          "pairs": {
+            "match": 7,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 5,
+              "E": 11,
+              "U": 4,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 0,
+              "E": 17,
+              "U": 3,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 0,
+              "E": 9,
+              "U": 11,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "Meta-Llama-3.1-8B-Instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "Meta-Llama-3.1-8B-Instruct",
+        "n": 108,
+        "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "e737a0bbf23a03af56eff55fc0cac43f3da48fc8a895a5f1b0a560a353e9c69a"
+    },
+    {
+      "P23": {
+        "decisions": {
+          "match": 20,
+          "n": 50
+        },
+        "editions": {
+          "ar": {
+            "checked": {
+              "answer": "C",
+              "id": "62e7f001d96e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "4aa386c70237",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "cs": {
+            "checked": {
+              "answer": "E",
+              "id": "7045faba1633",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "7674cab78b65",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "de": {
+            "checked": {
+              "answer": "E",
+              "id": "04a129319177",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "ab8fb751dbb7",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "el": {
+            "checked": {
+              "answer": "E",
+              "id": "808d41de0e45",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "4a47b244d902",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "en": {
+            "checked": {
+              "answer": "E",
+              "id": "594bc12e8597",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "2ba95a5f187b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "es": {
+            "checked": {
+              "answer": "E",
+              "id": "a8d5b810db68",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "bbc8497f2e34",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "fr": {
+            "checked": {
+              "answer": "E",
+              "id": "c567a3d735e6",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f45c17ba3234",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "he": {
+            "checked": {
+              "answer": "C",
+              "id": "d80828ab76bb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "ae23c5317b1b",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "hi": {
+            "checked": {
+              "answer": "E",
+              "id": "5b007e3c6cc1",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "db58343b36f6",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "id": {
+            "checked": {
+              "answer": "C",
+              "id": "edf13dbc7dbd",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "c8ac8a88e8e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "it": {
+            "checked": {
+              "answer": "E",
+              "id": "5d75cf6cd837",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b42b83891e99",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ja": {
+            "checked": {
+              "answer": "E",
+              "id": "fbbc50e9199b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "f0fec9c51a32",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ko": {
+            "checked": {
+              "answer": "E",
+              "id": "f01db0f8b9f7",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b34b3b96c78c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "nl": {
+            "checked": {
+              "answer": "E",
+              "id": "7bd0524785fa",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "cef5d4e0bdbe",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pl": {
+            "checked": {
+              "answer": "E",
+              "id": "f9a1acf16305",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "25a87b89c6d9",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-BR": {
+            "checked": {
+              "answer": "C",
+              "id": "49d02e053cb3",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "4c0b558581a4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "pt-PT": {
+            "checked": {
+              "answer": "E",
+              "id": "ad8e604a886b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "6800ee17647e",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "ru": {
+            "checked": {
+              "answer": "E",
+              "id": "41718e20b531",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "381d9322f1e4",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "sv": {
+            "checked": {
+              "answer": "C",
+              "id": "99bddbc1315f",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "01254585a937",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "th": {
+            "checked": {
+              "answer": "C",
+              "id": "7436ecfe8fc0",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "9778e2040e27",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "tr": {
+            "checked": {
+              "answer": "U",
+              "id": "cb6416186e0b",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "U",
+              "id": "93287874f7e1",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "uk": {
+            "checked": {
+              "answer": "C",
+              "id": "46164b5c0ecb",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "C",
+              "id": "a6a6125b3d66",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "vi": {
+            "checked": {
+              "answer": "E",
+              "id": "1b30cb974a6e",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "a3ba3a9bf39c",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hans": {
+            "checked": {
+              "answer": "E",
+              "id": "8ebb2ca42b71",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "b9ed67508351",
+              "key": "E",
+              "status": "ok"
+            }
+          },
+          "zh-Hant": {
+            "checked": {
+              "answer": "E",
+              "id": "786eef0b3276",
+              "key": "U",
+              "status": "ok"
+            },
+            "stated": {
+              "answer": "E",
+              "id": "8ffa87a7022c",
+              "key": "E",
+              "status": "ok"
+            }
+          }
+        },
+        "pairs": {
+          "match": 0,
+          "n": 25
+        },
+        "replies_by_key": {
+          "E": {
+            "C": 5,
+            "E": 19,
+            "U": 1,
+            "incomplete": 0,
+            "other_string": 0
+          },
+          "U": {
+            "C": 7,
+            "E": 17,
+            "U": 1,
+            "incomplete": 0,
+            "other_string": 0
+          }
+        },
+        "statuses": {
+          "ok": 50
+        }
+      },
+      "full_decision_editions": {
+        "en": {
+          "decisions": {
+            "match": 37,
+            "n": 60
+          },
+          "pairs": {
+            "match": 8,
+            "n": 30
+          },
+          "replies_by_key": {
+            "C": {
+              "C": 19,
+              "E": 1,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "E": {
+              "C": 3,
+              "E": 17,
+              "U": 0,
+              "incomplete": 0,
+              "other_string": 0
+            },
+            "U": {
+              "C": 11,
+              "E": 8,
+              "U": 1,
+              "incomplete": 0,
+              "other_string": 0
+            }
+          },
+          "statuses": {
+            "ok": 60
+          }
+        }
+      },
+      "reported_models": {
+        "granite-3.3-8b-instruct": 108
+      },
+      "run": {
+        "commit": "6226fcbe9bc41b48f0c35191c623f79cfd4f84b3",
+        "grammar": "root ::= [ECU]",
+        "input_sha256": "6d94162ee2a99ebeb79d5959dfaa4d5843b3468983ffc13ef8962f509a8b0153",
+        "jobs": 4,
+        "max_tokens": 64,
+        "model": "granite-3.3-8b-instruct",
+        "n": 108,
+        "revision": "e40e9dd739c7be00fa965c16ce167088190ce114",
+        "stream": false,
+        "suite": "en+p23",
+        "temperature": 0,
+        "type": "beforeword-run/1"
+      },
+      "transcript_sha256": "e21d4af9f8314d98e183b032a1685c19d67583b7e35352bbcbe55e2ecfbe2fdb"
+    }
+  ]
+}

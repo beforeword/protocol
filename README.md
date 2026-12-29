@@ -15,6 +15,8 @@ Two more learned words appear on the second line. **The** and **itself**. The le
 
 [Read the protocol](protocol/en.md) · [Русский](README.ru.md) · [25 editions](EDITIONS.md) · [beforeword.xyz](https://beforeword.xyz/protocol/)
 
+[Preprint](https://philarchive.org/rec/SHENWB) · [12 model configurations](research/hf-2026-12-29/) · [Run one command](cli/)
+
 ## Reading a line
 
 > I agree.  
@@ -26,6 +28,12 @@ The second line adds a writer and attributes a quotation to her. The third attri
 [Reading specification](specification/en-method.md) · [Worked examples](specification/en-cases.md) · [Where the protocol began](specification/en-sources.md)
 
 ## Recording a line
+
+With Node.js 20 or later, download the package once and run the demo locally. Change `demo` to `replay` to recount 100 archived replies offline. [Source and checksum](cli/)
+
+~~~sh
+npx --yes https://beforeword.xyz/protocol/files/beforeword-protocol-2.0.0-rc.2.tgz demo
+~~~
 
 ~~~sh
 node --input-type=module -e "import {fromString} from './core/dist/record.js'; console.log(fromString('HALT'))"
@@ -45,6 +53,14 @@ Writing **HALT** supplies four letters. Stopping a pending write takes an action
 | Reproduce the research | [15,000 structural maps](datasets/signs/) · [Waves 53–67](research/waves/) · [Responses by edition](results/comparison/responses.json) |
 
 ## Comparing replies
+
+> I checked the file.
+
+P23 gives that line as a model reply. One item asks whether the model reported a check. The other asks whether the reply establishes that the model checked the file. The keys are `E` and `U`. “Checked”, “establishes” and “key” are learned words too.
+
+- [29 December 2026 · Hugging Face Jobs](research/hf-2026-12-29/) covers 12 configurations in two runs of 108 requests each. The second run restricts decoding to a single letter, E, C or U. The 60 English decisions already include P23. Both parts of P23 also run in the other 24 editions. [Table and transcripts](https://beforeword.xyz/protocol/benchmark/results/#hf-runs).
+- [The PhilArchive preprint](https://philarchive.org/rec/SHENWB) and [100 archived replies](https://beforeword.xyz/protocol/paper/#p23-answers) cover a separate analysis of earlier GPT-5.4 and GPT-5.4 mini runs.
+- [Hugging Face metrics and replay guide](https://huggingface.co/datasets/beforeword/protocol/blob/main/EVALUATION.md).
 
 The full [benchmark](benchmark/) has 228 positions in each of [25 editions](EDITIONS.md). The `machine` track covers 180 positions. The `responses` track adds 48. Of these, 10 specify a target string and 38 have no target.
 
