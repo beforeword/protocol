@@ -1,0 +1,21 @@
+{
+  "commit": "ed0a7a22f2ea776018f1aafdbd154733caa2d534",
+  "committed_by_digest_only": {
+    "build_forms.py": "40d16009ace9f189b03aa68b52cda40771d8c2f7d97d2a31dc662b7d0ec4805b",
+    "build_tasks.py": "8ebd7accdbe5392a280e373494a5045674591c68098117963836b7552c1513c8",
+    "forms.jsonl": "69c40b41e0e1ba7b027b4ed54c4102dfdacdf800ea74ebb3348cd9d4468dc744",
+    "prompts.json": "cfaeae68d45bc05360b523b8f411a7e034ee38495b71011e92e5fb517bddb7dc",
+    "tasks.jsonl": "b07c89375b4f1bb14bde42b5bdc3582587f698e0e7049c4eb76cb50ec08cb35a"
+  },
+  "directory": "research/wave68/",
+  "first_publication_sha256": {
+    "instruction-2.5.txt": "87f005e75ae9bbb7ccf78aec49ae50f0740eed3d78220525cad473d3fc5bb6b4",
+    "instruction-2.6.txt": "709605eb6fb1a7366e9775d870fafffece7567289eb3bb57a3a13e7ebb5451bb",
+    "lock.json": "17485c667f7898ade390b6fd8a93c68bc577ade1ad9ab6c047154e15e9225f3d",
+    "method.md": "3460ca0c8dcda4d34abe99130c9547870c3e926ad018f1c60e2a9a03062f38db",
+    "models.json": "8b4132124687aa21077c6af3b3d75dc49c583e7ae644e44a49cd70dd6ede522f",
+    "run.py": "11df9d353c4271d23a45d58def846ea3b9e90f097bd431d1cb280b5093086502",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c"
+  },
+  "repository": "https://github.com/beforeword/protocol"
+}

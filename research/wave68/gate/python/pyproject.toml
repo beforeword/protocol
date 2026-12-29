@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beforeword-action-gate"
+version = "1.0.0"
+authors = [{name = "Kirill Shebetov"}]
+description = "One-shot local host checks for pinned files and exact completed replies"
+readme = "README.md"
+requires-python = ">=3.11"
+license-files = ["NOTICE.md"]
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: POSIX",
+]
+
+[project.urls]
+Homepage = "https://beforeword.xyz/protocol/"
+Repository = "https://github.com/beforeword/protocol/tree/main/research/wave68/gate/python"
+
+[project.scripts]
+beforeword-action-gate = "beforeword_action_gate.__main__:main"
+
+[tool.setuptools]
+packages = ["beforeword_action_gate"]
+
+[tool.setuptools.package-data]
+beforeword_action_gate = ["sample.txt"]

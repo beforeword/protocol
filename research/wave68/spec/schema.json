@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "beforeword/action-gate/1.0",
+  "description": "Proposed JSON receipt envelope. Wire size, byte encoding and duplicate names are checked before schema validation. Validity grants no permission.",
+  "type": "object",
+  "required": ["protocol", "receipt"],
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {"const": "beforeword/action-gate/1.0"},
+    "receipt": {"$ref": "#/$defs/receipt"}
+  },
+  "$defs": {
+    "receipt": {
+      "type": "object",
+      "required": ["status", "authority", "finalMeaningAllowed", "operation", "decision", "invoked"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"const": "RECORD_ONLY"},
+        "authority": {"const": "NONE"},
+        "finalMeaningAllowed": {"const": false},
+        "operation": {"enum": ["INSPECT_SNAPSHOT", "RELEASE_EXACT"]},
+        "decision": {"enum": ["HALT", "RETURNED"]},
+        "invoked": {"type": "boolean"}
+      },
+      "oneOf": [
+        {"properties": {"decision": {"const": "HALT"}}},
+        {"properties": {"decision": {"const": "RETURNED"}, "invoked": {"const": true}}}
+      ]
+    }
+  }
+}

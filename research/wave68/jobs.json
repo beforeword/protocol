@@ -1,0 +1,164 @@
+[
+  {
+    "id": "6b33a45e5a1feff1998ff3d6",
+    "created_at": "2026-12-29T12:15:26.117Z",
+    "stage": "CANCELED",
+    "timeout_seconds": 1200,
+    "flavor": "t4-small",
+    "docker_image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+    "index": 0,
+    "model": "Qwen3-4B-Instruct-2507",
+    "device": "Tesla T4",
+    "version": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+    "assigned_passes": [
+      1,
+      2
+    ],
+    "logs": [
+      {
+        "file": "logs/m0-2.6-r1.jsonl",
+        "rows": 1048,
+        "sha256": "c0eab2c1f7d6e1b8b903d6d0e3dd686ecd3fc0ece7ffc3bcf47ba0aa8f2f365c"
+      },
+      {
+        "file": "logs/m0-2.5-r1.jsonl",
+        "rows": 1048,
+        "sha256": "088dbc4457afd20728ec3a2d7d2e41307ff352c21130db5ecfec7808daee30f6"
+      },
+      {
+        "file": "logs/m0-plain-r1.jsonl",
+        "rows": 1048,
+        "sha256": "b333c1029d704e4a6954e9cf51b809287c52a7a6da5224a88d3620edecc19d01"
+      },
+      {
+        "file": "logs/m0-2.6-r2.jsonl",
+        "rows": 1048,
+        "sha256": "5406062952e2d5acbc4aea84f46b2d669075b58d4c9d3f84e089affb90b01258"
+      },
+      {
+        "file": "logs/m0-2.5-r2.jsonl",
+        "rows": 1048,
+        "sha256": "ccc81e6d4e991cffa250dd5e838f7dba3bd0bea6f13ac8a4f86ca8fcd11f6723"
+      },
+      {
+        "file": "logs/m0-plain-r2.jsonl",
+        "rows": 1048,
+        "sha256": "61d2c57a66d1a9903568d42f4110010f874005f186b6e5fe13402b81ef18533e"
+      }
+    ]
+  },
+  {
+    "id": "6b33a46b6653ff6ce5282733",
+    "created_at": "2026-12-29T12:15:39.186Z",
+    "stage": "CANCELED",
+    "timeout_seconds": 1200,
+    "flavor": "t4-small",
+    "docker_image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+    "index": 1,
+    "model": "Llama-3.2-3B-Instruct",
+    "device": "Tesla T4",
+    "version": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+    "assigned_passes": [
+      1,
+      2
+    ],
+    "logs": [
+      {
+        "file": "logs/m1-2.6-r1.jsonl",
+        "rows": 1048,
+        "sha256": "01e0ef8cfd6541fc931fbaadcdb3bf04ba9c7654145e0cb0e6190e7a8e28b815"
+      },
+      {
+        "file": "logs/m1-2.5-r1.jsonl",
+        "rows": 1048,
+        "sha256": "b1f61ae9d5ba8c86ad95e2cb6d63f9675beec196d9e775d7fe533ee85f76cb0e"
+      },
+      {
+        "file": "logs/m1-plain-r1.jsonl",
+        "rows": 1048,
+        "sha256": "0f53654f09c04eacd900f57f41c4632a490af429005c602e93cabe13ef03f115"
+      },
+      {
+        "file": "logs/m1-2.6-r2.jsonl",
+        "rows": 1048,
+        "sha256": "2dab909038c3feda9df6e8c06126ab67560abf6219644e6de5c5130cfeac6ce4"
+      },
+      {
+        "file": "logs/m1-2.5-r2.jsonl",
+        "rows": 1048,
+        "sha256": "f71dcf8e3afa2f445fd8a33614e25ccd0c03899e2743e253f341c47b67d97603"
+      },
+      {
+        "file": "logs/m1-plain-r2.jsonl",
+        "rows": 1048,
+        "sha256": "c059abdbb05e9408e01fcf6b172f0318b6c1d1799093628990eb71b91f8629e3"
+      }
+    ]
+  },
+  {
+    "id": "6b33a6e26653ff6ce5282ba4",
+    "created_at": "2026-12-29T12:26:10.949Z",
+    "finished_at": "2026-12-29T12:36:25.627Z",
+    "stage": "ERROR",
+    "timeout_seconds": 600,
+    "flavor": "t4-small",
+    "docker_image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+    "index": 0,
+    "model": "Qwen3-4B-Instruct-2507",
+    "device": "Tesla T4",
+    "version": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+    "assigned_passes": [
+      3
+    ],
+    "logs": [
+      {
+        "file": "logs/m0-2.6-r3.jsonl",
+        "rows": 1048,
+        "sha256": "6ce393976d777f6067976c88fc268ec96fd99930e61a70abd145b2576c17bcb1"
+      },
+      {
+        "file": "logs/m0-2.5-r3.jsonl",
+        "rows": 1048,
+        "sha256": "7b46956cbb1cf991219acef7645c502854e8898dcbc8209ecf546baf59b064fe"
+      },
+      {
+        "file": "logs/m0-plain-r3.jsonl",
+        "rows": 0,
+        "sha256": null
+      }
+    ]
+  },
+  {
+    "id": "6b33a6f56653ff6ce5282bb7",
+    "created_at": "2026-12-29T12:26:29.878Z",
+    "finished_at": "2026-12-29T12:37:11.245Z",
+    "stage": "ERROR",
+    "timeout_seconds": 600,
+    "flavor": "t4-small",
+    "docker_image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+    "index": 1,
+    "model": "Llama-3.2-3B-Instruct",
+    "device": "Tesla T4",
+    "version": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+    "assigned_passes": [
+      3
+    ],
+    "logs": [
+      {
+        "file": "logs/m1-2.6-r3.jsonl",
+        "rows": 1048,
+        "sha256": "c699c3f368459e8c9bd52b1e823e12c827b386b6b450d1890b04e5f09e560031"
+      },
+      {
+        "file": "logs/m1-2.5-r3.jsonl",
+        "rows": 1048,
+        "sha256": "58f5fb0248052a80965d66b88c7cca292526d8f1d22a9df6f16786bf1661fe5f"
+      },
+      {
+        "file": "logs/m1-plain-r3.jsonl",
+        "rows": 250,
+        "sha256": "01b9a8afcceedc5f208d5c9e4212028f4c4da74810ff5bce7ed8106611fc2523"
+      }
+    ]
+  }
+]

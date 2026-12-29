@@ -176,6 +176,19 @@ def main():
     run("node", "test.mjs", at=study + "/v251/action")
     run(*PY, "test.py", at=study + "/v251/action")
     run(*PY, "test_repeat.py", at=study + "/v251/repeat")
+    wave = "research/wave68"
+    run(*PY, "audit.py", at=wave)
+    run("node", "strict/test.mjs", at=wave)
+    run(*PY, "gate/replay.py", at=wave)
+    run("node", "test.mjs", at=wave + "/gate/js")
+    run(sys.executable, "-B", "test.py", at=wave + "/gate/python")
+    run(*PY, "spec/test.py", at=wave)
+    run(*PY, "spec/check-runtime.py", at=wave)
+    with tempfile.TemporaryDirectory() as folder:
+        dest = Path(folder) / "cases"
+        run(*PY, "adapters/export.py", str(dest), "--mode", "2.6", "--fixture", at=wave)
+        run("node", "test.cjs", at=dest)
+
     run(*PY, "routing/local/audit.py", at=study)
     run(*PY, "routing/compact/audit.py", at=study)
     run(*PY, "routing/dialogue/audit.py", at=study)

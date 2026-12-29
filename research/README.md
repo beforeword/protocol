@@ -2,6 +2,12 @@
 
 [Study material](../benchmark/) · [Recorded model outputs](../results/) · [Response counts](../results/comparison/responses.json) · [Earlier waves](waves/)
 
+## Wave 68 · English · 1,000 tasks
+
+[Reading instruction 2.6](wave68/) · [Comparison with 2.5 and no supplied system message](wave68/RESULTS.md) · [First publication](wave68/freeze/) · [Raw responses](wave68/logs/) · [Action Gate](wave68/gate/)
+
+A pair includes two separate requests with opposite target digits. Giving the same digit in both cannot pass a pair. Every word of the study, including the counter output and beforeword, stays within the same rule.
+
 ## Supplemental runs · 29 December 2026
 
 [48 prompts · three conditions](comparison-48/) · [24 prompts · two conditions](questions-2026-12-29/) · [P23 and English decisions](hf-2026-12-29/)

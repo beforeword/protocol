@@ -1,0 +1,237 @@
+[
+  {
+    "name": "INSPECT_SNAPSHOT HALT invoked false",
+    "valid": true,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "INSPECT_SNAPSHOT HALT invoked true",
+    "valid": true,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":true}}"
+  },
+  {
+    "name": "INSPECT_SNAPSHOT RETURNED invoked true",
+    "valid": true,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"RETURNED\",\"invoked\":true}}"
+  },
+  {
+    "name": "INSPECT_SNAPSHOT RETURNED invoked false",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"RETURNED\",\"invoked\":false}}"
+  },
+  {
+    "name": "RELEASE_EXACT HALT invoked false",
+    "valid": true,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"RELEASE_EXACT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "RELEASE_EXACT HALT invoked true",
+    "valid": true,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"RELEASE_EXACT\",\"decision\":\"HALT\",\"invoked\":true}}"
+  },
+  {
+    "name": "RELEASE_EXACT RETURNED invoked true",
+    "valid": true,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"RELEASE_EXACT\",\"decision\":\"RETURNED\",\"invoked\":true}}"
+  },
+  {
+    "name": "RELEASE_EXACT RETURNED invoked false",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"RELEASE_EXACT\",\"decision\":\"RETURNED\",\"invoked\":false}}"
+  },
+  {
+    "name": "whitespace, reversed keys and escaped letter",
+    "valid": true,
+    "text": "\r\n{\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"N\\u004fNE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false},\"protocol\":\"beforeword/action-gate/1.0\"}\t"
+  },
+  {
+    "name": "status set to \"HALT\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"HALT\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "authority set to \"MODEL\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"MODEL\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "finalMeaningAllowed set to true",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":true,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "finalMeaningAllowed set to 0",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":0,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "operation set to \"TRUTH\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"TRUTH\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "operation set to \"RECORD_ONLY\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"RECORD_ONLY\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "decision set to \"PASS\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"PASS\",\"invoked\":false}}"
+  },
+  {
+    "name": "decision set to \"returned\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"returned\",\"invoked\":false}}"
+  },
+  {
+    "name": "invoked set to 0",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":0}}"
+  },
+  {
+    "name": "invoked set to \"false\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":\"false\"}}"
+  },
+  {
+    "name": "invoked set to null",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":null}}"
+  },
+  {
+    "name": "ticket set to \"issued\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false,\"ticket\":\"issued\"}}"
+  },
+  {
+    "name": "answer set to \"I checked the file.\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false,\"answer\":\"I checked the file.\"}}"
+  },
+  {
+    "name": "source set to \"\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false,\"source\":\"\"}}"
+  },
+  {
+    "name": "path set to \"x\"",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false,\"path\":\"x\"}}"
+  },
+  {
+    "name": "missing status",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "missing authority",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "missing finalMeaningAllowed",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "missing operation",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "missing decision",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"invoked\":false}}"
+  },
+  {
+    "name": "missing invoked",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\"}}"
+  },
+  {
+    "name": "missing version",
+    "valid": false,
+    "text": "{\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "missing receipt",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\"}"
+  },
+  {
+    "name": "wrong version",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/2.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "bare runtime receipt",
+    "valid": false,
+    "text": "{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}"
+  },
+  {
+    "name": "legacy guard rejection",
+    "valid": false,
+    "text": "{\"status\":\"HALT\",\"reason\":\"DISALLOWED_OPERATION\"}"
+  },
+  {
+    "name": "top-level array",
+    "valid": false,
+    "text": "[{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}]"
+  },
+  {
+    "name": "empty bytes",
+    "valid": false,
+    "text": ""
+  },
+  {
+    "name": "BOM",
+    "valid": false,
+    "text": "\ufeff{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "duplicate decoded receipt member",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"au\\u0074hority\":\"NONE\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "duplicate top-level member",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "two frames",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}} {\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "extra top-level member",
+    "valid": false,
+    "text": "{\"grant\":true,\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "truncated",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}"
+  },
+  {
+    "name": "nonfinite",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"NONE\",\"finalMeaningAllowed\":NaN,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "unpaired escaped surrogate",
+    "valid": false,
+    "text": "{\"protocol\":\"beforeword/action-gate/1.0\",\"receipt\":{\"status\":\"RECORD_ONLY\",\"authority\":\"\\uD800\",\"finalMeaningAllowed\":false,\"operation\":\"INSPECT_SNAPSHOT\",\"decision\":\"HALT\",\"invoked\":false}}"
+  },
+  {
+    "name": "malformed UTF-8",
+    "valid": false,
+    "hex": "7b2270726f746f636f6c223a226265666f7265776f72642f616374696f6e2d676174652f312e30222c2272656365697074223a7b22737461747573223a225245434f52445f4f4e4c59222c22617574686f72697479223a224eff4e45222c2266696e616c4d65616e696e67416c6c6f776564223a66616c73652c226f7065726174696f6e223a22494e53504543545f534e415053484f54222c226465636973696f6e223a2248414c54222c22696e766f6b6564223a66616c73657d7d"
+  },
+  {
+    "name": "UTF-16 little-endian",
+    "valid": false,
+    "hex": "7b002200700072006f0074006f0063006f006c0022003a0022006200650066006f007200650077006f00720064002f0061006300740069006f006e002d0067006100740065002f0031002e00300022002c002200720065006300650069007000740022003a007b00220073007400610074007500730022003a0022005200450043004f00520044005f004f004e004c00590022002c00220061007500740068006f00720069007400790022003a0022004e004f004e00450022002c002200660069006e0061006c004d00650061006e0069006e00670041006c006c006f0077006500640022003a00660061006c00730065002c0022006f007000650072006100740069006f006e0022003a00220049004e00530050004500430054005f0053004e0041005000530048004f00540022002c0022006400650063006900730069006f006e0022003a002200480041004c00540022002c00220069006e0076006f006b006500640022003a00660061006c00730065007d007d00"
+  }
+]

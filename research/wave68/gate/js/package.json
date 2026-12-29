@@ -1,0 +1,20 @@
+{
+  "name": "beforeword-action-gate",
+  "version": "1.0.0",
+  "description": "One-shot local host checks for pinned files and exact completed replies",
+  "author": "Kirill Shebetov",
+  "homepage": "https://beforeword.xyz/protocol/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beforeword/protocol.git",
+    "directory": "research/wave68/gate/js"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "exports": { ".": { "types": "./index.d.mts", "import": "./index.mjs" } },
+  "types": "./index.d.mts",
+  "bin": { "beforeword-action-gate": "./cli.mjs" },
+  "files": ["index.mjs", "index.d.mts", "cli.mjs", "sample.txt", "README.md", "NOTICE.md"],
+  "scripts": { "test": "node test.mjs" }
+}

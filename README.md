@@ -6,6 +6,25 @@
 
 All language is convention. Every conclusion is a convention. Including this one.
 
+## **3.0.0-rc.1** · Wave 68 · Reading instruction 2.6
+
+One thousand new English prompts. No learned word becomes what it names. No exceptions, including “names”, “no”, “score” and beforeword itself.
+
+| First pass · matches out of 1,000 | 2.6 | 2.5 | No system prompt | 2.6 · reserved / 200 |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3-4B-Instruct-2507 | 747 | 662 | 288 | 157 |
+| Llama-3.2-3B-Instruct | 484 | 512 | 193 | 95 |
+
+The same sentence appears twice. Once the task asks what the message reports. Once it asks whether the message alone establishes the event. With 2.6, Qwen matched both answers in **50 of 75** pairs. Llama matched **0 of 75**. Always returning the same digit earns half the individual points and no pairs.
+
+Of the 500 form tasks, Qwen matched 416 with 2.6, 386 with 2.5 and none without the template. Llama matched 299, 336 and none. On the other 500 tasks the same order gives Qwen 331, 276 and 288, and Llama 185, 176 and 193. Without the supplied instruction, 542 Qwen responses and 527 Llama responses hit the 64-token ceiling.
+
+The first pass includes 36 request timeouts for Llama with 2.6. The table counts required strings. The benchmark makes no inference about a model’s hidden states. Neither configuration met all preset targets.
+
+All three passes with each supplied instruction are recorded. With 2.6 the same 744 Qwen and 480 Llama positions matched in every pass. The no-instruction baseline has two full passes. In its third pass, time limits left 0 Qwen and 250 Llama records. This partial pass is excluded from the headline comparison.
+
+[Read the replies](https://beforeword.xyz/protocol/benchmark/results/#wave68) · [Run locally](research/wave68/README.md) · [Hugging Face](https://huggingface.co/datasets/beforeword/protocol/viewer/wave68/test) · [Zenodo 3.0](https://doi.org/10.5281/zenodo.25754342) · [Offline archive](https://beforeword.xyz/protocol/paper/beforeword-wave68.zip)
+
 > fact  
 > the fact itself
 

@@ -1,5 +1,12 @@
 # Release history
 
+## 3.0.0-rc.1 · 2026-12-29
+
+- [Wave 68](research/wave68/) adds a frozen English reading instruction, 1,000 new paired and standalone tasks, a separate 48-item bridge, two pinned model configurations and three conditions.
+- Counts distinguish required strings, exact bytes, complementary decisions, interruptions, missing requests, paired regressions and repeatability. Both models miss the preset release targets.
+- [Action Gate 1.0](research/wave68/gate/) adds separate JavaScript and Python packages. [Inspect AI and Promptfoo adapters](research/wave68/adapters/) and a [receipt format proposal](research/wave68/spec/) accompany the trials.
+- The existing core, the multilingual 2.0.0-rc.2 material and the earlier archives keep their original versions.
+
 ## 2.0.0-rc.2 · 2026-12-29
 
 - Applied the same reading rule to every word of an answer, an assessment and beforeword itself across all [25 editions](EDITIONS.md).
