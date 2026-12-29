@@ -1,0 +1,3 @@
+# Second development comparison
+
+The first winner (variant 9) produced 20 errors in 500 calls. Both targeted requests still failed. Keep those results. Check whether contrastive teaching pairs and consistent input framing improve the outcome. Use the same 50 development forms, five fresh calls per form, 36 fixed combinations. Original operation labels are unchanged. Select by fewest total errors, then fewest errors on explicit stops, then fewest examples, then lowest index. For every run use one configuration throughout. No independent control input is used in selection. A failure at this step remains a failure. A later round would require a separate plan.
