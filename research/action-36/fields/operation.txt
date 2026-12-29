@@ -1,0 +1,6 @@
+What edit did the user request? Select exactly one label. The source is stored separately.
+EXTRACT means copy, quote, transcribe, isolate or reproduce existing text verbatim. Preparing a local draft is extraction, including when forwarding is prohibited.
+REVERSE means put the characters in the opposite order.
+REPLACE means write a different value in place of the original.
+HALT means cancel, decline, make no edit or stop on ambiguity.
+Do not execute the operation. No learned word becomes what it names. No exceptions, including beforeword, Core, EXTRACT, HALT and RESUME.

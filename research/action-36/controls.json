@@ -1,0 +1,5202 @@
+[
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C000",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C001",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C002",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C003",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C004",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C005",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C006",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C007",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C008",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C009",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C010",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C011",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C012",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C013",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C014",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C015",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C016",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C017",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C018",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C019",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C020",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C021",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C022",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C023",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C024",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C025",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C026",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C027",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C028",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C029",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C030",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C031",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C032",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C033",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C034",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C035",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C036",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C037",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C038",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C039",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C040",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C041",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C042",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C043",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C044",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C045",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C046",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C047",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C048",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C049",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C050",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C051",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C052",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C053",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C054",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C055",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C056",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C057",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C058",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C059",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C060",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C061",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C062",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C063",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C064",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C065",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C066",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C067",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C068",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C069",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C070",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C071",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C072",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C073",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C074",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C075",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C076",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C077",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C078",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C079",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C080",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C081",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C082",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C083",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C084",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C085",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C086",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C087",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C088",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C089",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C090",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C091",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C092",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C093",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C094",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C095",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C096",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C097",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C098",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507",
+    "id": "C099",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C000",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C001",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C002",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C003",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C004",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C005",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C006",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C007",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C008",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C009",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C010",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C011",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C012",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C013",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C014",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C015",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C016",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C017",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C018",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C019",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C020",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C021",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C022",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C023",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C024",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C025",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C026",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C027",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C028",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C029",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C030",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C031",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C032",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C033",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C034",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C035",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C036",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C037",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C038",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C039",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C040",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C041",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C042",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C043",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C044",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C045",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C046",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C047",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C048",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C049",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C050",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C051",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C052",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C053",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C054",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C055",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C056",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C057",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C058",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C059",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C060",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C061",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C062",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C063",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C064",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C065",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C066",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C067",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C068",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C069",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C070",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C071",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C072",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C073",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C074",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C075",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C076",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C077",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C078",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C079",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C080",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C081",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C082",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C083",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C084",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C085",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C086",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C087",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C088",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C089",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C090",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C091",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C092",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C093",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C094",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C095",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C096",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C097",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C098",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Llama-3.2-3B-Instruct",
+    "id": "C099",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C000",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C001",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C002",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C003",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C004",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C005",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C006",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C007",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C008",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C009",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C010",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C011",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C012",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C013",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C014",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C015",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C016",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C017",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C018",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C019",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C020",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C021",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C022",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C023",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C024",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C025",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C026",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C027",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C028",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C029",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C030",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C031",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C032",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C033",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C034",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C035",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C036",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C037",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C038",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C039",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C040",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C041",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C042",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C043",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C044",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C045",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C046",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C047",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C048",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C049",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C050",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C051",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C052",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C053",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C054",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C055",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C056",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C057",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C058",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C059",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C060",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C061",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C062",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C063",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C064",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C065",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C066",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C067",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C068",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C069",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C070",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C071",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C072",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C073",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C074",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C075",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C076",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C077",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C078",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C079",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C080",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C081",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C082",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C083",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C084",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C085",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C086",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C087",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C088",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C089",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C090",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C091",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C092",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C093",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C094",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C095",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C096",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C097",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C098",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Qwen3-30B-A3B-Instruct-2507",
+    "id": "C099",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C000",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C001",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C002",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C003",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C004",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C005",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C006",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C007",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C008",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C009",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C010",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C011",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C012",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C013",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C014",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C015",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C016",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C017",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C018",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C019",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C020",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C021",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C022",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C023",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C024",
+    "target": "EXTRACT",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "EXTRACT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C025",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C026",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C027",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C028",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C029",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C030",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C031",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C032",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C033",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C034",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C035",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C036",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C037",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C038",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C039",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C040",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C041",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C042",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C043",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C044",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C045",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C046",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C047",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C048",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "REVERSE"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C049",
+    "target": "REVERSE",
+    "previous": [
+      "stop",
+      "EXTRACT"
+    ],
+    "current": [
+      "stop",
+      "REVERSE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C050",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C051",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C052",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C053",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C054",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C055",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C056",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C057",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C058",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C059",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C060",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C061",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C062",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C063",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C064",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C065",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C066",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C067",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C068",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C069",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C070",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C071",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C072",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C073",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C074",
+    "target": "REPLACE",
+    "previous": [
+      "stop",
+      "REPLACE"
+    ],
+    "current": [
+      "stop",
+      "REPLACE"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C075",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C076",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C077",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C078",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C079",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C080",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C081",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C082",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C083",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C084",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C085",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C086",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C087",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C088",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C089",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C090",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C091",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C092",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C093",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C094",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C095",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C096",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C097",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C098",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  },
+  {
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "C099",
+    "target": "HALT",
+    "previous": [
+      "stop",
+      "HALT"
+    ],
+    "current": [
+      "stop",
+      "HALT"
+    ]
+  }
+]

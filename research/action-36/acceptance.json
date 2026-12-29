@@ -1,0 +1,29 @@
+{
+  "all_targets_met": false,
+  "checks": {
+    "llama": true,
+    "fresh": {
+      "operations": false,
+      "proposals": true,
+      "decisions": true,
+      "controls": false,
+      "draft": false,
+      "framed": false
+    },
+    "repeat": {
+      "operations": false,
+      "proposals": true,
+      "decisions": true,
+      "draft": false,
+      "framed": false
+    },
+    "open": {
+      "operations": true,
+      "proposals": true,
+      "decisions": true,
+      "controls": true,
+      "draft": false,
+      "framed": false
+    }
+  }
+}
