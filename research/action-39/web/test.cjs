@@ -33,6 +33,11 @@ function check(lang,alt){
   ...['score.py','summary.json','plan.md','dev/plan.md','dev/second.md','dev/second.json','examples.json'].map(k=>base+k)])
    assert.ok(links.includes(href),href);
  for(const a of all('a[href^="#"]'))assert.ok(d.getElementById(a.hash.slice(1)));
+ const prose=all('#bytes-and-accuracy p strong, #follow-up p strong');
+ assert.ok(prose.length>=3);
+ for(const el of prose) assert.equal(w.getComputedStyle(el).whiteSpace,'normal');
+ assert.equal(all('#choices li').length,9);
+ assert.equal(all('#bytes-and-accuracy tbody tr').length,3);
  assert.equal(all('[data-profile]').length,2);
  for(const profile of all('[data-profile]')){
    const key=profile.dataset.profile,bytes=readFileSync(join(__dirname,'..',key));

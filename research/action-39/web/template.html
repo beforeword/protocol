@@ -79,7 +79,8 @@ th:first-child{width:41%}th small,td small{font-size:.76rem}
 table[data-view=paths] th:first-child{width:34%}
 table[data-view=retest] th:first-child,table[data-view=controls] th:first-child{width:36%}
 section .eyebrow{color:var(--blue)}
-p strong{white-space:nowrap;color:var(--blue)}
+p strong{white-space:normal;overflow-wrap:anywhere}
+p strong[data-tasks]{white-space:nowrap;color:var(--blue)}
 summary{font-size:1rem}
 details nav{margin:.5rem 0 1rem}
 details[open]{padding-bottom:.35rem}
