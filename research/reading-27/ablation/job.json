@@ -1,0 +1,19 @@
+{
+  "id": "6b33bab16653ff6ce5285edb",
+  "created_at": "2026-12-29T13:50:41.233Z",
+  "flavor": "h200",
+  "stage": "COMPLETED",
+  "timeout_seconds": 540,
+  "docker_image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "tag": "reading-27-m1a",
+  "version": "version: 1.2.0-dev (build 13741, commit 96585a55b)",
+  "device": "NVIDIA H200",
+  "ready": "1 5dab81ec5fc9e77bc32233b05128701fbc1687240be007ce4d3f79e5230bc52c 73ec300c6ae6407e42e6898f0c158e3d0ab1dc88970852ad7bc9a34cd6c3690e",
+  "model": 1,
+  "followup": true,
+  "logs": {
+    "ablation/logs/m1-2.7-r1.jsonl": "fe453b044a58092a4a5046cd774b7e09782036621d43e5de60d6be7c8dc89e83",
+    "ablation/logs/m1-2.7-r2.jsonl": "2715325cb8c40638f1042721fb855456e3cac96ce3ed23ea20e32bdb3fb65950",
+    "ablation/logs/m1-2.7-r3.jsonl": "c9f0b543f80809119ded07c1d680c94c7cc5e0584bb4b07228f56bbaa73dac4f"
+  }
+}

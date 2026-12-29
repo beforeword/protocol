@@ -78,7 +78,7 @@ def render(ru: bool, sha256: str, url: str, models: list[str]) -> str:
 <div class="rr-later" role="group" aria-labelledby="rr-follow-label">
 <div class="rr-later-heading" id="rr-follow-label">{tr('Follow-up after the first results','Отдельная проверка после первых результатов')}</div>
 <div data-rr="follow-up"></div>
-<div class="rr-muted">{tr('Compact was tested on the same prompts. Its replies are excluded from the four original results above.','Compact проверяли на тех же заданиях. Его ответы не входят в подсчёт по четырём основным режимам.')}</div>
+<div class="rr-muted">{tr('These follow-up replies use the same prompts. The four original results are counted separately.','В дополнительных проверках использованы те же задания. Ответы по четырём основным режимам подсчитаны отдельно.')}</div>
 </div>
 <p class="rr-muted">{tr('A match requires a completed reply with every character in the expected position. The same rule applies to “beforeword” and every word in the instructions.','Для совпадения нужен завершённый ответ с точным сохранением каждого знака. Правило распространяется на само слово «beforeword» и все слова инструкции.')}</p>
 </div>

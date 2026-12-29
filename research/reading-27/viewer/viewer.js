@@ -74,9 +74,10 @@
       counterpart.set(pair[0], pair[1])
       counterpart.set(pair[1], pair[0])
     }
-    for (const m of d.models.keys()) for (const r of [1, 2, 3]) for (const mode of [...primary, 'compact']) {
+    for (const m of d.models.keys()) for (const r of [1, 2, 3]) for (const mode of [...primary, 'compact', 'ablation']) {
       const key = indexKey(m, r, mode)
-      if (mode === 'compact' && !Object.hasOwn(d.logs, key)) continue
+      if (!primary.includes(mode) && !Object.hasOwn(d.logs, key)) continue
+      check(mode !== 'ablation' || m === 1)
       const rows = d.logs[key]
       check(Array.isArray(rows) && rows.length === d.tasks.length)
       rows.forEach((row, i) => {
@@ -190,7 +191,15 @@
     const later = compactAt(choice)
     const card = line('2.7 Compact', later[2], 'reply', later, target)
     card.querySelector('.rr-title').lang = 'en'
-    get('follow-up').replaceChildren(card)
+    const extra = [card]
+    if (model.value === '1') {
+      const test = data.logs[indexKey('1', run.value, 'ablation')]?.[choice]
+      if (test && test[1] !== 'missing') {
+        const label = tr('2.7 without operation examples', '2.7 без примеров операций')
+        extra.push(line(label, test[2], 'reply', test, target))
+      }
+    }
+    get('follow-up').replaceChildren(...extra)
     const link = address(id)
     get('link').href = link
     if (location.hash === '#' + root.id && location.href !== link) {

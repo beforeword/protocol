@@ -85,3 +85,4 @@
  #reading-replies .rr-top{align-items:start}
  #reading-replies .rr-later{padding:.62em .68em}
 }
+#reading-replies .rr-later .rr-row+.rr-row{border-top:1px solid var(--line,#aaa);margin-top:.42em;padding-top:.72em}
