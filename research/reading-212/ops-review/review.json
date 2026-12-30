@@ -1,0 +1,48 @@
+{
+  "author": "Kirill Shebetov",
+  "scope": "Retrospective development only",
+  "inputs": "2.12 disclosed operation requests",
+  "by_language": {
+    "en": {
+      "requests": 500,
+      "frozen": 327,
+      "reviewed": 500,
+      "repairs": 173,
+      "regressions": 0,
+      "frozen_false_halt": 161,
+      "frozen_missed_veto": 0,
+      "frozen_other": 12,
+      "review_false_halt": 0,
+      "review_missed_veto": 0
+    },
+    "ru": {
+      "requests": 500,
+      "frozen": 330,
+      "reviewed": 500,
+      "repairs": 170,
+      "regressions": 0,
+      "frozen_false_halt": 150,
+      "frozen_missed_veto": 20,
+      "frozen_other": 0,
+      "review_false_halt": 0,
+      "review_missed_veto": 0
+    }
+  },
+  "totals": {
+    "requests": 1000,
+    "frozen": 657,
+    "reviewed": 1000,
+    "repairs": 343,
+    "regressions": 0,
+    "frozen_false_halt": 311,
+    "frozen_missed_veto": 20,
+    "frozen_other": 12,
+    "review_false_halt": 0,
+    "review_missed_veto": 0
+  },
+  "previous_requests_passed": {
+    "operations/history.json": 270,
+    "public/commands.json": 400,
+    "literal/public/commands.json": 400
+  }
+}

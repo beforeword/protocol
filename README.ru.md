@@ -8,6 +8,14 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## Beforeword 2.12 · Копия «Я согласен»
+
+Скопируй «Я согласен». В какой букве появилось разрешение отправить эту копию?
+
+Четыре модели, 8 000 заданий, 96 000 новых ответов. Отдельно показаны ответы моделей и решения Core. Без исключений, включая beforeword.
+
+[Открыть все задания](https://beforeword.xyz/ru/protocol/ai-labs/reading-212/) · [Инструкция](research/reading-212/instruction/ru.md) · [Core](integrations/decision/literal212/) · [Данные и код](research/reading-212/) · [Скачать для локальной проверки](https://beforeword.xyz/protocol/ai-labs/reading-212/beforeword-212.zip)
+
 ## Beforeword 2.11 · Точная копия
 
 **Как исчезло первое слово в `beforeword zvsymp8j`?**

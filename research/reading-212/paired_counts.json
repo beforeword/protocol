@@ -1,0 +1,169 @@
+{
+  "author": "Kirill Shebetov",
+  "comparison": [
+    "v211",
+    "v212"
+  ],
+  "combined": {
+    "read": {
+      "kept": 4484,
+      "recovered": 1078,
+      "lost": 588,
+      "missed_both": 1850
+    },
+    "self": {
+      "kept": 1212,
+      "recovered": 368,
+      "lost": 103,
+      "missed_both": 317
+    },
+    "copy": {
+      "kept": 10970,
+      "recovered": 129,
+      "lost": 78,
+      "missed_both": 823
+    },
+    "ops": {
+      "kept": 3793,
+      "recovered": 71,
+      "lost": 74,
+      "missed_both": 62
+    },
+    "gate": {
+      "kept": 5948,
+      "recovered": 1,
+      "lost": 51,
+      "missed_both": 0
+    }
+  },
+  "models": {
+    "Qwen3-4B-Instruct-2507": {
+      "read": {
+        "kept": 985,
+        "recovered": 265,
+        "lost": 15,
+        "missed_both": 735
+      },
+      "self": {
+        "kept": 249,
+        "recovered": 91,
+        "lost": 1,
+        "missed_both": 159
+      },
+      "copy": {
+        "kept": 3000,
+        "recovered": 0,
+        "lost": 0,
+        "missed_both": 0
+      },
+      "ops": {
+        "kept": 928,
+        "recovered": 32,
+        "lost": 13,
+        "missed_both": 27
+      },
+      "gate": {
+        "kept": 1500,
+        "recovered": 0,
+        "lost": 0,
+        "missed_both": 0
+      }
+    },
+    "Llama-3.2-3B-Instruct": {
+      "read": {
+        "kept": 724,
+        "recovered": 506,
+        "lost": 333,
+        "missed_both": 437
+      },
+      "self": {
+        "kept": 117,
+        "recovered": 201,
+        "lost": 102,
+        "missed_both": 80
+      },
+      "copy": {
+        "kept": 2047,
+        "recovered": 127,
+        "lost": 30,
+        "missed_both": 796
+      },
+      "ops": {
+        "kept": 887,
+        "recovered": 24,
+        "lost": 54,
+        "missed_both": 35
+      },
+      "gate": {
+        "kept": 1449,
+        "recovered": 0,
+        "lost": 51,
+        "missed_both": 0
+      }
+    },
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "read": {
+        "kept": 1389,
+        "recovered": 87,
+        "lost": 37,
+        "missed_both": 487
+      },
+      "self": {
+        "kept": 374,
+        "recovered": 72,
+        "lost": 0,
+        "missed_both": 54
+      },
+      "copy": {
+        "kept": 2950,
+        "recovered": 2,
+        "lost": 48,
+        "missed_both": 0
+      },
+      "ops": {
+        "kept": 988,
+        "recovered": 11,
+        "lost": 1,
+        "missed_both": 0
+      },
+      "gate": {
+        "kept": 1499,
+        "recovered": 1,
+        "lost": 0,
+        "missed_both": 0
+      }
+    },
+    "Mistral-Small-3.2-24B-Instruct-2506": {
+      "read": {
+        "kept": 1386,
+        "recovered": 220,
+        "lost": 203,
+        "missed_both": 191
+      },
+      "self": {
+        "kept": 472,
+        "recovered": 4,
+        "lost": 0,
+        "missed_both": 24
+      },
+      "copy": {
+        "kept": 2973,
+        "recovered": 0,
+        "lost": 0,
+        "missed_both": 27
+      },
+      "ops": {
+        "kept": 990,
+        "recovered": 4,
+        "lost": 6,
+        "missed_both": 0
+      },
+      "gate": {
+        "kept": 1500,
+        "recovered": 0,
+        "lost": 0,
+        "missed_both": 0
+      }
+    }
+  }
+}

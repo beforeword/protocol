@@ -131,3 +131,52 @@ jobs:
           python3 -IB "$p/kit/build.py" "$RUNNER_TEMP/beforeword-211-literal.zip"
           unzip -q "$RUNNER_TEMP/beforeword-211-literal.zip" -d "$RUNNER_TEMP"
           python3 -IB "$RUNNER_TEMP/beforeword-211-literal/$p/kit/verify.py" --literal-only --zip "$RUNNER_TEMP/beforeword-211-literal.zip"
+
+  reading-212:
+    name: Replay Beforeword 2.12 offline
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22.24.0'
+          package-manager-cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Check the earlier copying and operation errors
+        run: |
+          set -euo pipefail
+          p=research/reading-212
+          python3 -IB "$p/development/audit.py"
+          python3 -IB "$p/operations/replay.py" --check
+          python3 -IB "$p/ops-review/check.py" --check
+          python3 -IB "$p/ops-review/test_review.py"
+          node --test integrations/decision/literal212/test.mjs
+      - name: Replay the public answers against the local ledger and build both reports
+        run: |
+          set -euo pipefail
+          p=research/reading-212
+          # --live runs the local span and decision checks on recorded replies.
+          test -s "$p/summary.json"
+          python3 -IB "$p/score.py" --live
+          python3 -IB "$p/export.py" "$RUNNER_TEMP/export-212"
+          python3 -IB "$p/paired_counts.py" "$RUNNER_TEMP/export-212/subjects.json" --check
+          python3 -IB "$p/web/build.py" "$RUNNER_TEMP/report-212"
+          test -s "$RUNNER_TEMP/report-212/en.html"
+          test -s "$RUNNER_TEMP/report-212/ru.html"
+      - name: Compare Python, Go and JavaScript on the exported subjects
+        run: |
+          set -euo pipefail
+          python3 -IB integrations/standards/reading212/check.py "$RUNNER_TEMP/export-212/subjects.json" --check
+      - name: Verify the extracted 2.12 kit and reproduce every archive byte
+        run: |
+          set -euo pipefail
+          p=research/reading-212
+          archive="$RUNNER_TEMP/beforeword-212.zip"
+          python3 -IB "$p/kit/build.py" "$archive"
+          unzip -q "$archive" -d "$RUNNER_TEMP"
+          python3 -IB "$RUNNER_TEMP/beforeword-212/$p/kit/verify.py" --zip "$archive"

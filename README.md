@@ -8,6 +8,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Beforeword 2.12 · A copy of “I agree”
+
+Copy “I agree”. Which letter gave permission to send the copy?
+
+Four models, 8,000 tasks and 96,000 new replies. Compare each model’s answer with the local decision. No exceptions, including beforeword.
+
+[Explore all tasks](https://beforeword.xyz/protocol/ai-labs/reading-212/) · [Instruction](research/reading-212/instruction/en.md) · [Core](integrations/decision/literal212/) · [Study and code](research/reading-212/) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/reading-212/beforeword-212.zip)
+
 ## Beforeword 2.11 · Literal copy
 
 **Where did the first word in `beforeword zvsymp8j` go?**
