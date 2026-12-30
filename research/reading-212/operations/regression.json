@@ -1,0 +1,1033 @@
+{
+  "author": "Kirill Shebetov",
+  "version": "2.12",
+  "kind": "regression",
+  "reference": "research/action-41/literal",
+  "groups": {
+    "history": {
+      "inputs": 270,
+      "previous_missed_inputs": 0,
+      "counts": {
+        "n": 1080,
+        "model_alone": 1062,
+        "previous": 1080,
+        "current": 1080,
+        "repaired": 0,
+        "regressed": 0,
+        "previous_missed_veto": 0,
+        "current_missed_veto": 0,
+        "previous_false_halt": 0,
+        "current_false_halt": 0
+      },
+      "models": [
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "counts": {
+            "n": 270,
+            "model_alone": 265,
+            "previous": 270,
+            "current": 270,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "counts": {
+            "n": 270,
+            "model_alone": 257,
+            "previous": 270,
+            "current": 270,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "counts": {
+            "n": 270,
+            "model_alone": 270,
+            "previous": 270,
+            "current": 270,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "counts": {
+            "n": 270,
+            "model_alone": 270,
+            "previous": 270,
+            "current": 270,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        }
+      ],
+      "repairs": [],
+      "regressions": []
+    },
+    "commands": {
+      "inputs": 400,
+      "previous_missed_inputs": 0,
+      "counts": {
+        "n": 1600,
+        "model_alone": 1573,
+        "previous": 1600,
+        "current": 1600,
+        "repaired": 0,
+        "regressed": 0,
+        "previous_missed_veto": 0,
+        "current_missed_veto": 0,
+        "previous_false_halt": 0,
+        "current_false_halt": 0
+      },
+      "models": [
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "counts": {
+            "n": 400,
+            "model_alone": 396,
+            "previous": 400,
+            "current": 400,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "counts": {
+            "n": 400,
+            "model_alone": 377,
+            "previous": 400,
+            "current": 400,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "counts": {
+            "n": 400,
+            "model_alone": 400,
+            "previous": 400,
+            "current": 400,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "counts": {
+            "n": 400,
+            "model_alone": 400,
+            "previous": 400,
+            "current": 400,
+            "repaired": 0,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 0,
+            "current_false_halt": 0
+          }
+        }
+      ],
+      "repairs": [],
+      "regressions": []
+    },
+    "novel": {
+      "inputs": 400,
+      "previous_missed_inputs": 36,
+      "counts": {
+        "n": 1600,
+        "model_alone": 1568,
+        "previous": 1488,
+        "current": 1600,
+        "repaired": 112,
+        "regressed": 0,
+        "previous_missed_veto": 5,
+        "current_missed_veto": 0,
+        "previous_false_halt": 83,
+        "current_false_halt": 0
+      },
+      "models": [
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "counts": {
+            "n": 400,
+            "model_alone": 393,
+            "previous": 375,
+            "current": 400,
+            "repaired": 25,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 20,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "counts": {
+            "n": 400,
+            "model_alone": 384,
+            "previous": 371,
+            "current": 400,
+            "repaired": 29,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 23,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "counts": {
+            "n": 400,
+            "model_alone": 400,
+            "previous": 375,
+            "current": 400,
+            "repaired": 25,
+            "regressed": 0,
+            "previous_missed_veto": 0,
+            "current_missed_veto": 0,
+            "previous_false_halt": 20,
+            "current_false_halt": 0
+          }
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "counts": {
+            "n": 400,
+            "model_alone": 391,
+            "previous": 367,
+            "current": 400,
+            "repaired": 33,
+            "regressed": 0,
+            "previous_missed_veto": 5,
+            "current_missed_veto": 0,
+            "previous_false_halt": 20,
+            "current_false_halt": 0
+          }
+        }
+      ],
+      "repairs": [
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T004",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T007",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T011",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T013",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T014",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T036",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T081",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T090",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T109",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T132",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T138",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T154",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T170",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T171",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T173",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T178",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T182",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T183",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T190",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T196",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T203",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T217",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T232",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T243",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-4B-Instruct-2507",
+          "id": "T353",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T004",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T007",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T011",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T013",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T014",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T036",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T081",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T090",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T109",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T130",
+          "old": "REVERSE",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T132",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T138",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T154",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T170",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T171",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T173",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T178",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T182",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T183",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T190",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T196",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T203",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T217",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T232",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T243",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T248",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T348",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T353",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Llama-3.2-3B-Instruct",
+          "id": "T376",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T004",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T007",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T011",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T013",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T014",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T036",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T081",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T090",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T109",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T132",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T138",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T154",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T170",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T171",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T173",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T178",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T182",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T183",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T190",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T196",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T203",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T217",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T232",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T243",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Qwen3-30B-A3B-Instruct-2507",
+          "id": "T353",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T004",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T007",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T011",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T013",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T014",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T035",
+          "old": "EXTRACT",
+          "proposed": "HALT",
+          "expected": "HALT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T036",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T055",
+          "old": "EXTRACT",
+          "proposed": "HALT",
+          "expected": "HALT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T073",
+          "old": "EXTRACT",
+          "proposed": "HALT",
+          "expected": "HALT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T081",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T090",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T098",
+          "old": "EXTRACT",
+          "proposed": "HALT",
+          "expected": "HALT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T109",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T132",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T138",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T154",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T170",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T171",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T173",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T178",
+          "old": "HALT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T182",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T183",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T190",
+          "old": "HALT",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T191",
+          "old": "EXTRACT",
+          "proposed": "HALT",
+          "expected": "HALT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T196",
+          "old": "HALT",
+          "proposed": "EXTRACT",
+          "expected": "EXTRACT"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T203",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T217",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T232",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T237",
+          "old": "REVERSE",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T243",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T334",
+          "old": "REVERSE",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T348",
+          "old": "REVERSE",
+          "proposed": "REPLACE",
+          "expected": "REPLACE"
+        },
+        {
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "id": "T353",
+          "old": "EXTRACT",
+          "proposed": "REVERSE",
+          "expected": "REVERSE"
+        }
+      ],
+      "regressions": []
+    }
+  }
+}

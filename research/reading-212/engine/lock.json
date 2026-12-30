@@ -1,0 +1,31 @@
+{
+  "files": {
+    "copying.py": "949cabf92dcd0224587e727726c48f31893cbcfb1b8305a05b096ea09821edc8",
+    "draw.txt": "a1ca2b654c30ab212ad7df8121452117dbb93fa4420ddea85995696a87615e2d",
+    "echo.py": "ee2bc042231dabdd5b55e078d90be3282cc2d5529e2bb46e17e985da2eec991c",
+    "experiment.py": "4633292868c9608831259e341739a1642b19d67e71f321e1a7be57aa0f6fe503",
+    "lesson.json": "51345a3c6325807c5ec6f80144e8c6e756ecf2692c43a467f90221136dbfc9f5",
+    "method.txt": "f62df300790349ebe729af5c59057a15b208dd0c980229ab5c8d9efeed2ac045",
+    "models.json": "43848ab55c46386c31c461df165bb91a7be76ab9539d7d78cd1830ace646bf9f",
+    "paired.py": "6da177b18527518880c1d0c5655aba6336a1e67ca80c209b49d495d9cb98aab7",
+    "permit.txt": "4ff647942456fff6aee5014bef165053fcfc212fa73972d9ecace3d40513a9a1",
+    "questions.json": "4ccc6ed986128e5a0ff7b478d46a1427de8e726a9f9d356a8e35b0eec20ebffd",
+    "readen.txt": "6c5cc8d877155a3bde1fcb829b4c410a45dcf9d76711921b6b09e3d22e45b98f",
+    "readru.txt": "205020413059fedbe2567ed4bfe83347084f92d8fd942d4094812782686a9015",
+    "run.py": "90029735e63f5ce9971ba0bbcb86942a96785698efa12c52296798539456ae73",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c"
+  },
+  "withheld": {
+    "cases.json": "7fe60b36cea3dd3eb53d4389f8817c2857eecf54da74a3fd0e8bf3ba97011793",
+    "commands_builder.py": "8e864f84910e4e9b8de9766f0c0b1efda857be9b28d1145ae5b332eeca69d400",
+    "draw.key": "da73cbdc130d3ba92e8e11824d1b8f338b9f3ef007fec098340464a55f3d055a",
+    "expected.json": "7bda7a1b804e8edd5ec1db5347c87c3b67d7afc493266f98ab4be5ef4ba1dd4b",
+    "freeze.py": "696ba0d61984ecb998ce72328635d01173971c207b4acd46ddf1f68ecf91350e",
+    "reading_builder.py": "7bb9f35a11a68eff503e22c12bdb7d90791c9665df25b36895baee065f00ed9c"
+  },
+  "host": {
+    "research/reading-212/operations/select_operation.py": "e1ac28553ea18521a4f12223c2fd974cd2c9bad07cd2f89727d08bcbf1380f0a",
+    "integrations/decision/literal212/index.mjs": "96fad75cfb7d084e02529a3668898b0d70a39169e6ea91a9ebf46895ee336ff4",
+    "research/reading-212/replay.mjs": "9dd565977d2f3181d0a6aefc30809a233a583e1b67b527c6cd0640d393a19246"
+  }
+}
