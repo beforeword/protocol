@@ -1,6 +1,6 @@
 # beforeword · Putting language in its place
 
-Kirill Shebetov · 30 December 2026 · [Русский](ROADMAP.ru.md) · [Read on the website](https://beforeword.xyz/protocol/roadmap/)
+Kirill Shebetov · 30 December 2026 · [Русский](ROADMAP.ru.md) · [Read on the website](https://beforeword.xyz/protocol/roadmap/) · [DOI 10.5281/zenodo.25792690](https://doi.org/10.5281/zenodo.25792690)
 
 > I couldn’t speak yet.
 >

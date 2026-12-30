@@ -1,6 +1,6 @@
 # beforeword · Поставить язык на его место
 
-Кирилл Шебетов · 30 декабря 2026 года · [English](ROADMAP.md) · [На сайте](https://beforeword.xyz/ru/protocol/roadmap/)
+Кирилл Шебетов · 30 декабря 2026 года · [English](ROADMAP.md) · [На сайте](https://beforeword.xyz/ru/protocol/roadmap/) · [DOI 10.5281/zenodo.25792690](https://doi.org/10.5281/zenodo.25792690)
 
 > Я ещё не умел говорить.
 >
