@@ -1,6 +1,6 @@
 # Contributing
 
-[Reading editions](EDITIONS.md) · [Verification](conformance/) · [Replication procedure](research/) · [Open an issue](https://github.com/beforeword/protocol/issues/new/choose)
+[Roadmap](ROADMAP.md) · [План](ROADMAP.ru.md) · [Reading editions](EDITIONS.md) · [Verification](conformance/) · [Replication procedure](research/) · [Open an issue](https://github.com/beforeword/protocol/issues/new/choose)
 
 Use the language of the edition you are discussing. A short example with a reproducible difference is enough. Agreement with beforeword is never a condition of participation.
 

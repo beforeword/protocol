@@ -8,6 +8,8 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+[Putting language in its place](ROADMAP.md) · [A two-year plan for a world reading standard](https://beforeword.xyz/protocol/roadmap/) · [Take part](https://beforeword.xyz/protocol/roadmap/#participate)
+
 ## Beforeword 2.13 · Swap A and B. Does the answer change?
 
 **The original gap was 957 correct answers.** On those same questions the baseline originally scored 18,403 out of 24,000. Core scored 19,136 in two orders (+733) and 18,868 with a second check (+465).
