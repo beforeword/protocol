@@ -45,6 +45,30 @@
   const online = ["http:", "https:"].includes(location.protocol);
   const sizes = new Map([["read",6000],["self",3000],["ops",3000],["gate",4000],["copy",3000],["open",1000]]);
   let dataset, matches = [], position = 0, busy = false;
+  const supplied = el("v-reviewed");
+  const review = supplied ? JSON.parse(supplied.textContent) : null;
+  let verified = false;
+  function readFile(file, method) {
+    return new Promise((resolve,reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reader.onabort = reject;
+      reader[method](file);
+    });
+  }
+  async function readRaw(bytes) {
+    // Hash the original bytes, not a serialization of a decoded object.
+    // If the digest API is unavailable the four archived columns still work.
+    if (review && window.crypto?.subtle) {
+      try {
+        const digest = new Uint8Array(await window.crypto.subtle.digest("SHA-256", bytes));
+        verified = Array.from(digest, v => v.toString(16).padStart(2,"0")).join("") === review.subjects;
+      } catch { verified = false; }
+    }
+    const text = window.TextDecoder ? new TextDecoder("utf-8", {fatal:true}).decode(bytes)
+      : await readFile(new Blob([bytes]), "readAsText");
+    return JSON.parse(text);
+  }
   const selected = field => field.options[field.selectedIndex].textContent;
   const answer = row => row.answers[Number(model.value)][Number(mode.value)];
   const simple = value => typeof value === "string" && value.length > 0;
@@ -115,6 +139,15 @@
 
   function show() {
     const row = matches[position], count = matches.length;
+    const later = el("v-later"), localValue = el("v-later-value");
+    later.hidden = true;
+    localValue.textContent = "";
+    if (verified && row && Object.prototype.hasOwnProperty.call(review.values, row.id)) {
+      const result = review.values[row.id];
+      localValue.lang = result === null ? document.documentElement.lang : row.lang;
+      localValue.textContent = result === null ? t("Abstained", "Без решения") : result;
+      later.hidden = false;
+    }
     el("v-empty").hidden = Boolean(row);
     el("v-record").hidden = !row;
     el("v-travel").hidden = el("v-shortcuts").hidden = !row;
@@ -242,12 +275,14 @@
     summary();
     const previous = keep && matches[position];
     const fragment = query.value.trim().toLowerCase();
+    const byId = fragment && dataset.rows.some(row=>row.id.toLowerCase() === fragment);
     const m = Number(model.value), condition = Number(mode.value);
     const language = lang.value, task = kind.value, scope = filter.value;
     matches = dataset.rows.filter(row => {
       if (language !== "any" && row.lang !== language) return false;
       if (task !== "any" && row.kind !== task) return false;
-      if (fragment && !row.id.toLowerCase().includes(fragment)) return false;
+      if (byId ? row.id.toLowerCase() !== fragment :
+        fragment && !row.id.toLowerCase().includes(fragment) && !row.text.toLowerCase().includes(fragment)) return false;
       const v = row.answers[m][condition];
       switch (scope) {
         case "wrong": return v !== row.expected;
@@ -291,24 +326,25 @@
           "Открыт локальный файл. Все показатели ниже рассчитаны по этому файлу.")
       : t("All 20,000 tasks are in this tab. Filters now work offline.",
           "Все 20 000 заданий открыты в этой вкладке. Фильтры работают без сети.");
+    if (review && !verified) {
+      el("v-state").textContent += t(" Local review hidden. The exact published file could not be verified.",
+        " Локальная проверка скрыта. Подтвердить совпадение с опубликованным файлом не удалось.");
+    }
     reset();
     el("results").focus();
   }
   async function open(localFile) {
     if (busy) return;
     busy = true;
+    verified = false;
+    el("v-later").hidden = true;
+    el("v-later-value").textContent = "";
     el("v-fetch").disabled = el("v-open").disabled = true;
     el("v-state").textContent = t("Reading the file…","Чтение файла…");
     el("v-loaded").hidden = true;
     try {
       if (localFile) {
-        const text = await new Promise((resolve,reject)=>{
-          const reader = new FileReader();
-          reader.onload = () => resolve(reader.result);
-          reader.onerror = reader.onabort = reject;
-          reader.readAsText(localFile, "UTF-8");
-        });
-        ready(JSON.parse(text),true);
+        ready(await readRaw(await readFile(localFile,"readAsArrayBuffer")),true);
       } else {
         if (!online) throw Error("offline");
         // Both languages share the English file. A static Space serves the
@@ -321,7 +357,9 @@
           redirect:"error", cache:"no-store"
         });
         if (!response.ok) throw Error("http");
-        ready(await response.json(),false);
+        const data = review && typeof response.arrayBuffer === "function"
+          ? await readRaw(await response.arrayBuffer()) : await response.json();
+        ready(data,false);
       }
     } catch {
       el("v-state").textContent = localFile

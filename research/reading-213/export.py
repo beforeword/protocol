@@ -10,7 +10,9 @@ def save(path,rows):
 def export(data,output):
     output.mkdir(parents=True,exist_ok=True)
     doc=read(data/'subjects.json');results=read(data/'summary.json')
-    assert doc['modes']==MODES
+    assert doc['modes']==MODES and len(doc['models'])==4 and len(doc['rows'])==20000
+    from score import sha
+    assert sha((data/'subjects.json').read_bytes())==results['subjects_sha256']
     save(output/'reading213-items.jsonl',({k:v for k,v in q.items()if k!='answers'} for q in doc['rows']))
     scores=[]
     for i,m in enumerate(doc['models']):
@@ -51,6 +53,6 @@ def export(data,output):
         save(output/f'reading213-run{i}.jsonl',lines())
     save(output/'reading213-scores.jsonl',scores)
     raw=(data/'review.jsonl').read_bytes()
-    assert len(raw.splitlines())==13000
+    assert len(raw.splitlines())==13000 and sha(raw)==read(data/'review.json')['sha256']
     (output/'reading213-review.jsonl').write_bytes(raw)
 if __name__=='__main__':export(*map(P,sys.argv[1:]))

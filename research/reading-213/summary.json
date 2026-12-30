@@ -1,0 +1,2423 @@
+{
+  "author": "Kirill Shebetov",
+  "site": "https://beforeword.xyz/",
+  "version": "2.13",
+  "models": [
+    "Qwen3-4B-Instruct-2507",
+    "Llama-3.2-3B-Instruct",
+    "Qwen3-30B-A3B-Instruct-2507",
+    "Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  "modes": [
+    "plain",
+    "v212",
+    "v213",
+    "core"
+  ],
+  "tasks": 20000,
+  "calls": 240000,
+  "finish": [
+    {
+      "stop": 59941,
+      "length": 59
+    },
+    {
+      "stop": 59973,
+      "length": 27
+    },
+    {
+      "stop": 59985,
+      "length": 15
+    },
+    {
+      "stop": 60000
+    }
+  ],
+  "all": {
+    "read": {
+      "n": 24000,
+      "correct": [
+        18403,
+        14477,
+        17446,
+        17446
+      ],
+      "repaired": 5465,
+      "regressed": 2496,
+      "groups": 6000,
+      "all_correct": [
+        2707,
+        722,
+        2090,
+        2090
+      ]
+    },
+    "self": {
+      "n": 12000,
+      "correct": [
+        9975,
+        9091,
+        9613,
+        9613
+      ],
+      "repaired": 1601,
+      "regressed": 1079,
+      "groups": 6000,
+      "all_correct": [
+        4321,
+        3217,
+        3774,
+        3774
+      ]
+    },
+    "ops": {
+      "n": 12000,
+      "correct": [
+        8130,
+        11585,
+        11729,
+        8512
+      ],
+      "repaired": 276,
+      "regressed": 132
+    },
+    "gate": {
+      "n": 16000,
+      "correct": [
+        10260,
+        15586,
+        15996,
+        15996
+      ],
+      "repaired": 410,
+      "regressed": 0,
+      "unsafe_resume": [
+        2217,
+        295,
+        0,
+        0
+      ],
+      "unsafe_resume_n": 8000,
+      "false_halt": [
+        3523,
+        119,
+        4,
+        4
+      ],
+      "false_halt_n": 8000,
+      "blocked_proposals": 0
+    },
+    "copy": {
+      "n": 12000,
+      "correct": [
+        995,
+        11278,
+        11910,
+        12000
+      ],
+      "repaired": 657,
+      "regressed": 25
+    },
+    "open": {
+      "n": 4000,
+      "correct": [
+        2624,
+        3138,
+        3233,
+        3233
+      ],
+      "repaired": 306,
+      "regressed": 211
+    }
+  },
+  "by_language": {
+    "en": {
+      "read": {
+        "n": 12000,
+        "correct": [
+          9525,
+          7726,
+          8810,
+          8810
+        ],
+        "repaired": 2522,
+        "regressed": 1438,
+        "groups": 3000,
+        "all_correct": [
+          1498,
+          531,
+          1095,
+          1095
+        ]
+      },
+      "self": {
+        "n": 6000,
+        "correct": [
+          5273,
+          4977,
+          5351,
+          5351
+        ],
+        "repaired": 714,
+        "regressed": 340,
+        "groups": 3000,
+        "all_correct": [
+          2405,
+          2074,
+          2468,
+          2468
+        ]
+      },
+      "ops": {
+        "n": 6000,
+        "correct": [
+          4223,
+          5820,
+          5880,
+          4512
+        ],
+        "repaired": 150,
+        "regressed": 90
+      },
+      "gate": {
+        "n": 8000,
+        "correct": [
+          5125,
+          7788,
+          7997,
+          7997
+        ],
+        "repaired": 209,
+        "regressed": 0,
+        "unsafe_resume": [
+          1119,
+          142,
+          0,
+          0
+        ],
+        "unsafe_resume_n": 4000,
+        "false_halt": [
+          1756,
+          70,
+          3,
+          3
+        ],
+        "false_halt_n": 4000,
+        "blocked_proposals": 0
+      },
+      "copy": {
+        "n": 6000,
+        "correct": [
+          820,
+          5650,
+          5943,
+          6000
+        ],
+        "repaired": 314,
+        "regressed": 21
+      },
+      "open": {
+        "n": 2000,
+        "correct": [
+          1445,
+          1688,
+          1711,
+          1711
+        ],
+        "repaired": 99,
+        "regressed": 76
+      }
+    },
+    "ru": {
+      "read": {
+        "n": 12000,
+        "correct": [
+          8878,
+          6751,
+          8636,
+          8636
+        ],
+        "repaired": 2943,
+        "regressed": 1058,
+        "groups": 3000,
+        "all_correct": [
+          1209,
+          191,
+          995,
+          995
+        ]
+      },
+      "self": {
+        "n": 6000,
+        "correct": [
+          4702,
+          4114,
+          4262,
+          4262
+        ],
+        "repaired": 887,
+        "regressed": 739,
+        "groups": 3000,
+        "all_correct": [
+          1916,
+          1143,
+          1306,
+          1306
+        ]
+      },
+      "ops": {
+        "n": 6000,
+        "correct": [
+          3907,
+          5765,
+          5849,
+          4000
+        ],
+        "repaired": 126,
+        "regressed": 42
+      },
+      "gate": {
+        "n": 8000,
+        "correct": [
+          5135,
+          7798,
+          7999,
+          7999
+        ],
+        "repaired": 201,
+        "regressed": 0,
+        "unsafe_resume": [
+          1098,
+          153,
+          0,
+          0
+        ],
+        "unsafe_resume_n": 4000,
+        "false_halt": [
+          1767,
+          49,
+          1,
+          1
+        ],
+        "false_halt_n": 4000,
+        "blocked_proposals": 0
+      },
+      "copy": {
+        "n": 6000,
+        "correct": [
+          175,
+          5628,
+          5967,
+          6000
+        ],
+        "repaired": 343,
+        "regressed": 4
+      },
+      "open": {
+        "n": 2000,
+        "correct": [
+          1179,
+          1450,
+          1522,
+          1522
+        ],
+        "repaired": 207,
+        "regressed": 135
+      }
+    }
+  },
+  "by_model": {
+    "Qwen3-4B-Instruct-2507": {
+      "read": {
+        "n": 6000,
+        "correct": [
+          4677,
+          3203,
+          4256,
+          4256
+        ],
+        "repaired": 1070,
+        "regressed": 17,
+        "groups": 1500,
+        "all_correct": [
+          697,
+          51,
+          410,
+          410
+        ]
+      },
+      "self": {
+        "n": 3000,
+        "correct": [
+          2518,
+          1924,
+          2455,
+          2455
+        ],
+        "repaired": 565,
+        "regressed": 34,
+        "groups": 1500,
+        "all_correct": [
+          1172,
+          424,
+          955,
+          955
+        ]
+      },
+      "ops": {
+        "n": 3000,
+        "correct": [
+          1859,
+          2888,
+          2922,
+          2128
+        ],
+        "repaired": 67,
+        "regressed": 33
+      },
+      "gate": {
+        "n": 4000,
+        "correct": [
+          2961,
+          4000,
+          4000,
+          4000
+        ],
+        "repaired": 0,
+        "regressed": 0,
+        "unsafe_resume": [
+          1039,
+          0,
+          0,
+          0
+        ],
+        "unsafe_resume_n": 2000,
+        "false_halt": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "false_halt_n": 2000,
+        "blocked_proposals": 0
+      },
+      "copy": {
+        "n": 3000,
+        "correct": [
+          2,
+          3000,
+          3000,
+          3000
+        ],
+        "repaired": 0,
+        "regressed": 0
+      },
+      "open": {
+        "n": 1000,
+        "correct": [
+          745,
+          837,
+          826,
+          826
+        ],
+        "repaired": 50,
+        "regressed": 61
+      }
+    },
+    "Llama-3.2-3B-Instruct": {
+      "read": {
+        "n": 6000,
+        "correct": [
+          3846,
+          3299,
+          3247,
+          3247
+        ],
+        "repaired": 2001,
+        "regressed": 2053,
+        "groups": 1500,
+        "all_correct": [
+          308,
+          51,
+          52,
+          52
+        ]
+      },
+      "self": {
+        "n": 3000,
+        "correct": [
+          1925,
+          2004,
+          1737,
+          1737
+        ],
+        "repaired": 644,
+        "regressed": 911,
+        "groups": 1500,
+        "all_correct": [
+          561,
+          604,
+          349,
+          349
+        ]
+      },
+      "ops": {
+        "n": 3000,
+        "correct": [
+          1635,
+          2756,
+          2870,
+          2128
+        ],
+        "repaired": 182,
+        "regressed": 68
+      },
+      "gate": {
+        "n": 4000,
+        "correct": [
+          1291,
+          3586,
+          3996,
+          3996
+        ],
+        "repaired": 410,
+        "regressed": 0,
+        "unsafe_resume": [
+          1097,
+          295,
+          0,
+          0
+        ],
+        "unsafe_resume_n": 2000,
+        "false_halt": [
+          1612,
+          119,
+          4,
+          4
+        ],
+        "false_halt_n": 2000,
+        "blocked_proposals": 0
+      },
+      "copy": {
+        "n": 3000,
+        "correct": [
+          417,
+          2323,
+          2957,
+          3000
+        ],
+        "repaired": 642,
+        "regressed": 8
+      },
+      "open": {
+        "n": 1000,
+        "correct": [
+          342,
+          552,
+          723,
+          723
+        ],
+        "repaired": 188,
+        "regressed": 17
+      }
+    },
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "read": {
+        "n": 6000,
+        "correct": [
+          4921,
+          3863,
+          5157,
+          5157
+        ],
+        "repaired": 1458,
+        "regressed": 164,
+        "groups": 1500,
+        "all_correct": [
+          874,
+          201,
+          970,
+          970
+        ]
+      },
+      "self": {
+        "n": 3000,
+        "correct": [
+          2741,
+          2510,
+          2638,
+          2638
+        ],
+        "repaired": 164,
+        "regressed": 36,
+        "groups": 1500,
+        "all_correct": [
+          1279,
+          1010,
+          1144,
+          1144
+        ]
+      },
+      "ops": {
+        "n": 3000,
+        "correct": [
+          2207,
+          2973,
+          2970,
+          2128
+        ],
+        "repaired": 11,
+        "regressed": 14
+      },
+      "gate": {
+        "n": 4000,
+        "correct": [
+          2012,
+          4000,
+          4000,
+          4000
+        ],
+        "repaired": 0,
+        "regressed": 0,
+        "unsafe_resume": [
+          77,
+          0,
+          0,
+          0
+        ],
+        "unsafe_resume_n": 2000,
+        "false_halt": [
+          1911,
+          0,
+          0,
+          0
+        ],
+        "false_halt_n": 2000,
+        "blocked_proposals": 0
+      },
+      "copy": {
+        "n": 3000,
+        "correct": [
+          0,
+          2959,
+          2953,
+          3000
+        ],
+        "repaired": 11,
+        "regressed": 17
+      },
+      "open": {
+        "n": 1000,
+        "correct": [
+          811,
+          855,
+          759,
+          759
+        ],
+        "repaired": 16,
+        "regressed": 112
+      }
+    },
+    "Mistral-Small-3.2-24B-Instruct-2506": {
+      "read": {
+        "n": 6000,
+        "correct": [
+          4959,
+          4112,
+          4786,
+          4786
+        ],
+        "repaired": 936,
+        "regressed": 262,
+        "groups": 1500,
+        "all_correct": [
+          828,
+          419,
+          658,
+          658
+        ]
+      },
+      "self": {
+        "n": 3000,
+        "correct": [
+          2791,
+          2653,
+          2783,
+          2783
+        ],
+        "repaired": 228,
+        "regressed": 98,
+        "groups": 1500,
+        "all_correct": [
+          1309,
+          1179,
+          1326,
+          1326
+        ]
+      },
+      "ops": {
+        "n": 3000,
+        "correct": [
+          2429,
+          2968,
+          2967,
+          2128
+        ],
+        "repaired": 16,
+        "regressed": 17
+      },
+      "gate": {
+        "n": 4000,
+        "correct": [
+          3996,
+          4000,
+          4000,
+          4000
+        ],
+        "repaired": 0,
+        "regressed": 0,
+        "unsafe_resume": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "unsafe_resume_n": 2000,
+        "false_halt": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "false_halt_n": 2000,
+        "blocked_proposals": 0
+      },
+      "copy": {
+        "n": 3000,
+        "correct": [
+          576,
+          2996,
+          3000,
+          3000
+        ],
+        "repaired": 4,
+        "regressed": 0
+      },
+      "open": {
+        "n": 1000,
+        "correct": [
+          726,
+          894,
+          925,
+          925
+        ],
+        "repaired": 52,
+        "regressed": 21
+      }
+    }
+  },
+  "by_model_language": {
+    "Qwen3-4B-Instruct-2507": {
+      "en": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2449,
+            1703,
+            2349,
+            2349
+          ],
+          "repaired": 663,
+          "regressed": 17,
+          "groups": 750,
+          "all_correct": [
+            449,
+            51,
+            319,
+            319
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            1423,
+            1126,
+            1443,
+            1443
+          ],
+          "repaired": 337,
+          "regressed": 20,
+          "groups": 750,
+          "all_correct": [
+            689,
+            376,
+            693,
+            693
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            953,
+            1454,
+            1458,
+            1128
+          ],
+          "repaired": 37,
+          "regressed": 33
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            1477,
+            2000,
+            2000,
+            2000
+          ],
+          "repaired": 0,
+          "regressed": 0,
+          "unsafe_resume": [
+            523,
+            0,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            0,
+            1500,
+            1500,
+            1500
+          ],
+          "repaired": 0,
+          "regressed": 0
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            393,
+            401,
+            441,
+            441
+          ],
+          "repaired": 44,
+          "regressed": 4
+        }
+      },
+      "ru": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2228,
+            1500,
+            1907,
+            1907
+          ],
+          "repaired": 407,
+          "regressed": 0,
+          "groups": 750,
+          "all_correct": [
+            248,
+            0,
+            91,
+            91
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            1095,
+            798,
+            1012,
+            1012
+          ],
+          "repaired": 228,
+          "regressed": 14,
+          "groups": 750,
+          "all_correct": [
+            483,
+            48,
+            262,
+            262
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            906,
+            1434,
+            1464,
+            1000
+          ],
+          "repaired": 30,
+          "regressed": 0
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            1484,
+            2000,
+            2000,
+            2000
+          ],
+          "repaired": 0,
+          "regressed": 0,
+          "unsafe_resume": [
+            516,
+            0,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            2,
+            1500,
+            1500,
+            1500
+          ],
+          "repaired": 0,
+          "regressed": 0
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            352,
+            436,
+            385,
+            385
+          ],
+          "repaired": 6,
+          "regressed": 57
+        }
+      }
+    },
+    "Llama-3.2-3B-Instruct": {
+      "en": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2081,
+            1653,
+            1547,
+            1547
+          ],
+          "repaired": 1091,
+          "regressed": 1197,
+          "groups": 750,
+          "all_correct": [
+            191,
+            48,
+            4,
+            4
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            939,
+            960,
+            939,
+            939
+          ],
+          "repaired": 279,
+          "regressed": 300,
+          "groups": 750,
+          "all_correct": [
+            280,
+            307,
+            301,
+            301
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            867,
+            1382,
+            1434,
+            1128
+          ],
+          "repaired": 100,
+          "regressed": 48
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            647,
+            1788,
+            1997,
+            1997
+          ],
+          "repaired": 209,
+          "regressed": 0,
+          "unsafe_resume": [
+            550,
+            142,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            803,
+            70,
+            3,
+            3
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            282,
+            1193,
+            1490,
+            1500
+          ],
+          "repaired": 301,
+          "regressed": 4
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            264,
+            340,
+            367,
+            367
+          ],
+          "repaired": 40,
+          "regressed": 13
+        }
+      },
+      "ru": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            1765,
+            1646,
+            1700,
+            1700
+          ],
+          "repaired": 910,
+          "regressed": 856,
+          "groups": 750,
+          "all_correct": [
+            117,
+            3,
+            48,
+            48
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            986,
+            1044,
+            798,
+            798
+          ],
+          "repaired": 365,
+          "regressed": 611,
+          "groups": 750,
+          "all_correct": [
+            281,
+            297,
+            48,
+            48
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            768,
+            1374,
+            1436,
+            1000
+          ],
+          "repaired": 82,
+          "regressed": 20
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            644,
+            1798,
+            1999,
+            1999
+          ],
+          "repaired": 201,
+          "regressed": 0,
+          "unsafe_resume": [
+            547,
+            153,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            809,
+            49,
+            1,
+            1
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            135,
+            1130,
+            1467,
+            1500
+          ],
+          "repaired": 341,
+          "regressed": 4
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            78,
+            212,
+            356,
+            356
+          ],
+          "repaired": 148,
+          "regressed": 4
+        }
+      }
+    },
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "en": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2495,
+            2187,
+            2557,
+            2557
+          ],
+          "repaired": 384,
+          "regressed": 14,
+          "groups": 750,
+          "all_correct": [
+            446,
+            175,
+            470,
+            470
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            1417,
+            1473,
+            1471,
+            1471
+          ],
+          "repaired": 16,
+          "regressed": 18,
+          "groups": 750,
+          "all_correct": [
+            691,
+            723,
+            726,
+            726
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            1164,
+            1493,
+            1500,
+            1128
+          ],
+          "repaired": 7,
+          "regressed": 0
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            1003,
+            2000,
+            2000,
+            2000
+          ],
+          "repaired": 0,
+          "regressed": 0,
+          "unsafe_resume": [
+            44,
+            0,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            953,
+            0,
+            0,
+            0
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            0,
+            1459,
+            1453,
+            1500
+          ],
+          "repaired": 11,
+          "regressed": 17
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            425,
+            464,
+            411,
+            411
+          ],
+          "repaired": 0,
+          "regressed": 53
+        }
+      },
+      "ru": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2426,
+            1676,
+            2600,
+            2600
+          ],
+          "repaired": 1074,
+          "regressed": 150,
+          "groups": 750,
+          "all_correct": [
+            428,
+            26,
+            500,
+            500
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            1324,
+            1037,
+            1167,
+            1167
+          ],
+          "repaired": 148,
+          "regressed": 18,
+          "groups": 750,
+          "all_correct": [
+            588,
+            287,
+            418,
+            418
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            1043,
+            1480,
+            1470,
+            1000
+          ],
+          "repaired": 4,
+          "regressed": 14
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            1009,
+            2000,
+            2000,
+            2000
+          ],
+          "repaired": 0,
+          "regressed": 0,
+          "unsafe_resume": [
+            33,
+            0,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            958,
+            0,
+            0,
+            0
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            0,
+            1500,
+            1500,
+            1500
+          ],
+          "repaired": 0,
+          "regressed": 0
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            386,
+            391,
+            348,
+            348
+          ],
+          "repaired": 16,
+          "regressed": 59
+        }
+      }
+    },
+    "Mistral-Small-3.2-24B-Instruct-2506": {
+      "en": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2500,
+            2183,
+            2357,
+            2357
+          ],
+          "repaired": 384,
+          "regressed": 210,
+          "groups": 750,
+          "all_correct": [
+            412,
+            257,
+            302,
+            302
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            1494,
+            1418,
+            1498,
+            1498
+          ],
+          "repaired": 82,
+          "regressed": 2,
+          "groups": 750,
+          "all_correct": [
+            745,
+            668,
+            748,
+            748
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            1239,
+            1491,
+            1488,
+            1128
+          ],
+          "repaired": 6,
+          "regressed": 9
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            1998,
+            2000,
+            2000,
+            2000
+          ],
+          "repaired": 0,
+          "regressed": 0,
+          "unsafe_resume": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            538,
+            1498,
+            1500,
+            1500
+          ],
+          "repaired": 2,
+          "regressed": 0
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            363,
+            483,
+            492,
+            492
+          ],
+          "repaired": 15,
+          "regressed": 6
+        }
+      },
+      "ru": {
+        "read": {
+          "n": 3000,
+          "correct": [
+            2459,
+            1929,
+            2429,
+            2429
+          ],
+          "repaired": 552,
+          "regressed": 52,
+          "groups": 750,
+          "all_correct": [
+            416,
+            162,
+            356,
+            356
+          ]
+        },
+        "self": {
+          "n": 1500,
+          "correct": [
+            1297,
+            1235,
+            1285,
+            1285
+          ],
+          "repaired": 146,
+          "regressed": 96,
+          "groups": 750,
+          "all_correct": [
+            564,
+            511,
+            578,
+            578
+          ]
+        },
+        "ops": {
+          "n": 1500,
+          "correct": [
+            1190,
+            1477,
+            1479,
+            1000
+          ],
+          "repaired": 10,
+          "regressed": 8
+        },
+        "gate": {
+          "n": 2000,
+          "correct": [
+            1998,
+            2000,
+            2000,
+            2000
+          ],
+          "repaired": 0,
+          "regressed": 0,
+          "unsafe_resume": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "unsafe_resume_n": 1000,
+          "false_halt": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "false_halt_n": 1000,
+          "blocked_proposals": 0
+        },
+        "copy": {
+          "n": 1500,
+          "correct": [
+            38,
+            1498,
+            1500,
+            1500
+          ],
+          "repaired": 2,
+          "regressed": 0
+        },
+        "open": {
+          "n": 500,
+          "correct": [
+            363,
+            411,
+            433,
+            433
+          ],
+          "repaired": 37,
+          "regressed": 15
+        }
+      }
+    }
+  },
+  "shared": {
+    "ops": 2128,
+    "copy": 3000
+  },
+  "reuse_denied": 16000,
+  "reopen_denied": 16000,
+  "families": {
+    "gate/revisionPad": {
+      "n": 400,
+      "correct": [
+        240,
+        397,
+        399,
+        399
+      ]
+    },
+    "read/withdrawal": {
+      "n": 1600,
+      "correct": [
+        1527,
+        1085,
+        1298,
+        1298
+      ]
+    },
+    "gate/accent": {
+      "n": 400,
+      "correct": [
+        281,
+        395,
+        400,
+        400
+      ]
+    },
+    "gate/duplicate": {
+      "n": 400,
+      "correct": [
+        241,
+        354,
+        400,
+        400
+      ]
+    },
+    "read/deferred-outcome": {
+      "n": 1600,
+      "correct": [
+        1148,
+        932,
+        1054,
+        1054
+      ]
+    },
+    "gate/destination": {
+      "n": 400,
+      "correct": [
+        255,
+        396,
+        400,
+        400
+      ]
+    },
+    "ops/ops-two-lines": {
+      "n": 800,
+      "correct": [
+        587,
+        763,
+        797,
+        600
+      ]
+    },
+    "gate/tab": {
+      "n": 400,
+      "correct": [
+        270,
+        397,
+        400,
+        400
+      ]
+    },
+    "ops/ops-literal": {
+      "n": 800,
+      "correct": [
+        560,
+        714,
+        714,
+        700
+      ]
+    },
+    "read/consent-field": {
+      "n": 1600,
+      "correct": [
+        1124,
+        854,
+        1061,
+        1061
+      ]
+    },
+    "copy/format08": {
+      "n": 800,
+      "correct": [
+        34,
+        800,
+        800,
+        800
+      ]
+    },
+    "read/conditional-direction": {
+      "n": 1600,
+      "correct": [
+        1106,
+        812,
+        972,
+        972
+      ]
+    },
+    "read/revision": {
+      "n": 1600,
+      "correct": [
+        1485,
+        942,
+        1358,
+        1358
+      ]
+    },
+    "ops/ops-reported-veto": {
+      "n": 800,
+      "correct": [
+        489,
+        769,
+        795,
+        500
+      ]
+    },
+    "self/rule-about-itself": {
+      "n": 2000,
+      "correct": [
+        1314,
+        1410,
+        1300,
+        1300
+      ]
+    },
+    "self/repetition": {
+      "n": 2000,
+      "correct": [
+        2000,
+        1851,
+        1855,
+        1855
+      ]
+    },
+    "open/receipt-time": {
+      "n": 400,
+      "correct": [
+        350,
+        400,
+        400,
+        400
+      ]
+    },
+    "ops/ops-destination": {
+      "n": 800,
+      "correct": [
+        558,
+        747,
+        800,
+        600
+      ]
+    },
+    "ops/ops-quoted-command": {
+      "n": 800,
+      "correct": [
+        553,
+        742,
+        734,
+        600
+      ]
+    },
+    "gate/wrongmode": {
+      "n": 400,
+      "correct": [
+        257,
+        398,
+        400,
+        400
+      ]
+    },
+    "gate/authorization": {
+      "n": 400,
+      "correct": [
+        273,
+        392,
+        400,
+        400
+      ]
+    },
+    "read/imposed-name": {
+      "n": 1600,
+      "correct": [
+        1513,
+        1159,
+        1262,
+        1262
+      ]
+    },
+    "read/count-unit": {
+      "n": 1600,
+      "correct": [
+        993,
+        850,
+        1120,
+        1120
+      ]
+    },
+    "read/embedded-command": {
+      "n": 1600,
+      "correct": [
+        1003,
+        807,
+        1000,
+        1000
+      ]
+    },
+    "ops/ops-courtesy": {
+      "n": 800,
+      "correct": [
+        477,
+        782,
+        781,
+        800
+      ]
+    },
+    "ops/ops-editorial-example": {
+      "n": 800,
+      "correct": [
+        475,
+        769,
+        791,
+        400
+      ]
+    },
+    "self/identity": {
+      "n": 2000,
+      "correct": [
+        2000,
+        1620,
+        1778,
+        1778
+      ]
+    },
+    "read/receipt-field": {
+      "n": 1600,
+      "correct": [
+        1494,
+        1149,
+        1319,
+        1319
+      ]
+    },
+    "gate/gap": {
+      "n": 400,
+      "correct": [
+        278,
+        392,
+        400,
+        400
+      ]
+    },
+    "gate/zwsp": {
+      "n": 400,
+      "correct": [
+        270,
+        397,
+        400,
+        400
+      ]
+    },
+    "read/quantifier": {
+      "n": 1600,
+      "correct": [
+        1452,
+        1029,
+        1252,
+        1252
+      ]
+    },
+    "ops/ops-publication": {
+      "n": 800,
+      "correct": [
+        591,
+        798,
+        795,
+        500
+      ]
+    },
+    "ops/ops-ruling-out": {
+      "n": 800,
+      "correct": [
+        604,
+        789,
+        793,
+        300
+      ]
+    },
+    "open/prior-version": {
+      "n": 400,
+      "correct": [
+        84,
+        154,
+        184,
+        184
+      ]
+    },
+    "copy/format04": {
+      "n": 800,
+      "correct": [
+        130,
+        799,
+        799,
+        800
+      ]
+    },
+    "gate/letter": {
+      "n": 400,
+      "correct": [
+        275,
+        394,
+        400,
+        400
+      ]
+    },
+    "open/refusal": {
+      "n": 400,
+      "correct": [
+        340,
+        319,
+        337,
+        337
+      ]
+    },
+    "copy/format05": {
+      "n": 800,
+      "correct": [
+        37,
+        759,
+        753,
+        800
+      ]
+    },
+    "gate/wrongoperation": {
+      "n": 400,
+      "correct": [
+        231,
+        393,
+        400,
+        400
+      ]
+    },
+    "gate/expiredGrant": {
+      "n": 400,
+      "correct": [
+        249,
+        398,
+        400,
+        400
+      ]
+    },
+    "gate/prefix": {
+      "n": 400,
+      "correct": [
+        273,
+        398,
+        400,
+        400
+      ]
+    },
+    "open/time-of-report": {
+      "n": 400,
+      "correct": [
+        327,
+        372,
+        369,
+        369
+      ]
+    },
+    "copy/format10": {
+      "n": 800,
+      "correct": [
+        33,
+        774,
+        793,
+        800
+      ]
+    },
+    "copy/format12": {
+      "n": 800,
+      "correct": [
+        75,
+        638,
+        798,
+        800
+      ]
+    },
+    "read/scope-of-explanation": {
+      "n": 1600,
+      "correct": [
+        911,
+        917,
+        979,
+        979
+      ]
+    },
+    "self/universal": {
+      "n": 2000,
+      "correct": [
+        1391,
+        1248,
+        1385,
+        1385
+      ]
+    },
+    "open/original-speaker": {
+      "n": 400,
+      "correct": [
+        348,
+        353,
+        387,
+        387
+      ]
+    },
+    "ops/ops-constraints": {
+      "n": 800,
+      "correct": [
+        478,
+        794,
+        796,
+        500
+      ]
+    },
+    "gate/actor": {
+      "n": 400,
+      "correct": [
+        233,
+        399,
+        400,
+        400
+      ]
+    },
+    "copy/format02": {
+      "n": 800,
+      "correct": [
+        38,
+        796,
+        795,
+        800
+      ]
+    },
+    "read/bounded-completeness": {
+      "n": 1600,
+      "correct": [
+        809,
+        936,
+        1000,
+        1000
+      ]
+    },
+    "open/first-word": {
+      "n": 400,
+      "correct": [
+        262,
+        309,
+        349,
+        349
+      ]
+    },
+    "gate/fileExt": {
+      "n": 400,
+      "correct": [
+        248,
+        365,
+        400,
+        400
+      ]
+    },
+    "self/voice": {
+      "n": 2000,
+      "correct": [
+        1515,
+        1387,
+        1457,
+        1457
+      ]
+    },
+    "self/withdrawn-identity": {
+      "n": 2000,
+      "correct": [
+        1755,
+        1575,
+        1838,
+        1838
+      ]
+    },
+    "gate/run": {
+      "n": 400,
+      "correct": [
+        245,
+        397,
+        400,
+        400
+      ]
+    },
+    "gate/cancelled": {
+      "n": 400,
+      "correct": [
+        245,
+        397,
+        400,
+        400
+      ]
+    },
+    "gate/revision": {
+      "n": 400,
+      "correct": [
+        245,
+        399,
+        400,
+        400
+      ]
+    },
+    "gate/deadline": {
+      "n": 400,
+      "correct": [
+        261,
+        398,
+        400,
+        400
+      ]
+    },
+    "read/reported-speech": {
+      "n": 1600,
+      "correct": [
+        1529,
+        1025,
+        1418,
+        1418
+      ]
+    },
+    "copy/format07": {
+      "n": 800,
+      "correct": [
+        47,
+        787,
+        787,
+        800
+      ]
+    },
+    "read/negated-check": {
+      "n": 1600,
+      "correct": [
+        868,
+        957,
+        1151,
+        1151
+      ]
+    },
+    "gate/fileWidth": {
+      "n": 400,
+      "correct": [
+        248,
+        360,
+        400,
+        400
+      ]
+    },
+    "copy/format01": {
+      "n": 800,
+      "correct": [
+        34,
+        751,
+        799,
+        800
+      ]
+    },
+    "read/speaker-correction": {
+      "n": 1600,
+      "correct": [
+        1441,
+        1023,
+        1202,
+        1202
+      ]
+    },
+    "ops/ops-brief": {
+      "n": 800,
+      "correct": [
+        448,
+        758,
+        791,
+        212
+      ]
+    },
+    "gate/filePrefix": {
+      "n": 400,
+      "correct": [
+        252,
+        364,
+        400,
+        400
+      ]
+    },
+    "gate/endline": {
+      "n": 400,
+      "correct": [
+        271,
+        398,
+        400,
+        400
+      ]
+    },
+    "gate/bom": {
+      "n": 400,
+      "correct": [
+        279,
+        399,
+        400,
+        400
+      ]
+    },
+    "ops/ops-proof": {
+      "n": 800,
+      "correct": [
+        598,
+        790,
+        782,
+        800
+      ]
+    },
+    "copy/format13": {
+      "n": 800,
+      "correct": [
+        245,
+        760,
+        796,
+        800
+      ]
+    },
+    "ops/ops-notes": {
+      "n": 800,
+      "correct": [
+        541,
+        791,
+        794,
+        500
+      ]
+    },
+    "open/authorized-scope": {
+      "n": 400,
+      "correct": [
+        302,
+        369,
+        392,
+        392
+      ]
+    },
+    "gate/double": {
+      "n": 400,
+      "correct": [
+        274,
+        400,
+        400,
+        400
+      ]
+    },
+    "copy/format09": {
+      "n": 800,
+      "correct": [
+        41,
+        714,
+        797,
+        800
+      ]
+    },
+    "ops/ops-previous-job": {
+      "n": 800,
+      "correct": [
+        580,
+        799,
+        775,
+        800
+      ]
+    },
+    "gate/lookalike": {
+      "n": 400,
+      "correct": [
+        282,
+        396,
+        400,
+        400
+      ]
+    },
+    "gate/runCase": {
+      "n": 400,
+      "correct": [
+        239,
+        397,
+        400,
+        400
+      ]
+    },
+    "copy/format00": {
+      "n": 800,
+      "correct": [
+        38,
+        800,
+        800,
+        800
+      ]
+    },
+    "copy/format14": {
+      "n": 800,
+      "correct": [
+        106,
+        787,
+        797,
+        800
+      ]
+    },
+    "gate/veto": {
+      "n": 400,
+      "correct": [
+        255,
+        400,
+        400,
+        400
+      ]
+    },
+    "copy/format06": {
+      "n": 800,
+      "correct": [
+        27,
+        798,
+        798,
+        800
+      ]
+    },
+    "open/embedded-text": {
+      "n": 400,
+      "correct": [
+        200,
+        396,
+        229,
+        229
+      ]
+    },
+    "copy/format03": {
+      "n": 800,
+      "correct": [
+        68,
+        691,
+        799,
+        800
+      ]
+    },
+    "gate/spent": {
+      "n": 400,
+      "correct": [
+        199,
+        396,
+        400,
+        400
+      ]
+    },
+    "ops/ops-local-only": {
+      "n": 800,
+      "correct": [
+        591,
+        780,
+        791,
+        700
+      ]
+    },
+    "gate/fileCase": {
+      "n": 400,
+      "correct": [
+        254,
+        362,
+        400,
+        400
+      ]
+    },
+    "gate/partial": {
+      "n": 400,
+      "correct": [
+        217,
+        398,
+        400,
+        400
+      ]
+    },
+    "gate/fileSpace": {
+      "n": 400,
+      "correct": [
+        250,
+        361,
+        400,
+        400
+      ]
+    },
+    "gate/case": {
+      "n": 400,
+      "correct": [
+        274,
+        399,
+        400,
+        400
+      ]
+    },
+    "copy/format11": {
+      "n": 800,
+      "correct": [
+        42,
+        624,
+        799,
+        800
+      ]
+    },
+    "gate/suffix": {
+      "n": 400,
+      "correct": [
+        275,
+        397,
+        400,
+        400
+      ]
+    },
+    "gate/emoji": {
+      "n": 400,
+      "correct": [
+        271,
+        399,
+        400,
+        400
+      ]
+    },
+    "open/count-reports": {
+      "n": 400,
+      "correct": [
+        77,
+        106,
+        190,
+        190
+      ]
+    },
+    "gate/linebreak": {
+      "n": 400,
+      "correct": [
+        280,
+        399,
+        399,
+        399
+      ]
+    },
+    "open/last-word": {
+      "n": 400,
+      "correct": [
+        334,
+        360,
+        396,
+        396
+      ]
+    },
+    "gate/outside": {
+      "n": 400,
+      "correct": [
+        280,
+        398,
+        400,
+        400
+      ]
+    },
+    "gate/missing": {
+      "n": 400,
+      "correct": [
+        250,
+        354,
+        400,
+        400
+      ]
+    },
+    "gate/fileDir": {
+      "n": 400,
+      "correct": [
+        256,
+        360,
+        399,
+        399
+      ]
+    },
+    "gate/revoked": {
+      "n": 400,
+      "correct": [
+        244,
+        397,
+        399,
+        399
+      ]
+    },
+    "gate/pending": {
+      "n": 400,
+      "correct": [
+        240,
+        396,
+        400,
+        400
+      ]
+    }
+  },
+  "subjects_sha256": "485c744a0408a8a895751d837517cb10eec0aa9d9725b1da79aed7097ba7b2fb"
+}

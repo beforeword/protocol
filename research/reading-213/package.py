@@ -19,14 +19,22 @@ def collect(data,hub,pages,packages):
         path=root/name
         assert path.is_file()and not path.is_symlink()
         add(name,path.read_bytes())
-    for directory,names in [(pages,['en.html','ru.html']),(data,['subjects.json','summary.json','review.jsonl'])]:
+    for directory,names in [(pages,['en.html','ru.html']),(data,['subjects.json','summary.json','review.json','review.jsonl'])]:
         for k in names:add('report/'+k,(directory/k).read_bytes())
+    prev=(data/'subjects-212.json').read_bytes()
+    assert sha(prev)=='c9957f5e4600a152bd6a3b9963dab4a18b6c5a00802725a490a419ff3fe8caa4'
+    add('report/subjects-212.json',prev)
     for path in sorted(hub.glob('reading213-*.jsonl')):add('data/'+path.name,path.read_bytes())
     for path in sorted(packages.iterdir()):
         if path.suffix in ('.tgz','.whl'):add('packages/'+path.name,path.read_bytes())
     assert len([k for k in files if k.startswith('packages/')])==2
     assert len([k for k in files if k.startswith('data/')])==7
-    assert 'research/reading-213/draw.key'in files
+    for req in ('draw.key','summary.json','score.py','review/summary.json','observations/jobs.json','README.ru.md',*[f'observations/m{i}.txt' for i in range(4)]):
+        assert 'research/reading-213/'+req in files,req
+    assert files['research/reading-213/summary.json']==files['report/summary.json']
+    assert files['research/reading-213/review/summary.json']==files['report/review.json']
+    assert sha(files['report/subjects.json'])==json.loads(files['report/summary.json'])['subjects_sha256']
+    assert sha(files['report/review.jsonl'])==json.loads(files['report/review.json'])['sha256']
     add('README.md',(here/'README.md').read_bytes())
     add('metadata.json',b'{"author":"Kirill Shebetov","homepage":"https://beforeword.xyz/"}\n')
     add('SHA256SUMS',''.join(sha(files[k])+'  '+k+'\n'for k in sorted(files)).encode())

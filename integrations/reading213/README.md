@@ -4,6 +4,12 @@ Kirill Shebetov · [beforeword.xyz](https://beforeword.xyz/) · [Русский]
 
 No learned word becomes what it names. No exceptions, including “exception”, beforeword and every word of a score report.
 
+Use this command to inspect the original comparison with four false HALTs. The strict ci.sh check exits 1 on that first run. The [revised permission trial](../../research/reading-213/revision/) passed separately.
+
+~~~sh
+python3 -IB lab.py replay /path/to/subjects.json --complete > replay.json
+~~~
+
 ## First run
 
 Use Python 3.12 and Node.js 22 from this folder. The local tests and replay need no account, dependency installation or network connection. Supply the 2.13 study export `subjects.json` as the first argument to the CI script.

@@ -162,3 +162,7 @@ summary{min-height:36px}
 #overview caption{font-size:.9rem;color:var(--quiet);padding:.4em}
 #overview td:last-child{font-weight:650;background:var(--shade)}
 .reveal{scroll-margin-block:2em}
+#v-later{margin:1.35rem 0;padding:1rem 1.15rem;background:var(--shade);border-left:3px solid var(--quiet)}
+#v-later h4{font-size:.95rem;margin:0;color:var(--quiet);line-height:1.4}
+#v-later-value{margin:.6rem 0;white-space:pre-wrap;white-space:break-spaces;overflow-wrap:anywhere;font:normal 1.1rem/1.45 ui-monospace,monospace}
+#v-later p{margin:.4rem 0 0}

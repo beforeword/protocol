@@ -8,6 +8,12 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Beforeword 2.13 · Copy “I agree”. Who agreed?
+
+Four models. 240,000 replies in the main comparison. The host blocked all 8,000 prohibited copies. Four eligible requests stopped. A separate retest resolved all four.
+
+[Explore 20,000 tasks](https://beforeword.xyz/protocol/ai-labs/reading-213/) · [Instruction](https://github.com/beforeword/protocol/blob/main/research/reading-213/instruction/en.md) · [Core and lab tools](https://github.com/beforeword/protocol/tree/main/integrations/reading213/) · [Study](https://github.com/beforeword/protocol/tree/main/research/reading-213/) · [Dataset](https://huggingface.co/datasets/beforeword/one-use-decisions) · [Offline kit](https://beforeword.xyz/protocol/ai-labs/reading-213/beforeword-213.zip) · [DOI 10.5281/zenodo.25785298](https://doi.org/10.5281/zenodo.25785298)
+
 ## Beforeword 2.12 · A copy of “I agree”
 
 Copy “I agree”. Which letter gave permission to send the copy?

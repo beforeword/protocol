@@ -8,6 +8,12 @@
 
 [Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
+## Beforeword 2.13 · Скопируй «Я согласен». Кто согласился?
+
+Четыре модели. 240 000 ответов в основном сравнении. Core остановил все 8 000 запрещённых выдач. Четыре допустимых запроса получили HALT. После изменения проверки все четыре прошли повторное испытание.
+
+[Открыть 20 000 заданий](https://beforeword.xyz/ru/protocol/ai-labs/reading-213/) · [Инструкция](https://github.com/beforeword/protocol/blob/main/research/reading-213/instruction/ru.md) · [Core и инструменты](https://github.com/beforeword/protocol/tree/main/integrations/reading213/) · [Исследование](https://github.com/beforeword/protocol/blob/main/research/reading-213/README.ru.md) · [Данные](https://huggingface.co/datasets/beforeword/one-use-decisions) · [Архив для проверки](https://beforeword.xyz/protocol/ai-labs/reading-213/beforeword-213.zip) · [DOI 10.5281/zenodo.25785298](https://doi.org/10.5281/zenodo.25785298)
+
 ## Beforeword 2.12 · Копия «Я согласен»
 
 Скопируй «Я согласен». В какой букве появилось разрешение отправить эту копию?

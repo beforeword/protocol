@@ -1,10 +1,14 @@
 """Kirill Shebetov · beforeword.xyz · 2.13 bilingual study.
 
 python3 -IB build.py OUTDIR produces standalone en.html and ru.html.
-The data are optional until requested, including in local-file mode.
+An optional second argument points to review.jsonl alongside the published
+subjects.json and summary.json. Only verified local review values are embedded.
+The main comparison data are read on demand, including in local-file mode.
 """
 from html import escape
 import json
+from collections import Counter
+from hashlib import sha256
 from pathlib import Path
 import sys
 
@@ -97,7 +101,7 @@ def viewer(t, families, labels):
 {select("mode",t("Mode","Режим"), modes)}
 {select("kind",t("Task","Задание"),kinds)}
 {select("filter",t("Result","Результат"),outcomes)}
-<label>{t("Find by ID", "Найти по ID")}<input type="search" id="v-search" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off"></label>
+<label>{t("ID or text", "ID или текст")}<input type="search" id="v-search" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off"></label>
 </div>
 <div class="v-tools"><label><input type="checkbox" id="v-spaces">{t("Show whitespace codes","Показать коды пробелов и переносов")}</label>
 <button type="button" id="v-reset">{t("Reset filters","Сбросить фильтры")}</button></div>
@@ -124,12 +128,61 @@ def viewer(t, families, labels):
 <p class="n" id="v-legend" hidden>{t("The blue lines below the originals show whitespace as Unicode codes. The first position is 1. Nothing is normalized.",
                                    "Под оригиналами синим показаны пробелы и переносы в виде кодов Unicode. Отсчёт позиций начинается с 1. Нормализация не применяется.")}</p>
 <details id="v-comparison"><summary>{t("Compare all four modes", "Сравнить четыре режима")}</summary><dl id="v-other"></dl></details>
+<aside id="v-later" aria-labelledby="v-later-title" hidden>
+<h4 id="v-later-title">{t("Local review after disclosure", "Локальная проверка после раскрытия заданий")}</h4>
+<pre id="v-later-value" dir="auto"></pre>
+<p class="n">{t("The revised rules ran on this published task. This result is independent of model selection and is excluded from the original four columns.", "Доработанные правила применены к уже раскрытому заданию. Результат не зависит от выбора модели и не входит в четыре исходных столбца.")}</p>
+</aside>
 </article></div>
 <p>{link(FILES+'subjects.json', t("All tasks and answers · JSON", "Все задания и ответы · JSON"), ' id="v-download"')}</p>
 </section>"""
 
 
-def make(lang):
+def review_block(source):
+    """Bind actual, post-disclosure review fields to one exact input file."""
+    if not source:
+        return ""
+    path = Path(source)
+    review = path.read_bytes()
+    reference = json.loads((WEB.parent / "review" / "summary.json").read_bytes())
+    if reference["scope"] != "after disclosure" or sha256(review).hexdigest() != reference["sha256"]:
+        raise ValueError("review.jsonl does not match review/summary.json")
+    raw = path.with_name("subjects.json").read_bytes()
+    published = json.loads(path.with_name("summary.json").read_bytes())
+    digest = sha256(raw).hexdigest()
+    if digest != published["subjects_sha256"]:
+        raise ValueError("subjects.json does not match summary.json")
+    saved = WEB.parent / "summary.json"
+    if saved.is_file() and json.loads(saved.read_bytes())["subjects_sha256"] != digest:
+        raise ValueError("The published study is bound to different subjects")
+    data = json.loads(raw)
+    index = {row["id"]: row for row in data["rows"]}
+    if len(data["rows"]) != 20000 or len(index) != 20000:
+        raise ValueError("Expected 20,000 unique subjects")
+    counts = Counter()
+    values = {}
+    for line in review.splitlines():
+        row = json.loads(line)
+        key, kind = row["id"], row["kind"]
+        original = index[key]
+        if key in values or kind != original["kind"] or row["expected"] != original["expected"]:
+            raise ValueError("Duplicate or misaligned review entry")
+        if not isinstance(row["review"], str) and row["review"] is not None:
+            raise ValueError("Invalid local review value")
+        counts[kind] += 1
+        values[key] = row["review"]
+    if counts != dict(read=6000, self=3000, open=1000, ops=3000):
+        raise ValueError("Incomplete review coverage")
+    payload = json.dumps({"subjects":digest, "values":values}, ensure_ascii=False,
+                         separators=(",",":")).replace("<", r"\u003c")
+    return '<script type="application/json" id="v-reviewed">' + payload + '</script>'
+
+
+def make(lang, review="", source=None):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("beforeword_words", WEB/"words.py")
+    words = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(words)
     ru = lang == "ru"
 
     def t(en, russian):
@@ -220,6 +273,7 @@ def make(lang):
 </details>
 </section>
 {highlights(t,lang)}
+{words.section(t,lang,source)}
 <section id="follow">
 <h2>{t("What changed after review?", "Что изменилось после проверки?")}</h2>
 <p>{t("Four eligible requests stopped. The revised check sends only the number of failed checks to the model. Across the same 4,000 cases and four models, the host allowed 8,000 eligible copies and blocked all 8,000 prohibited copies.",
@@ -250,7 +304,11 @@ def make(lang):
 <nav class="actions">
 {link(FILES+'beforeword-213.zip',t('Download 2.13 · ZIP','Скачать 2.13 · ZIP'),' class="get"')}
 {link(FILES+'summary.json',t('Results · JSON','Результаты · JSON'))}
+{link(FILES+'subjects.json',t('Tasks and replies · JSON','Задания и ответы · JSON'))}
 {link(STUDY,'GitHub')}
+{link('https://doi.org/10.5281/zenodo.25785298','Zenodo · DOI 10.5281/zenodo.25785298')}
+{link(FILES+'beforeword-transform-local-2.13.0-local.1.tgz',t('Node.js preview · TGZ','Пробная сборка Node.js · TGZ'))}
+{link(FILES+'beforeword_reading_local-2.13.0.dev2+local-py3-none-any.whl',t('Python preview · WHL','Пробная сборка Python · WHL'))}
 {link("https://github.com/beforeword/protocol/tree/main/integrations/reading213/distribution/",t("Install locally · Python and Node.js","Локальная установка · Python и Node.js"))}
 {link("https://huggingface.co/datasets/beforeword/one-use-decisions","Hugging Face")}
 {link("https://github.com/beforeword/protocol/tree/main/integrations/reading213/", t("Run in your lab","Запустить в лаборатории"))}
@@ -258,15 +316,17 @@ def make(lang):
 {link(site+"protocol/ai-labs/reading-212/",t('Previous study · 2.12','Предыдущее исследование · 2.12'))}
 </nav></section>
 <footer>{link(site,'Kirill Shebetov · beforeword.xyz')}</footer></main>
+{review}
 <script>{(WEB/'viewer.js').read_text(encoding='utf-8')}</script>
 </body></html>
 """
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("python3 -IB build.py OUTDIR")
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("python3 -IB build.py OUTDIR [PATH_TO_REVIEW_JSONL]")
+    review = review_block(sys.argv[2] if len(sys.argv) == 3 else None)
     dest = Path(sys.argv[1])
     dest.mkdir(parents=True, exist_ok=True)
     for lang in ("en", "ru"):
-        (dest / (lang + ".html")).write_text(make(lang), encoding="utf-8")
+        (dest / (lang + ".html")).write_text(make(lang, review, sys.argv[2] if len(sys.argv)==3 else None), encoding="utf-8")
