@@ -5,6 +5,7 @@ import {mkdtempSync, rmSync} from "node:fs";
 import {join} from "node:path";
 import {tmpdir} from "node:os";
 import {Worker} from "node:worker_threads";
+import {DatabaseSync} from "node:sqlite";
 import {initializeLedger, openTimedCopy} from "./index.mjs";
 import {openScopedCopy} from "../literal212/index.mjs";
 import {sample, reply} from "../literal212/fixtures.mjs";
@@ -287,4 +288,61 @@ test("release and revocation race for the same transition with exactly one winne
     released(take.result, d.selection, take.frozen);
   }
   occupied(open(), d);
+});
+
+test("two live requests with identical copies cannot exchange receipts or scopes", t => {
+  const {open} = setup(t);
+  const app = open(), reopened = [];
+  for (const selection of ["", "beforeword", "RESUME", "\ufeffЯ\u0000е\u0301\r\n🪶"]) {
+    const a = fresh(selection), b = fresh(selection), c = fresh(selection);
+    const ka = ready(app, a), kb = ready(app, b), kc = ready(app, c);
+    assert.equal(a.input.source, b.input.source);
+    assert.equal(a.input.source, c.input.source);
+    stopped(app.take(ka, {...a.proof, host:b.proof.host}), "provenance");
+    stopped(app.take(kb, {...b.proof, scope:c.proof.scope}), "scope");
+    stopped(app.take(ka, a.proof), "repeat");
+    stopped(app.take(kb, b.proof), "repeat");
+    released(app.take(kc, c.proof), selection);
+    reopened.push(a, b, c);
+  }
+  app.close();
+  const next = open();
+  for (const d of reopened) occupied(next, d);
+});
+
+test("a veto at the last clock sample wins even with a valid model reply", t => {
+  const {open} = setup(t);
+  const veto = open(), d = fresh("beforeword");
+  let samples = 0, revoked;
+  const app = open(() => {
+    if (++samples === 2) revoked = veto.revoke(d.input.request);
+    return 10;
+  });
+  const ticket = ready(app, d);
+  stopped(app.take(ticket, d.proof), "revoked");
+  assert.equal(revoked, true);
+  stopped(app.take(ticket, d.proof), "repeat");
+  assert.equal(samples, 2);
+  occupied(open(), d);
+});
+
+test("a failed commit withholds the timed copy and leaves the identity occupied", t => {
+  const {file, open} = setup(t);
+  const app = open(), d = fresh("RESUME"), ticket = ready(app, d);
+  const reader = new DatabaseSync(file);
+  try {
+    // A shared reader permits the writer to stage a change but blocks its commit.
+    reader.exec("BEGIN");
+    const state = reader.prepare("SELECT state FROM requests");
+    assert.equal(state.get().state, "reserved");
+    stopped(app.take(ticket, d.proof), "storage");
+    reader.exec("ROLLBACK");
+    assert.equal(state.get().state, "reserved");
+  } finally { reader.close(); }
+  stopped(app.take(ticket, d.proof), "repeat");
+  app.close();
+  const next = open();
+  occupied(next, d);
+  const e = fresh(d.selection);
+  released(next.take(ready(next, e), e.proof), d.selection);
 });
