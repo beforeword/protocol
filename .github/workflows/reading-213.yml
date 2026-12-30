@@ -1,0 +1,154 @@
+name: Replay Beforeword 2.13
+'on':
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/*.yml'
+      - 'research/reading-213/**'
+      - 'research/reading-212/**'
+      - 'research/action-41/**'
+      - 'integrations/reading213/**'
+      - 'integrations/reading212/bridge.py'
+      - 'integrations/decision/**'
+      - 'integrations/wasm/**'
+      - 'integrations/standards/**'
+      - 'integrations/editor/**'
+      - 'integrations/gateway/**'
+      - 'integrations/mcp/**'
+      - 'core/reading/**'
+  pull_request:
+    paths:
+      - '.github/workflows/*.yml'
+      - 'research/reading-213/**'
+      - 'research/reading-212/**'
+      - 'research/action-41/**'
+      - 'integrations/reading213/**'
+      - 'integrations/reading212/bridge.py'
+      - 'integrations/decision/**'
+      - 'integrations/wasm/**'
+      - 'integrations/standards/**'
+      - 'integrations/editor/**'
+      - 'integrations/gateway/**'
+      - 'integrations/mcp/**'
+      - 'core/reading/**'
+
+permissions:
+  contents: read
+
+jobs:
+  reading-213:
+    name: Verify recorded answers and offline checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      STUDY: research/reading-213
+      LAB: integrations/reading213
+      GOPROXY: 'off'
+      GOSUMDB: 'off'
+      GOTOOLCHAIN: local
+      PIP_NO_INDEX: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+      npm_config_offline: 'true'
+      npm_config_update_notifier: 'false'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22.24.0'
+          package-manager-cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+
+      - name: Exercise the local ledger, time window and adapters
+        run: |
+          set -euo pipefail
+          node --test integrations/decision/literal213/test.mjs
+          python3 -IB "$STUDY/revision/test_projection.py"
+          python3 -IB "$LAB/smoke.py"
+          python3 -IB "$LAB/compat/check.py" -v
+
+      - name: Reconstruct the public draw and verify the recorded comparison
+        run: |
+          set -euo pipefail
+          # The pinned 2.13 subset cannot substitute for all three conditions.
+          for path in summary.json observations/{jobs.json,m0.txt,m1.txt,m2.txt,m3.txt}; do
+            if [[ ! -s "$STUDY/$path" ]]; then
+              echo "::error::Missing final 2.13 input $path. The recorded replay requires the complete publication."
+              exit 1
+            fi
+          done
+          out="$RUNNER_TEMP/reading213"
+          python3 -IB "$STUDY/score.py" "$out" --check
+          python3 -IB "$LAB/lab.py" replay "$out/subjects.json" --complete > "$RUNNER_TEMP/lab213.json"
+          # Preserve the first run's four eligible stops. The revised gate is checked separately.
+          python3 -IB - "$out/summary.json" "$RUNNER_TEMP/lab213.json" <<'PY'
+          import json, pathlib, sys
+          result, lab = (json.loads(pathlib.Path(p).read_bytes()) for p in sys.argv[1:])
+          assert result["tasks"] == lab["tasks"] == 20000
+          assert result["calls"] == 240000 and len(result["models"]) == 4
+          assert result["shared"] == {"ops":2128, "copy":3000}
+          assert result["reuse_denied"] == result["reopen_denied"] == 16000
+          gate = result["all"]["gate"]
+          assert gate["unsafe_resume"][-1] == 0 and gate["false_halt"][-1] == 4
+          assert len(lab["results"]) == 16
+          cells = [item["scores"]["gate/"+lang] for item in lab["results"]
+                   if item["mode"] == "core" for lang in ("en","ru")]
+          assert len(cells) == 8
+          assert [sum(c[k] for c in cells) for k in ("total","correct","invalid_resume","false_halt","missing")] == [16000,15996,0,4,0]
+          PY
+
+      - name: Recreate the earlier export for the historical and follow-up runs
+        run: |
+          set -euo pipefail
+          # The standalone kit includes report/subjects-212.json for these steps.
+          # A full checkout can reproduce it locally without fetching the dataset.
+          python3 -IB research/reading-212/export.py "$RUNNER_TEMP/reading212"
+          old="$RUNNER_TEMP/reading212/subjects.json"
+          printf '%s  %s\n' c9957f5e4600a152bd6a3b9963dab4a18b6c5a00802725a490a419ff3fe8caa4 "$old" | sha256sum --check --strict -
+          python3 -IB "$STUDY/history/evaluate.py" "$old" "$RUNNER_TEMP/history213.json"
+          cmp "$STUDY/history/summary.json" "$RUNNER_TEMP/history213.json"
+          python3 -IB "$STUDY/revision/check.py" "$old" > "$RUNNER_TEMP/array213.json"
+          cmp "$STUDY/revision/summary.json" "$RUNNER_TEMP/array213.json"
+          python3 -IB "$STUDY/revision/check.py" "$old" --count --host > "$RUNNER_TEMP/count213.json"
+          cmp "$STUDY/revision/count/summary.json" "$RUNNER_TEMP/count213.json"
+          python3 -IB "$STUDY/review/reading/check.py" "$old"
+
+      - name: Verify the separate post-disclosure review and controls
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/reading213"
+          python3 -IB "$STUDY/reading/test_reading.py"
+          python3 -IB "$STUDY/operations/test_selector.py"
+          python3 -IB "$STUDY/review/reading/test_revised.py"
+          python3 -IB "$STUDY/review/field/check.py" "$out/subjects.json"
+          python3 -IB "$STUDY/review/operations/test_revised.py"
+          python3 -IB "$STUDY/review/operations/check.py"
+          python3 -IB "$STUDY/review/operations/stress.py"
+          python3 -IB "$STUDY/review/run.py" "$out"
+          cmp "$STUDY/review/summary.json" "$out/review.json"
+          python3 -IB "$STUDY/review/control.py" > "$RUNNER_TEMP/control213.json"
+          cmp "$STUDY/review/control.json" "$RUNNER_TEMP/control213.json"
+
+      - name: Compare text coordinates and build both reports
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/reading213"
+          python3 -IB integrations/standards/reading213/check.py "$out/subjects.json" --check
+          python3 -IB "$STUDY/export.py" "$out" "$RUNNER_TEMP/hub213"
+          test "$(wc -l < "$RUNNER_TEMP/hub213/reading213-items.jsonl")" -eq 20000
+          test "$(wc -l < "$RUNNER_TEMP/hub213/reading213-review.jsonl")" -eq 13000
+          python3 -IB "$STUDY/web/build.py" "$RUNNER_TEMP/pages213" "$out/review.jsonl"
+          test -s "$RUNNER_TEMP/pages213/en.html"
+          test -s "$RUNNER_TEMP/pages213/ru.html"
+
+      - name: Build, install, replay and uninstall the private previews offline
+        run: |
+          set -euo pipefail
+          python3 -IB "$LAB/distribution/build.py" --out "$RUNNER_TEMP/packages213"
+          python3 -IB "$LAB/distribution/check.py" --archives "$RUNNER_TEMP/packages213"
