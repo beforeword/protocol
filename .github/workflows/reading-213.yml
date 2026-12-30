@@ -152,3 +152,51 @@ jobs:
           set -euo pipefail
           python3 -IB "$LAB/distribution/build.py" --out "$RUNNER_TEMP/packages213"
           python3 -IB "$LAB/distribution/check.py" --archives "$RUNNER_TEMP/packages213"
+
+      - name: Check order reversal, paired statistics and Python to JavaScript parity
+        run: |
+          set -euo pipefail
+          python3 -IB "$STUDY/transfer/gate/test_words.py"
+          python3 -IB "$STUDY/transfer/test_double.py"
+          python3 -IB "$STUDY/transfer/test_paired.py"
+          node --test "$LAB/order/test.mjs"
+          python3 -IB "$LAB/order/test_replay.py"
+          python3 -IB "$LAB/order/parity.py"
+
+      - name: Reconstruct both reading cohorts and replay the permission checks
+        run: |
+          set -euo pipefail
+          python3 -IB "$STUDY/transfer/verify.py" "$RUNNER_TEMP/reading213/subjects.json" "$RUNNER_TEMP/order" --check
+          python3 -IB "$LAB/order/replay.py" "$RUNNER_TEMP/order/reading.json" --complete
+          python3 -IB "$LAB/order/replay.py" "$RUNNER_TEMP/order/blind.json" --complete
+
+      - name: Export the order comparison and build both language editions
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/order"
+          hub="$RUNNER_TEMP/order-hub"
+          pages="$RUNNER_TEMP/order-pages"
+          python3 -IB "$STUDY/transfer/confirm/score.py" "$out" "$out" --check
+          python3 -IB "$STUDY/transfer/confirm/parity.py" "$out/checked.jsonl"
+          python3 -IB "$STUDY/transfer/export.py" "$out" "$hub"
+          test "$(wc -l < "$hub/order213-checked.jsonl")" -eq 14400
+          test "$(wc -l < "$hub/order213-checked-scores.jsonl")" -eq 20
+          for split in historical unseen; do
+            test "$(wc -l < "$hub/order213-$split.jsonl")" -eq 6000
+          done
+          for slot in 0 1 2 3; do
+            test "$(wc -l < "$hub/order213-run$slot.jsonl")" -eq 13200
+          done
+          test "$(wc -l < "$hub/order213-scores.jsonl")" -eq 15
+          test "$(wc -l < "$hub/order213-blind.jsonl")" -eq 1200
+          test "$(wc -l < "$hub/order213-permission.jsonl")" -eq 16000
+          python3 -IB "$STUDY/transfer/web/build.py" "$out" "$pages"
+          test -s "$pages/en.html"
+          test -s "$pages/ru.html"
+
+      - name: Build and test both offline order reader packages
+        run: |
+          set -euo pipefail
+          python3 -IB "$LAB/order/packages.py" "$RUNNER_TEMP/order-packages" --test
+          test -s "$RUNNER_TEMP/order-packages/beforeword-order-local-2.13.0-local.1.tgz"
+          test -s "$RUNNER_TEMP/order-packages/beforeword_order_local-2.13.0.dev1+local-py3-none-any.whl"
