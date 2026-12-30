@@ -29,6 +29,8 @@ def decode(i,src,questions,tmp):
     model=read(study/'engine/models.json')[i]
     obs=src/f'm{i}.txt'
     assert 'WEIGHTS_VERIFIED 1 '+str(model['size'])+' '+model['sha256'] in obs.read_text()
+    first=(study/'observations'/'first'/f'm{i}.txt').read_bytes()
+    assert b''.join(line for line in obs.read_bytes().splitlines(keepends=True) if line.startswith(f'ROW {i}_v213_'.encode()))==first
     out=tmp/f'm{i}.jsonl'
     subprocess.run([sys.executable,'-IB',str(study/'engine/decode.py'),str(i),str(obs),str(out)],cwd=tmp,check=True)
     answers={k:{}for k in questions}
@@ -94,7 +96,7 @@ def summarize(subjects,stops):
             stats['n']+=1
             for j,v in enumerate(a):stats['correct'][j]+=v==row['expected']
     result=dict(author='Kirill Shebetov',site='https://beforeword.xyz/',version='2.13',models=models,modes=MODES,
-                tasks=len(rows),calls=len(rows)*3*len(models),finish=stops,all=group(rows,indices),
+                tasks=len(rows),calls=len(rows)*3*len(models),finish=list(stops),all=group(rows,indices),
                 by_language={l:group([r for r in rows if r['lang']==l],indices)for l in ['en','ru']},
                 by_model={m:group(rows,[i])for i,m in enumerate(models)},
                 by_model_language={m:{l:group([r for r in rows if r['lang']==l],[i]) for l in ['en','ru']}for i,m in enumerate(models)},

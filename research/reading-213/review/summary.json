@@ -1,0 +1,38 @@
+{
+  "scope": "after disclosure",
+  "counts": {
+    "read": {
+      "n": 6000,
+      "correct": 6000,
+      "abstained": 0,
+      "wrong": 0,
+      "reordered_correct": 6000
+    },
+    "ops": {
+      "n": 3000,
+      "correct": 3000,
+      "abstained": 0,
+      "wrong": 0,
+      "repaired": 872,
+      "lost": 0,
+      "missed_halt": 0,
+      "first_false_halt": 872,
+      "first_missed_halt": 0,
+      "extra_halt": 0
+    },
+    "self": {
+      "n": 3000,
+      "correct": 3000,
+      "abstained": 0,
+      "wrong": 0,
+      "reordered_correct": 3000
+    },
+    "open": {
+      "n": 1000,
+      "correct": 1000,
+      "abstained": 0,
+      "wrong": 0
+    }
+  },
+  "sha256": "2f1789c9de26efb5e5d17d877dbf08789f7c7514f27a56d55b8c800c05bbc437"
+}

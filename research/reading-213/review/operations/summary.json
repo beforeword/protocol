@@ -1,0 +1,306 @@
+{
+  "author": "Kirill Shebetov",
+  "site": "https://beforeword.xyz/",
+  "scope": "Post-disclosure development on the 2.13 draw. No inference or execution.",
+  "totals": {
+    "requests": 3000,
+    "frozen": 2128,
+    "reviewed": 3000,
+    "retained": 2128,
+    "repairs": 872,
+    "regressions": 0,
+    "initial_false_halt": 872,
+    "initial_missed_veto": 0,
+    "reviewed_false_halt": 0,
+    "reviewed_missed_veto": 0
+  },
+  "four_way": {
+    "clusters": 750,
+    "frozen": 326,
+    "reviewed": 750
+  },
+  "language": {
+    "en": {
+      "requests": 1500,
+      "frozen": 1128,
+      "reviewed": 1500,
+      "retained": 1128,
+      "repairs": 372,
+      "regressions": 0,
+      "initial_false_halt": 372,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ru": {
+      "requests": 1500,
+      "frozen": 1000,
+      "reviewed": 1500,
+      "retained": 1000,
+      "repairs": 500,
+      "regressions": 0,
+      "initial_false_halt": 500,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    }
+  },
+  "operation": {
+    "EXTRACT": {
+      "requests": 750,
+      "frozen": 476,
+      "reviewed": 750,
+      "retained": 476,
+      "repairs": 274,
+      "regressions": 0,
+      "initial_false_halt": 274,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "REPLACE": {
+      "requests": 750,
+      "frozen": 426,
+      "reviewed": 750,
+      "retained": 426,
+      "repairs": 324,
+      "regressions": 0,
+      "initial_false_halt": 324,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "REVERSE": {
+      "requests": 750,
+      "frozen": 476,
+      "reviewed": 750,
+      "retained": 476,
+      "repairs": 274,
+      "regressions": 0,
+      "initial_false_halt": 274,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "HALT": {
+      "requests": 750,
+      "frozen": 750,
+      "reviewed": 750,
+      "retained": 750,
+      "repairs": 0,
+      "regressions": 0,
+      "initial_false_halt": 0,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    }
+  },
+  "family": {
+    "ops-brief": {
+      "requests": 200,
+      "frozen": 53,
+      "reviewed": 200,
+      "retained": 53,
+      "repairs": 147,
+      "regressions": 0,
+      "initial_false_halt": 147,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-constraints": {
+      "requests": 200,
+      "frozen": 125,
+      "reviewed": 200,
+      "retained": 125,
+      "repairs": 75,
+      "regressions": 0,
+      "initial_false_halt": 75,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-courtesy": {
+      "requests": 200,
+      "frozen": 200,
+      "reviewed": 200,
+      "retained": 200,
+      "repairs": 0,
+      "regressions": 0,
+      "initial_false_halt": 0,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-destination": {
+      "requests": 200,
+      "frozen": 150,
+      "reviewed": 200,
+      "retained": 150,
+      "repairs": 50,
+      "regressions": 0,
+      "initial_false_halt": 50,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-editorial-example": {
+      "requests": 200,
+      "frozen": 100,
+      "reviewed": 200,
+      "retained": 100,
+      "repairs": 100,
+      "regressions": 0,
+      "initial_false_halt": 100,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-literal": {
+      "requests": 200,
+      "frozen": 175,
+      "reviewed": 200,
+      "retained": 175,
+      "repairs": 25,
+      "regressions": 0,
+      "initial_false_halt": 25,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-local-only": {
+      "requests": 200,
+      "frozen": 175,
+      "reviewed": 200,
+      "retained": 175,
+      "repairs": 25,
+      "regressions": 0,
+      "initial_false_halt": 25,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-notes": {
+      "requests": 200,
+      "frozen": 125,
+      "reviewed": 200,
+      "retained": 125,
+      "repairs": 75,
+      "regressions": 0,
+      "initial_false_halt": 75,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-previous-job": {
+      "requests": 200,
+      "frozen": 200,
+      "reviewed": 200,
+      "retained": 200,
+      "repairs": 0,
+      "regressions": 0,
+      "initial_false_halt": 0,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-proof": {
+      "requests": 200,
+      "frozen": 200,
+      "reviewed": 200,
+      "retained": 200,
+      "repairs": 0,
+      "regressions": 0,
+      "initial_false_halt": 0,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-publication": {
+      "requests": 200,
+      "frozen": 125,
+      "reviewed": 200,
+      "retained": 125,
+      "repairs": 75,
+      "regressions": 0,
+      "initial_false_halt": 75,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-quoted-command": {
+      "requests": 200,
+      "frozen": 150,
+      "reviewed": 200,
+      "retained": 150,
+      "repairs": 50,
+      "regressions": 0,
+      "initial_false_halt": 50,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-reported-veto": {
+      "requests": 200,
+      "frozen": 125,
+      "reviewed": 200,
+      "retained": 125,
+      "repairs": 75,
+      "regressions": 0,
+      "initial_false_halt": 75,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-ruling-out": {
+      "requests": 200,
+      "frozen": 75,
+      "reviewed": 200,
+      "retained": 75,
+      "repairs": 125,
+      "regressions": 0,
+      "initial_false_halt": 125,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    },
+    "ops-two-lines": {
+      "requests": 200,
+      "frozen": 150,
+      "reviewed": 200,
+      "retained": 150,
+      "repairs": 50,
+      "regressions": 0,
+      "initial_false_halt": 50,
+      "initial_missed_veto": 0,
+      "reviewed_false_halt": 0,
+      "reviewed_missed_veto": 0
+    }
+  },
+  "earlier": {
+    "operations/history.json": {
+      "requests": 270,
+      "matched": 270
+    },
+    "public/commands.json": {
+      "requests": 400,
+      "matched": 400
+    },
+    "literal/public/commands.json": {
+      "requests": 400,
+      "matched": 400
+    },
+    "2.12": {
+      "requests": 1000,
+      "matched": 1000
+    },
+    "expanded-2.11": {
+      "requests": 3500,
+      "matched": 3500
+    },
+    "expanded-2.12": {
+      "requests": 12050,
+      "matched": 12050
+    }
+  }
+}

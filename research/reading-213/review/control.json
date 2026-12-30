@@ -1,0 +1,10 @@
+{
+  "open/correct": 1000,
+  "open/n": 1000,
+  "ops/correct": 1722,
+  "ops/n": 1722,
+  "read/correct": 5600,
+  "read/n": 5600,
+  "self/correct": 360,
+  "self/n": 360
+}

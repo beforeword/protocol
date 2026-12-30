@@ -7,7 +7,14 @@ import beforeword_reading_local as preview
 import beforeword_reading_local.selector as selector
 
 assert Path(selector.__file__).resolve().is_relative_to(Path(sys.prefix))
-assert preview.select is selector.select
+assert preview.select_frozen is selector.select
+assert preview.select is not preview.select_frozen
+assert preview.select_frozen("Selected title. Exact copy here, please. No changes.") == "HALT"
+assert preview.select("Selected title. Exact copy here, please. No changes.") == "EXTRACT"
+assert preview.read_choice("not an exercise") is None
+assert preview.extract_field("unsupported") is None
+assert preview.extract_field("The number changed from 48 to 07, then to 90. Return only the number immediately before the last edit.") == "07"
+assert preview.read_choice("Every signed card is blue. Card 819 is blue. Must this card be unsigned?\nA. Yes.\nB. No.") == "B"
 assert preview.__version__ == importlib.metadata.version("beforeword-reading-local")
 for q, label in (
     ("Copy the title.", "EXTRACT"), ("Выпиши выделенное слово.", "EXTRACT"),

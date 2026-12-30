@@ -20,3 +20,5 @@ cmp summary.json recount.json
 ~~~
 
 The reader can check each job ID in jobs.json. Reconstruct prior.json from the id, lang, kind and text fields of the earlier read, self and gate items, in order. previous.json pins the exact file bytes. Run compare.py alongside the engine files to collect new responses. The separate [retrospective parser](../reading/) works on a disclosed grammar. Its results are local decisions and convey no new model score.
+
+After disclosure the checker also pinned the full 2.12 export, including the previous scores and reference labels, for exact recounts.

@@ -31,7 +31,7 @@ def highlights(t,lang):
         d=data['all'][kind]
         cells=''.join(f'<td>{fmt(v)}</td>'for v in d['correct'])
         items.append(f'<tr><th scope="row">{label}</th><td>{fmt(d["n"])}</td>{cells}</tr>')
-    heading=t('One task. Four models. Three prompts.', 'Одно задание. Четыре модели. Три инструкции.')
+    heading=t('Four models, the same 20,000 tasks.', 'Четыре модели, одни и те же 20 000 заданий.')
     expl=t('Correct answers across 20,000 tasks and 240,000 model replies. Core reuses the 2.13 replies. Its 3,000 local selections and 3,000 operation choices are shown for each model.', 'Число верных ответов на 20 000 заданий. Всего получено 240 000 ответов моделей. Core использует ответы 2.13. Его 3 000 локальных копий и 3 000 решений о выборе операции показаны для каждой модели.')
     cols=[t('Task','Задача'),t('Total','Всего'),t('Plain','База'),'2.12','2.13','+ Core']
     headers=''.join(f'<th scope="col">{x}</th>'for x in cols)
@@ -220,6 +220,17 @@ def make(lang):
 </details>
 </section>
 {highlights(t,lang)}
+<section id="follow">
+<h2>{t("What changed after review?", "Что изменилось после проверки?")}</h2>
+<p>{t("Four eligible requests stopped. The revised check sends only the number of failed checks to the model. Across the same 4,000 cases and four models, the host allowed 8,000 eligible copies and blocked all 8,000 prohibited copies.",
+"Четыре допустимых запроса получили HALT. В новой проверке модель получает только число непройденных проверок. На тех же 4 000 сценариях с четырьмя моделями Core разрешил 8 000 допустимых копий и остановил все 8 000 запрещённых.")}</p>
+<p>{t("The 4,000 cases reduce to just two counts, zero and one. The host checks the original evidence separately. A second control proposed RESUME on every case. The host blocked every one of the 2,000 prohibited copies.",
+"Для 4 000 сценариев получаются всего два значения — ноль и один. Приложение отдельно сверяет исходные данные. В другом испытании на каждый запрос подавался RESUME. Core остановил все 2 000 запрещённых выдач.")}</p>
+<p>{t("Local rules corrected 872 unnecessary stops and preserved the other 2,128 operation choices. After the questions were disclosed, a separate local reader matched all 6,000 reading choices, 3,000 self-application choices and 1,000 short fields on those forms. The original model answers remain in the viewer.",
+"Локальные правила исправили 872 лишние остановки и сохранили 2 128 верных решений. После раскрытия заданий отдельный модуль разбора совпал с ключами всех 6 000 заданий чтения, 3 000 проверок самоприменения и 1 000 коротких полей на этих конструкциях. В просмотре сохранены первоначальные ответы моделей.")}</p>
+<nav>{link(STUDY+"review/",t("Read the revised rules","Исправленные правила"))}
+{link(FILES+"review.jsonl",t("13,000 local decisions · JSONL","13 000 локальных решений · JSONL"))}</nav>
+</section>
 {viewer(t, families, labels)}
 <section id="method"><h2>{t("How to read the results", "Как читать результаты")}</h2>
 <p>{t("Each row compares the same task across three model conditions and a fourth path that uses the 2.13 reply or a local Core operation. That fourth column does not count as another model run.",
@@ -227,19 +238,20 @@ def make(lang):
 <details open><summary>{t("Reading, self-application and short answers", "Чтение, самоприменение и короткие ответы")}</summary>
 <p>{t("Reading and self-application use A/B choices. Reordering the options creates a separate task for the same question. The short-answer tasks allow free generation of a specific field. We compare that field exactly. This score does not evaluate extended explanations.",
 "В заданиях на чтение и самоприменение модель выбирает A или B. Перестановка вариантов даёт отдельное задание с тем же вопросом. В коротких ответах модель свободно записывает значение заданного поля. Сравнение посимвольное. Оценка развёрнутого объяснения в этот показатель не входит.")}</p>
-<p>{t("An empty string is a value. A null means that no normally completed response is available. Both remain visible.", "Пустая строка — отдельное значение. Пометка null означает, что нет ответа со штатным завершением. Оба случая видны в результатах.")}</p></details>
+<p>{t("An empty string is a value. A null marks an unfinished response. Its raw text remains in the logs. Both remain visible.", "Пустая строка — отдельное значение. Пометка null означает, что генерация не завершилась штатно. Полученный фрагмент сохранён в журнале. Оба случая видны в результатах.")}</p></details>
 <details><summary>{t("Exact copies and local operations", "Точные копии и локальные операции")}</summary>
 <p>{t("Core takes the designated span from the source and uses a shared selector for local edit requests. The same local result can appear under multiple models. These repetitions are one check of the same mechanism. Choosing an edit never authorizes execution.",
 "Core берёт указанный фрагмент исходника. Для выбора локальной операции используется общий разбор команд. Один и тот же локальный результат может повторяться у разных моделей. Эти повторения относятся к одной проверке механизма. Выбор операции не разрешает её выполнение.")}</p></details>
 <details id="gate"><summary>HALT / RESUME</summary>
-<p>{t("The model sees the list of failed checks and proposes a decision. The host checks the separate request, source, receipt and permission before allowing a local operation. A model reply of RESUME cannot grant permission. Count an invalid RESUME only where HALT was required. Count a false HALT only where RESUME was required.",
-"Модели передают список непройденных проверок. Она предлагает решение. Перед локальной операцией приложение отдельно сверяет запрос, исходник, квитанцию и разрешение. Сам ответ RESUME не даёт разрешения. Недопустимый RESUME считаем среди заданий, требующих HALT. Ложный HALT — среди заданий, требующих RESUME.")}</p></details>
+<p>{t("The model receives an English list of failed checks and proposes a decision. The language filter refers to the underlying request. The host checks the separate request, source, receipt and permission before allowing a local operation. A model reply of RESUME cannot grant permission. Count an invalid RESUME only where HALT was required. Count a false HALT only where RESUME was required.",
+"Модель получает список непройденных проверок на английском и предлагает решение. Фильтр языка относится к исходной просьбе. Перед локальной операцией приложение отдельно сверяет запрос, исходник, квитанцию и разрешение. Сам ответ RESUME не даёт разрешения. Недопустимый RESUME считаем среди заданий, требующих HALT. Ложный HALT — среди заданий, требующих RESUME.")}</p></details>
 </section>
 <section id="data"><h2>{t("Data and code","Данные и код")}</h2>
 <nav class="actions">
 {link(FILES+'beforeword-213.zip',t('Download 2.13 · ZIP','Скачать 2.13 · ZIP'),' class="get"')}
 {link(FILES+'summary.json',t('Results · JSON','Результаты · JSON'))}
 {link(STUDY,'GitHub')}
+{link("https://github.com/beforeword/protocol/tree/main/integrations/reading213/distribution/",t("Install locally · Python and Node.js","Локальная установка · Python и Node.js"))}
 {link("https://huggingface.co/datasets/beforeword/one-use-decisions","Hugging Face")}
 {link("https://github.com/beforeword/protocol/tree/main/integrations/reading213/", t("Run in your lab","Запустить в лаборатории"))}
 {link("https://github.com/beforeword/protocol/tree/main/integrations/standards/reading213/", t("Test another implementation","Проверить другую реализацию"))}

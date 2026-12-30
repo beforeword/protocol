@@ -47,7 +47,10 @@ def verify_contents(files):
             assert entry.date_time == (1980, 1, 1, 0, 0, 0)
             assert not entry.filename.endswith((".jws",".p7s",".asc",".sig"))
             assert z.read(entry) == content[entry.filename]
-        assert sha256(z.read(build.MODULE+"/selector.py")).hexdigest() == build.SELECTOR_ID
+        for name, digest in build.RUNTIME.items():
+            assert sha256(z.read(build.MODULE+"/"+name)).hexdigest() == digest
+        assert all(Path(name).suffix == ".py" for name in z.namelist() if name.startswith(build.MODULE+"/"))
+        assert not any(name.endswith((".json", ".jsonl", ".key", ".log", ".bin")) for name in z.namelist())
         prefix = f"{build.MODULE}-{build.PY_VERSION}.dist-info/"
         meta = BytesParser().parsebytes(z.read(prefix+"METADATA"))
         assert meta["Name"] == build.PYTHON and meta["Version"] == build.PY_VERSION
@@ -92,6 +95,33 @@ def expected(reason):
     return dict(authority="none", resume=False, exact=reason=="match", reason=reason)
 
 
+def replay(python, run):
+    # The runner gets only interface names and inputs. No IDs, labels or paths.
+    sys.path.insert(0, str(build.STUDY))
+    from score import check
+    source = check()
+    fields = {"read":6000, "self":3000, "open":1000, "ops":3000}
+    rows = [q for q in source["questions.json"] if q["kind"] in fields]
+    assert len(rows) == sum(fields.values()) == 13000
+    inputs = json.dumps([[q["kind"], q["text"]] for q in rows], ensure_ascii=True).encode()
+    outputs = json.loads(run([python, "-IB", "replay.py"], inputs))
+    correct = dict.fromkeys(fields, 0)
+    original = repairs = regressions = 0
+    for q, (actual, first) in zip(rows, outputs, strict=True):
+        expected_value = source["keys.json"][q["id"]]["expected"]
+        correct[q["kind"]] += int(actual == expected_value)
+        if q["kind"] == "ops":
+            original += int(first == expected_value)
+            repairs += int(actual == expected_value and first != expected_value)
+            regressions += int(actual != expected_value and first == expected_value)
+        else:
+            assert first is None
+    assert correct == fields, correct
+    assert (original, repairs, regressions) == (2128, 872, 0)
+    print("PASS installed post-disclosure replay", correct,
+          "frozen", original, "repaired", repairs, "regressed", regressions, flush=True)
+
+
 def install(folder, out):
     # Avoid user config, tokens, PYTHONPATH and pre-existing package caches.
     home = folder / "home"
@@ -111,7 +141,7 @@ def install(folder, out):
         raise RuntimeError("Node.js and npm must be on PATH")
 
     def run(command, raw=b"", code=0):
-        proc = subprocess.run(command, env=env, cwd=app, input=raw, capture_output=True, timeout=90)
+        proc = subprocess.run(command, env=env, cwd=app, input=raw, capture_output=True, timeout=180)
         if proc.returncode != code:
             raise RuntimeError(f"{command[0]} returned {proc.returncode}: {proc.stderr[-1400:]!r} {proc.stdout[-800:]!r}")
         return proc.stdout
@@ -161,10 +191,11 @@ print(json.dumps([local.evaluate(*row) for row in json.load(sys.stdin)]))
         for i, (score, reason) in enumerate(zip(scores, reasons, strict=True)):
             assert score == expected(reason) and score["resume"] is False
             assert score["exact"] is (reason=="match"), i
-    for script in ("probe.mjs", "probe.py", "probe.mts"):
+    for script in ("probe.mjs", "probe.py", "probe.mts", "replay.py"):
         shutil.copyfile(HERE / script, app / script)
     assert run([python, "-IB", "probe.py"]).strip() == b"PASS selector"
     assert run([node, "probe.mjs"]).strip() == b"PASS timed"
+    replay(python, run)
     compiler = shutil.which("tsc")
     if compiler:
         run([compiler, "--noEmit", "--strict", "--target", "ES2022", "--module", "NodeNext",

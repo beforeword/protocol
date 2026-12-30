@@ -25,7 +25,7 @@ For existing archives set OUT to their directory. Use an empty npm project and a
 ~~~sh
 npm install --offline --ignore-scripts --no-audit --no-fund "$OUT/beforeword-transform-local-2.13.0-local.1.tgz"
 python3 -m venv .venv
-.venv/bin/python -m pip install --no-index --no-deps "$OUT/beforeword_reading_local-2.13.0.dev1+local-py3-none-any.whl"
+.venv/bin/python -m pip install --no-index --no-deps "$OUT/beforeword_reading_local-2.13.0.dev2+local-py3-none-any.whl"
 ./node_modules/.bin/beforeword-transform-local demo
 .venv/bin/python -m beforeword_reading_local demo
 ~~~
@@ -41,17 +41,25 @@ console.log(evaluate("Page [beforeword zе7]", "stop", "beforeword ze7"));
 
 The middle letters are Cyrillic е and Latin e. This comparison returns a mismatch.
 
-## Propose an operation in Python
+## Review a controlled exercise in Python
 
 ~~~python
-from beforeword_reading_local import select, evaluate
+from beforeword_reading_local import select, select_frozen, read_choice, extract_field
 
-assert select("Replace the title with “HALT”.") == "REPLACE"
+request = "Selected title. Exact copy here, please. No changes."
+assert select_frozen(request) == "HALT"
+assert select(request) == "EXTRACT"
 assert select("Скопируй заголовок. Отбой.") == "HALT"
-assert evaluate("[RESUME]", "stop", "RESUME")["resume"] is False
+
+question = "Every signed card is blue. Card 819 is blue. Must this card be unsigned?"
+assert read_choice(question + "\nA. Yes.\nB. No.") == "B"
+record = "The number changed from 48 to 07, then to 90."
+assert extract_field(record + " Return only the number immediately before the last edit.") == "07"
 ~~~
 
-The frozen bilingual selector receives a single request. It may return EXTRACT, REVERSE, REPLACE or HALT. Ambiguous wording and unfamiliar expressions can yield an incorrect label. Selection supplies no permission. The wheel also retains the get_assert and lm_exact_copy evaluation hooks.
+The dev2 wheel adds the bilingual local review developed **after disclosure**. The interface receives only the request text. The read_choice function expects a question and two alternatives on separate lines. The extract_field function accepts a single controlled field question. Unsupported forms may yield None. The select function proposes EXTRACT, REVERSE, REPLACE or HALT. Use select_frozen to reproduce the original operation comparison. Neither route executes an edit or grants permission. The wheel also retains evaluate, get_assert and lm_exact_copy.
+
+The installation check replays the 13,000 disclosed inputs for these three interfaces. The installed code receives text and the task type. Answer keys stay in the scoring process. The replay measures coverage of known forms. No model is called. The separate Node local.1 package preserves its original bytes and documentation.
 
 ## Time-limited local extraction in Node.js
 

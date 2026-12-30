@@ -16,16 +16,27 @@ SITE = "https://beforeword.xyz/"
 SUMMARY = "Beforeword 2.13 offline research preview"
 ROOT = HERE.parents[2]
 INTEGRATIONS = ROOT / "integrations"
-SELECTOR = ROOT / "research/reading-213/operations/selector.py"
+STUDY = ROOT / "research/reading-213"
 SELECTOR_ID = "542a46143bbd4dc7198ed209d654f55edf943c543209f0181a89f85a61c76db2"
 WASM_ID = "cbee3a8492f9ff14d5589c6f39bc6b0a7ec562c5504f0767c251f69d222e9d2f"
 NPM = "beforeword-transform-local"
 NODE_VERSION = "2.13.0-local.1"
 PYTHON = "beforeword-reading-local"
-PY_VERSION = "2.13.0.dev1+local"
+PY_VERSION = "2.13.0.dev2+local"
 MODULE = PYTHON.replace("-", "_")
 TARBALL = f"{NPM}-{NODE_VERSION}.tgz"
 WHEEL = f"{MODULE}-{PY_VERSION}-py3-none-any.whl"
+
+
+# Explicit runtime-only allowlist. Preserve the original import layout without
+# including tasks, labels, responses, generators, test fixtures or metadata files.
+RUNTIME = {
+    "operations/selector.py": SELECTOR_ID,
+    "reading/reading.py": "db3d318553f8a3311d809175a84b018107cbd068385591a6b3e6840d1787acea",
+    "review/reading/revised.py": "6cdfc385b99d2da70001db3fa90a7734afccfe509ae27c7e20b2c3d5b3aa56a4",
+    "review/field/revised.py": "aa03e2ae89a16357736f4422d15bf7945318c16f948930fd0ad7c049c2b81f4c",
+    "review/operations/revised.py": "3ed48d6ec6434948802dc2e75641765989de0c6b302ec02d647ba925a706fb6d",
+}
 
 
 def data(path):
@@ -59,7 +70,10 @@ def node_files():
         },
         "types": "./index.d.mts", "bin": {NPM: "./cli.mjs"},
     }
-    files = {name:data(HERE / name) for name in ("index.mjs", "index.d.mts", "cli.mjs", "timed.d.mts", "README.md", "README.ru.md")}
+    files = {name:data(HERE / name) for name in ("index.mjs", "index.d.mts", "cli.mjs", "timed.d.mts")}
+    # Keep the Node local.1 archive byte-identical to the first build.
+    for name in ("README.md", "README.ru.md"):
+        files[name] = data(HERE / "node-local1" / name)
     files["package.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
     files["inspect.mjs"] = data(INTEGRATIONS / "decision/local211/inspect.mjs")
     # Keep existing import paths and the original protected source checks.
@@ -105,9 +119,12 @@ def module_source():
     if list(blocks) != expected:
         raise ValueError("Review the bridge source before building")
     header = ('"""Kirill Shebetov · beforeword.xyz · local 2.13 preview."""\n'
-              'import json\nfrom .selector import select\n\n'
+              'import json\nfrom .selector import select as select_frozen\n'
+              'from .review.operations.revised import select\n'
+              'from .review.reading.revised import analyze as read_choice\n'
+              'from .review.field.revised import extract as extract_field\n\n'
               f'__version__ = "{PY_VERSION}"\n'
-              '__all__ = ("evaluate", "get_assert", "lm_exact_copy", "select")\n\n')
+              '__all__ = ("evaluate", "get_assert", "lm_exact_copy", "select", "select_frozen", "read_choice", "extract_field")\n\n')
     return (header + "\n\n".join(blocks.values()) + "\n").encode()
 
 
@@ -115,19 +132,25 @@ def wheel_files():
     info = f"{MODULE}-{PY_VERSION}.dist-info"
     metadata = (
         f"Metadata-Version: 2.4\nName: {PYTHON}\nVersion: {PY_VERSION}\n"
-        f"Summary: {SUMMARY} for bilingual operation selection and exact comparison\nAuthor: {AUTHOR}\nProject-URL: Homepage, {SITE}\n"
+        f"Summary: {SUMMARY} for reviewed reading, short fields, operations and comparison\nAuthor: {AUTHOR}\nProject-URL: Homepage, {SITE}\n"
         "Classifier: Private :: Do Not Upload\nRequires-Python: >=3.11\n"
         "Description-Content-Type: text/markdown\n\n"
     ).encode() + data(HERE / "README.md")
     entries = {
         MODULE+"/__init__.py": module_source(),
         MODULE+"/__main__.py": data(HERE / "py_main.py"),
-        MODULE+"/selector.py": checked(SELECTOR, SELECTOR_ID),
+        # Preserve the old explicit selector submodule as the frozen route.
+        MODULE+"/selector.py": b"from .review.operations.revised import frozen\nselect = frozen.select\n",
         info+"/README.ru.md": data(HERE / "README.ru.md"),
         info+"/METADATA": metadata,
         info+"/WHEEL": b"Wheel-Version: 1.0\nRoot-Is-Purelib: true\nTag: py3-none-any\n",
         info+"/entry_points.txt": f"[console_scripts]\n{PYTHON} = {MODULE}.__main__:main\n".encode(),
     }
+    for name, digest in RUNTIME.items():
+        entries[MODULE + "/" + name] = checked(STUDY / name, digest)
+        for parent in Path(name).parents:
+            if parent != Path("."):
+                entries[MODULE + "/" + parent.as_posix() + "/__init__.py"] = b""
     rows = []
     for name, data_bytes in sorted(entries.items()):
         digest = base64.urlsafe_b64encode(sha256(data_bytes).digest()).rstrip(b"=").decode()

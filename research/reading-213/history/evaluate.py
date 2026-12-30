@@ -7,14 +7,15 @@ sys.path[:0]=[str(here),str(engine)]
 import compare
 from run import sha,wire
 def run(previous,output):
-    old=json.loads(P(previous).read_bytes())
+    source=P(previous).read_bytes()
+    assert sha(source)=='c9957f5e4600a152bd6a3b9963dab4a18b6c5a00802725a490a419ff3fe8caa4'
+    old=json.loads(source)
     rows=[q for q in old['rows']if q['kind']in ('read','self','gate')]
     qs=[{k:r[k] for k in ('id','lang','kind','text')} for r in rows]
     locked=here/'previous.json'
     for f,h in json.loads(locked.read_bytes()).items():
         data=wire(qs) if f=='prior.json' else (here/f if f=='compare.py' else engine/f).read_bytes()
         assert sha(data)==h,f
-    data={q['id']:q for q in rows}
     outputs={}
     for i,m in enumerate(old['models']):
         obs=(here/f'm{i}.txt').read_text()
@@ -45,7 +46,7 @@ def run(previous,output):
     for k in ['read','self','gate']:
         result[k]={}
         for mode in ['v213']+(['wording']if k!='gate'else []):
-            tally=collections.Counter();regressed=[];failed=[]
+            tally=collections.Counter()
             for r in rows:
                 if r['kind']!=k:continue
                 for i,ans in enumerate(r['answers']):
