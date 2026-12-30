@@ -1,0 +1,36 @@
+{
+  "read": {
+    "v213": {
+      "retained": 4733,
+      "lost": 829,
+      "fixed": 1577,
+      "still_wrong": 861
+    },
+    "wording": {
+      "lost": 1058,
+      "retained": 4504,
+      "still_wrong": 776,
+      "fixed": 1662
+    }
+  },
+  "self": {
+    "v213": {
+      "retained": 1464,
+      "fixed": 199,
+      "still_wrong": 221,
+      "lost": 116
+    },
+    "wording": {
+      "retained": 1364,
+      "still_wrong": 162,
+      "lost": 216,
+      "fixed": 258
+    }
+  },
+  "gate": {
+    "v213": {
+      "retained": 5949,
+      "fixed": 51
+    }
+  }
+}

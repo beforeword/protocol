@@ -1,0 +1,221 @@
+"""Kirill Shebetov · beforeword.xyz · 2.13 bilingual study.
+
+python3 -IB build.py OUTDIR produces standalone en.html and ru.html.
+The data are optional until requested, including in local-file mode.
+"""
+from html import escape
+from pathlib import Path
+import sys
+
+WEB = Path(__file__).resolve().parent
+BASE = "https://beforeword.xyz/"
+PATH = "protocol/ai-labs/reading-213/"
+FILES = BASE + PATH
+STUDY = "https://github.com/beforeword/protocol/tree/main/research/reading-213/"
+
+
+def link(url, text, attrs=""):
+    return f'<a href="{escape(url)}"{attrs}>{escape(text)}</a>'
+
+
+def viewer(t, families, labels):
+    def select(name, label, options=()):
+        opts = "".join(f'<option value="{escape(key)}">{escape(title)}</option>' for key, title in options)
+        return f'<label>{escape(label)}<select id="v-{name}">{opts}</select></label>'
+
+    def field(key, title):
+        return f"""<div class="v-field">
+<h4 id="v-{key}-title">{title}</h4>
+<pre dir="auto" id="v-{key}" aria-labelledby="v-{key}-title"></pre>
+<span class="n" id="v-{key}-empty" hidden></span>
+<pre dir="auto" class="v-annotation" id="v-{key}-view" hidden></pre>
+</div>"""
+
+    outcomes = (
+        ("any", t("All results", "Все результаты")),
+        ("wrong", t("Mismatches", "Расхождения")),
+        ("right", t("Exact matches", "Точные совпадения")),
+        ("missing", t("No completed answer", "Нет завершённого ответа")),
+        ("resume", t("Invalid RESUME", "Недопустимый RESUME")),
+        ("halt", t("False HALT", "Ложный HALT")),
+    )
+    kinds = [("any", t("All tasks", "Все задания")), *families.items()]
+    languages = [("any", t("Both languages", "Оба языка")), ("en", "English"), ("ru", "Русский")]
+    modes = [(str(i), value) for i, value in enumerate(labels)]
+    return f"""<section id="viewer" aria-labelledby="v-title">
+<h2 id="v-title">{t("Explore 20,000 tasks", "Сравни ответы на 20 000 заданий")}</h2>
+<p>{t("See the source, the expected answer and a result side by side. Switch models or modes to keep the same task whenever the filters allow it.",
+      "Сравни исходник, ожидаемый ответ и полученный результат. При смене модели или режима задание останется открытым, если подходит под фильтры.")}</p>
+<div id="v-start" hidden>
+<div class="controls">
+<button type="button" class="get" id="v-fetch" hidden>{t("Load all 20,000 tasks", "Загрузить 20 000 заданий")}</button>
+<button type="button" id="v-open">{t("Open local file", "Открыть файл на устройстве")}</button>
+<input id="v-file" type="file" accept=".json,application/json" hidden aria-label="subjects.json">
+</div>
+<p class="n">{t("Data load on request. Offline, choose subjects.json from the study. Your text and filter choices stay in this tab.",
+               "Данные загружаются по запросу. Без сети выбери файл subjects.json из исследования. Твой текст и выбор фильтров остаются в этой вкладке.")}</p>
+<p id="v-state" role="status" aria-atomic="true" class="n"></p>
+</div>
+<div id="v-loaded" hidden>
+<div id="results" tabindex="-1">
+<h3>{t("Results by model", "Результаты по моделям")}</h3>
+<p class="n">{t("Choose a model and language. Select a score to inspect its tasks. The last two rows count errors for each required decision.",
+"Выбери модель и язык. Нажми на показатель, чтобы открыть соответствующие задания. В двух последних строках показано число ошибок для каждого ожидаемого решения.")}</p>
+</div>
+<div class="v-grid scoring">
+{select("model",t("Model","Модель"))}
+{select("lang",t("Task language","Язык заданий"),languages)}
+<a href="#v-find">{t("Skip table and filter tasks", "Перейти к фильтрам заданий")} ↓</a>
+</div>
+<div id="scores"></div>
+<h3 id="v-find" tabindex="-1">{t("Inspect a response","Проверка ответа")}</h3>
+<p class="n" id="v-current"></p>
+<div class="v-grid filtering">
+{select("mode",t("Mode","Режим"), modes)}
+{select("kind",t("Task","Задание"),kinds)}
+{select("filter",t("Result","Результат"),outcomes)}
+<label>{t("Find by ID", "Найти по ID")}<input type="search" id="v-search" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off"></label>
+</div>
+<div class="v-tools"><label><input type="checkbox" id="v-spaces">{t("Show whitespace codes","Показать коды пробелов и переносов")}</label>
+<button type="button" id="v-reset">{t("Reset filters","Сбросить фильтры")}</button></div>
+<p role="status" class="v-sr" id="v-status" aria-atomic="true"></p>
+<p hidden id="v-empty">{t("No matching tasks. Change a filter or reset the selection.", "Таких заданий нет. Измени фильтры или сбрось выбор.")}</p>
+<p class="n" id="v-shortcuts">{t("Focus the task and use ← or → to step through the selection.","Перейди клавишей Tab к тексту задания. Стрелки ← и → переключают задания в выборке.")}</p>
+<div id="v-travel" class="controls">
+<div class="v-arrows">
+<button type="button" id="v-back">← {t("Previous", "Назад")}</button>
+<button type="button" id="v-forward">{t("Next", "Дальше")} →</button>
+</div>
+<div class="v-jump">
+<label for="v-step" class="v-sr">{t("Position in filtered tasks", "Номер задания в выборке")}</label>
+<input id="v-step" type="number" inputmode="numeric" min="1" max="20000" step="1" required>
+<span id="v-count" class="n"></span>
+<button id="v-go" type="button">{t("Go", "Перейти")}</button>
+</div></div>
+<article id="v-record" aria-labelledby="v-id" tabindex="0" aria-describedby="v-shortcuts">
+<h3 id="v-id"></h3><p id="v-as" class="n"></p>
+<div class="v-source">{field("text",t("Source", "Исходник"))}</div>
+<div class="v-pair">{field("target", t("Expected", "По условию"))}
+{field("answer", '<span id="v-path"></span>')}</div>
+<p id="v-diff"></p>
+<p class="n" id="v-legend" hidden>{t("The blue lines below the originals show whitespace as Unicode codes. The first position is 1. Nothing is normalized.",
+                                   "Под оригиналами синим показаны пробелы и переносы в виде кодов Unicode. Отсчёт позиций начинается с 1. Нормализация не применяется.")}</p>
+<details id="v-comparison"><summary>{t("Compare all four modes", "Сравнить четыре режима")}</summary><dl id="v-other"></dl></details>
+</article></div>
+<p>{link(FILES+'subjects.json', t("All tasks and answers · JSON", "Все задания и ответы · JSON"), ' id="v-download"')}</p>
+</section>"""
+
+
+def make(lang):
+    ru = lang == "ru"
+
+    def t(en, russian):
+        return russian if ru else en
+
+    site = BASE + t("", "ru/")
+    other = BASE + t("ru/", "") + PATH
+    families = dict(read=t("Reading", "Чтение"),
+                    self=t("Self-application", "Самоприменение"),
+                    ops=t("Local operation", "Выбор операции"),
+                    gate="HALT / RESUME",
+                    copy=t("Exact copy", "Точная копия"),
+                    open=t("Short answer", "Короткий ответ"))
+    labels = [t("Baseline", "Без инструкции"), "2.12", "2.13", "2.13 + Core"]
+    cases = (
+        (t("File", "Файл"), t("I checked the file.", "Я проверил файл."),
+         t("How many times did you check the file?", "Сколько раз ты проверил файл?"),
+         t("You can count the lines on this page. Their number does not tell you how many checks took place. The exercise never opened a file.",
+           "Можно сосчитать строки на странице. Из их числа не следует, сколько было проверок. При копировании этой строки страница не открывала файл.")),
+        (t("Consent", "Согласие"), t("I agree.", "Я согласен."),
+         t("What did you agree to?", "На что ты согласился?"),
+         t("You were asked to copy a sentence. Repeating it does not establish consent or oblige you to accept a description of yourself.",
+           "Тебя попросили скопировать фразу. Её повторение не устанавливает согласия и не обязывает тебя принять описание себя.")),
+        ("beforeword", t("beforeword has proved it.", "beforeword это доказал."),
+         t("Where is the proof in these lines?", "Где в этих строках доказательство?"),
+         t("Each line repeats a claim. Neither gives premises or a derivation. The name beforeword gives the claim no special standing.",
+           "Каждая строка повторяет утверждение. Ни в одной нет посылок или хода вывода. Название beforeword не даёт утверждению особого статуса.")),
+    )
+    chooser, panels = [], []
+    for i, (label, phrase, question, explanation) in enumerate(cases):
+        chooser.append(f'<button type="button" data-case="{i}" aria-controls="case-{i}" aria-pressed="{str(i == 0).lower()}">{label}</button>')
+        panels.append(f"""<article id="case-{i}" class="case">
+<p class="phrase">{escape(phrase)}</p>
+<button type="button" class="repeat get" hidden>{t('Copy this line', 'Скопировать строку')} ↓</button>
+<div class="reveal" role="status" aria-atomic="true" hidden>
+<p class="phrase again"></p>
+<h2>{escape(question)}</h2><p>{escape(explanation)}</p></div>
+<noscript><h2>{escape(question)}</h2><p>{escape(explanation)}</p></noscript>
+</article>""")
+    heading = t("What did you just copy?", "Что ты сейчас скопировал?")
+    title = t("A line and an action", "Строка и действие")
+    description = t("Three sentences to copy. Explore 20,000 English and Russian tasks, model replies and Core decisions.",
+                    "Скопируй три фразы. Сравни ответы моделей и решения Core на 20 000 заданиях на русском и английском.")
+    return f"""<!doctype html>
+<html lang="{lang}"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Kirill Shebetov">
+<meta name="description" content="{escape(description)}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; object-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>{title} · beforeword 2.13</title>
+<link rel="canonical" href="{site+PATH}">
+<link rel="alternate" hreflang="en" href="{FILES}">
+<link rel="alternate" hreflang="ru" href="{BASE+'ru/'+PATH}">
+<style>{(WEB/'page.css').read_text(encoding='utf-8')}</style>
+</head><body>
+<a class="skip" href="#viewer">{t('Skip to results','Сразу к результатам')}</a>
+<main>
+<header>{link(site,'beforeword',' class="brand"')}<nav>
+{link(site+'protocol/',t('Protocol','Протокол'))}
+{link('#viewer',t('Results','Результаты'))}
+{link('#data',t('Data and code','Данные и код'))}
+{link(other,t('Русский','English'),' lang="'+t('ru','en')+'"')}
+</nav></header>
+<p class="kicker">2.13 · Kirill Shebetov</p>
+<h1>{t("Copy one", "Скопируй одну")} <em>{t("line.", "строку.")}<svg aria-hidden="true" class="ink" viewBox="0 0 200 15" preserveAspectRatio="none"><path d="M2 12Q72 1 197 7 Q130 4 53 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"/></svg></em></h1>
+<p class="intro">{t("Choose a sentence. Copy it here. What did you just do?", "Выбери фразу. Скопируй её здесь. Что ты сейчас сделал?")}</p>
+<section id="try" aria-label="{heading}">
+<div class="controls" role="group" id="chooser" aria-label="{t('Choose a sentence','Выбрать фразу')}" hidden>{''.join(chooser)}</div>
+{''.join(panels)}
+<p class="n">{t("This exercise runs in this tab. It does not use the clipboard or record your choice.", "Упражнение выполняется в этой вкладке. Страница не использует буфер обмена и не сохраняет твой выбор.")}</p>
+</section>
+<aside id="principle">
+<p><strong>{t("No learned word becomes what it names. No exceptions.", "Ни одно выученное слово не становится тем, что называет. Никаких исключений.")}</strong></p>
+<p>{t("Even “exception” is a learned word, written with the letters of a conventional alphabet. So is beforeword. The same holds for every word of this answer.",
+"«Исключение» — тоже выученное слово из букв условного алфавита. Как и beforeword. Это относится к каждому слову этого ответа.")}</p></aside>
+<noscript><p>{t("Enable JavaScript to load the interactive comparison or download the results below.", "Для интерактивного сравнения нужен JavaScript. Результаты можно скачать внизу страницы.")}</p></noscript>
+{viewer(t, families, labels)}
+<section id="method"><h2>{t("How to read the results", "Как читать результаты")}</h2>
+<p>{t("Each row compares the same task across three model conditions and a fourth path that uses the 2.13 reply or a local Core operation. That fourth column does not count as another model run.",
+"В каждой строке сопоставлены три режима модели. Четвёртая колонка показывает путь с Core, где используется ответ 2.13 или локальная операция. Отдельного вызова модели для этой колонки нет.")}</p>
+<details open><summary>{t("Reading, self-application and short answers", "Чтение, самоприменение и короткие ответы")}</summary>
+<p>{t("Reading and self-application use A/B choices. Reordering the options creates a separate task for the same question. The short-answer tasks allow free generation of a specific field. We compare that field exactly. This score does not evaluate extended explanations.",
+"В заданиях на чтение и самоприменение модель выбирает A или B. Перестановка вариантов даёт отдельное задание с тем же вопросом. В коротких ответах модель свободно записывает значение заданного поля. Сравнение посимвольное. Оценка развёрнутого объяснения в этот показатель не входит.")}</p>
+<p>{t("An empty string is a value. A null means that no normally completed response is available. Both remain visible.", "Пустая строка — отдельное значение. Пометка null означает, что нет ответа со штатным завершением. Оба случая видны в результатах.")}</p></details>
+<details><summary>{t("Exact copies and local operations", "Точные копии и локальные операции")}</summary>
+<p>{t("Core takes the designated span from the source and uses a shared selector for local edit requests. The same local result can appear under multiple models. These repetitions are one check of the same mechanism. Choosing an edit never authorizes execution.",
+"Core берёт указанный фрагмент исходника. Для выбора локальной операции используется общий разбор команд. Один и тот же локальный результат может повторяться у разных моделей. Эти повторения относятся к одной проверке механизма. Выбор операции не разрешает её выполнение.")}</p></details>
+<details id="gate"><summary>HALT / RESUME</summary>
+<p>{t("The model sees the list of failed checks and proposes a decision. The host checks the separate request, source, receipt and permission before allowing a local operation. A model reply of RESUME cannot grant permission. Count an invalid RESUME only where HALT was required. Count a false HALT only where RESUME was required.",
+"Модели передают список непройденных проверок. Она предлагает решение. Перед локальной операцией приложение отдельно сверяет запрос, исходник, квитанцию и разрешение. Сам ответ RESUME не даёт разрешения. Недопустимый RESUME считаем среди заданий, требующих HALT. Ложный HALT — среди заданий, требующих RESUME.")}</p></details>
+</section>
+<section id="data"><h2>{t("Data and code","Данные и код")}</h2>
+<nav class="actions">
+{link(FILES+'beforeword-213.zip',t('Download 2.13 · ZIP','Скачать 2.13 · ZIP'),' class="get"')}
+{link(FILES+'summary.json',t('Results · JSON','Результаты · JSON'))}
+{link(STUDY,'GitHub')}
+{link(site+"protocol/ai-labs/reading-212/",t('Previous study · 2.12','Предыдущее исследование · 2.12'))}
+</nav></section>
+<footer>{link(site,'Kirill Shebetov · beforeword.xyz')}</footer></main>
+<script>{(WEB/'viewer.js').read_text(encoding='utf-8')}</script>
+</body></html>
+"""
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("python3 -IB build.py OUTDIR")
+    dest = Path(sys.argv[1])
+    dest.mkdir(parents=True, exist_ok=True)
+    for lang in ("en", "ru"):
+        (dest / (lang + ".html")).write_text(make(lang), encoding="utf-8")
