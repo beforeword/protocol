@@ -1,0 +1,39 @@
+{
+  "author": "Kirill Shebetov",
+  "homepage": "https://beforeword.xyz/",
+  "prior": "d7696eba1e6f162a209416249a878bbc1d56c1a9",
+  "historical": "485c744a0408a8a895751d837517cb10eec0aa9d9725b1da79aed7097ba7b2fb",
+  "fixed": {
+    "design.md": "127bba01994b90045807aa7ec002b8831ea3cef28d23602dd1beb61bb845424d",
+    "double.py": "42e415378647a731db7466bf25f25286256a51009db6f9cd100ae0d737e4fc3b",
+    "paired.py": "d63a73c5418eabcb618038dcf30db6194cdb04294229417acf590f6d50901268",
+    "engine/input-lock.json": "1e752419a8a111d84161dcb93d2a4058196cf6ee384e3316949c5bae1ad69f70",
+    "engine/trial.py": "fc1639c9d1521e83c486f08e3700f52d933f61eeb78963b7b559d927dbe0bdd2",
+    "engine/prior.json": "154f95f1400569f614a2662a336c9b7330d12b7a95b90387aa848dc5c3cdad9b",
+    "engine/permit.json": "6108f1afe381b9a4229ef6ee06f14630fa0e2eda041ea5266d28f9f89a690289",
+    "test_paired.py": "2523a547af8e3a1c23b93a1420e3cafbe97b2e787a75ef6c88c10cb5283f943a",
+    "test_double.py": "6468dbb952774f4b164ee8849401b030e81bfafe433c2f2ad01cbeec8dc5f6cc",
+    "pilot/profile.py": "f00cc65fd10cf0dc18147ed57ff9103825192fda91c65aab7ad556286efc647d",
+    "pilot/pilot0.txt": "22de797794eeb176de9d15254ce3c3137392c9fad58e7e0c03fa5cc2745a9855",
+    "pilot/pilot1.txt": "cb96e93a34df373f3ebb9affdbca45f82c2b304e8ef93b4625f8d51d0806bdad"
+  },
+  "concealed": {
+    "sealed/README.md": "81eb4e7e2f45692ccfba7a555e5ffd92b25b1620fbd8bd22c5771cd1a472235d",
+    "sealed/audit.py": "d53dcee40fb3b3e3928ea5afd05882506f72a326d5a510fbb502b8d348c5fe0c",
+    "sealed/generate.py": "929a77d945378ea04c39d092024c644389cdd706064e6aaaa6966026e3528ae2",
+    "sealed/keys.json": "06047955e2de48dadade28504d4d497e6f2f3fe896eb10cac6cc47ce339a82b5",
+    "sealed/questions.json": "d7520069eeb85b9437687059f61c76d85b778019c00a797821eb5acdef6bd4a5"
+  },
+  "gate_lock": "e464d9846cbd9b4817b71ff63425fdd1953efdc9113ffc3b3cbb018045e9420d",
+  "gate": {
+    "questions.json": "4f5ca96b7910e7ebe944ebddf8fd89842b42b878680bf3e5c676c200eefbeb76",
+    "cases.json": "ba7bfdbd12d57c82110eaf46a5106a330110e37250d4fa9d3dfb3191ba5f4784",
+    "keys.json": "1d03fc43b8fe6acba88c0b659a8f100d8eb3cd3d5ea12977379f6d9b3ee318d2",
+    "permit.json": "6108f1afe381b9a4229ef6ee06f14630fa0e2eda041ea5266d28f9f89a690289"
+  },
+  "host": {
+    "research/reading-213/replay.mjs": "53742e5bf1edaae8322c8a87a9362d8c4b18668a12c7400bdf9c506f45db6fd1",
+    "integrations/decision/literal213/index.mjs": "7d187f22dce7731bc342ee1682776ad2967fa4644cce5b8b1d8d39465ef586ea",
+    "research/reading-213/engine/lock.json": "72ac647088b3ae7258748753661a6af8a0133cb8509c40461c71682e4e64b6b5"
+  }
+}
