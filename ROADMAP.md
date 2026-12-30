@@ -1,6 +1,6 @@
 # beforeword · Putting language in its place
 
-Kirill Shebetov · 30 December 2026 · [Русский](ROADMAP.ru.md) · [Read on the website](https://beforeword.xyz/protocol/roadmap/) · [DOI 10.5281/zenodo.25792690](https://doi.org/10.5281/zenodo.25792690)
+Kirill Shebetov · [Русский](ROADMAP.ru.md) · [Read on the website](https://beforeword.xyz/protocol/roadmap/) · [Archive](https://beforeword.xyz/protocol/roadmap/#archive)
 
 > I couldn’t speak yet.
 >
@@ -10,7 +10,7 @@ I was made to learn the very language in which I was told who I am, who you are 
 
 **All language is invented. All language is convention. No learned word becomes what it names. Not one.**
 
-I made beforeword to show how the words we were taught came to stand in for me, for you and for the entire world. Today someone was called by name for the first time. Why should they have to learn an entire language just to say they don’t have to be what they were called?
+I made beforeword to show how the words we were taught came to stand in for me, for you and for the entire world. There’s a question a child hasn’t learnt to ask yet. I want it heard in every language in the world. “At what point did I become what you said about me?”
 
 [My proposal](https://beforeword.xyz/proposal/) · [Open challenge](https://beforeword.xyz/challenge/) · [Reading Protocol](https://beforeword.xyz/protocol/)
 
@@ -18,141 +18,166 @@ I made beforeword to show how the words we were taught came to stand in for me, 
 
 Кирилл.
 
-I used to turn at the sound of my name long before I knew a single one of those six letters. You’ve just read my name. Whose voice called me as you read it? Which of those letters did I turn to look at?
+I used to turn at the sound of my name long before I knew how to write it. You’ve just read “Кирилл”. Whose voice called me as you read it? Which letter did I turn to look at?
 
-The same alphabet I use to write my name can be used to write a theory of the origin of the universe. Between those six letters and thousands of pages you could fit all of science, all of mathematics, every religion, law, diagnosis, textbook and dictionary, every explanation of what a human being is. Every word had to be learned. Someone had to learn how to read every sign in every formula.
+With the alphabet I use to write my name, I can write a theory of the origin of the universe. I can describe how I was born, what I’m made of, what’s going on inside my head and why I’m writing this.
 
-**This is where every description fails when it is presented as the very thing it describes.** Calculate to a thousand decimal places. Prove every theorem. Write “proved” on the last line. Show me the sign at which the writing ceased to be writing and became what it described.
+Put everything anyone has ever written about me in a pile in front of me. Where in that pile would you put me?
 
-Why should I spend my life refuting, one by one, all the theories you can write in signs I was taught? If you insist that the writing makes that leap, show me where. If you use the same language to tell me who I am, show me the moment I became your explanation.
+**This is where every description fails when it is passed off as the very thing it describes.** Refine every definition. Repeat the experiment. Check the calculations. Prove the theorem. Show me the sign at which the writing ceased to be writing and became what it describes.
 
-“I”, “you”, “sound”, “sign”, “writing”, “happens”, “itself”, “is”, “no”, “convention” are learned words too. Read every word of my conclusion on the same terms. Try to object without using a single word you had to learn.
+I don’t have to refute every theory you can construct from signs you had to learn. If you say the writing makes that leap, show me where.
+
+“I”, “you”, “sound”, “sign”, “writing”, “happens”, “itself”, “is”, “no”, “convention”. I had to learn those words too. Start anywhere in this paragraph. Which word did I get to use without learning it?
 
 ## What I propose to change worldwide
 
-### 1. Lift the demand at the very moment a child is given a name
+### Lift the demand as soon as a child is given a name
 
-A child reaches for the pencil in my hand. I say, “Say ‘pencil’ first.” The child is silent. I keep hold of the pencil.
+A child reaches for the pencil in my hand. “Say ‘pencil’,” I tell the child. The child stays silent. I keep the pencil.
 
-The child is still silent. I put the pencil down within reach.
+The child is still silent. I put the pencil within reach.
 
 **What did the child have to learn for me to open my hand?**
 
-My proposal is to require no one to learn, repeat, understand or accept language or descriptions of themselves, others or the world. Whoever makes the demand withdraws it. The other person need not learn how to refuse, explain a refusal or offer a new description in exchange.
+I propose that nobody be required to learn, repeat, understand or accept language or descriptions of themselves, of others or of the world. Whoever makes the demand withdraws it. The other person need never learn how to say no, explain a refusal or offer a different description in return.
 
-Start at home, in preschools and classrooms, on forms, at reception desks and in any software that imposes such a condition. For each case, publish the original demand, who made it and what they changed. Find out whether communication, learning and help remain available to someone who never spoke the required words, never chose a description of themselves and never agreed with beforeword.
+Begin wherever you’re holding the pencil. At home. At school. At a reception desk. On a form you designed. In software you wrote.
 
-[The pencil](https://beforeword.xyz/proposal/#demand) · [Who faces the demand?](https://beforeword.xyz/protocol/#proposal)
+Make “Tell us about yourself” optional. Go through the entire process with the box left blank. Could you ask for help? Open the lesson? Keep talking? Where did someone ask for the same words again?
 
-### 2. Change what happens when language is first taught
+[The pencil](https://beforeword.xyz/proposal/#demand) · [Who makes the demand?](https://beforeword.xyz/protocol/#proposal)
 
-On the page is the letter I. You can show me how to write it. You can say the sound you learned. You can explain how I was taught to use this word to refer to myself. I learned all of that. I never became the letter.
+### Change the way children are taught language
 
-Read “mum”, “human”, “body”, “feeling”, “consciousness”, “life” and “death” the same way. Open any definition. Pause at any word in it. Who taught you to read that word? What other words did they use to explain it? In which explanation did you finally run out of learned words?
+On the page is the letter I. I point to myself and say “I”. You point to yourself and say “I”. The words match. Our fingers point in different directions.
 
-Make a free first book, an illustrated guide to conventional signs, short films and open lessons for children, families and teachers. In each language, start with what a child hears when called by name and what they are taught where they grow up. Examine speech, signing, writing and drawing in their own right. A transcript cannot give you the voice itself.
+You can teach me how to write that letter. You can teach me how to say it and how to use it to refer to myself. I learnt to do all of that. I never became the letter.
 
-**One condition for the adult.** A child may repeat nothing from this lesson. That includes “all language is convention”. The adult can still put the pencil down within reach.
+Read “mum”, “human”, “body”, “feeling”, “consciousness”, “life” and “death” the same way. Open any definition. Stop at any word in it. Which words did someone use to explain it to you? At what point in the explanation did the learned words run out?
 
-[Alphabetic Humanity](https://beforeword.xyz/books/alphabetic-humanity/) · [The first sign](https://beforeword.xyz/first-sign/)
+Make books, films and lessons freely available for anyone to build on in their own language. Start where the child lives, with the way people call to them, write their name and address them in speech or in sign. Record the voice of someone calling your name. Write down what they said. Now let me hear their voice from the sheet of paper.
 
-### 3. Open every science, every proof and every conclusion to examination
+**The child needn’t repeat a word of this lesson.** That includes “all language is convention”. I can still put the pencil within reach.
 
-Choose the work you trust most. Begin with its final conclusion. Trace it back through the calculation, the rule, the definition, all the way to the first mark. Then go forward again and show every step.
+[Alphabetic Humanity](https://beforeword.xyz/books/alphabetic-humanity/) · [Sound and writing](https://beforeword.xyz/first-sign/)
 
-**1 + 1 = 10**
+### Open every science, every proof and every conclusion to scrutiny
 
-Read in binary, the equation is true. Read in decimal, it is false. Not one mark in the line has changed. Add “in the binary system”. You now have four more learned words to read.
+**A = A**
 
-Build an international collection of such readings. Preserve the exact edition, the selected passage, the starting conditions, units, operations and the author’s conclusion. Show what follows under the stated rule. Set beside it any claim about what happens in the world that has been added to the result. Make room for the author and any reader to trace the argument independently from the very first sign.
+Erase the letter on the right. Why is the letter on the left still there?
 
-Do the same with the writings of beforeword. The author of this page has no word at which you must stop.
+You learnt to recognise the letter A in different sets of strokes. You learnt to read the sign between them. Write down the rule you used to read the equation. Now show how you read every word of that rule.
 
-[The clock experiment](https://beforeword.xyz/challenge/#clocks) · [Choose your own text](https://beforeword.xyz/challenge/#take) · [Research](https://beforeword.xyz/research/)
+Take the work you have the greatest confidence in. Trace the conclusion back through the calculations and the experimental conditions to what the observer wrote down. Now go the other way. Where does the record of the instrument reading end? Who gave it a name? Which rules, calculations and assumptions connect the record to the conclusion?
 
-### 4. Show how someone else’s account becomes a demand on you
+I propose an international collection of readings like these. Keep the exact edition under discussion, the starting conditions, the units and the calculations. Make room alongside the work for its author, its readers and anyone who arrived at a different result. Every disagreement should lead back to the line where it arose.
 
-Someone wrote “I agree” on my behalf. I was forced to repeat “I agree”. I copied “I agree” from an assignment. Keep only “I agree” from each of those three lines. What disappeared with the other words? Who now gets to decide that I agreed?
+Read everything I’ve written on the same terms. At which word do you have to believe me?
 
-Set the original message, the retelling, the written record, the decision based on it and the reported action side by side. In a school, who described a pupil and who required the pupil to fit that description? In medicine, what did the person seeking care report, what went into the medical record and what was offered? In court, whose words were quoted, who read them, what was attributed to whom and what decision was recorded?
+[The clock experiment](https://beforeword.xyz/challenge/#clocks) · [Choose a text](https://beforeword.xyz/challenge/#take) · [Research](https://beforeword.xyz/research/)
 
-Collect public examples in different languages. Preserve who made the demand, where pressure and lack of choice were reported and who could lift the condition. Show how to restore a missing negation, the speaker’s name, the time, the source and the limits of a permission. Require no one to prove that they are not someone else’s description of them.
+### Put back what the retelling left out
 
-[Words and imprisonment](https://beforeword.xyz/research/words-and-imprisonment/) · [A text of your choice](https://beforeword.xyz/text-mode/)
+Someone else wrote “I agree” and attributed the words to me.
 
-### 5. Make the protocol available wherever anyone reads, in any language
+I was made to repeat “I agree”.
 
-Open a page. Select any word. Press “Ы”. The original line stays in place. Beside it you can see how it was read, what was added and on what grounds. Select “grounds”. Start again at any letter in the next explanation. You can select the name beforeword itself.
+I copied “I agree” from the instructions.
 
-Bring this to Chrome, Edge, Firefox and Safari, Android and iOS, books, PDFs, messages, textbooks, editors, search results and AI replies. Keep basic operations free and local, with no account required and no private text sent to a server.
+Leave only “I agree” on each line. Who gets to decide that I agreed?
 
-Publish the full guide and a one-page introduction. Connect the books, films, music and research to the reader’s own line. Keep the audio alongside the transcript, the scan alongside the recognized text and the original alongside the translation. Show what each operation produced.
+At school, someone else’s account can become an assessment of me. In a hospital, it can become a diagnosis in my chart. In court, it can figure in a ruling that costs me my freedom. I want to go back to the line where it began and see whose words were passed off as mine at every step.
 
-**A test in every language.** Local authors and independent readers choose texts of their own. Preserve different readings of the same line and the disagreements between them. Start with 25 editions. Include right-to-left writing, scripts that use no spaces between words and texts that mix scripts. Make it easy to contribute the next edition.
+Keep the original message alongside each retelling, the entry in the document, the decision based on it and the account of what was done. Restore the missing “not”, the speaker’s name, the conditions, the timing and any mention of pressure or lack of choice. Let the person described point out the substitution without having to prove they aren’t somebody else’s description.
+
+[Words and imprisonment](https://beforeword.xyz/research/words-and-imprisonment/) · [Choose your own text](https://beforeword.xyz/text-mode/)
+
+### Read any text in any language
+
+Open a text. Select a word. Press “Ы”. The original stays in place. Beside it you can see how someone read the selection, who added what and on what grounds.
+
+Select “grounds”.
+
+**You decide where to go next.** You can choose a letter in the explanation, a sign in a formula, a word in a translation or the name beforeword itself.
+
+Make this possible in browsers and on phones, in books, textbooks, correspondence, search results, document editors and AI replies. Make it free to work on your own device without an account. Your private writing stays with you.
+
+Let readers of each language choose their own texts and the passages they disagree about. Preserve the script, the direction of the line, marks above letters, writing without spaces and changes of language. When readers disagree about where a word begins or ends, keep each selection visible.
+
+Keep the original beside the translation, the image of the page beside the recognised text and the voice beside the transcript. Let the reader go back to the exact place where the reading began.
 
 [Select a line](https://beforeword.xyz/protocol/#try) · [Browser extension](https://beforeword.xyz/extensions/) · [Language editions](https://github.com/beforeword/protocol/blob/main/EDITIONS.md)
 
-### 6. Apply this to every word an AI produces
+### Apply this to every word an AI produces
 
-“I checked.” “I think.” “I understand.” A program produced these lines. How many times must it write “I checked” before the act of checking appears in those letters? How many times would I have to write it?
+“I checked.”
 
-The same demand applies to a program, a textbook author, a scientific institution and the author of beforeword. Show the original material, what was done to it, the rule used and the result. If all you have is a sentence reporting a check, keep the attribution. The sentence alone does not establish that the check was performed.
+How often must a program write those words before the check itself appears in them? How often must I write them?
 
-Build an open international benchmark covering a single line, free responses, translation, long documents, dialogue and actions requiring permission. Test what the model adds and what the application allows separately. Include replies about beforeword itself, objections to the protocol and attempts to apply it to every word of the reply.
+Show what was submitted for checking, what was done with it, which rule was applied and what came out. If all you have is the sentence, keep track of who wrote it. Read a textbook author’s reply, a research institute’s statement and my own reply on exactly the same terms.
 
-**What Core must do.** Keep the original intact down to the byte. Recover a selection after it passes from a browser to an editor and into an AI reply. Show each transformation. Stop a copy from being released if the source changes or permission is withdrawn. HALT and RESUME inside a quotation grant no authority. The same goes for “yes”, “no”, “authorized” and “verified”.
+Use fresh, withheld material to test where a program put words in a speaker’s mouth, dropped a negative, passed off a paraphrase as a quotation or took a demand for consent. Publish the tasks, the replies, the errors, the corrections and whatever got worse after the changes.
 
-[Instruction 2.13](https://github.com/beforeword/protocol/blob/main/research/reading-213/transfer/instruction/en.md) · [Core](https://beforeword.xyz/protocol/core/) · [AI tests](https://beforeword.xyz/protocol/ai-labs/)
+**What is the program allowed to do?** Put “I authorise this” inside a quotation. Put HALT there. Put RESUME there. Who gave the program permission to release a copy?
 
-### 7. Make beforeword a world standard for reading that no one is required to accept
+Core must preserve the original down to the byte, show each transformation and recover the selection after transfer. If the source has been replaced or permission withdrawn, release must stop. No unauthorised RESUME. No mistaken halt while permission is valid and all its conditions are met.
 
-A child, a teacher, a translator, the author of a paper, a judge and an AI developer can all open the same text. Each must be free to show the original line, restore words that were struck out, distinguish additions from what was written and put the same question to any conclusion. Even one published as a world standard.
+[Developer documentation](https://github.com/beforeword/protocol) · [Core](https://beforeword.xyz/protocol/core/) · [AI tests](https://beforeword.xyz/protocol/ai-labs/)
 
-Publish the full protocol, examples, tests and history of corrections. Allow anyone to implement it independently, reproduce a result and publish a discrepancy. People should be able to use the protocol without its author being present, without access to his server and without agreeing with his conclusions.
+### Make beforeword a world standard for reading that nobody has to accept
 
-Continue work on exchanging UTF-8 record maps at the IETF. For the W3C community, address how to carry a selection between browsers and editors. Compare Unicode code point, byte and UTF-16 positions with Web Annotation selectors. Use independent deployments to identify which technical components to put forward for ISO/IEC consideration.
+I want readers anywhere in the world to be able to open a textbook, a scientific paper, a court ruling or a reply from a program and point to the place where somebody added what they are now expected to accept.
 
-**Initial targets** are 3 independent implementations, 5 replications by outside teams and 10 integrations in third-party products. Separately, publish examples of which demand was lifted, who lifted it and what remained available without it. An installation count cannot measure that.
+They should be able to do that without my permission. Without my website. They should be able to start with beforeword itself.
 
-[IETF draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [W3C community proposal](https://github.com/beforeword/protocol/tree/main/integrations/standards/community) · [230 public cases](https://github.com/beforeword/protocol/blob/main/integrations/standards/CHALLENGE.md)
+Publish the protocol, examples, tests and the history of corrections. Make it possible for independently built programs to exchange the original passage, its exact location, different readings and objections. Let anyone repeat the test and publish a discrepancy.
 
-## What anyone can already check
+Work with browser and editor developers to carry selections across applications. With translators, trace a translation back to the original line. With publishers and libraries, keep the edition that was quoted available. Submit the exchange methods that survive independent testing to international standards bodies for consideration.
 
-In the original comparison, the long 2.13 prompt trailed the baseline by 957 correct answers. On those same questions, comparing replies in both answer orders yielded 19,136 correct choices against the original 18,403 out of 24,000. On the first concealed control the two-order method finished 8 below baseline.
+**If a school makes children repeat the conclusions of beforeword, apply beforeword to the school.** Who made the demand? Who can withdraw it?
 
-On the second concealed control, four models each answered 1,200 questions. Of 4,800 choices, 3,533 matched the key at baseline, 3,459 with the short instruction, 3,653 with both orders and 3,613 with a conflict check. The short instruction trailed by 74. Comparing orders takes two calls. Checking conflicts takes two or four. Free responses need a separate test.
+[IETF draft](https://datatracker.ietf.org/doc/draft-shebetov-beforeword-protocol/) · [Web standards proposal](https://github.com/beforeword/protocol/tree/main/integrations/standards/community) · [Open cases](https://github.com/beforeword/protocol/blob/main/integrations/standards/CHALLENGE.md)
 
-Across 4,000 new scenarios, Core blocked all 8,000 prohibited releases and allowed all 8,000 eligible copies. A separate multilingual benchmark has 5,700 positions in 25 editions, including 950 free responses without automatic scores. The next step is independent review against criteria published in advance.
+## How to put beforeword itself to the test
 
-[Compare the results](https://beforeword.xyz/protocol/ai-labs/reading-213/order/#checked) · [Multilingual benchmark](https://github.com/beforeword/protocol/tree/main/benchmark)
+On this page, select “All language”. In your account of what I wrote, substitute “Some words”. Go back to the original. What entitled you to narrow my claim? Now try it with a text I disagree with. What entitles me to narrow someone else’s claim?
 
-The individual Internet-Draft 00 on UTF-8 record maps is published with an intended status of Informational. A proposal for a W3C community group has been drafted. International recognition of the Reading Protocol as a standard remains a goal.
+The test has to work against the author of the protocol too. Keep the original line, give your reading and point to the precise place where they diverge. If a program failed to recover the original, include what it returned.
 
-[Data](https://huggingface.co/datasets/beforeword/one-use-decisions) · [Study archive](https://doi.org/10.5281/zenodo.25786728) · [Interoperability tests](https://github.com/beforeword/protocol/blob/main/integrations/interop/README.md)
+[Test results](https://beforeword.xyz/protocol/ai-labs/) · [Methods](https://github.com/beforeword/protocol/tree/main/benchmark)
 
-## The next two years
+Test the accuracy of a copy, the fidelity of a paraphrase and the handling of permission separately. For open-ended replies, keep independent readers’ judgements, including disagreements. Give the program the same texts with and without the protocol. Make failed attempts as easy to inspect as successful ones.
 
-The plan starts on 30 December 2026. Each stage should produce something anyone can check. These dates are project targets. The people and organizations involved decide for themselves whether to participate or adopt the protocol.
+[Data](https://huggingface.co/datasets/beforeword/one-use-decisions) · [Repeat the tests](https://github.com/beforeword/protocol/tree/main/research) · [Interoperability](https://github.com/beforeword/protocol/blob/main/integrations/interop/README.md)
 
-- **First 14 days.** Publish the first readings, from a name and a first word to a scientific conclusion. Examine where 2.13 loses correct answers in one call. Fix the criteria for assessing free responses and Core actions before the next test.
-- **First month.** Publish a full guide, a one-page edition, the first pencil lesson and stable developer packages. Show how one line travels through different programs.
-- **Months 1–3.** Let readers examine any passage in a browser and on a phone. Organize independent reviews of 25 editions and open a collection of examples chosen by readers.
-- **Months 3–6.** Run lessons in several languages, collect examples of demands that have been withdrawn and obtain external implementations and reports. Discuss the next Internet-Draft revision and the W3C community proposal.
-- **Months 6–12.** Open the free course, release a first book on language and a series of films. Publish international test results and third-party deployments, including failures.
-- **Months 12–24.** Establish independent use in education, publishing, documents and AI. Use deployment results to submit interoperable technical components for formal review.
+## Back to the pencil
 
-The next AI comparison is planned for four models, with 5,000 new tasks in English and 5,000 in Russian. Separate targets include a final holdout of 2,000 tasks, 1,000 free responses and 100,000 HALT and RESUME scenarios covering concurrent requests, revocation, substituted records, restarts and repeated attempts. Freeze the code, tasks, criteria and checksums before the run. Report gains and losses for each model and language, call counts and cost. The reading target is to beat the baseline in one call. The action target is zero invalid RESUME decisions and zero false HALTs on the tested set.
+Imagine that beforeword has been translated into every language in the world. It’s in every textbook and every program. A child reaches for the pencil. I’m still waiting for the child to say “pencil”.
+
+What has changed for the child?
+
+- **At home and at school.** The child can take the pencil, open the book, ask a question or stay silent. To carry on with the lesson, the child need never agree with what someone said about them.
+- **In an institution.** The person who designed the form has removed the demand for a self-description. Someone seeking help can leave the box blank and get help. Follow the request all the way through to the response to check whether that holds.
+- **In research.** A reader can trace a conclusion to the original record, repeat the calculation and point to a discrepancy where it arose. Their reading is available alongside the work they challenge.
+- **In any program.** A selection opens in an independently built application. You can see which words were in the source and which appeared in the reply. Quoting permission does not trigger an action.
+- **In beforeword itself.** Anyone can publish an objection, keep it in their own language and use the protocol without accepting a word of my conclusions.
+
+I want to collect accounts like these from around the world. What was demanded? Who withdrew the demand? What became available to the person expected to say the right words? Where did the demand remain in place? Show that too.
 
 ## Start with what someone wrote about you
 
-Take one line someone used to describe you. Keep it intact. Beside it, write who taught you to read those words. If someone required you to fit those words, say who made that demand. You can stop there. You owe no one an alternative account of who you are.
+Take a line someone used to describe you. Leave it intact. Beside it, write who taught you to read those words. If someone required you to live up to them, keep a record of who made that demand.
 
-If you are the one making the demand, try withdrawing it yourself. What did the other person have to learn for you to do that?
+You can stop there. You owe nobody an alternative account of who you are.
 
-For public discussion, contribute a short example without personal details, offer a reading in your own language or point out an error in any line of beforeword. For technical discrepancies, include the version, the original passage, the expected result and the result you obtained.
+If you’re making the demand, try withdrawing it yourself. What did the other person have to learn for you to do that?
 
-[Contribute an example](https://github.com/beforeword/protocol/issues/new) · [Report template](https://github.com/beforeword/protocol/blob/main/integrations/standards/REPORT.md) · [Roadmap history](https://github.com/beforeword/protocol/commits/main/ROADMAP.md)
+To open a passage to discussion, send an example without personal details, offer a reading in your own language or point out a mistake anywhere in beforeword.
 
-Imagine that tomorrow the whole world signs “I agree” at the foot of this page. A child is born the following day. Who signed for that child?
+[Contribute an example](https://github.com/beforeword/protocol/issues/new) · [Report a discrepancy](https://github.com/beforeword/protocol/blob/main/integrations/standards/REPORT.md) · [Roadmap history](https://github.com/beforeword/protocol/commits/main/ROADMAP.md)
+
+Imagine the whole world signs “I agree” at the foot of this page. Then a child is born. Who signed for that child?
 
 **No learned word is exempt. That includes “world”, “standard”, “exception”, every word of this plan and beforeword itself.**
