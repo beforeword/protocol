@@ -8,6 +8,20 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
+## Beforeword 2.13 · Swap A and B. Does the answer change?
+
+**The original gap was 957 correct answers.** On those same questions the baseline originally scored 18,403 out of 24,000. Core scored 19,136 in two orders (+733) and 18,868 with a second check (+465).
+
+On a [second internal holdout](https://beforeword.xyz/protocol/ai-labs/reading-213/order/#checked), the baseline scored **3,533** and the checked reader **3,613 of 4,800** (+80). The checked reader takes two calls when the choices agree, four when they conflict. A separate one-call test of the short instruction scored 3,459.
+
+On the second control the two-order reader scored 3,653, 40 more than the checked reader. The short instruction alone remained 74 below baseline. On the historical rerun its deficit was 470. The gains come from comparing replies.
+
+On 6,000 new questions in English and Russian, four models gave **18,786** correct answers in one order. With both orders, Core selected **19,104 of 24,000** (+318). On 4,000 new permission histories the host allowed **0 of 8,000 prohibited releases** and stopped **0 of 8,000 eligible requests**.
+
+On a further [1,200 concealed questions](https://beforeword.xyz/protocol/ai-labs/reading-213/order/blind.json), the single-order baseline scored **3,662** and Core scored **3,654 of 4,800** (−8). Each standalone two-order decision uses two requests.
+
+[Compare the two orders](https://beforeword.xyz/protocol/ai-labs/reading-213/order/) · [Instruction](https://github.com/beforeword/protocol/blob/main/research/reading-213/transfer/instruction/en.md) · [Code and data](https://github.com/beforeword/protocol/tree/main/research/reading-213/transfer) · [Zenodo](https://doi.org/10.5281/zenodo.25786728)
+
 ## Beforeword 2.13 · Copy “I agree”. Who agreed?
 
 Four models. 240,000 replies in the main comparison. The host blocked all 8,000 prohibited copies. Four eligible requests stopped. A separate retest resolved all four.

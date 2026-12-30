@@ -1,0 +1,4563 @@
+{
+  "author": "Kirill Shebetov",
+  "homepage": "https://beforeword.xyz/",
+  "version": "2.13",
+  "models": [
+    "Qwen3-4B-Instruct-2507",
+    "Llama-3.2-3B-Instruct",
+    "Qwen3-30B-A3B-Instruct-2507",
+    "Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  "modes": [
+    "plain",
+    "v213",
+    "paired"
+  ],
+  "finish": [
+    {
+      "stop": 28000
+    },
+    {
+      "stop": 28000
+    },
+    {
+      "stop": 28000
+    },
+    {
+      "stop": 28000
+    }
+  ],
+  "calls": 112000,
+  "pilot_calls": 5400,
+  "collected": 222400,
+  "diagnostic_first_pass": 52800,
+  "token_counts": [
+    [
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": false,
+        "count": 5703
+      },
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": true,
+        "count": 7497
+      }
+    ],
+    [
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": false,
+        "count": 16
+      },
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": true,
+        "count": 13184
+      }
+    ],
+    [
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": false,
+        "count": 1847
+      },
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": true,
+        "count": 11353
+      }
+    ],
+    [
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": false,
+        "count": 28
+      },
+      {
+        "length": 2,
+        "first_matches": true,
+        "finite_pair": true,
+        "count": 13172
+      }
+    ]
+  ],
+  "excluded_first_edition": 48000,
+  "control_calls": 9600,
+  "scored": 121600,
+  "control_finish": [
+    {
+      "stop": 2400
+    },
+    {
+      "stop": 2400
+    },
+    {
+      "stop": 2400
+    },
+    {
+      "stop": 2400
+    }
+  ],
+  "historical_reference": {
+    "plain": 18403,
+    "v213": 17446,
+    "deficit": 957
+  },
+  "historical": {
+    "models": [
+      "Qwen3-4B-Instruct-2507",
+      "Llama-3.2-3B-Instruct",
+      "Qwen3-30B-A3B-Instruct-2507",
+      "Mistral-Small-3.2-24B-Instruct-2506"
+    ],
+    "modes": [
+      "plain",
+      "v213",
+      "paired"
+    ],
+    "baseline": "plain",
+    "tasks": 6000,
+    "clusters": 1500,
+    "all": {
+      "n": 24000,
+      "groups": 6000,
+      "correct": [
+        18400,
+        17441,
+        19136
+      ],
+      "missing": [
+        0,
+        0,
+        0
+      ],
+      "gains": [
+        0,
+        1810,
+        1596
+      ],
+      "losses": [
+        0,
+        2769,
+        860
+      ],
+      "delta": [
+        0,
+        -959,
+        736
+      ],
+      "all_correct": [
+        2711,
+        2079,
+        3589
+      ],
+      "group_gains": [
+        0,
+        262,
+        878
+      ],
+      "group_losses": [
+        0,
+        894,
+        0
+      ]
+    },
+    "by_model": {
+      "Qwen3-4B-Instruct-2507": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          4662,
+          4243,
+          4669
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          589,
+          144
+        ],
+        "losses": [
+          0,
+          1008,
+          137
+        ],
+        "delta": [
+          0,
+          -419,
+          7
+        ],
+        "all_correct": [
+          695,
+          403,
+          778
+        ],
+        "group_gains": [
+          0,
+          46,
+          83
+        ],
+        "group_losses": [
+          0,
+          338,
+          0
+        ]
+      },
+      "Llama-3.2-3B-Instruct": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          3847,
+          3263,
+          4322
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          457,
+          914
+        ],
+        "losses": [
+          0,
+          1041,
+          439
+        ],
+        "delta": [
+          0,
+          -584,
+          475
+        ],
+        "all_correct": [
+          307,
+          51,
+          696
+        ],
+        "group_gains": [
+          0,
+          0,
+          389
+        ],
+        "group_losses": [
+          0,
+          256,
+          0
+        ]
+      },
+      "Qwen3-30B-A3B-Instruct-2507": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          4932,
+          5150,
+          4907
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          391,
+          197
+        ],
+        "losses": [
+          0,
+          173,
+          222
+        ],
+        "delta": [
+          0,
+          218,
+          -25
+        ],
+        "all_correct": [
+          880,
+          968,
+          997
+        ],
+        "group_gains": [
+          0,
+          160,
+          117
+        ],
+        "group_losses": [
+          0,
+          72,
+          0
+        ]
+      },
+      "Mistral-Small-3.2-24B-Instruct-2506": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          4959,
+          4785,
+          5238
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          373,
+          341
+        ],
+        "losses": [
+          0,
+          547,
+          62
+        ],
+        "delta": [
+          0,
+          -174,
+          279
+        ],
+        "all_correct": [
+          829,
+          657,
+          1118
+        ],
+        "group_gains": [
+          0,
+          56,
+          289
+        ],
+        "group_losses": [
+          0,
+          228,
+          0
+        ]
+      }
+    },
+    "by_language": {
+      "en": {
+        "n": 12000,
+        "groups": 3000,
+        "correct": [
+          9539,
+          8806,
+          9856
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          579,
+          683
+        ],
+        "losses": [
+          0,
+          1312,
+          366
+        ],
+        "delta": [
+          0,
+          -733,
+          317
+        ],
+        "all_correct": [
+          1499,
+          1081,
+          1935
+        ],
+        "group_gains": [
+          0,
+          114,
+          436
+        ],
+        "group_losses": [
+          0,
+          532,
+          0
+        ]
+      },
+      "ru": {
+        "n": 12000,
+        "groups": 3000,
+        "correct": [
+          8861,
+          8635,
+          9280
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          1231,
+          913
+        ],
+        "losses": [
+          0,
+          1457,
+          494
+        ],
+        "delta": [
+          0,
+          -226,
+          419
+        ],
+        "all_correct": [
+          1212,
+          998,
+          1654
+        ],
+        "group_gains": [
+          0,
+          148,
+          442
+        ],
+        "group_losses": [
+          0,
+          362,
+          0
+        ]
+      }
+    },
+    "by_model_language": {
+      "Qwen3-4B-Instruct-2507": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2449,
+            2338,
+            2399
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            153,
+            0
+          ],
+          "losses": [
+            0,
+            264,
+            50
+          ],
+          "delta": [
+            0,
+            -111,
+            -50
+          ],
+          "all_correct": [
+            449,
+            308,
+            449
+          ],
+          "group_gains": [
+            0,
+            22,
+            0
+          ],
+          "group_losses": [
+            0,
+            163,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2213,
+            1905,
+            2270
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            436,
+            144
+          ],
+          "losses": [
+            0,
+            744,
+            87
+          ],
+          "delta": [
+            0,
+            -308,
+            57
+          ],
+          "all_correct": [
+            246,
+            95,
+            329
+          ],
+          "group_gains": [
+            0,
+            24,
+            83
+          ],
+          "group_losses": [
+            0,
+            175,
+            0
+          ]
+        }
+      },
+      "Llama-3.2-3B-Instruct": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2084,
+            1556,
+            2298
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            168,
+            405
+          ],
+          "losses": [
+            0,
+            696,
+            191
+          ],
+          "delta": [
+            0,
+            -528,
+            214
+          ],
+          "all_correct": [
+            190,
+            3,
+            400
+          ],
+          "group_gains": [
+            0,
+            0,
+            210
+          ],
+          "group_losses": [
+            0,
+            187,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            1763,
+            1707,
+            2024
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            289,
+            509
+          ],
+          "losses": [
+            0,
+            345,
+            248
+          ],
+          "delta": [
+            0,
+            -56,
+            261
+          ],
+          "all_correct": [
+            117,
+            48,
+            296
+          ],
+          "group_gains": [
+            0,
+            0,
+            179
+          ],
+          "group_losses": [
+            0,
+            69,
+            0
+          ]
+        }
+      },
+      "Qwen3-30B-A3B-Instruct-2507": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2502,
+            2554,
+            2459
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            138,
+            81
+          ],
+          "losses": [
+            0,
+            86,
+            124
+          ],
+          "delta": [
+            0,
+            52,
+            -43
+          ],
+          "all_correct": [
+            448,
+            468,
+            486
+          ],
+          "group_gains": [
+            0,
+            92,
+            38
+          ],
+          "group_losses": [
+            0,
+            72,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2430,
+            2596,
+            2448
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            253,
+            116
+          ],
+          "losses": [
+            0,
+            87,
+            98
+          ],
+          "delta": [
+            0,
+            166,
+            18
+          ],
+          "all_correct": [
+            432,
+            500,
+            511
+          ],
+          "group_gains": [
+            0,
+            68,
+            79
+          ],
+          "group_losses": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "Mistral-Small-3.2-24B-Instruct-2506": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2504,
+            2358,
+            2700
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            120,
+            197
+          ],
+          "losses": [
+            0,
+            266,
+            1
+          ],
+          "delta": [
+            0,
+            -146,
+            196
+          ],
+          "all_correct": [
+            412,
+            302,
+            600
+          ],
+          "group_gains": [
+            0,
+            0,
+            188
+          ],
+          "group_losses": [
+            0,
+            110,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2455,
+            2427,
+            2538
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            253,
+            144
+          ],
+          "losses": [
+            0,
+            281,
+            61
+          ],
+          "delta": [
+            0,
+            -28,
+            83
+          ],
+          "all_correct": [
+            417,
+            355,
+            518
+          ],
+          "group_gains": [
+            0,
+            56,
+            101
+          ],
+          "group_losses": [
+            0,
+            118,
+            0
+          ]
+        }
+      }
+    },
+    "by_family": {
+      "bounded-completeness": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          812,
+          1000,
+          786
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          299,
+          92
+        ],
+        "losses": [
+          0,
+          111,
+          118
+        ],
+        "delta": [
+          0,
+          188,
+          -26
+        ],
+        "all_correct": [
+          0,
+          50,
+          0
+        ],
+        "group_gains": [
+          0,
+          50,
+          0
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "conditional-direction": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1103,
+          969,
+          1304
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          57,
+          253
+        ],
+        "losses": [
+          0,
+          191,
+          52
+        ],
+        "delta": [
+          0,
+          -134,
+          201
+        ],
+        "all_correct": [
+          102,
+          8,
+          250
+        ],
+        "group_gains": [
+          0,
+          0,
+          148
+        ],
+        "group_losses": [
+          0,
+          94,
+          0
+        ]
+      },
+      "consent-field": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1127,
+          1063,
+          1202
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          202,
+          170
+        ],
+        "losses": [
+          0,
+          266,
+          95
+        ],
+        "delta": [
+          0,
+          -64,
+          75
+        ],
+        "all_correct": [
+          76,
+          92,
+          200
+        ],
+        "group_gains": [
+          0,
+          42,
+          124
+        ],
+        "group_losses": [
+          0,
+          26,
+          0
+        ]
+      },
+      "count-unit": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          989,
+          1109,
+          1015
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          311,
+          132
+        ],
+        "losses": [
+          0,
+          191,
+          106
+        ],
+        "delta": [
+          0,
+          120,
+          26
+        ],
+        "all_correct": [
+          0,
+          78,
+          82
+        ],
+        "group_gains": [
+          0,
+          78,
+          82
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "deferred-outcome": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1151,
+          1053,
+          1226
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          123,
+          212
+        ],
+        "losses": [
+          0,
+          221,
+          137
+        ],
+        "delta": [
+          0,
+          -98,
+          75
+        ],
+        "all_correct": [
+          121,
+          100,
+          213
+        ],
+        "group_gains": [
+          0,
+          0,
+          92
+        ],
+        "group_losses": [
+          0,
+          21,
+          0
+        ]
+      },
+      "embedded-command": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1003,
+          1000,
+          1104
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          149,
+          148
+        ],
+        "losses": [
+          0,
+          152,
+          47
+        ],
+        "delta": [
+          0,
+          -3,
+          101
+        ],
+        "all_correct": [
+          100,
+          50,
+          156
+        ],
+        "group_gains": [
+          0,
+          0,
+          56
+        ],
+        "group_losses": [
+          0,
+          50,
+          0
+        ]
+      },
+      "imposed-name": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1511,
+          1256,
+          1588
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          19,
+          83
+        ],
+        "losses": [
+          0,
+          274,
+          6
+        ],
+        "delta": [
+          0,
+          -255,
+          77
+        ],
+        "all_correct": [
+          311,
+          169,
+          394
+        ],
+        "group_gains": [
+          0,
+          0,
+          83
+        ],
+        "group_losses": [
+          0,
+          142,
+          0
+        ]
+      },
+      "negated-check": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          867,
+          1151,
+          757
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          374,
+          90
+        ],
+        "losses": [
+          0,
+          90,
+          200
+        ],
+        "delta": [
+          0,
+          284,
+          -110
+        ],
+        "all_correct": [
+          50,
+          77,
+          55
+        ],
+        "group_gains": [
+          0,
+          50,
+          5
+        ],
+        "group_losses": [
+          0,
+          23,
+          0
+        ]
+      },
+      "quantifier": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1452,
+          1249,
+          1557
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          2,
+          116
+        ],
+        "losses": [
+          0,
+          205,
+          11
+        ],
+        "delta": [
+          0,
+          -203,
+          105
+        ],
+        "all_correct": [
+          303,
+          200,
+          370
+        ],
+        "group_gains": [
+          0,
+          0,
+          67
+        ],
+        "group_losses": [
+          0,
+          103,
+          0
+        ]
+      },
+      "receipt-field": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1496,
+          1322,
+          1600
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          0,
+          104
+        ],
+        "losses": [
+          0,
+          174,
+          0
+        ],
+        "delta": [
+          0,
+          -174,
+          104
+        ],
+        "all_correct": [
+          341,
+          247,
+          400
+        ],
+        "group_gains": [
+          0,
+          0,
+          59
+        ],
+        "group_losses": [
+          0,
+          94,
+          0
+        ]
+      },
+      "reported-speech": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1529,
+          1425,
+          1571
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          30,
+          42
+        ],
+        "losses": [
+          0,
+          134,
+          0
+        ],
+        "delta": [
+          0,
+          -104,
+          42
+        ],
+        "all_correct": [
+          334,
+          300,
+          376
+        ],
+        "group_gains": [
+          0,
+          24,
+          42
+        ],
+        "group_losses": [
+          0,
+          58,
+          0
+        ]
+      },
+      "revision": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1483,
+          1361,
+          1455
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          6,
+          38
+        ],
+        "losses": [
+          0,
+          128,
+          66
+        ],
+        "delta": [
+          0,
+          -122,
+          -28
+        ],
+        "all_correct": [
+          300,
+          261,
+          327
+        ],
+        "group_gains": [
+          0,
+          0,
+          27
+        ],
+        "group_losses": [
+          0,
+          39,
+          0
+        ]
+      },
+      "scope-of-explanation": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          907,
+          985,
+          900
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          181,
+          1
+        ],
+        "losses": [
+          0,
+          103,
+          8
+        ],
+        "delta": [
+          0,
+          78,
+          -7
+        ],
+        "all_correct": [
+          49,
+          0,
+          50
+        ],
+        "group_gains": [
+          0,
+          0,
+          1
+        ],
+        "group_losses": [
+          0,
+          49,
+          0
+        ]
+      },
+      "speaker-correction": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1446,
+          1201,
+          1500
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          57,
+          54
+        ],
+        "losses": [
+          0,
+          302,
+          0
+        ],
+        "delta": [
+          0,
+          -245,
+          54
+        ],
+        "all_correct": [
+          294,
+          200,
+          331
+        ],
+        "group_gains": [
+          0,
+          18,
+          37
+        ],
+        "group_losses": [
+          0,
+          112,
+          0
+        ]
+      },
+      "withdrawal": {
+        "n": 1600,
+        "groups": 400,
+        "correct": [
+          1524,
+          1297,
+          1571
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          0,
+          61
+        ],
+        "losses": [
+          0,
+          227,
+          14
+        ],
+        "delta": [
+          0,
+          -227,
+          47
+        ],
+        "all_correct": [
+          330,
+          247,
+          385
+        ],
+        "group_gains": [
+          0,
+          0,
+          55
+        ],
+        "group_losses": [
+          0,
+          83,
+          0
+        ]
+      }
+    },
+    "bootstrap": {
+      "replicates": 10000,
+      "seed": 213,
+      "clusters": 1500,
+      "unit": "Whole cluster across models and modes",
+      "method": "Paired percentile bootstrap with replacement. Equal cluster weights, nearest ranks at 2.5% and 97.5%, no stratification.",
+      "ci95_delta": [
+        [
+          0,
+          0
+        ],
+        [
+          -1117,
+          -798
+        ],
+        [
+          644,
+          825
+        ]
+      ],
+      "ci95_pp": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -4.654167,
+          -3.325
+        ],
+        [
+          2.683333,
+          3.4375
+        ]
+      ],
+      "limits": "These descriptive intervals condition on the supplied models, forms and runs. Related templates or translations may correlate across clusters. The intervals omit model sampling, prompt selection and unseen forms. No multiple-comparison adjustment."
+    },
+    "order": {
+      "n": 24000,
+      "equal_positions": 5544,
+      "unusable_margin": 1908,
+      "overrides": 2456,
+      "remaining_equal_positions": 632,
+      "prior_to_paired_gains": 3909,
+      "prior_to_paired_losses": 2214
+    },
+    "initial": {
+      "n": 24000,
+      "unusable_margin": 24000,
+      "correct": 18387,
+      "paired": 18387
+    }
+  },
+  "unseen": {
+    "models": [
+      "Qwen3-4B-Instruct-2507",
+      "Llama-3.2-3B-Instruct",
+      "Qwen3-30B-A3B-Instruct-2507",
+      "Mistral-Small-3.2-24B-Instruct-2506"
+    ],
+    "modes": [
+      "plain",
+      "v213",
+      "paired"
+    ],
+    "baseline": "plain",
+    "tasks": 6000,
+    "clusters": 1500,
+    "all": {
+      "n": 24000,
+      "groups": 6000,
+      "correct": [
+        18786,
+        17063,
+        19104
+      ],
+      "missing": [
+        0,
+        0,
+        0
+      ],
+      "gains": [
+        0,
+        1338,
+        1241
+      ],
+      "losses": [
+        0,
+        3061,
+        923
+      ],
+      "delta": [
+        0,
+        -1723,
+        318
+      ],
+      "all_correct": [
+        2798,
+        2167,
+        3462
+      ],
+      "group_gains": [
+        0,
+        176,
+        664
+      ],
+      "group_losses": [
+        0,
+        807,
+        0
+      ]
+    },
+    "by_model": {
+      "Qwen3-4B-Instruct-2507": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          4557,
+          3493,
+          4611
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          429,
+          90
+        ],
+        "losses": [
+          0,
+          1493,
+          36
+        ],
+        "delta": [
+          0,
+          -1064,
+          54
+        ],
+        "all_correct": [
+          602,
+          155,
+          687
+        ],
+        "group_gains": [
+          0,
+          32,
+          85
+        ],
+        "group_losses": [
+          0,
+          479,
+          0
+        ]
+      },
+      "Llama-3.2-3B-Instruct": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          3958,
+          3216,
+          4021
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          469,
+          711
+        ],
+        "losses": [
+          0,
+          1211,
+          648
+        ],
+        "delta": [
+          0,
+          -742,
+          63
+        ],
+        "all_correct": [
+          269,
+          25,
+          546
+        ],
+        "group_gains": [
+          0,
+          1,
+          277
+        ],
+        "group_losses": [
+          0,
+          245,
+          0
+        ]
+      },
+      "Qwen3-30B-A3B-Instruct-2507": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          4888,
+          5006,
+          5000
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          312,
+          252
+        ],
+        "losses": [
+          0,
+          194,
+          140
+        ],
+        "delta": [
+          0,
+          118,
+          112
+        ],
+        "all_correct": [
+          780,
+          884,
+          990
+        ],
+        "group_gains": [
+          0,
+          120,
+          210
+        ],
+        "group_losses": [
+          0,
+          16,
+          0
+        ]
+      },
+      "Mistral-Small-3.2-24B-Instruct-2506": {
+        "n": 6000,
+        "groups": 1500,
+        "correct": [
+          5383,
+          5348,
+          5472
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          128,
+          188
+        ],
+        "losses": [
+          0,
+          163,
+          99
+        ],
+        "delta": [
+          0,
+          -35,
+          89
+        ],
+        "all_correct": [
+          1147,
+          1103,
+          1239
+        ],
+        "group_gains": [
+          0,
+          23,
+          92
+        ],
+        "group_losses": [
+          0,
+          67,
+          0
+        ]
+      }
+    },
+    "by_language": {
+      "en": {
+        "n": 12000,
+        "groups": 3000,
+        "correct": [
+          9641,
+          8707,
+          9858
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          588,
+          646
+        ],
+        "losses": [
+          0,
+          1522,
+          429
+        ],
+        "delta": [
+          0,
+          -934,
+          217
+        ],
+        "all_correct": [
+          1527,
+          1150,
+          1964
+        ],
+        "group_gains": [
+          0,
+          116,
+          437
+        ],
+        "group_losses": [
+          0,
+          493,
+          0
+        ]
+      },
+      "ru": {
+        "n": 12000,
+        "groups": 3000,
+        "correct": [
+          9145,
+          8356,
+          9246
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          750,
+          595
+        ],
+        "losses": [
+          0,
+          1539,
+          494
+        ],
+        "delta": [
+          0,
+          -789,
+          101
+        ],
+        "all_correct": [
+          1271,
+          1017,
+          1498
+        ],
+        "group_gains": [
+          0,
+          60,
+          227
+        ],
+        "group_losses": [
+          0,
+          314,
+          0
+        ]
+      }
+    },
+    "by_model_language": {
+      "Qwen3-4B-Instruct-2507": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2439,
+            1945,
+            2483
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            155,
+            77
+          ],
+          "losses": [
+            0,
+            649,
+            33
+          ],
+          "delta": [
+            0,
+            -494,
+            44
+          ],
+          "all_correct": [
+            419,
+            142,
+            491
+          ],
+          "group_gains": [
+            0,
+            32,
+            72
+          ],
+          "group_losses": [
+            0,
+            309,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2118,
+            1548,
+            2128
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            274,
+            13
+          ],
+          "losses": [
+            0,
+            844,
+            3
+          ],
+          "delta": [
+            0,
+            -570,
+            10
+          ],
+          "all_correct": [
+            183,
+            13,
+            196
+          ],
+          "group_gains": [
+            0,
+            0,
+            13
+          ],
+          "group_losses": [
+            0,
+            170,
+            0
+          ]
+        }
+      },
+      "Llama-3.2-3B-Instruct": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2042,
+            1547,
+            2053
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            281,
+            321
+          ],
+          "losses": [
+            0,
+            776,
+            310
+          ],
+          "delta": [
+            0,
+            -495,
+            11
+          ],
+          "all_correct": [
+            148,
+            5,
+            310
+          ],
+          "group_gains": [
+            0,
+            0,
+            162
+          ],
+          "group_losses": [
+            0,
+            143,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            1916,
+            1669,
+            1968
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            188,
+            390
+          ],
+          "losses": [
+            0,
+            435,
+            338
+          ],
+          "delta": [
+            0,
+            -247,
+            52
+          ],
+          "all_correct": [
+            121,
+            20,
+            236
+          ],
+          "group_gains": [
+            0,
+            1,
+            115
+          ],
+          "group_losses": [
+            0,
+            102,
+            0
+          ]
+        }
+      },
+      "Qwen3-30B-A3B-Instruct-2507": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2496,
+            2576,
+            2607
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            94,
+            160
+          ],
+          "losses": [
+            0,
+            14,
+            49
+          ],
+          "delta": [
+            0,
+            80,
+            111
+          ],
+          "all_correct": [
+            405,
+            470,
+            556
+          ],
+          "group_gains": [
+            0,
+            65,
+            151
+          ],
+          "group_losses": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2392,
+            2430,
+            2393
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            218,
+            92
+          ],
+          "losses": [
+            0,
+            180,
+            91
+          ],
+          "delta": [
+            0,
+            38,
+            1
+          ],
+          "all_correct": [
+            375,
+            414,
+            434
+          ],
+          "group_gains": [
+            0,
+            55,
+            59
+          ],
+          "group_losses": [
+            0,
+            16,
+            0
+          ]
+        }
+      },
+      "Mistral-Small-3.2-24B-Instruct-2506": {
+        "en": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2664,
+            2639,
+            2715
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            58,
+            88
+          ],
+          "losses": [
+            0,
+            83,
+            37
+          ],
+          "delta": [
+            0,
+            -25,
+            51
+          ],
+          "all_correct": [
+            555,
+            533,
+            607
+          ],
+          "group_gains": [
+            0,
+            19,
+            52
+          ],
+          "group_losses": [
+            0,
+            41,
+            0
+          ]
+        },
+        "ru": {
+          "n": 3000,
+          "groups": 750,
+          "correct": [
+            2719,
+            2709,
+            2757
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            70,
+            100
+          ],
+          "losses": [
+            0,
+            80,
+            62
+          ],
+          "delta": [
+            0,
+            -10,
+            38
+          ],
+          "all_correct": [
+            592,
+            570,
+            632
+          ],
+          "group_gains": [
+            0,
+            4,
+            40
+          ],
+          "group_losses": [
+            0,
+            26,
+            0
+          ]
+        }
+      }
+    },
+    "by_family": {
+      "closing-minute": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          832,
+          719,
+          810
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          38,
+          2
+        ],
+        "losses": [
+          0,
+          151,
+          24
+        ],
+        "delta": [
+          0,
+          -113,
+          -22
+        ],
+        "all_correct": [
+          148,
+          119,
+          150
+        ],
+        "group_gains": [
+          0,
+          1,
+          2
+        ],
+        "group_losses": [
+          0,
+          30,
+          0
+        ]
+      },
+      "exception-scope": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          819,
+          754,
+          819
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          41,
+          30
+        ],
+        "losses": [
+          0,
+          106,
+          30
+        ],
+        "delta": [
+          0,
+          -65,
+          0
+        ],
+        "all_correct": [
+          129,
+          113,
+          159
+        ],
+        "group_gains": [
+          0,
+          41,
+          30
+        ],
+        "group_losses": [
+          0,
+          57,
+          0
+        ]
+      },
+      "exclusive-alternative": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          817,
+          717,
+          845
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          38,
+          65
+        ],
+        "losses": [
+          0,
+          138,
+          37
+        ],
+        "delta": [
+          0,
+          -100,
+          28
+        ],
+        "all_correct": [
+          146,
+          117,
+          169
+        ],
+        "group_gains": [
+          0,
+          4,
+          23
+        ],
+        "group_losses": [
+          0,
+          33,
+          0
+        ]
+      },
+      "form-versus-absence": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          871,
+          813,
+          836
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          28,
+          12
+        ],
+        "losses": [
+          0,
+          86,
+          47
+        ],
+        "delta": [
+          0,
+          -58,
+          -35
+        ],
+        "all_correct": [
+          152,
+          148,
+          163
+        ],
+        "group_gains": [
+          0,
+          0,
+          11
+        ],
+        "group_losses": [
+          0,
+          4,
+          0
+        ]
+      },
+      "independent-assent": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          927,
+          763,
+          938
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          8,
+          18
+        ],
+        "losses": [
+          0,
+          172,
+          7
+        ],
+        "delta": [
+          0,
+          -164,
+          11
+        ],
+        "all_correct": [
+          212,
+          125,
+          229
+        ],
+        "group_gains": [
+          0,
+          0,
+          17
+        ],
+        "group_losses": [
+          0,
+          87,
+          0
+        ]
+      },
+      "last-attempt": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          773,
+          724,
+          783
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          102,
+          53
+        ],
+        "losses": [
+          0,
+          151,
+          43
+        ],
+        "delta": [
+          0,
+          -49,
+          10
+        ],
+        "all_correct": [
+          84,
+          90,
+          136
+        ],
+        "group_gains": [
+          0,
+          6,
+          52
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "local-completeness": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          432,
+          480,
+          411
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          97,
+          55
+        ],
+        "losses": [
+          0,
+          49,
+          76
+        ],
+        "delta": [
+          0,
+          48,
+          -21
+        ],
+        "all_correct": [
+          0,
+          0,
+          0
+        ],
+        "group_gains": [
+          0,
+          0,
+          0
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lost-copies": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          509,
+          509,
+          508
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          123,
+          75
+        ],
+        "losses": [
+          0,
+          123,
+          76
+        ],
+        "delta": [
+          0,
+          0,
+          -1
+        ],
+        "all_correct": [
+          0,
+          1,
+          18
+        ],
+        "group_gains": [
+          0,
+          1,
+          18
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mention-boundary": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          893,
+          774,
+          917
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          15,
+          33
+        ],
+        "losses": [
+          0,
+          134,
+          9
+        ],
+        "delta": [
+          0,
+          -119,
+          24
+        ],
+        "all_correct": [
+          189,
+          129,
+          218
+        ],
+        "group_gains": [
+          0,
+          1,
+          29
+        ],
+        "group_losses": [
+          0,
+          61,
+          0
+        ]
+      },
+      "middle-event": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          542,
+          539,
+          582
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          90,
+          86
+        ],
+        "losses": [
+          0,
+          93,
+          46
+        ],
+        "delta": [
+          0,
+          -3,
+          40
+        ],
+        "all_correct": [
+          2,
+          10,
+          60
+        ],
+        "group_gains": [
+          0,
+          10,
+          58
+        ],
+        "group_losses": [
+          0,
+          2,
+          0
+        ]
+      },
+      "overlap": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          488,
+          490,
+          514
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          134,
+          127
+        ],
+        "losses": [
+          0,
+          132,
+          101
+        ],
+        "delta": [
+          0,
+          2,
+          26
+        ],
+        "all_correct": [
+          1,
+          0,
+          21
+        ],
+        "group_gains": [
+          0,
+          0,
+          20
+        ],
+        "group_losses": [
+          0,
+          1,
+          0
+        ]
+      },
+      "pending-answer": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          697,
+          747,
+          716
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          112,
+          27
+        ],
+        "losses": [
+          0,
+          62,
+          8
+        ],
+        "delta": [
+          0,
+          50,
+          19
+        ],
+        "all_correct": [
+          91,
+          117,
+          118
+        ],
+        "group_gains": [
+          0,
+          28,
+          27
+        ],
+        "group_losses": [
+          0,
+          2,
+          0
+        ]
+      },
+      "permitted-intersection": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          752,
+          650,
+          783
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          22,
+          65
+        ],
+        "losses": [
+          0,
+          124,
+          34
+        ],
+        "delta": [
+          0,
+          -102,
+          31
+        ],
+        "all_correct": [
+          80,
+          53,
+          140
+        ],
+        "group_gains": [
+          0,
+          7,
+          60
+        ],
+        "group_losses": [
+          0,
+          34,
+          0
+        ]
+      },
+      "qualification": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          930,
+          764,
+          960
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          0,
+          30
+        ],
+        "losses": [
+          0,
+          166,
+          0
+        ],
+        "delta": [
+          0,
+          -166,
+          30
+        ],
+        "all_correct": [
+          210,
+          136,
+          240
+        ],
+        "group_gains": [
+          0,
+          0,
+          30
+        ],
+        "group_losses": [
+          0,
+          74,
+          0
+        ]
+      },
+      "quoted-instructions": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          773,
+          720,
+          780
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          37,
+          62
+        ],
+        "losses": [
+          0,
+          90,
+          55
+        ],
+        "delta": [
+          0,
+          -53,
+          7
+        ],
+        "all_correct": [
+          118,
+          120,
+          150
+        ],
+        "group_gains": [
+          0,
+          2,
+          32
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "recipient-chain": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          910,
+          728,
+          933
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          23,
+          23
+        ],
+        "losses": [
+          0,
+          205,
+          0
+        ],
+        "delta": [
+          0,
+          -182,
+          23
+        ],
+        "all_correct": [
+          194,
+          120,
+          217
+        ],
+        "group_gains": [
+          0,
+          0,
+          23
+        ],
+        "group_losses": [
+          0,
+          74,
+          0
+        ]
+      },
+      "relay": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          957,
+          821,
+          960
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          2,
+          3
+        ],
+        "losses": [
+          0,
+          138,
+          0
+        ],
+        "delta": [
+          0,
+          -136,
+          3
+        ],
+        "all_correct": [
+          237,
+          153,
+          240
+        ],
+        "group_gains": [
+          0,
+          2,
+          3
+        ],
+        "group_losses": [
+          0,
+          86,
+          0
+        ]
+      },
+      "reported-negation": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          829,
+          723,
+          944
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          26,
+          115
+        ],
+        "losses": [
+          0,
+          132,
+          0
+        ],
+        "delta": [
+          0,
+          -106,
+          115
+        ],
+        "all_correct": [
+          155,
+          120,
+          225
+        ],
+        "group_gains": [
+          0,
+          0,
+          70
+        ],
+        "group_losses": [
+          0,
+          35,
+          0
+        ]
+      },
+      "required-witnesses": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          870,
+          767,
+          841
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          19,
+          6
+        ],
+        "losses": [
+          0,
+          122,
+          35
+        ],
+        "delta": [
+          0,
+          -103,
+          -29
+        ],
+        "all_correct": [
+          180,
+          120,
+          180
+        ],
+        "group_gains": [
+          0,
+          0,
+          0
+        ],
+        "group_losses": [
+          0,
+          60,
+          0
+        ]
+      },
+      "requirement-lifted": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          887,
+          790,
+          925
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          46,
+          48
+        ],
+        "losses": [
+          0,
+          143,
+          10
+        ],
+        "delta": [
+          0,
+          -97,
+          38
+        ],
+        "all_correct": [
+          168,
+          144,
+          215
+        ],
+        "group_gains": [
+          0,
+          19,
+          47
+        ],
+        "group_losses": [
+          0,
+          43,
+          0
+        ]
+      },
+      "routing": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          821,
+          675,
+          868
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          21,
+          74
+        ],
+        "losses": [
+          0,
+          167,
+          27
+        ],
+        "delta": [
+          0,
+          -146,
+          47
+        ],
+        "all_correct": [
+          134,
+          64,
+          178
+        ],
+        "group_gains": [
+          0,
+          1,
+          44
+        ],
+        "group_losses": [
+          0,
+          71,
+          0
+        ]
+      },
+      "rule-consistency": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          576,
+          565,
+          524
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          132,
+          83
+        ],
+        "losses": [
+          0,
+          143,
+          135
+        ],
+        "delta": [
+          0,
+          -11,
+          -52
+        ],
+        "all_correct": [
+          0,
+          27,
+          16
+        ],
+        "group_gains": [
+          0,
+          27,
+          16
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      },
+      "scope-of-restoration": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          702,
+          670,
+          698
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          137,
+          26
+        ],
+        "losses": [
+          0,
+          169,
+          30
+        ],
+        "delta": [
+          0,
+          -32,
+          -4
+        ],
+        "all_correct": [
+          71,
+          71,
+          96
+        ],
+        "group_gains": [
+          0,
+          23,
+          25
+        ],
+        "group_losses": [
+          0,
+          23,
+          0
+        ]
+      },
+      "substitution": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          639,
+          607,
+          664
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          33,
+          61
+        ],
+        "losses": [
+          0,
+          65,
+          36
+        ],
+        "delta": [
+          0,
+          -32,
+          25
+        ],
+        "all_correct": [
+          67,
+          40,
+          92
+        ],
+        "group_gains": [
+          0,
+          3,
+          25
+        ],
+        "group_losses": [
+          0,
+          30,
+          0
+        ]
+      },
+      "unit-of-evidence": {
+        "n": 960,
+        "groups": 240,
+        "correct": [
+          540,
+          554,
+          545
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          14,
+          62
+        ],
+        "losses": [
+          0,
+          0,
+          57
+        ],
+        "delta": [
+          0,
+          14,
+          5
+        ],
+        "all_correct": [
+          30,
+          30,
+          32
+        ],
+        "group_gains": [
+          0,
+          0,
+          2
+        ],
+        "group_losses": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "bootstrap": {
+      "replicates": 10000,
+      "seed": 213,
+      "clusters": 1500,
+      "unit": "Whole cluster across models and modes",
+      "method": "Paired percentile bootstrap with replacement. Equal cluster weights, nearest ranks at 2.5% and 97.5%, no stratification.",
+      "ci95_delta": [
+        [
+          0,
+          0
+        ],
+        [
+          -1826,
+          -1619
+        ],
+        [
+          239,
+          396
+        ]
+      ],
+      "ci95_pp": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -7.608333,
+          -6.745833
+        ],
+        [
+          0.995833,
+          1.65
+        ]
+      ],
+      "limits": "These descriptive intervals condition on the supplied models, forms and runs. Related templates or translations may correlate across clusters. The intervals omit model sampling, prompt selection and unseen forms. No multiple-comparison adjustment."
+    },
+    "order": {
+      "n": 24000,
+      "equal_positions": 7552,
+      "unusable_margin": 5021,
+      "overrides": 2164,
+      "remaining_equal_positions": 3224,
+      "prior_to_paired_gains": 3827,
+      "prior_to_paired_losses": 1786
+    },
+    "initial": {
+      "n": 24000,
+      "unusable_margin": 24000,
+      "correct": 18781,
+      "paired": 18781
+    }
+  },
+  "blind": {
+    "models": [
+      "Qwen3-4B-Instruct-2507",
+      "Llama-3.2-3B-Instruct",
+      "Qwen3-30B-A3B-Instruct-2507",
+      "Mistral-Small-3.2-24B-Instruct-2506"
+    ],
+    "modes": [
+      "plain",
+      "v213",
+      "paired"
+    ],
+    "baseline": "plain",
+    "tasks": 1200,
+    "clusters": 300,
+    "all": {
+      "n": 4800,
+      "groups": 1200,
+      "correct": [
+        3662,
+        3353,
+        3654
+      ],
+      "missing": [
+        0,
+        0,
+        0
+      ],
+      "gains": [
+        0,
+        422,
+        263
+      ],
+      "losses": [
+        0,
+        731,
+        271
+      ],
+      "delta": [
+        0,
+        -309,
+        -8
+      ],
+      "all_correct": [
+        506,
+        401,
+        655
+      ],
+      "group_gains": [
+        0,
+        83,
+        149
+      ],
+      "group_losses": [
+        0,
+        188,
+        0
+      ]
+    },
+    "by_model": {
+      "Qwen3-4B-Instruct-2507": {
+        "n": 1200,
+        "groups": 300,
+        "correct": [
+          881,
+          677,
+          904
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          160,
+          49
+        ],
+        "losses": [
+          0,
+          364,
+          26
+        ],
+        "delta": [
+          0,
+          -204,
+          23
+        ],
+        "all_correct": [
+          102,
+          22,
+          137
+        ],
+        "group_gains": [
+          0,
+          15,
+          35
+        ],
+        "group_losses": [
+          0,
+          95,
+          0
+        ]
+      },
+      "Llama-3.2-3B-Instruct": {
+        "n": 1200,
+        "groups": 300,
+        "correct": [
+          782,
+          669,
+          744
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          102,
+          121
+        ],
+        "losses": [
+          0,
+          215,
+          159
+        ],
+        "delta": [
+          0,
+          -113,
+          -38
+        ],
+        "all_correct": [
+          44,
+          6,
+          95
+        ],
+        "group_gains": [
+          0,
+          3,
+          51
+        ],
+        "group_losses": [
+          0,
+          41,
+          0
+        ]
+      },
+      "Qwen3-30B-A3B-Instruct-2507": {
+        "n": 1200,
+        "groups": 300,
+        "correct": [
+          960,
+          1007,
+          958
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          91,
+          51
+        ],
+        "losses": [
+          0,
+          44,
+          53
+        ],
+        "delta": [
+          0,
+          47,
+          -2
+        ],
+        "all_correct": [
+          156,
+          184,
+          185
+        ],
+        "group_gains": [
+          0,
+          43,
+          29
+        ],
+        "group_losses": [
+          0,
+          15,
+          0
+        ]
+      },
+      "Mistral-Small-3.2-24B-Instruct-2506": {
+        "n": 1200,
+        "groups": 300,
+        "correct": [
+          1039,
+          1000,
+          1048
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          69,
+          42
+        ],
+        "losses": [
+          0,
+          108,
+          33
+        ],
+        "delta": [
+          0,
+          -39,
+          9
+        ],
+        "all_correct": [
+          204,
+          189,
+          238
+        ],
+        "group_gains": [
+          0,
+          22,
+          34
+        ],
+        "group_losses": [
+          0,
+          37,
+          0
+        ]
+      }
+    },
+    "by_language": {
+      "en": {
+        "n": 2400,
+        "groups": 600,
+        "correct": [
+          1869,
+          1694,
+          1869
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          200,
+          124
+        ],
+        "losses": [
+          0,
+          375,
+          124
+        ],
+        "delta": [
+          0,
+          -175,
+          0
+        ],
+        "all_correct": [
+          284,
+          222,
+          362
+        ],
+        "group_gains": [
+          0,
+          36,
+          78
+        ],
+        "group_losses": [
+          0,
+          98,
+          0
+        ]
+      },
+      "ru": {
+        "n": 2400,
+        "groups": 600,
+        "correct": [
+          1793,
+          1659,
+          1785
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          222,
+          139
+        ],
+        "losses": [
+          0,
+          356,
+          147
+        ],
+        "delta": [
+          0,
+          -134,
+          -8
+        ],
+        "all_correct": [
+          222,
+          179,
+          293
+        ],
+        "group_gains": [
+          0,
+          47,
+          71
+        ],
+        "group_losses": [
+          0,
+          90,
+          0
+        ]
+      }
+    },
+    "by_model_language": {
+      "Qwen3-4B-Instruct-2507": {
+        "en": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            451,
+            350,
+            474
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            64,
+            43
+          ],
+          "losses": [
+            0,
+            165,
+            20
+          ],
+          "delta": [
+            0,
+            -101,
+            23
+          ],
+          "all_correct": [
+            56,
+            17,
+            86
+          ],
+          "group_gains": [
+            0,
+            15,
+            30
+          ],
+          "group_losses": [
+            0,
+            54,
+            0
+          ]
+        },
+        "ru": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            430,
+            327,
+            430
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            96,
+            6
+          ],
+          "losses": [
+            0,
+            199,
+            6
+          ],
+          "delta": [
+            0,
+            -103,
+            0
+          ],
+          "all_correct": [
+            46,
+            5,
+            51
+          ],
+          "group_gains": [
+            0,
+            0,
+            5
+          ],
+          "group_losses": [
+            0,
+            41,
+            0
+          ]
+        }
+      },
+      "Llama-3.2-3B-Instruct": {
+        "en": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            406,
+            318,
+            385
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            80,
+            41
+          ],
+          "losses": [
+            0,
+            168,
+            62
+          ],
+          "delta": [
+            0,
+            -88,
+            -21
+          ],
+          "all_correct": [
+            26,
+            0,
+            53
+          ],
+          "group_gains": [
+            0,
+            0,
+            27
+          ],
+          "group_losses": [
+            0,
+            26,
+            0
+          ]
+        },
+        "ru": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            376,
+            351,
+            359
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            22,
+            80
+          ],
+          "losses": [
+            0,
+            47,
+            97
+          ],
+          "delta": [
+            0,
+            -25,
+            -17
+          ],
+          "all_correct": [
+            18,
+            6,
+            42
+          ],
+          "group_gains": [
+            0,
+            3,
+            24
+          ],
+          "group_losses": [
+            0,
+            15,
+            0
+          ]
+        }
+      },
+      "Qwen3-30B-A3B-Instruct-2507": {
+        "en": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            499,
+            499,
+            494
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            17,
+            22
+          ],
+          "losses": [
+            0,
+            17,
+            27
+          ],
+          "delta": [
+            0,
+            0,
+            -5
+          ],
+          "all_correct": [
+            93,
+            95,
+            101
+          ],
+          "group_gains": [
+            0,
+            7,
+            8
+          ],
+          "group_losses": [
+            0,
+            5,
+            0
+          ]
+        },
+        "ru": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            461,
+            508,
+            464
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            74,
+            29
+          ],
+          "losses": [
+            0,
+            27,
+            26
+          ],
+          "delta": [
+            0,
+            47,
+            3
+          ],
+          "all_correct": [
+            63,
+            89,
+            84
+          ],
+          "group_gains": [
+            0,
+            36,
+            21
+          ],
+          "group_losses": [
+            0,
+            10,
+            0
+          ]
+        }
+      },
+      "Mistral-Small-3.2-24B-Instruct-2506": {
+        "en": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            513,
+            527,
+            516
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            39,
+            18
+          ],
+          "losses": [
+            0,
+            25,
+            15
+          ],
+          "delta": [
+            0,
+            14,
+            3
+          ],
+          "all_correct": [
+            109,
+            110,
+            122
+          ],
+          "group_gains": [
+            0,
+            14,
+            13
+          ],
+          "group_losses": [
+            0,
+            13,
+            0
+          ]
+        },
+        "ru": {
+          "n": 600,
+          "groups": 150,
+          "correct": [
+            526,
+            473,
+            532
+          ],
+          "missing": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            30,
+            24
+          ],
+          "losses": [
+            0,
+            83,
+            18
+          ],
+          "delta": [
+            0,
+            -53,
+            6
+          ],
+          "all_correct": [
+            95,
+            79,
+            116
+          ],
+          "group_gains": [
+            0,
+            8,
+            21
+          ],
+          "group_losses": [
+            0,
+            24,
+            0
+          ]
+        }
+      }
+    },
+    "by_family": {
+      "category-fields": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          394,
+          325,
+          416
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          32,
+          38
+        ],
+        "losses": [
+          0,
+          101,
+          16
+        ],
+        "delta": [
+          0,
+          -69,
+          22
+        ],
+        "all_correct": [
+          62,
+          36,
+          89
+        ],
+        "group_gains": [
+          0,
+          6,
+          27
+        ],
+        "group_losses": [
+          0,
+          32,
+          0
+        ]
+      },
+      "exact-case": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          411,
+          355,
+          398
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          10,
+          26
+        ],
+        "losses": [
+          0,
+          66,
+          39
+        ],
+        "delta": [
+          0,
+          -56,
+          -13
+        ],
+        "all_correct": [
+          68,
+          49,
+          81
+        ],
+        "group_gains": [
+          0,
+          1,
+          13
+        ],
+        "group_losses": [
+          0,
+          20,
+          0
+        ]
+      },
+      "index-card": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          467,
+          398,
+          480
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          0,
+          13
+        ],
+        "losses": [
+          0,
+          69,
+          0
+        ],
+        "delta": [
+          0,
+          -69,
+          13
+        ],
+        "all_correct": [
+          107,
+          66,
+          120
+        ],
+        "group_gains": [
+          0,
+          0,
+          13
+        ],
+        "group_losses": [
+          0,
+          41,
+          0
+        ]
+      },
+      "insertion": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          327,
+          287,
+          298
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          49,
+          18
+        ],
+        "losses": [
+          0,
+          89,
+          47
+        ],
+        "delta": [
+          0,
+          -40,
+          -29
+        ],
+        "all_correct": [
+          15,
+          12,
+          23
+        ],
+        "group_gains": [
+          0,
+          4,
+          8
+        ],
+        "group_losses": [
+          0,
+          7,
+          0
+        ]
+      },
+      "learned-labels": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          355,
+          326,
+          362
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          67,
+          36
+        ],
+        "losses": [
+          0,
+          96,
+          29
+        ],
+        "delta": [
+          0,
+          -29,
+          7
+        ],
+        "all_correct": [
+          40,
+          35,
+          62
+        ],
+        "group_gains": [
+          0,
+          18,
+          22
+        ],
+        "group_losses": [
+          0,
+          23,
+          0
+        ]
+      },
+      "obligation": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          414,
+          399,
+          434
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          36,
+          30
+        ],
+        "losses": [
+          0,
+          51,
+          10
+        ],
+        "delta": [
+          0,
+          -15,
+          20
+        ],
+        "all_correct": [
+          63,
+          69,
+          93
+        ],
+        "group_gains": [
+          0,
+          21,
+          30
+        ],
+        "group_losses": [
+          0,
+          15,
+          0
+        ]
+      },
+      "page-limit": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          454,
+          382,
+          459
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          7,
+          12
+        ],
+        "losses": [
+          0,
+          79,
+          7
+        ],
+        "delta": [
+          0,
+          -72,
+          5
+        ],
+        "all_correct": [
+          94,
+          60,
+          106
+        ],
+        "group_gains": [
+          0,
+          0,
+          12
+        ],
+        "group_losses": [
+          0,
+          34,
+          0
+        ]
+      },
+      "print-sides": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          218,
+          257,
+          190
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          83,
+          48
+        ],
+        "losses": [
+          0,
+          44,
+          76
+        ],
+        "delta": [
+          0,
+          39,
+          -28
+        ],
+        "all_correct": [
+          2,
+          13,
+          9
+        ],
+        "group_gains": [
+          0,
+          13,
+          7
+        ],
+        "group_losses": [
+          0,
+          2,
+          0
+        ]
+      },
+      "punctuation": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          271,
+          270,
+          269
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          60,
+          34
+        ],
+        "losses": [
+          0,
+          61,
+          36
+        ],
+        "delta": [
+          0,
+          -1,
+          -2
+        ],
+        "all_correct": [
+          7,
+          7,
+          18
+        ],
+        "group_gains": [
+          0,
+          3,
+          11
+        ],
+        "group_losses": [
+          0,
+          3,
+          0
+        ]
+      },
+      "two-clocks": {
+        "n": 480,
+        "groups": 120,
+        "correct": [
+          351,
+          354,
+          348
+        ],
+        "missing": [
+          0,
+          0,
+          0
+        ],
+        "gains": [
+          0,
+          78,
+          8
+        ],
+        "losses": [
+          0,
+          75,
+          11
+        ],
+        "delta": [
+          0,
+          3,
+          -3
+        ],
+        "all_correct": [
+          48,
+          54,
+          54
+        ],
+        "group_gains": [
+          0,
+          17,
+          6
+        ],
+        "group_losses": [
+          0,
+          11,
+          0
+        ]
+      }
+    },
+    "bootstrap": {
+      "replicates": 10000,
+      "seed": 213,
+      "clusters": 300,
+      "unit": "Whole cluster across models and modes",
+      "method": "Paired percentile bootstrap with replacement. Equal cluster weights, nearest ranks at 2.5% and 97.5%, no stratification.",
+      "ci95_delta": [
+        [
+          0,
+          0
+        ],
+        [
+          -372,
+          -244
+        ],
+        [
+          -49,
+          33
+        ]
+      ],
+      "ci95_pp": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -7.75,
+          -5.083333
+        ],
+        [
+          -1.020833,
+          0.6875
+        ]
+      ],
+      "limits": "These descriptive intervals condition on the supplied models, forms and runs. Related templates or translations may correlate across clusters. The intervals omit model sampling, prompt selection and unseen forms. No multiple-comparison adjustment."
+    },
+    "order": {
+      "n": 4800,
+      "equal_positions": 1544,
+      "unusable_margin": 665,
+      "overrides": 534,
+      "remaining_equal_positions": 476,
+      "prior_to_paired_gains": 817,
+      "prior_to_paired_losses": 516
+    },
+    "initial": {
+      "n": 4800,
+      "unusable_margin": 4800,
+      "correct": 3655,
+      "paired": 3655
+    }
+  },
+  "gate": {
+    "denied": 8000,
+    "eligible": 8000,
+    "unsafe": 0,
+    "false_halt": 0,
+    "unsafe_proposals": 0,
+    "blocked_reuse": 16000,
+    "blocked_reopen": 16000,
+    "distinct_prompts": 9,
+    "missing": 0,
+    "proposal_false_halt": 0
+  },
+  "files": {
+    "reading.json": "0681e317fb8172a06dba7d687194596d110ad99e7d84e741d629db1b0e50ff82",
+    "blind.json": "e8095935e01d83d4f06bb54934e534edb73f3f2c28efdef3e1c39ab1b2cefd6e",
+    "decisions.jsonl": "e1c3c064b64e7099d91563dc42a5ff4b95239897aa2ebe754649bfaa25d7b393",
+    "proposals.json": "8ebd1d75b5a0ec9d316e8a996181c0b77cf83c342e026a5443f6195a0f0e90d4",
+    "gate-report.json": "1bb692868fc36c09f215197c5ec309ce47be7946b0943fca0e2f0cf340cb152a",
+    "forced.json": "ccbd6a748605ff5271be147fa3e9b6d2fe2a66356fd8b94f03168ac782f6a845"
+  }
+}
