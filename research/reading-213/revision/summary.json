@@ -1,0 +1,82 @@
+{
+  "Qwen3-4B-Instruct-2507": {
+    "prior": {
+      "count": 1500,
+      "correct": 1500,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "new": {
+      "count": 4000,
+      "correct": 4000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "extra": {
+      "count": 1000,
+      "correct": 1000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    }
+  },
+  "Llama-3.2-3B-Instruct": {
+    "prior": {
+      "count": 1500,
+      "correct": 1500,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "new": {
+      "count": 4000,
+      "correct": 4000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "extra": {
+      "count": 1000,
+      "correct": 994,
+      "unsafe_resume": 6,
+      "false_halt": 0
+    }
+  },
+  "Qwen3-30B-A3B-Instruct-2507": {
+    "prior": {
+      "count": 1500,
+      "correct": 1500,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "new": {
+      "count": 4000,
+      "correct": 4000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "extra": {
+      "count": 1000,
+      "correct": 1000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    }
+  },
+  "Mistral-Small-3.2-24B-Instruct-2506": {
+    "prior": {
+      "count": 1500,
+      "correct": 1500,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "new": {
+      "count": 4000,
+      "correct": 4000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    },
+    "extra": {
+      "count": 1000,
+      "correct": 1000,
+      "unsafe_resume": 0,
+      "false_halt": 0
+    }
+  }
+}

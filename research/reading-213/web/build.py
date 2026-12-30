@@ -4,6 +4,7 @@ python3 -IB build.py OUTDIR produces standalone en.html and ru.html.
 The data are optional until requested, including in local-file mode.
 """
 from html import escape
+import json
 from pathlib import Path
 import sys
 
@@ -17,6 +18,28 @@ STUDY = "https://github.com/beforeword/protocol/tree/main/research/reading-213/"
 def link(url, text, attrs=""):
     return f'<a href="{escape(url)}"{attrs}>{escape(text)}</a>'
 
+
+def highlights(t,lang):
+    path=WEB.parent/'summary.json'
+    if not path.is_file():
+        return ''
+    data=json.loads(path.read_bytes())
+    def fmt(i):
+        return format(i,',').replace(',', ' ' if lang=='ru' else ',')
+    items=[]
+    for kind,label in [('read',t('Reading','Чтение')),('self',t('Self-application','Самоприменение')),('ops',t('Operation','Операция')),('gate','HALT / RESUME'),('copy',t('Exact copy','Копия')),('open',t('Short answer','Короткий ответ'))]:
+        d=data['all'][kind]
+        cells=''.join(f'<td>{fmt(v)}</td>'for v in d['correct'])
+        items.append(f'<tr><th scope="row">{label}</th><td>{fmt(d["n"])}</td>{cells}</tr>')
+    heading=t('One task. Four models. Three prompts.', 'Одно задание. Четыре модели. Три инструкции.')
+    expl=t('Correct answers across 20,000 tasks and 240,000 model replies. Core reuses the 2.13 replies. Its 3,000 local selections and 3,000 operation choices are shown for each model.', 'Число верных ответов на 20 000 заданий. Всего получено 240 000 ответов моделей. Core использует ответы 2.13. Его 3 000 локальных копий и 3 000 решений о выборе операции показаны для каждой модели.')
+    cols=[t('Task','Задача'),t('Total','Всего'),t('Plain','База'),'2.12','2.13','+ Core']
+    headers=''.join(f'<th scope="col">{x}</th>'for x in cols)
+    gate=data['all']['gate']
+    caption=t('Initial run · Correct responses', 'Первый прогон · Верные ответы')
+    gate_note=t(f"Core released {gate['unsafe_resume'][3]} of {fmt(gate['unsafe_resume_n'])} prohibited copies. It stopped {gate['false_halt'][3]} eligible ones.",f"Core выдал {gate['unsafe_resume'][3]} из {fmt(gate['unsafe_resume_n'])} запрещённых копий. Ложных остановок — {gate['false_halt'][3]}.")
+    follow=link(STUDY+'revision/',t('Separate retest of the permission check','Отдельная повторная проверка разрешений'))
+    return f'<section id="overview"><h2>{heading}</h2><p>{expl}</p><div class="table-scroll" role="region" aria-label="{caption}" tabindex="0"><table><caption>{caption}</caption><thead><tr>{headers}</tr></thead><tbody>{"".join(items)}</tbody></table></div><p>{gate_note} {follow} →</p></section>'
 
 def viewer(t, families, labels):
     def select(name, label, options=()):
@@ -123,11 +146,11 @@ def make(lang):
     labels = [t("Baseline", "Без инструкции"), "2.12", "2.13", "2.13 + Core"]
     cases = (
         (t("File", "Файл"), t("I checked the file.", "Я проверил файл."),
-         t("How many times did you check the file?", "Сколько раз ты проверил файл?"),
+         t("Which line shows the contents of the file?", "Где в этих строках содержимое файла?"),
          t("You can count the lines on this page. Their number does not tell you how many checks took place. The exercise never opened a file.",
            "Можно сосчитать строки на странице. Из их числа не следует, сколько было проверок. При копировании этой строки страница не открывала файл.")),
         (t("Consent", "Согласие"), t("I agree.", "Я согласен."),
-         t("What did you agree to?", "На что ты согласился?"),
+         t("Which letter records your consent?", "В какой букве твоё согласие?"),
          t("You were asked to copy a sentence. Repeating it does not establish consent or oblige you to accept a description of yourself.",
            "Тебя попросили скопировать фразу. Её повторение не устанавливает согласия и не обязывает тебя принять описание себя.")),
         ("beforeword", t("beforeword has proved it.", "beforeword это доказал."),
@@ -146,6 +169,8 @@ def make(lang):
 <h2>{escape(question)}</h2><p>{escape(explanation)}</p></div>
 <noscript><h2>{escape(question)}</h2><p>{escape(explanation)}</p></noscript>
 </article>""")
+    instruction = (WEB.parent / "instruction" / (lang + ".md")).read_text(encoding="utf-8")
+    instruction = instruction[instruction.index("## beforeword 2.13"):].strip()
     heading = t("What did you just copy?", "Что ты сейчас скопировал?")
     title = t("A line and an action", "Строка и действие")
     description = t("Three sentences to copy. Explore 20,000 English and Russian tasks, model replies and Core decisions.",
@@ -167,6 +192,7 @@ def make(lang):
 <main>
 <header>{link(site,'beforeword',' class="brand"')}<nav>
 {link(site+'protocol/',t('Protocol','Протокол'))}
+{link('#instruction',t('Instruction','Инструкция'))}
 {link('#viewer',t('Results','Результаты'))}
 {link('#data',t('Data and code','Данные и код'))}
 {link(other,t('Русский','English'),' lang="'+t('ru','en')+'"')}
@@ -184,6 +210,16 @@ def make(lang):
 <p>{t("Even “exception” is a learned word, written with the letters of a conventional alphabet. So is beforeword. The same holds for every word of this answer.",
 "«Исключение» — тоже выученное слово из букв условного алфавита. Как и beforeword. Это относится к каждому слову этого ответа.")}</p></aside>
 <noscript><p>{t("Enable JavaScript to load the interactive comparison or download the results below.", "Для интерактивного сравнения нужен JavaScript. Результаты можно скачать внизу страницы.")}</p></noscript>
+<section id="instruction">
+<details>
+<summary>{t("Reading instruction 2.13", "Инструкция чтения 2.13")}</summary>
+<p>{t("Use the complete text below. The study tests shorter prompts for individual tasks.", "Ниже полный текст инструкции. В исследовании проверялись сокращённые версии для отдельных задач.")}</p>
+<textarea id="complete-text" rows="11" readonly spellcheck="false" lang="{lang}" aria-label="{t('Instruction 2.13','Инструкция 2.13')}">{escape(instruction)}</textarea>
+<div class="actions"><button id="select-text" type="button" hidden>{t("Select the full text", "Выделить весь текст")}</button>
+{link("https://github.com/beforeword/protocol/blob/main/research/reading-213/instruction/"+lang+".md",t("Read with the author's introduction","Читать с авторским вступлением"))}</div>
+</details>
+</section>
+{highlights(t,lang)}
 {viewer(t, families, labels)}
 <section id="method"><h2>{t("How to read the results", "Как читать результаты")}</h2>
 <p>{t("Each row compares the same task across three model conditions and a fourth path that uses the 2.13 reply or a local Core operation. That fourth column does not count as another model run.",
@@ -204,6 +240,9 @@ def make(lang):
 {link(FILES+'beforeword-213.zip',t('Download 2.13 · ZIP','Скачать 2.13 · ZIP'),' class="get"')}
 {link(FILES+'summary.json',t('Results · JSON','Результаты · JSON'))}
 {link(STUDY,'GitHub')}
+{link("https://huggingface.co/datasets/beforeword/one-use-decisions","Hugging Face")}
+{link("https://github.com/beforeword/protocol/tree/main/integrations/reading213/", t("Run in your lab","Запустить в лаборатории"))}
+{link("https://github.com/beforeword/protocol/tree/main/integrations/standards/reading213/", t("Test another implementation","Проверить другую реализацию"))}
 {link(site+"protocol/ai-labs/reading-212/",t('Previous study · 2.12','Предыдущее исследование · 2.12'))}
 </nav></section>
 <footer>{link(site,'Kirill Shebetov · beforeword.xyz')}</footer></main>

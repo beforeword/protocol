@@ -25,10 +25,19 @@
         ? t("Copy this line ↓", "Скопировать строку ↓")
         : t("Remove the copy ↑", "Убрать копию ↑");
       copy.setAttribute("aria-expanded", String(!reveal.hidden));
+      if(!reveal.hidden && reveal.getBoundingClientRect().bottom > window.innerHeight-15)
+        reveal.scrollIntoView?.({block:"nearest",behavior:window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "instant":"smooth"});
     });
     copy.setAttribute("aria-expanded", "false");
   });
   chooser.hidden = false;
+  const selectInstruction=el("select-text");
+  selectInstruction.hidden=false;
+  selectInstruction.addEventListener("click",()=>{
+    const text=el("complete-text");
+    text.focus();
+    text.select();
+  });
 
   const selectors = ["v-model", "v-mode", "v-kind", "v-lang", "v-filter"].map(el);
   const [model, mode, kind, lang, filter] = selectors;
