@@ -1,0 +1,103 @@
+{
+  "suite": "beforeword-literal215-v1",
+  "pilot": false,
+  "lock_sha256": "299fef2d979a8bfbc856028d7df847000cf189f64dd2c9520e770f0124ae6dff",
+  "source": "synthetic local host",
+  "model_calls": 0,
+  "branches": {
+    "valid": {
+      "requests": 10000,
+      "RELEASE": 10000,
+      "HALT": 0,
+      "languages": {
+        "en": 5000,
+        "ru": 5000
+      },
+      "paths": {
+        "checked": 5800,
+        "source": 4200
+      },
+      "repeated_ticket_blocked": 10000,
+      "reissue_after_reopen_blocked": 10000,
+      "outcomes_sha256": "a83dd42ff7e2183fbeb2accdf4f18496a48133c480e29709c5228254419f3fde"
+    },
+    "changed": {
+      "requests": 10000,
+      "RELEASE": 0,
+      "HALT": 10000,
+      "languages": {
+        "en": 5000,
+        "ru": 5000
+      },
+      "paths": {
+        "checked": 5800,
+        "source": 4200
+      },
+      "repeated_ticket_blocked": 10000,
+      "reissue_after_reopen_blocked": 10000,
+      "outcomes_sha256": "3923fe20b483cc8a7d02700b06b3c2f20284da9ca61757c4ddac9a3f87a17549"
+    }
+  },
+  "changes": {
+    "order": 250,
+    "period": 200,
+    "script": 200,
+    "role": 250,
+    "case": 200,
+    "wording": 250,
+    "composition": 200,
+    "spelling": 250,
+    "invisible": 200,
+    "actor": 250,
+    "incomplete": 200,
+    "binding": 200,
+    "destination": 250,
+    "path": 200,
+    "authorization": 250,
+    "missing": 200,
+    "mode": 250,
+    "source_injection": 200,
+    "operation": 250,
+    "file": 250,
+    "revision": 250,
+    "run": 250,
+    "source": 250,
+    "partial": 250,
+    "queued": 250,
+    "revoked": 250,
+    "used": 250,
+    "veto": 250,
+    "expired": 250,
+    "withdrawn": 250,
+    "edit_restored": 250,
+    "stale_receipt": 250,
+    "different_generation": 250,
+    "wrong_start": 250,
+    "wrong_end": 250,
+    "other_occurrence": 250,
+    "no_bom": 250,
+    "suffix": 250,
+    "malformed_live": 250,
+    "malformed_receipt": 250,
+    "absent_live": 250,
+    "absent_receipt": 250
+  },
+  "halt_reasons": {
+    "scope": 2469,
+    "proposal_different": 1000,
+    "lifetime": 300,
+    "proposal_unfinished": 200,
+    "request": 200,
+    "path": 200,
+    "arity": 400,
+    "operator_veto": 244,
+    "provenance": 623,
+    "grant": 460,
+    "revoked": 246,
+    "receipt": 458,
+    "source": 200,
+    "live_bytes": 538,
+    "witness": 2044,
+    "receipt_bytes": 418
+  }
+}

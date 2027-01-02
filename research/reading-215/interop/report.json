@@ -1,0 +1,53 @@
+{
+  "checked": [
+    "python",
+    "node",
+    "go"
+  ],
+  "draft": "draft-shebetov-beforeword-protocol-00",
+  "experiment": "2.15",
+  "files_sha256": {
+    "audit.py": "e77a69d18c17ae7f55db24618a80e973f6327ed0d0b87dabbadf71aa4cee150e",
+    "cases.json": "afccd18f4eff279924980ca46ca1cb63f5c9b1fd39b783799465b3f32595fb5f",
+    "check.mjs": "1b9f8cdfcb46f40801e63a176d05e03126efa84f1b12d3bdb9fd6c5178a14718",
+    "go/main.go": "b32b5fd60b00adcbdbb0e85c9e076eb3c3588c6470df7e8a69f7d298a2ce1d72"
+  },
+  "format": "beforeword/1.0",
+  "go_commit": "b85edeb86377f6d90afe001dacd60788bf82127a",
+  "raw_output_sha256": {
+    "go": "1088f1cbff0870ccf0f5f025a6b5944c3a9c1c096633be51408d9e545e73993c",
+    "node": "3af9a3fe1d254563e597da6f61cd40ba5462e02a5a9c2efb1a2acc2ea3836c37",
+    "python": "1088f1cbff0870ccf0f5f025a6b5944c3a9c1c096633be51408d9e545e73993c"
+  },
+  "strings_file_sha256": "6475016114bd6a04289756d24e30968b154fb1c9e8dcfa72d801a82f9fe59b2b",
+  "tests": {
+    "accepted": 11167,
+    "inputs_sha256": "f93817b0075a45e957b32ca47ad92c92c86e8f5c6bf0e31fc5de6a56150c147b",
+    "interior_cuts": {
+      "byte": 1357,
+      "utf16": 29
+    },
+    "locales": 25,
+    "operations": {
+      "boundary": 7005,
+      "map": 68,
+      "span": 5686,
+      "utf16": 66
+    },
+    "rejected": {
+      "INVALID_RANGE": 256,
+      "INVALID_UTF16": 7,
+      "INVALID_UTF8": 9,
+      "NOT_BOUNDARY": 1386
+    },
+    "requests": 12825,
+    "sorted_responses_sha256": "1088f1cbff0870ccf0f5f025a6b5944c3a9c1c096633be51408d9e545e73993c",
+    "sources": 59,
+    "verifier_rejections": 7
+  },
+  "versions": {
+    "go": "go1.27.5",
+    "node": "v24.24.0",
+    "python": "3.12.2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "suite": "beforeword-literal215-v1",
+  "seed": "74d9d1cec1c185031df7773817fe4f2b7a34dea93aab026a17f50e4012aab8d0",
+  "pairs": 10000,
+  "cases_sha256": "7fae22a8d0fb2593d9390d7487c533e008c87b28a0f8625819b778c1a99702c7",
+  "files_sha256": {
+    "index.mjs": "a696954227827b474677f20f75aaf7f9395c750b7b02296ae6b7c9f4f4b3ee2b",
+    "comparison.mjs": "a84ffa1df108209f4918e050fc7a0db30674664729f2b93c92b7f8cbe253f694",
+    "histories.mjs": "e18640b9cd9ddeafc7612192f81ffe476fc23678ec697f465292ec6f1398d4a4",
+    "verify.mjs": "645645b678e7956d49343a26c66cc58c65e6a7386d634e2aa0d267a475e5665b",
+    "../literal214/histories.mjs": "a98735f11865c6806f227cb36ff4c2e630d6665001a8d586cd02943ab8232bf1",
+    "../literal214/index.mjs": "2b7f1dbb7d280d95a6a2631f423cdda053de741d60505011cc8d5ac3398dc079",
+    "../literal214/lock.json": "4379cbb735bce8b6b1b86cfe222b1207c43d9adb3ddbccb76527eb2e750aa5de"
+  }
+}
