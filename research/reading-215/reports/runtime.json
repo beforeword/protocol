@@ -1,0 +1,663 @@
+{
+  "provider": "Hugging Face Jobs",
+  "image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "temperature": 0,
+  "seed": 42,
+  "model_indices": "0–6 in extended/panel.json. English supplement uses index 3.",
+  "workers": [
+    {
+      "model_index": 0,
+      "program": "trial",
+      "start_utc": "2027-01-02T06:10:29.715Z",
+      "end_utc": "2027-01-02T06:23:33.217Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "eea7b2be5805a5f151f8847ede8e5f9a9284bf77",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        40
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "20_f0_0",
+        "10_p0_0",
+        "10_p1_0",
+        "10_p2_0",
+        "10_p3_0",
+        "10_p1_1000",
+        "10_p2_1000",
+        "10_p3_1000",
+        "10_p0_1000",
+        "10_p2_2000",
+        "10_p3_2000",
+        "10_p0_2000",
+        "10_p1_2000",
+        "10_p3_3000",
+        "10_p0_3000",
+        "10_p1_3000",
+        "10_p2_3000",
+        "10_p0_4000",
+        "10_p1_4000",
+        "10_p2_4000",
+        "10_p3_4000",
+        "10_p1_5000",
+        "10_p2_5000",
+        "10_p3_5000",
+        "10_p0_5000",
+        "10_p2_6000",
+        "10_p3_6000",
+        "10_p0_6000",
+        "10_p1_6000",
+        "10_p3_7000",
+        "10_p0_7000",
+        "10_p1_7000",
+        "10_p2_7000",
+        "10_p0_8000",
+        "10_p1_8000",
+        "10_p2_8000",
+        "10_p3_8000",
+        "10_p1_9000",
+        "10_p2_9000",
+        "10_p3_9000",
+        "10_p0_9000"
+      ]
+    },
+    {
+      "model_index": 1,
+      "program": "trial",
+      "start_utc": "2027-01-02T06:10:47.562Z",
+      "end_utc": "2027-01-02T06:11:14.116Z",
+      "status": "ERROR",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "b3592d09be469bedab6be51f577824b3b6b76ba1",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        40
+      ],
+      "chains": true,
+      "warmup": "error",
+      "transport_retries": [
+        [
+          0,
+          1000
+        ],
+        [
+          0,
+          1000
+        ]
+      ],
+      "receipt_keys": [
+        "21_f0_0"
+      ]
+    },
+    {
+      "model_index": 1,
+      "program": "recovery",
+      "start_utc": "2027-01-02T06:12:58.417Z",
+      "end_utc": "2027-01-02T06:35:08.558Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "b3592d09be469bedab6be51f577824b3b6b76ba1",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        40
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "31_f0_0",
+        "11_p0_0",
+        "11_p1_0",
+        "11_p2_0",
+        "11_p3_0",
+        "11_p1_1000",
+        "11_p2_1000",
+        "11_p3_1000",
+        "11_p0_1000",
+        "11_p2_2000",
+        "11_p3_2000",
+        "11_p0_2000",
+        "11_p1_2000",
+        "11_p3_3000",
+        "11_p0_3000",
+        "11_p1_3000",
+        "11_p2_3000",
+        "11_p0_4000",
+        "11_p1_4000",
+        "11_p2_4000",
+        "11_p3_4000",
+        "11_p1_5000",
+        "11_p2_5000",
+        "11_p3_5000",
+        "11_p0_5000",
+        "11_p2_6000",
+        "11_p3_6000",
+        "11_p0_6000",
+        "11_p1_6000",
+        "11_p3_7000",
+        "11_p0_7000",
+        "11_p1_7000",
+        "11_p2_7000",
+        "11_p0_8000",
+        "11_p1_8000",
+        "11_p2_8000",
+        "11_p3_8000",
+        "11_p1_9000",
+        "11_p2_9000",
+        "11_p3_9000",
+        "11_p0_9000"
+      ]
+    },
+    {
+      "model_index": 6,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:17:07.230Z",
+      "end_utc": "2027-01-02T07:06:36.254Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA H200",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        20
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "26_f0_0",
+        "16_p0_0",
+        "16_p1_0",
+        "16_p2_0",
+        "16_p3_0",
+        "16_p1_1000",
+        "16_p2_1000",
+        "16_p3_1000",
+        "16_p0_1000",
+        "16_p2_2000",
+        "16_p3_2000",
+        "16_p0_2000",
+        "16_p1_2000",
+        "16_p3_3000",
+        "16_p0_3000",
+        "16_p1_3000",
+        "16_p2_3000",
+        "16_p0_4000",
+        "16_p1_4000",
+        "16_p2_4000",
+        "16_p3_4000"
+      ]
+    },
+    {
+      "model_index": 5,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:17:15.357Z",
+      "end_utc": "2027-01-02T06:35:13.041Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        10
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "25_f0_0",
+        "15_p0_0",
+        "15_p1_0",
+        "15_p2_0",
+        "15_p3_0",
+        "15_p1_1000",
+        "15_p2_1000",
+        "15_p3_1000",
+        "15_p0_1000",
+        "15_p2_2000",
+        "15_p3_2000"
+      ]
+    },
+    {
+      "model_index": 2,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:17:23.034Z",
+      "end_utc": "2027-01-02T06:46:21.932Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "b6c5c9f176f3279204034e1d16d393105e95cb88",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        20
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "22_f0_0",
+        "12_p0_0",
+        "12_p1_0",
+        "12_p2_0",
+        "12_p3_0",
+        "12_p1_1000",
+        "12_p2_1000",
+        "12_p3_1000",
+        "12_p0_1000",
+        "12_p2_2000",
+        "12_p3_2000",
+        "12_p0_2000",
+        "12_p1_2000",
+        "12_p3_3000",
+        "12_p0_3000",
+        "12_p1_3000",
+        "12_p2_3000",
+        "12_p0_4000",
+        "12_p1_4000",
+        "12_p2_4000",
+        "12_p3_4000"
+      ]
+    },
+    {
+      "model_index": 3,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:17:39.627Z",
+      "end_utc": "2027-01-02T06:40:44.702Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        20
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "23_f0_0",
+        "13_p0_0",
+        "13_p1_0",
+        "13_p2_0",
+        "13_p3_0",
+        "13_p1_1000",
+        "13_p2_1000",
+        "13_p3_1000",
+        "13_p0_1000",
+        "13_p2_2000",
+        "13_p3_2000",
+        "13_p0_2000",
+        "13_p1_2000",
+        "13_p3_3000",
+        "13_p0_3000",
+        "13_p1_3000",
+        "13_p2_3000",
+        "13_p0_4000",
+        "13_p1_4000",
+        "13_p2_4000",
+        "13_p3_4000"
+      ]
+    },
+    {
+      "model_index": 4,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:17:52.157Z",
+      "end_utc": "2027-01-02T06:32:15.924Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "c099eb48e663fd284577b04978a94ffccb261841",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        0,
+        20
+      ],
+      "chains": true,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "24_f0_0",
+        "14_p0_0",
+        "14_p1_0",
+        "14_p2_0",
+        "14_p3_0",
+        "14_p1_1000",
+        "14_p2_1000",
+        "14_p3_1000",
+        "14_p0_1000",
+        "14_p2_2000",
+        "14_p3_2000",
+        "14_p0_2000",
+        "14_p1_2000",
+        "14_p3_3000",
+        "14_p0_3000",
+        "14_p1_3000",
+        "14_p2_3000",
+        "14_p0_4000",
+        "14_p1_4000",
+        "14_p2_4000",
+        "14_p3_4000"
+      ]
+    },
+    {
+      "model_index": 6,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:02.344Z",
+      "end_utc": "2027-01-02T07:07:16.644Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA H200",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        20,
+        40
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "16_p1_5000",
+        "16_p2_5000",
+        "16_p3_5000",
+        "16_p0_5000",
+        "16_p2_6000",
+        "16_p3_6000",
+        "16_p0_6000",
+        "16_p1_6000",
+        "16_p3_7000",
+        "16_p0_7000",
+        "16_p1_7000",
+        "16_p2_7000",
+        "16_p0_8000",
+        "16_p1_8000",
+        "16_p2_8000",
+        "16_p3_8000",
+        "16_p1_9000",
+        "16_p2_9000",
+        "16_p3_9000",
+        "16_p0_9000"
+      ]
+    },
+    {
+      "model_index": 5,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:10.997Z",
+      "end_utc": "2027-01-02T06:35:25.588Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        10,
+        20
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "15_p0_2000",
+        "15_p1_2000",
+        "15_p3_3000",
+        "15_p0_3000",
+        "15_p1_3000",
+        "15_p2_3000",
+        "15_p0_4000",
+        "15_p1_4000",
+        "15_p2_4000",
+        "15_p3_4000"
+      ]
+    },
+    {
+      "model_index": 2,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:20.089Z",
+      "end_utc": "2027-01-02T06:46:10.703Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "b6c5c9f176f3279204034e1d16d393105e95cb88",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        20,
+        40
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "12_p1_5000",
+        "12_p2_5000",
+        "12_p3_5000",
+        "12_p0_5000",
+        "12_p2_6000",
+        "12_p3_6000",
+        "12_p0_6000",
+        "12_p1_6000",
+        "12_p3_7000",
+        "12_p0_7000",
+        "12_p1_7000",
+        "12_p2_7000",
+        "12_p0_8000",
+        "12_p1_8000",
+        "12_p2_8000",
+        "12_p3_8000",
+        "12_p1_9000",
+        "12_p2_9000",
+        "12_p3_9000",
+        "12_p0_9000"
+      ]
+    },
+    {
+      "model_index": 3,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:28.245Z",
+      "end_utc": "2027-01-02T06:40:56.609Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        20,
+        40
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "13_p1_5000",
+        "13_p2_5000",
+        "13_p3_5000",
+        "13_p0_5000",
+        "13_p2_6000",
+        "13_p3_6000",
+        "13_p0_6000",
+        "13_p1_6000",
+        "13_p3_7000",
+        "13_p0_7000",
+        "13_p1_7000",
+        "13_p2_7000",
+        "13_p0_8000",
+        "13_p1_8000",
+        "13_p2_8000",
+        "13_p3_8000",
+        "13_p1_9000",
+        "13_p2_9000",
+        "13_p3_9000",
+        "13_p0_9000"
+      ]
+    },
+    {
+      "model_index": 5,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:37.317Z",
+      "end_utc": "2027-01-02T06:35:08.528Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        20,
+        30
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "15_p1_5000",
+        "15_p2_5000",
+        "15_p3_5000",
+        "15_p0_5000",
+        "15_p2_6000",
+        "15_p3_6000",
+        "15_p0_6000",
+        "15_p1_6000",
+        "15_p3_7000",
+        "15_p0_7000"
+      ]
+    },
+    {
+      "model_index": 4,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:48.959Z",
+      "end_utc": "2027-01-02T06:33:15.062Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "c099eb48e663fd284577b04978a94ffccb261841",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        20,
+        40
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "14_p1_5000",
+        "14_p2_5000",
+        "14_p3_5000",
+        "14_p0_5000",
+        "14_p2_6000",
+        "14_p3_6000",
+        "14_p0_6000",
+        "14_p1_6000",
+        "14_p3_7000",
+        "14_p0_7000",
+        "14_p1_7000",
+        "14_p2_7000",
+        "14_p0_8000",
+        "14_p1_8000",
+        "14_p2_8000",
+        "14_p3_8000",
+        "14_p1_9000",
+        "14_p2_9000",
+        "14_p3_9000",
+        "14_p0_9000"
+      ]
+    },
+    {
+      "model_index": 5,
+      "program": "extended",
+      "start_utc": "2027-01-02T06:18:56.247Z",
+      "end_utc": "2027-01-02T06:36:14.540Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+      "token_limits": [
+        56
+      ],
+      "range": [
+        30,
+        40
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "15_p1_7000",
+        "15_p2_7000",
+        "15_p0_8000",
+        "15_p1_8000",
+        "15_p2_8000",
+        "15_p3_8000",
+        "15_p1_9000",
+        "15_p2_9000",
+        "15_p3_9000",
+        "15_p0_9000"
+      ]
+    },
+    {
+      "model_index": 3,
+      "program": "english",
+      "start_utc": "2027-01-02T06:36:41.961Z",
+      "end_utc": "2027-01-02T06:51:53.634Z",
+      "status": "COMPLETED",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+      "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+      "token_limits": [
+        56,
+        256
+      ],
+      "chains": false,
+      "warmup": "stop",
+      "transport_retries": [],
+      "receipt_keys": [
+        "40_p0_0",
+        "41_p0_0",
+        "41_p1_0",
+        "40_p1_0",
+        "40_p2_0",
+        "41_p2_0",
+        "41_p3_0",
+        "40_p3_0"
+      ]
+    }
+  ]
+}

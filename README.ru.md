@@ -10,6 +10,14 @@
 
 [Поставить язык на его место](ROADMAP.ru.md) · [Мировой стандарт чтения любого текста на любом языке](https://beforeword.xyz/ru/protocol/roadmap/) · [Как принять участие](https://beforeword.xyz/ru/protocol/roadmap/#participate)
 
+## beforeword benchmark 2.15
+
+[Сравнить строку](https://beforeword.xyz/ru/benchmark/215/) · [Взять любое слово](https://beforeword.xyz/ru/benchmark/reader/) · [Инструкция](research/reading-215/guide/ru.md) · [Core](integrations/decision/literal215/README.ru.md) · [Отчёт](research/reading-215/README.ru.md) · [Zenodo](https://doi.org/10.5281/zenodo.25890650)
+
+Семь моделей. 5 000 английских и 5 000 русских строк. У каждой строки четыре варианта копирования. Начертания и Unicode сверяются отдельно. Для следующего запроса можно взять любое слово ответа. Включая beforeword.
+
+[Лимиты токенов на английском](https://beforeword.xyz/ru/benchmark/215/#english) · [Повторить проверку](research/reading-215/REPRODUCE.md) · [Проверка выделений на 25 языках](research/reading-215/interop/README.ru.md)
+
 ## beforeword benchmark
 
 **Какое слово из этого вопроса тебе не пришлось выучить?**

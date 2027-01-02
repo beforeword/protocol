@@ -1,5 +1,9 @@
 # Release history
 
+## beforeword benchmark 2.15 · 2027-01-02
+
+[Four paired copy conditions](research/reading-215/) on 10,000 previously held-back English and Russian lines, 28 separate chains of up to 100 turns and [a separate English study](research/reading-215/english/) of generation limits. The [reader](https://beforeword.xyz/benchmark/reader/) has 25 interface languages. [Core 2.15](integrations/decision/literal215/) separates a checked proposal from pre-authorized extraction. A failed check cannot fall back to a source copy. [Replay and interoperability](research/reading-215/REPRODUCE.md) include independent code-point counters, paired mask checks and offset fixtures. Existing package and Internet-Draft versions are unchanged.
+
 ## beforeword benchmark · 2027-01-02
 
 [English and Russian study](research/reading-214/) with a fixed initial panel, [the 2.14.1 copy retest](research/reading-214/follow/), questions built from earlier replies, a [byte-level release check](integrations/decision/literal214/) and [two local implementations of selection checks](research/reading-214/interop/). The package and Internet-Draft versions are unchanged.

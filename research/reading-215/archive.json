@@ -1,0 +1,21 @@
+{
+  "url": "https://beforeword.xyz/benchmark/beforeword-benchmark-215.zip",
+  "sha256": "4c8f4460d81e467fd73b3e6f0aa1cdcf56b2efb2787ea5c5423c1a8880725950",
+  "bytes": 2139215,
+  "files": 165,
+  "rows": 10000,
+  "models": 7,
+  "copy_positions": 280000,
+  "copy_status_counts": {
+    "stop": 241026,
+    "withheld": 2150,
+    "length": 36824
+  },
+  "english_supplement": {
+    "rows": 1000,
+    "positions": 8000
+  },
+  "chains": 28,
+  "completed_turns": 2504,
+  "doi": "10.5281/zenodo.25890650"
+}

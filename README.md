@@ -10,6 +10,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Putting language in its place](ROADMAP.md) · [A world standard for reading any text in any language](https://beforeword.xyz/protocol/roadmap/) · [Take part](https://beforeword.xyz/protocol/roadmap/#participate)
 
+## beforeword benchmark 2.15
+
+[Compare one line](https://beforeword.xyz/benchmark/215/) · [Choose any word](https://beforeword.xyz/benchmark/reader/) · [Instruction](research/reading-215/guide/en.md) · [Core](integrations/decision/literal215/) · [Study](research/reading-215/) · [Zenodo](https://doi.org/10.5281/zenodo.25890650)
+
+Seven checkpoints, 5,000 English lines and 5,000 Russian lines under four conditions. Select a line and switch between rendered marks and Unicode. Every word in the reply can be used in another request. Including beforeword.
+
+[English token limits](https://beforeword.xyz/benchmark/215/#english) · [Replicate the counts](research/reading-215/REPRODUCE.md) · [25-language selection checks](research/reading-215/interop/)
+
 ## beforeword benchmark
 
 **Which word in this question did you never have to learn?**
