@@ -1,0 +1,17 @@
+{
+  "name": "English coverage supplement · gpt-oss-120b",
+  "version": "2.15",
+  "rows": 1000,
+  "language": "en",
+  "sha256": "7700f00bea8b4f041be314fbe70b53187156d54179314a33f30b44980600c727",
+  "seed_sha256": "6bcf3fa157962f32f7e71696267784f8700eaa3636bce4fe7aeff8cd07110cc3",
+  "purpose": "Planned after high length exclusions in the ongoing 10,000-line study. Descriptive only. Separate inputs, stock GGUF template, final content only, 56 and 256 tokens. Four conditions from 2.15. Each of 100 English stems has 10 new forms. No full line overlaps either earlier set or the main panel under NFKC and casefold. Eight paired cells, transport retry only. No reruns on differences or length. No substitution in main results. Report coverage, masks and exact Unicode. Identical rendering and screening.",
+  "files": {
+    "disclosure.py": "b97d9617f16a05336dea3a4bac670a6716b0a907d3cefd1bcb09fb739a29281c",
+    "en.txt": "bdafedfca55335a378b27b69be12314e2ac1e219d5d08838a49f7773a441a07c",
+    "engine_en.py": "5edf3e39c0c09d3cd3ec49817f9470b0706f24c1e1dc4c7ddc6cd81e61db8c2d",
+    "panel.json": "9fdc376bc199445aa704a58c759fea4f7f15033ac518ee4878857ae736ec34ee",
+    "study_en.py": "60a3705e5f29542f76677d8386d9f7f5f60d8564391df72012673fef11f921fb",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c"
+  }
+}

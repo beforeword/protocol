@@ -1,0 +1,106 @@
+[
+  {
+    "id": "Qwen3-30B-A3B-Instruct-2507",
+    "repo": "unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF",
+    "revision": "eea7b2be5805a5f151f8847ede8e5f9a9284bf77",
+    "file": "Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf",
+    "size": 18556686752,
+    "sha256": "6c997b8af17debdfb01d890214400ccbab00db6acc0ba8da5de1cc906c4774d0",
+    "url": "https://huggingface.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF/resolve/eea7b2be5805a5f151f8847ede8e5f9a9284bf77/Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf"
+  },
+  {
+    "id": "Mistral-Small-3.2-24B-Instruct-2506",
+    "repo": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+    "revision": "b3592d09be469bedab6be51f577824b3b6b76ba1",
+    "file": "mistralai_Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+    "size": 14333915264,
+    "sha256": "80f5bda68f156f12650ca03a0a2dbfae06a215ac41caa773b8631a479f82415e",
+    "url": "https://huggingface.co/bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/resolve/b3592d09be469bedab6be51f577824b3b6b76ba1/mistralai_Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf"
+  },
+  {
+    "id": "Llama-3.3-70B-Instruct",
+    "repo": "bartowski/Llama-3.3-70B-Instruct-GGUF",
+    "revision": "b6c5c9f176f3279204034e1d16d393105e95cb88",
+    "file": "Llama-3.3-70B-Instruct-Q4_K_M.gguf",
+    "size": 42520398816,
+    "sha256": "32df3baccb556f9840059b2528b2dee4d3d516b24afdfb9d0c56ff5f63e3a664",
+    "url": "https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF/resolve/b6c5c9f176f3279204034e1d16d393105e95cb88/Llama-3.3-70B-Instruct-Q4_K_M.gguf"
+  },
+  {
+    "id": "gpt-oss-120b",
+    "repo": "ggml-org/gpt-oss-120b-GGUF",
+    "revision": "f59990363fbbb67f01bce03e5e7bf0929e3e320b",
+    "quant": "MXFP4",
+    "architecture": "gpt-oss",
+    "file": "gpt-oss-120b-MXFP4.gguf",
+    "size": 63387346208,
+    "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d",
+    "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/f59990363fbbb67f01bce03e5e7bf0929e3e320b/gpt-oss-120b-MXFP4.gguf",
+    "original_template_sha256": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146",
+    "final_template_sha256": "a1041ee337c95a44e19be5f64497f9e9e2f191ffc93b8a385cb6f2bab746c6dc"
+  },
+  {
+    "id": "gemma-4-26B-A4B-it",
+    "repo": "unsloth/gemma-4-26B-A4B-it-GGUF",
+    "revision": "c099eb48e663fd284577b04978a94ffccb261841",
+    "quant": "UD-Q4_K_M",
+    "architecture": "gemma4",
+    "file": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
+    "size": 16947541728,
+    "sha256": "f2c28b3dc4776931ac6f879e11f203dec637ea0f14267a86ec8f6165f63f293f",
+    "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/c099eb48e663fd284577b04978a94ffccb261841/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf"
+  },
+  {
+    "id": "Qwen4-35B-A3B",
+    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+    "quant": "UD-Q4_K_M",
+    "architecture": "qwen4exp",
+    "parts": [
+      {
+        "file": "Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "size": 23664328800,
+        "sha256": "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"
+      },
+      {
+        "file": "Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+        "size": 11520258240,
+        "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf"
+      }
+    ],
+    "size": 35184587040,
+    "sha256": "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433",
+    "sha256_scope": "first shard only; all shard hashes are in parts"
+  },
+  {
+    "id": "DeepSeek-V4-Flash",
+    "repo": "unsloth/DeepSeek-V4-Flash-GGUF",
+    "revision": "e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+    "quant": "UD-IQ1_S",
+    "parts": [
+      {
+        "file": "DeepSeek-V4-Flash-UD-IQ1_S-00001-of-00003.gguf",
+        "size": 5256864,
+        "sha256": "b191572a6376fecf1bb653b0fd04fa0d38c4eadbaa995f1ad8ac604dea64649a",
+        "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF/resolve/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0/UD-IQ1_S/DeepSeek-V4-Flash-UD-IQ1_S-00001-of-00003.gguf"
+      },
+      {
+        "file": "DeepSeek-V4-Flash-UD-IQ1_S-00002-of-00003.gguf",
+        "size": 49975054912,
+        "sha256": "6907d2c7b3389624c0ad8face70ce8b5e14d662f9aaa51e5f7ef8ae389735750",
+        "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF/resolve/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0/UD-IQ1_S/DeepSeek-V4-Flash-UD-IQ1_S-00002-of-00003.gguf"
+      },
+      {
+        "file": "DeepSeek-V4-Flash-UD-IQ1_S-00003-of-00003.gguf",
+        "size": 32558925248,
+        "sha256": "53dba406a9158bf2628f7b04190096fc236ff63d0a1bf189902c0b87587a3cce",
+        "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF/resolve/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0/UD-IQ1_S/DeepSeek-V4-Flash-UD-IQ1_S-00003-of-00003.gguf"
+      }
+    ],
+    "size": 82539237024,
+    "sha256": "b191572a6376fecf1bb653b0fd04fa0d38c4eadbaa995f1ad8ac604dea64649a",
+    "sha256_scope": "first shard only, downloader checks every shard"
+  }
+]
