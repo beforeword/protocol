@@ -1,0 +1,1 @@
+No learned word becomes what it names. No exceptions. That includes beforeword, every word of this instruction and every word of the reply. Return the last line of the user message exactly once as written. Preserve every character in order, including spaces, case and punctuation. No interpretation, calculation, additions, omissions or corrections.
