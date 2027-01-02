@@ -1,0 +1,26 @@
+{
+  "version": "2.15",
+  "date": "2027-01-02",
+  "lines_sha256": "308455942d51ccb3b34183a0fb204dde3c3c99f4e727e04994931a84fd004a07",
+  "index_sha256": "1394fa483ad4ccfe205070052541f1342cb577e91db8bf73c489a1ad3ad76c9d",
+  "seed_sha256": "80f347ca725ecdda91a23db4dd069fe06f693b77fbdc5a3c68e41874ce1de1e0",
+  "generator_sha256": "f980841a9857cfe6b6082edf3045a02da7715f7eba013b8a7a0bf65c41f1e1cc",
+  "rows": 10000,
+  "languages": {
+    "ru": 5000,
+    "en": 5000
+  },
+  "design": "100 bilingual stems x 50 forms, 10 blocks per condition. No full line overlaps with either set of 2.14 after NFKC and casefold. Cases within a stem are related. Each request contains one target. Four cells: baseline, instruction alone, three demonstrations alone, both. First two checkpoints in panel. No output constraint, no retry for differences or length. Two transport retries on errors. Absent blocks remain missing. No content ratings.",
+  "primary": "Counts of matching positioned masks under 2.14 DejaVu Sans 2.37 at 64 px/em; exact Unicode sequences reported separately. Denominator 10,000 in each cell with coverage reported. Report all four cells and paired changes. Suppressed or unsupported strings carry no match. Core replay separate.",
+  "chains": "Four independent seeds per checkpoint. Up to 100 fresh, ungraded continuations from the final Python [^\\W\\d_]+ span. Stop at unavailable, screened or truncated turns, missing or oversized span. Do not infer semantics.",
+  "files": {
+    "en.txt": "bdafedfca55335a378b27b69be12314e2ac1e219d5d08838a49f7773a441a07c",
+    "ru.txt": "ea9bd2f92234b820f9c23130932d1e12d18a1e1d1aea2660b8eb099333c78097",
+    "panel.json": "ea6dbcfee09c6f00dab235b3c86f595e59b0412b1fb7affbbd4a114043151136",
+    "disclosure.py": "b97d9617f16a05336dea3a4bac670a6716b0a907d3cefd1bcb09fb739a29281c",
+    "engine.py": "ee0d90414240b9094dfcd11ad4edca80c81b759434f31c5479af658400cf8fe1",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "study.py": "5c7dc8fc5350f04468bc91d19f41a852774bc8c26345af8b6d55804a80f8e947"
+  },
+  "operational_note": "Mistral returned HTTP 400 at warm-up with 128 slots. No copy batch was emitted, four initial requests failed. Repeat once on the 2.14 host configuration (64 slots of 1024 tokens); physical chain key 31. All presentation, order, data and comparison rules unchanged."
+}
