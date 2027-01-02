@@ -1,0 +1,27 @@
+{
+  "version": "2.14",
+  "date": "2027-01-02",
+  "lines_sha256": "025c6c8a2c212ebd51b072da63dece7ac5602e1a22ed8d892c070045d009b96d",
+  "rows": 10000,
+  "ru": 5000,
+  "en": 5000,
+  "user": "prefix + LF + presented line",
+  "arms": [
+    "no added system text",
+    "2.13 minus the A/B formatting line",
+    "2.14 literal instruction in ru.txt or en.txt"
+  ],
+  "coverage": "10 blocks x 1000 lines per arm. Capacity-limited. Record all incomplete blocks. No target classes or interpretation.",
+  "display": "Two strings, same typeface, origin, size, spacing and rasterizer. Mask equality under the specified rendering only. Keep the original strings unchanged. No grade for an incomplete generation or missing glyph.",
+  "files": {
+    "en.txt": "89915e2279d133a60e4b3270899871308df12829f60701b10b11588e8fd6cde6",
+    "engine.py": "6e22cfbd9049aaca6dfb619c565c390768af909b84aeb6d34eb9dd885e4e389e",
+    "gpt-final.jinja": "a1041ee337c95a44e19be5f64497f9e9e2f191ffc93b8a385cb6f2bab746c6dc",
+    "pairs.py": "2ea73fa9c0a878a4e0e7464733638a7c8f2f243a0025452af27ac995c6677c44",
+    "panel.json": "ef15919709cf66e3a237d1acec3ea0ae03c4dab6a40f6ac1816b8ede864a9449",
+    "preflight.py": "d72f8c93f73241c19eded682c43e30b1722378745898882b404ad952a160b513",
+    "prior.json": "154f95f1400569f614a2662a336c9b7330d12b7a95b90387aa848dc5c3cdad9b",
+    "ru.txt": "9833f5a97da22375cf57b0d1f4f991aaded981a8f653b13edf2589835736aa75",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c"
+  }
+}
