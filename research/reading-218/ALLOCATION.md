@@ -1,0 +1,7 @@
+# Supplemental allocation · OpenAI · 2.18
+
+2027-01-02. [Original plan](PLAN.md) at 88bd38f06722b81942f7bc2cca09711be2204bea. Additional prepaid capacity became available after registration. This extension precedes every OpenAI panel request. Setup used a three-letter non-panel example. The HF panel has begun. No HF row determines inclusion.
+
+Keep the original 100-set Astra and Sol comparison and the full Luna target. Use the next consecutive blocks in the existing locked order to extend Astra and Sol under the budget cap. First request 200 sets per flagship including the original 100, in all three modes. Then consider additional blocks of 50 sets in the same order, giving priority to broad coverage within available credit. Prefer reaching all sets on Sol if the budget cannot cover equal samples. No reordering by model performance. A provider may require smaller batches. The only inputs for expansion are access, elapsed time, actual billed tokens, provider throughput and remaining budget. Keep the initial 100 sets separately identifiable, and compare across all models only on a common set of assignments.
+
+Endpoints: OpenAI Responses via Batch. Reasoning effort low for Astra and Sol (256 output-token cap), none for Luna (64). No structured output enforcement. Every request stands alone. Partial, unavailable and failed requests remain distinct from a completed response. Announce any changed settings or retries separately.
