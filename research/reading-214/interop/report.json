@@ -1,0 +1,41 @@
+{
+  "python": "3.12.2",
+  "node": "v24.24.0",
+  "files": {
+    "check.py": "adbb98bc8ed2e821d3c8e87a0fcc3cc0774f893319a6448ecc1d75be2b11df86",
+    "check.mjs": "38f789d98d4dc06039da2982e67b2103215aa65f8920e5ebe43747e396026dfc",
+    "crosscheck.py": "bf1d18bf626b24a6bfb027026ff00458b6436f2bc4ca06f54cb39308aa95b257",
+    "vectors.json": "89a10bc8bbedfea9bbfc755103116cac9f0d063a661b7b14a7b8d55684bb6b28"
+  },
+  "vectors": {
+    "matched": 98,
+    "rejections": 33,
+    "locale_labels": 32,
+    "language_codes": 30,
+    "response_sha256": "e6414a9c2d693e1061a9de358243ea9d3e68807f53c3af413451866c87bbbd40",
+    "exchanges": 2,
+    "extract_tests_per_cli": 9,
+    "rejected_submissions_per_cli": 2
+  },
+  "sweep": {
+    "distinct_sources": 59,
+    "invalid_cuts": 674,
+    "requests": 10319,
+    "response_sha256": "e389ceaba0b68dbf845974cf09a6d3e6611f1be86f5d0a9f730679c16e93c325"
+  },
+  "repository": {
+    "commit": "d83b90d535ba21d3ccfb63be31a1ebde17e6beba",
+    "files": {
+      "core/vectors.json": "d40b0fba71257763d4e27a5a71951038507ce392b1f9001ef41eaf9940a7561f",
+      "integrations/editor/example.json": "c2bbe86b7ed7429b06d5ca1ba75ebbe8ac23f0c9b4dbfabeb911d7a80e8352b7",
+      "integrations/editor/example.jsonld": "00be7d61e0d9dfbcb6bdb19d86f22e2695b299f2aa3049431db11ddba868dc0d"
+    },
+    "records": 31,
+    "invalid_utf8": 34,
+    "cells": 215,
+    "additional_errors": 7,
+    "editor_example": 1,
+    "requests": 26610,
+    "response_sha256": "298f68def04bd8f40e212d5e1d3bfd295790ae252115f1130415a02db087a41b"
+  }
+}

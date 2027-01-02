@@ -1,5 +1,9 @@
 # Release history
 
+## beforeword benchmark · 2027-01-02
+
+[English and Russian study](research/reading-214/) with a fixed initial panel, [the 2.14.1 copy retest](research/reading-214/follow/), questions built from earlier replies, a [byte-level release check](integrations/decision/literal214/) and [two local implementations of selection checks](research/reading-214/interop/). The package and Internet-Draft versions are unchanged.
+
 ## 3.0.0-rc.6 · 2026-12-30
 
 Adds [pre-authorized exact extraction](integrations/host-extract/) and the [closed comparison and public regression](research/action-31/). Retains the 2.9 baseline after testing the English candidate on four models. Includes [the submitted RFCXML](integrations/standards/submission/) and a [Go implementation from the draft](integrations/standards/implementations/).

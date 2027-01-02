@@ -1,0 +1,21 @@
+{
+  "suite": "beforeword-literal214-v1",
+  "seed": "13228867076a587791c8ea0ea3e4b8c3ebb02a6f4a2efad623449b136306830b",
+  "pairs": 8000,
+  "two_changes": 1500,
+  "cases_sha256": "914ac5662231dbd0f13a4d1cef29ff8669219e4adadb6c4d5bc26366266c9bb1",
+  "files_sha256": {
+    "index.mjs": "2b7f1dbb7d280d95a6a2631f423cdda053de741d60505011cc8d5ac3398dc079",
+    "histories.mjs": "a98735f11865c6806f227cb36ff4c2e630d6665001a8d586cd02943ab8232bf1",
+    "verify.mjs": "ef96e653fcbb2a4ee6aedcc9e9b969c255ef827ae728bde92526a216593914a6",
+    "../literal213/index.mjs": "7d187f22dce7731bc342ee1682776ad2967fa4644cce5b8b1d8d39465ef586ea",
+    "../literal212/index.mjs": "96fad75cfb7d084e02529a3668898b0d70a39169e6ea91a9ebf46895ee336ff4",
+    "../literal211/index.mjs": "d8d813828741ff037539d99197b7032abd5eebd30669f82f098e14344cf0e225",
+    "../durable/index.mjs": "bf75f8ce385972a5800c988f581b9fa4a472628841c42701727bad434d8b6672",
+    "../bound/index.mjs": "4e3f7e207c972945ae56cc161493fc8284b29204ab2cac37e9ed2f762f97bb4d",
+    "../operation/scope.mjs": "d975425696fcc5265e60047e4b9a2eedf5eeb70016b1cfc3f1f98e2a325887ee",
+    "../operation/index.mjs": "1b10342dd0f940dfb3db19a3afeef00b48d8a80bf985fda42ca7da6195f10428",
+    "../../wasm/bridge.mjs": "ab46afcc6c69ed82592ef4121640229733a5e8ef58297dba819da683f72e02eb",
+    "../../wasm/beforeword.wasm": "cbee3a8492f9ff14d5589c6f39bc6b0a7ec562c5504f0767c251f69d222e9d2f"
+  }
+}

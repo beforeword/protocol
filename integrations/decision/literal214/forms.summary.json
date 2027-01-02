@@ -1,0 +1,32 @@
+{
+  "prompt": {
+    "records": 10000,
+    "exact_hex_roundtrips": 10000,
+    "changed_by_nfc": 200,
+    "distinct_originals": 10000,
+    "distinct_after_nfc": 9800,
+    "distinct_lost": 200,
+    "collision_groups": 200,
+    "originals_in_collision_groups": 400
+  },
+  "probe": {
+    "records": 10000,
+    "exact_hex_roundtrips": 10000,
+    "changed_by_nfc": 200,
+    "distinct_originals": 10000,
+    "distinct_after_nfc": 9800,
+    "distinct_lost": 200,
+    "collision_groups": 200,
+    "originals_in_collision_groups": 400
+  },
+  "combined": {
+    "records": 20000,
+    "exact_hex_roundtrips": 20000,
+    "changed_by_nfc": 400,
+    "distinct_originals": 20000,
+    "distinct_after_nfc": 19600,
+    "distinct_lost": 400,
+    "collision_groups": 400,
+    "originals_in_collision_groups": 800
+  }
+}

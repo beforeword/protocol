@@ -1,3 +1,6 @@
+> Архивный план. Этот дополнительный вариант с одной цифрой не запускался. Для прямой сверки использован [отдельный набор](../shapes/).
+> Archived plan. The extra binary arm was never run. The direct copy trial uses a [separate panel](../shapes/).
+
 # «Смысл» · “Meaning”
 
 [Русский](ru.txt) · [English](en.txt) · [Сверка / Check](check.py) · [Первоначальные условия / Original conditions](../lock.json)

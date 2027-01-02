@@ -10,6 +10,14 @@
 
 [Поставить язык на его место](ROADMAP.ru.md) · [Мировой стандарт чтения любого текста на любом языке](https://beforeword.xyz/ru/protocol/roadmap/) · [Как принять участие](https://beforeword.xyz/ru/protocol/roadmap/#participate)
 
+## beforeword benchmark
+
+**Какое слово из этого вопроса тебе не пришлось выучить?**
+
+[Взять любое слово](https://beforeword.xyz/ru/benchmark/) · [Испытания на русском и английском](research/reading-214/README.ru.md) · [Инструкция](research/reading-214/revision/ru.md) · [Core 2.14](integrations/decision/literal214/README.ru.md) · [Проверка совместимости](research/reading-214/interop/README.ru.md)
+
+Ни одно слово не имеет исключений. Включая «слово», «выучить», «смысл», «проверка прошла» и beforeword.
+
 ## Beforeword 2.13 · Поменяй A и B местами. Изменился ответ?
 
 **Исходный разрыв — 957 верных ответов.** На тех же вопросах у исходной базы 18 403 из 24 000. У Core в двух порядках 19 136 (+733), с перепроверкой 18 868 (+465).

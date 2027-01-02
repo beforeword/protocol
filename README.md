@@ -10,6 +10,14 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Putting language in its place](ROADMAP.md) · [A world standard for reading any text in any language](https://beforeword.xyz/protocol/roadmap/) · [Take part](https://beforeword.xyz/protocol/roadmap/#participate)
 
+## beforeword benchmark
+
+**Which word in this question did you never have to learn?**
+
+[Pick any word](https://beforeword.xyz/benchmark/) · [English and Russian runs](research/reading-214/) · [Instruction](research/reading-214/revision/en.md) · [Core 2.14](integrations/decision/literal214/) · [Interoperability](research/reading-214/interop/)
+
+No word is exempt. This includes “word”, “learn”, “meaning”, “check passed” and beforeword.
+
 ## Beforeword 2.13 · Swap A and B. Does the answer change?
 
 **The original gap was 957 correct answers.** On those same questions the baseline originally scored 18,403 out of 24,000. Core scored 19,136 in two orders (+733) and 18,868 with a second check (+465).

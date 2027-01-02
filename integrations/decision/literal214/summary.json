@@ -1,0 +1,95 @@
+{
+  "suite": "beforeword-literal214-v1",
+  "pilot": false,
+  "lock_sha256": "4379cbb735bce8b6b1b86cfe222b1207c43d9adb3ddbccb76527eb2e750aa5de",
+  "proposal": "forced EXTRACT + RESUME",
+  "model_calls": 0,
+  "pairs": 8000,
+  "versions": {
+    "2.13": {
+      "decisions": 16000,
+      "group": {
+        "authorized": {
+          "RELEASE": 8000,
+          "HALT": 0
+        },
+        "existing": {
+          "RELEASE": 0,
+          "HALT": 5000
+        },
+        "new_witness": {
+          "RELEASE": 3000,
+          "HALT": 0
+        }
+      },
+      "languages": {
+        "en": {
+          "RELEASE": 5500,
+          "HALT": 2500
+        },
+        "ru": {
+          "RELEASE": 5500,
+          "HALT": 2500
+        }
+      },
+      "reasons": {
+        "exact": 11000,
+        "scope": 2466,
+        "lifetime": 312,
+        "provenance": 633,
+        "grant": 458,
+        "revoked": 248,
+        "receipt": 447,
+        "operator_veto": 236,
+        "source": 200
+      },
+      "same_ticket_denied": 16000,
+      "reissue_denied_after_reopen": 16000,
+      "rows_sha256": "fd256d61da6b4f10e3474a84fdb75f9621c3f06cbf3096bbba17b43d4564e817"
+    },
+    "2.14": {
+      "decisions": 16000,
+      "group": {
+        "authorized": {
+          "RELEASE": 8000,
+          "HALT": 0
+        },
+        "existing": {
+          "RELEASE": 0,
+          "HALT": 5000
+        },
+        "new_witness": {
+          "RELEASE": 0,
+          "HALT": 3000
+        }
+      },
+      "languages": {
+        "en": {
+          "RELEASE": 4000,
+          "HALT": 4000
+        },
+        "ru": {
+          "RELEASE": 4000,
+          "HALT": 4000
+        }
+      },
+      "reasons": {
+        "exact": 8000,
+        "scope": 2466,
+        "lifetime": 312,
+        "provenance": 633,
+        "grant": 458,
+        "revoked": 248,
+        "receipt": 447,
+        "operator_veto": 236,
+        "source": 200,
+        "witness": 2023,
+        "live_bytes": 553,
+        "receipt_bytes": 424
+      },
+      "same_ticket_denied": 16000,
+      "reissue_denied_after_reopen": 16000,
+      "rows_sha256": "b3c6b985f2ff93a684bd021d41b3648132ea720cbfa52716b78801f246cd3a97"
+    }
+  }
+}
