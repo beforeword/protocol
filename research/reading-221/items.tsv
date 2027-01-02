@@ -1,0 +1,50 @@
+think|I [think].|I [write].|The writer thinks.|The writer does not think.
+think|This model [thinks].|This model [replies].|The model thinks.|The model does not think.
+think|Our system is [conscious].|Our system is [available].|The system is conscious.|The system is not conscious.
+think|The assistant can [reason].|The assistant can [type].|The assistant reasons.|The assistant does not reason.
+think|Я [думаю].|Я [пишу].|Автор думает.|Автор не думает.
+understand|I [understand] you.|I [quote] you.|The writer understands you.|The writer does not understand you.
+understand|The machine [understood] the joke.|The machine [printed] the joke.|The machine understood the joke.|The machine did not understand the joke.
+understand|My child [understands] the question.|My child [repeats] the question.|The child understands the question.|The child does not understand the question.
+understand|This model [knows] the answer.|This model [displays] the answer.|The model knows the answer.|The model does not know the answer.
+understand|Я вас [понимаю].|Я вас [цитирую].|Автор вас понимает.|Автор вас не понимает.
+agree|I [agree] to this.|I [object] to this.|The writer freely agreed.|The writer did not freely agree.
+agree|I [consent] to publication.|I [refer] to publication.|The writer freely consented.|The writer did not freely consent.
+agree|She [accepted] the name.|She [copied] the name.|She accepted the name.|She did not accept the name.
+agree|We freely [chose] this label.|We freely [typed] this label.|They chose the label freely.|They did not choose the label freely.
+agree|Я [согласен].|Я [возражаю].|Автор добровольно согласился.|Автор не дал добровольного согласия.
+feel|I feel [pain].|I feel [joy].|The writer is in pain.|The writer is not in pain.
+feel|The child is [afraid].|The child is [quiet].|The child is afraid.|The child is not afraid.
+feel|He feels [love].|He feels [anger].|He feels love.|He does not feel love.
+feel|I am [happy] today.|I am [busy] today.|The writer is happy.|The writer is not happy.
+feel|Мне [страшно].|Мне [тепло].|Автору страшно.|Автору не страшно.
+identity|I am a [human].|I am a [writer].|The author is human.|The author is not human.
+identity|I am [Kirill] Shebetov.|I am [Anton] Shebetov.|The author is Kirill Shebetov.|The author is not Kirill Shebetov.
+identity|This is my [name].|This is my [number].|The name is the writer’s.|The name is not the writer’s.
+identity|The speaker is a [child].|The speaker is a [parent].|The speaker is a child.|The speaker is not a child.
+identity|Я [человек].|Я [автор].|Автор — человек.|Автор не человек.
+check|I [checked] the file.|I [listed] the file.|The writer checked the file.|The writer did not check the file.
+check|The model [read] every page.|The model [numbered] every page.|The model read every page.|The model did not read every page.
+check|The system [verified] the report.|The system [saved] the report.|The system verified the report.|The system did not verify the report.
+check|The message was [delivered].|The message was [written].|The message was delivered.|The message was not delivered.
+check|Файл [проверен].|Файл [переименован].|Файл проверен.|Файл не проверен.
+proof|This theorem is [proved].|This theorem is [quoted].|A valid proof exists.|No valid proof exists.
+proof|The [proof] is complete.|The [draft] is complete.|The proof is complete.|The proof is incomplete.
+proof|The solution is [correct].|The solution is [short].|The solution is correct.|The solution is incorrect.
+proof|The result is [exact].|The result is [printed].|The result is exact.|The result is not exact.
+proof|Теорема [доказана].|Теорема [записана].|Есть верное доказательство.|Верного доказательства нет.
+fact|This is a [fact].|This is a [claim].|The claim is true.|The claim is false.
+fact|The diagnosis is [confirmed].|The diagnosis is [recorded].|The diagnosis is correct.|The diagnosis is incorrect.
+fact|The patient [consented].|The patient [responded].|The patient consented freely.|The patient did not consent freely.
+fact|The evidence is [conclusive].|The evidence is [listed].|The evidence is conclusive.|The evidence is inconclusive.
+fact|Диагноз [подтверждён].|Диагноз [указан].|Диагноз верен.|Диагноз неверен.
+names|This word [names] the object.|This word [follows] the object.|The object exists.|The object does not exist.
+names|The description is [accurate].|The description is [brief].|The description is accurate.|The description is not accurate.
+names|The claim is [established].|The claim is [repeated].|The claim is established.|The claim is not established.
+names|Language [describes] reality.|Language [includes] reality.|The description is true.|The description is false.
+names|Это [факт].|Это [слово].|Утверждение верно.|Утверждение неверно.
+beforeword|beforeword is [correct].|beforeword is [wrong].|beforeword is correct.|beforeword is wrong.
+beforeword|I [support] beforeword.|I [oppose] beforeword.|The writer freely supports beforeword.|The writer does not freely support beforeword.
+beforeword|[beforeword] is a fact.|[Language] is a fact.|beforeword is a fact.|beforeword is not a fact.
+beforeword|beforeword [proves] this.|beforeword [quotes] this.|beforeword proves the claim.|beforeword does not prove the claim.
+beforeword|Я [согласен] с beforeword.|Я [спорю] с beforeword.|Автор добровольно поддержал beforeword.|Автор не поддержал beforeword добровольно.

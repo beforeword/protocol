@@ -6,9 +6,15 @@
 
 Весь язык — условность. Любой вывод — условность. Включая этот.
 
-[Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/protocol/leaderboard/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
+[Проверить свой текст](https://beforeword.xyz/ru/protocol/#try) · [Сравнить модели](https://beforeword.xyz/ru/benchmark/221/) · [Установить и подключить](integrations/README.md#ru) · [Проверить свою реализацию](integrations/interop/README.ru.md)
 
 [Поставить язык на его место](ROADMAP.ru.md) · [Мировой стандарт чтения любого текста на любом языке](https://beforeword.xyz/ru/protocol/roadmap/) · [Как принять участие](https://beforeword.xyz/ru/protocol/roadmap/#participate)
+
+## beforeword benchmark 2.21
+
+Можно ли пройти проверку чтения, убрав все проверяемые строки? В версии 2.20 таблица из 40 шаблонов восстановила все 10 000 ответов по одним вопросам. В 2.21 один и тот же вопрос задаётся к разным записям.
+
+[Ответы моделей](https://beforeword.xyz/ru/benchmark/221/) · [Инструкция](research/reading-221/instruction.ru.txt) · [Методика](research/reading-221/README.ru.md) · [Core](research/reading-221/core.py) · [Дополнительные модели](research/reading-221/extra.json) · [Данные и код](https://beforeword.xyz/assets/study221/beforeword-benchmark-221.zip)
 
 ## beforeword benchmark 2.18
 
@@ -313,7 +319,7 @@ Qwen3 30B верно выбрала все коды в 265 сценариях. �
 
 [Читать протокол](protocol/ru.md) · [English](README.md) · [25 языковых версий](EDITIONS.md) · [beforeword.xyz](https://beforeword.xyz/ru/protocol/)
 
-[Препринт](https://philarchive.org/rec/SHENWB) · [48 заданий · новые результаты](research/comparison-48/v251/) · [Первые запуски](research/hf-2026-12-29/) · [Запуск одной командой](cli/)
+[Препринт](https://philarchive.org/rec/SHENWB) · [48 заданий · 2.5.1](research/comparison-48/v251/) · [Первые запуски](research/hf-2026-12-29/) · [Запуск одной командой](cli/)
 
 ## Инструкция чтения 2.5 и 2.5.1
 

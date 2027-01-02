@@ -6,9 +6,15 @@
 
 All language is convention. Every conclusion is a convention. Including this one.
 
-[Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/protocol/leaderboard/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
+[Try your own text](https://beforeword.xyz/protocol/#try) · [Compare models](https://beforeword.xyz/benchmark/221/) · [Install and integrate](integrations/) · [Test your implementation](integrations/interop/)
 
 [Putting language in its place](ROADMAP.md) · [A world standard for reading any text in any language](https://beforeword.xyz/protocol/roadmap/) · [Take part](https://beforeword.xyz/protocol/roadmap/#participate)
+
+## beforeword benchmark 2.21
+
+Can a reading test be passed without the lines it asks about? In 2.20, a table of 40 question patterns reproduced all 10,000 answers from the questions alone. In 2.21, the same question is asked about different lines.
+
+[Model replies](https://beforeword.xyz/benchmark/221/) · [Instruction](research/reading-221/instruction.en.txt) · [Method](research/reading-221/) · [Core](research/reading-221/core.py) · [Additional model panel](research/reading-221/extra.json) · [Data and code](https://beforeword.xyz/assets/study221/beforeword-benchmark-221.zip)
 
 ## beforeword benchmark 2.18
 
@@ -311,7 +317,7 @@ Two more learned words appear on the second line. **The** and **itself**. The le
 
 [Read the protocol](protocol/en.md) · [Русский](README.ru.md) · [25 editions](EDITIONS.md) · [beforeword.xyz](https://beforeword.xyz/protocol/)
 
-[Preprint](https://philarchive.org/rec/SHENWB) · [48 prompts · latest results](research/comparison-48/v251/) · [Earlier runs](research/hf-2026-12-29/) · [Run one command](cli/)
+[Preprint](https://philarchive.org/rec/SHENWB) · [48 prompts · 2.5.1](research/comparison-48/v251/) · [Earlier runs](research/hf-2026-12-29/) · [Run one command](cli/)
 
 ## Reading instruction 2.5 and 2.5.1
 

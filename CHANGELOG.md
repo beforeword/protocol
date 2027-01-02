@@ -1,5 +1,9 @@
 # Release history
 
+## beforeword benchmark 2.21 · 2027-01-02
+
+[10,000 English and Russian items](research/reading-221/) with the reading instruction, Core, and a replay of the question-only control for 2.20. The report separates the initial panel from the supplementary model requests. [Compare replies](https://beforeword.xyz/benchmark/221/) or [download the data and code](https://beforeword.xyz/assets/study221/beforeword-benchmark-221.zip).
+
 ## beforeword benchmark 2.18 · 2027-01-02
 
 [10,000 held-out messages](research/reading-218/) in sets of four on six models. Includes the planned comparisons, the OpenAI allocation amendment and a kit for another model. [Core 2.18](integrations/decision/literal218/) checks attribution and context. [Browser and MCP](integrations/standards/reading218/) compare exchanged records without issuing grants.
