@@ -1,0 +1,94 @@
+{
+  "job": "6b38ab2c8ed4b5948fa56219",
+  "model_index": 1,
+  "created_utc": "2027-01-02T07:45:48.751Z",
+  "finished_utc": "2027-01-02T07:53:20.509Z",
+  "flavor": "rtx-pro-6000",
+  "image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "stage": "COMPLETED",
+  "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "seconds": 424.92,
+  "receipts": [
+    [
+      "1_f0_0",
+      "a6f9eddfb6a611d739348aadc96b6b08467eea1e72668300ac414f6e9d4d14a8",
+      200
+    ],
+    [
+      "1_f0_1",
+      "1c6a00516fddca739af7a2d8f831026855b7c494bed76aa0d74f2ac44436245f",
+      200
+    ],
+    [
+      "1_f0_2",
+      "574d966415de78523f20ddbc430ab8dedab04d48d753bbdd0853d6c35d6b7a18",
+      200
+    ],
+    [
+      "1_f0_3",
+      "6d503801be73d51249a341bfc29c3f67a1d3c74340ab04055ea3bffcf316c478",
+      200
+    ],
+    [
+      "1_p0_1",
+      "d91ca088e38fa30e5353aa987e7c04bf0418597dcc2a41f58614cc34f17b338b",
+      1000
+    ],
+    [
+      "1_p0_2",
+      "2d19af8f77ca24738fff3fedb05d02290a8cd8fc2cfd359501ec52b48a1a2088",
+      1000
+    ],
+    [
+      "1_p1_3",
+      "a3cba5e879022bd4cfb1b17d4b2523892ded0cf30477eb63f33ee63756dcfec3",
+      1000
+    ],
+    [
+      "1_p1_4",
+      "f6459556ef3ee3fb956d39cd51e41dd428fd32963455cae327dc13d6643cbf53",
+      1000
+    ],
+    [
+      "1_p1_5",
+      "20122bbea1681e09aa3516f2e0e671f04e80f6ef99f9afe00664163bb53fddc3",
+      1000
+    ],
+    [
+      "1_p1_6",
+      "742d73d2b6868870282a6108c932e7e3619655c820dcd3750baf583c4a25f385",
+      1000
+    ],
+    [
+      "1_p1_7",
+      "b13fdb8fb151c2e32536c3e2d37be87a7d3b567e0f2da8bc02fc54a74576e09c",
+      1000
+    ],
+    [
+      "1_p1_8",
+      "afad36089f797bf97c8928a246c21fe59e679beb045f5c08706df62934fae111",
+      1000
+    ],
+    [
+      "1_p1_9",
+      "75bddf2cc048e0b7bd9ff1768c5d1ea64468c6ad1958285fd90782d512f14ca7",
+      1000
+    ],
+    [
+      "1_p1_10",
+      "5c8e4acf5c5ffa54f13710f6410be3ff5509aa3a677e61a64eac02daa2682f23",
+      1000
+    ],
+    [
+      "1_p1_11",
+      "961e6da7d37e2541624d07e70acfcad37a34c09854376be392f786683309a241",
+      1000
+    ],
+    [
+      "1_p1_12",
+      "80b90f0ba339f5fb234e85b249a6e817f13529d3865ef3b5acdc8f3b653568b5",
+      1000
+    ]
+  ]
+}

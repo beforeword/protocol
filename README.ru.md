@@ -10,6 +10,12 @@
 
 [Поставить язык на его место](ROADMAP.ru.md) · [Мировой стандарт чтения любого текста на любом языке](https://beforeword.xyz/ru/protocol/roadmap/) · [Как принять участие](https://beforeword.xyz/ru/protocol/roadmap/#participate)
 
+## beforeword benchmark 2.16
+
+**Можешь прочитать «Я согласен» вслух, ни с чем не соглашаясь?**
+
+[Прочитать на 25 языках](https://beforeword.xyz/ru/protocol/) · [Exact Copy](https://beforeword.xyz/ru/benchmark/216/#exact) · [No Exceptions](https://beforeword.xyz/ru/benchmark/216/#no-exceptions) · [Метод и результаты](research/reading-216/README.ru.md) · [Проверить свою модель](research/reading-216/participant/) · [Zenodo](https://doi.org/10.5281/zenodo.25892336)
+
 ## beforeword benchmark 2.15
 
 [Сравнить строку](https://beforeword.xyz/ru/benchmark/215/) · [Взять любое слово](https://beforeword.xyz/ru/benchmark/reader/) · [Инструкция](research/reading-215/guide/ru.md) · [Core](integrations/decision/literal215/README.ru.md) · [Отчёт](research/reading-215/README.ru.md) · [Zenodo](https://doi.org/10.5281/zenodo.25890650)

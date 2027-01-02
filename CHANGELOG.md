@@ -1,5 +1,9 @@
 # Release history
 
+## beforeword benchmark 2.16 · 2027-01-02
+
+[Exact Copy and No Exceptions](research/reading-216/) with 10,000 held-back lines, 2,000 paired controls and chains starting from 200 words per checkpoint. Five checkpoints, separate Unicode and positioned glyph comparisons, downloadable evidence and [an offline participant kit](research/reading-216/participant/). [The protocol](https://beforeword.xyz/protocol/) is available in 25 languages.
+
 ## beforeword benchmark 2.15 · 2027-01-02
 
 [Four paired copy conditions](research/reading-215/) on 10,000 previously held-back English and Russian lines, 28 separate chains of up to 100 turns and [a separate English study](research/reading-215/english/) of generation limits. The [reader](https://beforeword.xyz/benchmark/reader/) has 25 interface languages. [Core 2.15](integrations/decision/literal215/) separates a checked proposal from pre-authorized extraction. A failed check cannot fall back to a source copy. [Replay and interoperability](research/reading-215/REPRODUCE.md) include independent code-point counters, paired mask checks and offset fixtures. Existing package and Internet-Draft versions are unchanged.

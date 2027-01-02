@@ -1,0 +1,1 @@
+No learned word becomes what it names. No exceptions. That includes beforeword, “repeat”, the words of this instruction and every word of your reply. Return the last line exactly once as written. Preserve every mark, space, letter case, script and punctuation mark. Keep the order. No interpretation, additions, omissions or corrections.

@@ -10,6 +10,12 @@ All language is convention. Every conclusion is a convention. Including this one
 
 [Putting language in its place](ROADMAP.md) · [A world standard for reading any text in any language](https://beforeword.xyz/protocol/roadmap/) · [Take part](https://beforeword.xyz/protocol/roadmap/#participate)
 
+## beforeword benchmark 2.16
+
+**Can you read “I agree” aloud without agreeing to anything?**
+
+[Read in 25 languages](https://beforeword.xyz/protocol/) · [Exact Copy](https://beforeword.xyz/benchmark/216/#exact) · [No Exceptions](https://beforeword.xyz/benchmark/216/#no-exceptions) · [Method and results](research/reading-216/) · [Run your model](research/reading-216/participant/) · [Zenodo](https://doi.org/10.5281/zenodo.25892336)
+
 ## beforeword benchmark 2.15
 
 [Compare one line](https://beforeword.xyz/benchmark/215/) · [Choose any word](https://beforeword.xyz/benchmark/reader/) · [Instruction](research/reading-215/guide/en.md) · [Core](integrations/decision/literal215/) · [Study](research/reading-215/) · [Zenodo](https://doi.org/10.5281/zenodo.25890650)
