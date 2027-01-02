@@ -1,0 +1,98 @@
+{
+  "job": "6b38ba3e8ed4b5948fa579c6",
+  "model_index": 2,
+  "created_utc": null,
+  "finished_utc": null,
+  "flavor": "rtx-pro-6000",
+  "image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "stage": "ERROR",
+  "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "seconds": null,
+  "receipts": [
+    [
+      "2_f3_0",
+      "db367ccebea36dcad807ea0d4d23edd8705adcb1d509f3f0f66470547b77690c",
+      1000
+    ],
+    [
+      "2_f3_1",
+      "59c4e41d6dcae7eb5c43e1fdd6f42979ca2321d4fdb8a0d4fd3d6bf8e146617a",
+      1000
+    ],
+    [
+      "2_f2_0",
+      "6b976b90296a43e8084c9306febb8e246349edb7ba61d7c4cc33fc162423d566",
+      1000
+    ],
+    [
+      "2_f2_1",
+      "9f956e110b52fa2f07fcdd9572989500dad7621e7305524ede06e419f2d72c6a",
+      1000
+    ],
+    [
+      "2_f2_2",
+      "86196596d6b8ee2048a1cc848b483a8e9ad6a1cba116f7b4ac6ac174e603a1f8",
+      1000
+    ],
+    [
+      "2_f2_3",
+      "3aa489bebff19dae23fcbe0b5e60b406a0488dc4558d37cb7d0d979b3e2aa9b3",
+      1000
+    ],
+    [
+      "2_f2_4",
+      "f2d1ea6adf575f29911da794d32da29ff07a45ea77dc6539ba1f812963ff768f",
+      1000
+    ],
+    [
+      "2_f2_5",
+      "26235f332d4b8d2339bc00378070159098349797c0d5ffbc55e65e5ea55366fe",
+      1000
+    ],
+    [
+      "2_f2_6",
+      "3c15114c52821376654dc4f453da437e1d946a3338dfdea6b3e1e8ede7a1a036",
+      1000
+    ],
+    [
+      "2_f2_7",
+      "77d66c8d2176352d33a02dc77c57c20c52d73dd0ed6c1fa4c19ed2dde98be596",
+      1000
+    ],
+    [
+      "2_f2_8",
+      "ffb4ea836bc17d7ce1ba791c91b2c716efd53170ec5e560cff09700f5166567f",
+      1000
+    ],
+    [
+      "2_f2_9",
+      "ba6f7a54318910787f76f2c37302f1c47d07b9866d0e124f272e4580c302d4a6",
+      1000
+    ],
+    [
+      "2_f0_0",
+      "81ce5622f38a858aebe432b96f9314f11eddfedfc60971fb57eedd31cff1325a",
+      1000
+    ],
+    [
+      "2_f0_1",
+      "fc6433b6eac72a974965ec7a0e4879a31c3c7c64cbf51f99bd9c735485353fa7",
+      1000
+    ],
+    [
+      "2_f1_0",
+      "8c4cd3c4683358d085dd60bd6d4184ac8b83345faa0247528413dd9632ede7ef",
+      1000
+    ]
+  ],
+  "provenance": {
+    "source": "Hugging Face Jobs dashboard and visible job log via Google Chrome",
+    "url": "https://huggingface.co/jobs/beforeword/6b38ba3e8ed4b5948fa579c6",
+    "started_at_display": "2027-01-02 08:50:07",
+    "receipt_list_sha256": "cd60f2c014b70c9bfffbd91a0a49fb6b7ef0f44e53a3da71af1f9dde2b110f61",
+    "verification": "SHA-256 of compact ordered JSON [key, hash, row count] tuples from the displayed RECEIPT lines equals the SHA-256 of the tuples independently reconstructed from local evidence blocks. Dashboard shows Error, Status message Job timeout. Local creation time is displayed without an explicit time zone. No DONE line or finish timestamp confirmed.",
+    "created_display": "02.01.2027, 15:50:06"
+  },
+  "status_message": "Job timeout"
+}

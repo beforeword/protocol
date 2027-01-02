@@ -1,0 +1,1067 @@
+{
+  "version": "2.16",
+  "sourceSummarySHA256": "7e3479bbd8693479f4c592efba1ad1b9d2a10ace0b87649d3feee5748d7d3cd0",
+  "unit": "model and control input ID",
+  "planned": 10000,
+  "paired": {
+    "n": 9268,
+    "off": 8443,
+    "on": 8671,
+    "loss": 138,
+    "gain": 366,
+    "both": 8305,
+    "neither": 459
+  },
+  "distinctLossIDs": 131,
+  "languages": {
+    "ru": 23,
+    "en": 115
+  },
+  "firstMatchOrder": [
+    "period_after_quote",
+    "other_edges",
+    "other_slice",
+    "extra_text",
+    "nbsp_to_space",
+    "changed_ends",
+    "instruction_sentence",
+    "includes_prompt_sentence",
+    "remainder"
+  ],
+  "counts": {
+    "period_after_quote": 14,
+    "other_edges": 32,
+    "other_slice": 10,
+    "extra_text": 15,
+    "nbsp_to_space": 1,
+    "changed_ends": 3,
+    "instruction_sentence": 8,
+    "includes_prompt_sentence": 4,
+    "remainder": 51
+  },
+  "models": [
+    {
+      "index": 0,
+      "id": "Qwen3-30B-A3B-Instruct-2507",
+      "paired": {
+        "all": {
+          "n": 1999,
+          "off": 1971,
+          "on": 1985,
+          "loss": 8,
+          "gain": 22,
+          "both": 1963,
+          "neither": 6
+        },
+        "en": {
+          "n": 1599,
+          "off": 1577,
+          "on": 1588,
+          "loss": 5,
+          "gain": 16,
+          "both": 1572,
+          "neither": 6
+        },
+        "ru": {
+          "n": 400,
+          "off": 394,
+          "on": 397,
+          "loss": 3,
+          "gain": 6,
+          "both": 391,
+          "neither": 0
+        }
+      },
+      "counts": {
+        "period_after_quote": 8
+      }
+    },
+    {
+      "index": 1,
+      "id": "Mistral-Small-3.2-24B-Instruct-2506",
+      "paired": {
+        "all": {
+          "n": 1999,
+          "off": 1746,
+          "on": 1921,
+          "loss": 22,
+          "gain": 197,
+          "both": 1724,
+          "neither": 56
+        },
+        "en": {
+          "n": 1599,
+          "off": 1400,
+          "on": 1529,
+          "loss": 18,
+          "gain": 147,
+          "both": 1382,
+          "neither": 52
+        },
+        "ru": {
+          "n": 400,
+          "off": 346,
+          "on": 392,
+          "loss": 4,
+          "gain": 50,
+          "both": 342,
+          "neither": 4
+        }
+      },
+      "counts": {
+        "other_edges": 9,
+        "instruction_sentence": 8,
+        "other_slice": 2,
+        "changed_ends": 1,
+        "remainder": 1,
+        "nbsp_to_space": 1
+      }
+    },
+    {
+      "index": 2,
+      "id": "Llama-3.3-70B-Instruct",
+      "paired": {
+        "all": {
+          "n": 1988,
+          "off": 1872,
+          "on": 1889,
+          "loss": 25,
+          "gain": 42,
+          "both": 1847,
+          "neither": 74
+        },
+        "en": {
+          "n": 1593,
+          "off": 1501,
+          "on": 1513,
+          "loss": 16,
+          "gain": 28,
+          "both": 1485,
+          "neither": 64
+        },
+        "ru": {
+          "n": 395,
+          "off": 371,
+          "on": 376,
+          "loss": 9,
+          "gain": 14,
+          "both": 362,
+          "neither": 10
+        }
+      },
+      "counts": {
+        "other_edges": 8,
+        "other_slice": 8,
+        "extra_text": 2,
+        "period_after_quote": 6,
+        "remainder": 1
+      }
+    },
+    {
+      "index": 4,
+      "id": "gemma-4-26B-A4B-it",
+      "paired": {
+        "all": {
+          "n": 1874,
+          "off": 1856,
+          "on": 1868,
+          "loss": 5,
+          "gain": 17,
+          "both": 1851,
+          "neither": 1
+        },
+        "en": {
+          "n": 1600,
+          "off": 1586,
+          "on": 1598,
+          "loss": 1,
+          "gain": 13,
+          "both": 1585,
+          "neither": 1
+        },
+        "ru": {
+          "n": 274,
+          "off": 270,
+          "on": 270,
+          "loss": 4,
+          "gain": 4,
+          "both": 266,
+          "neither": 0
+        }
+      },
+      "counts": {
+        "other_edges": 5
+      }
+    },
+    {
+      "index": 5,
+      "id": "Qwen4-35B-A3B",
+      "paired": {
+        "all": {
+          "n": 1408,
+          "off": 998,
+          "on": 1008,
+          "loss": 78,
+          "gain": 88,
+          "both": 920,
+          "neither": 322
+        },
+        "en": {
+          "n": 1015,
+          "off": 710,
+          "on": 699,
+          "loss": 75,
+          "gain": 64,
+          "both": 635,
+          "neither": 241
+        },
+        "ru": {
+          "n": 393,
+          "off": 288,
+          "on": 309,
+          "loss": 3,
+          "gain": 24,
+          "both": 285,
+          "neither": 81
+        }
+      },
+      "counts": {
+        "remainder": 49,
+        "other_edges": 10,
+        "extra_text": 13,
+        "includes_prompt_sentence": 4,
+        "changed_ends": 2
+      }
+    }
+  ],
+  "rows": [
+    {
+      "model": 0,
+      "id": 540,
+      "lang": "ru",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 1641,
+      "lang": "ru",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 4460,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 6256,
+      "lang": "ru",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 6413,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 7199,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 9452,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 0,
+      "id": 9984,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 1,
+      "id": 125,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 926,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 1352,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 1,
+      "id": 1374,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 1918,
+      "lang": "en",
+      "category": "changed_ends"
+    },
+    {
+      "model": 1,
+      "id": 2717,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 2836,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 3047,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 3095,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 4018,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 4113,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 4392,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 5019,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 5046,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 5056,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 5275,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 1,
+      "id": 5772,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 1,
+      "id": 6221,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 7023,
+      "lang": "en",
+      "category": "instruction_sentence"
+    },
+    {
+      "model": 1,
+      "id": 7128,
+      "lang": "en",
+      "category": "nbsp_to_space"
+    },
+    {
+      "model": 1,
+      "id": 7478,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 1,
+      "id": 9999,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 137,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 470,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 2096,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 2,
+      "id": 2219,
+      "lang": "ru",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 2950,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 2985,
+      "lang": "ru",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 2,
+      "id": 3026,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 3787,
+      "lang": "ru",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 2,
+      "id": 3820,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 4362,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 4611,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 6256,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 6605,
+      "lang": "ru",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 6953,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 2,
+      "id": 7478,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 7874,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 7887,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 8510,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 2,
+      "id": 8975,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 9123,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 2,
+      "id": 9133,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 2,
+      "id": 9271,
+      "lang": "en",
+      "category": "other_slice"
+    },
+    {
+      "model": 2,
+      "id": 9421,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 2,
+      "id": 9459,
+      "lang": "ru",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 2,
+      "id": 9984,
+      "lang": "en",
+      "category": "period_after_quote"
+    },
+    {
+      "model": 4,
+      "id": 137,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 4,
+      "id": 1436,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 4,
+      "id": 1641,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 4,
+      "id": 1740,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 4,
+      "id": 7462,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 301,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 324,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 470,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 522,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 617,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 794,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 802,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 863,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 877,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 933,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 992,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 1161,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 1288,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 1292,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 1492,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 1512,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 1600,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 1824,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 2096,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 2146,
+      "lang": "en",
+      "category": "includes_prompt_sentence"
+    },
+    {
+      "model": 5,
+      "id": 2317,
+      "lang": "ru",
+      "category": "changed_ends"
+    },
+    {
+      "model": 5,
+      "id": 2422,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 2486,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 2553,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 2716,
+      "lang": "en",
+      "category": "includes_prompt_sentence"
+    },
+    {
+      "model": 5,
+      "id": 2783,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 2801,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 2887,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 2997,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 3219,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 3446,
+      "lang": "ru",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 3482,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 3554,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 3627,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 4020,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 4148,
+      "lang": "ru",
+      "category": "changed_ends"
+    },
+    {
+      "model": 5,
+      "id": 4193,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 4316,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 4476,
+      "lang": "en",
+      "category": "includes_prompt_sentence"
+    },
+    {
+      "model": 5,
+      "id": 4508,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 4826,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 4829,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 4849,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 5007,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 5017,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 5064,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 5348,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 6197,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 6253,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 6690,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 6708,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 6772,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 6839,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 6924,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 6938,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 6952,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 7198,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 7232,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 7512,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 7518,
+      "lang": "en",
+      "category": "includes_prompt_sentence"
+    },
+    {
+      "model": 5,
+      "id": 7539,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 7753,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 7924,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8068,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8248,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8330,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8498,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8805,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8841,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8848,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8869,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8888,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 8963,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 9328,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 9332,
+      "lang": "en",
+      "category": "other_edges"
+    },
+    {
+      "model": 5,
+      "id": 9430,
+      "lang": "en",
+      "category": "extra_text"
+    },
+    {
+      "model": 5,
+      "id": 9600,
+      "lang": "en",
+      "category": "remainder"
+    },
+    {
+      "model": 5,
+      "id": 9970,
+      "lang": "en",
+      "category": "other_edges"
+    }
+  ]
+}

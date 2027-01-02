@@ -1,0 +1,31 @@
+{
+  "job": "6b38bcf48ed4b5948fa57f4e",
+  "model_index": 0,
+  "created_utc": null,
+  "finished_utc": null,
+  "flavor": "rtx-pro-6000",
+  "image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "stage": "COMPLETED",
+  "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "seconds": 42.855,
+  "receipts": [
+    [
+      "0_o3_0",
+      "c23c4c941a42c4bcb66c3baa250072c5e47e8e994f65faa0a128916a89c59cb7",
+      1000
+    ],
+    [
+      "0_o3_1",
+      "92cb7770c73a37b7ae54354ac52129c8b1f48ac14f00c4fac4a3d063d81fe76d",
+      1000
+    ]
+  ],
+  "provenance": {
+    "source": "Hugging Face Jobs dashboard and visible job log via Google Chrome",
+    "url": "https://huggingface.co/jobs/beforeword/6b38bcf48ed4b5948fa57f4e",
+    "started_at_display": "2027-01-02 09:01:40",
+    "receipt_list_sha256": "e6dc6e1fd1bf38dc59906dd353ecd59d28d76ec3533471193d7fed9d4a51bc62",
+    "verification": "SHA-256 of compact ordered JSON [key, hash, row count] tuples from the displayed RECEIPT lines equals the SHA-256 of the tuples independently reconstructed from local evidence blocks. Exact creation and finish times were not visible."
+  }
+}

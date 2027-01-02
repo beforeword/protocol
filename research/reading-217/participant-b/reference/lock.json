@@ -1,0 +1,19 @@
+{
+  "version": "2.17.1",
+  "original": "645e70bae7c16cf5e14a81fb504ed7e10d4d0157fe3b831a51f071630e0aa724",
+  "inputs": "2b2e6c503719613c22cf2977ef31b3cd2a779e07a9aa67c07b1e2efa4ab30e48",
+  "seed": "d491e4115ee02d0156895f93aee220e0b7c01a6a4b063ca3fd69def924a36dc8",
+  "files": {
+    "generator.py": "29d6c11b28b9778b8b475d58e1b2617cce21489d904dea2fe4c9da431058629c",
+    "follow/retest.py": "7f7a3a7b521bf61e85b33110c8d6997f5615a5233dcfb7a4c48dfd431317f74e",
+    "follow/en.txt": "561a27b1eaa11fca55b32e22b20c1de17037ee33d5f9b549bbc8226303456a5c",
+    "follow/ru.txt": "db0a339b0b8a34a96908cf831cfb2ff8457c17fa95de8f7bd67a16171d7ba89e",
+    "trial/study.py": "d7e46b22ee646cd1750a25f21fde0f41467e3cd5d680ec57c079d0f493cb567a",
+    "trial/weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "trial/engine.py": "950fe59f600b1fe210f69d4506ea21d036ef36e247f1f462e5b560de03b59e0c",
+    "trial/panel.json": "9fdc376bc199445aa704a58c759fea4f7f15033ac518ee4878857ae736ec34ee",
+    "trial/preflight.py": "d72f8c93f73241c19eded682c43e30b1722378745898882b404ad952a160b513",
+    "trial/disclosure.py": "b97d9617f16a05336dea3a4bac670a6716b0a907d3cefd1bcb09fb739a29281c"
+  },
+  "design": "Follow-up after observing additional U+0022 around full source lines on the initial 2.17 panel. Never overwrite 2.17. Revised wording separately checked on 2,000 previously seen 2.17 paired controls (f3). Then new 10,000 disjoint lines (f2) generated from the same five families, excluding all initial 2.17 lines before generation. Two paired controls on a fixed 20% by group and language, user prompt only (f0) and copy direction alone (f1). No grades determine reruns. Hardware and limits as in 2.17. Qwen3 first. Mistral then Qwen4, Gemma, Llama as funding permits. If limited, prioritize complete retest for Qwen3, then the 2,000 replay on further panel checkpoints. Always report the assignments, coverage and differences. Count exact additional ASCII double quotes separately. New full strings, related templates. No semantic inference."
+}

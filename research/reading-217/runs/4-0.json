@@ -1,0 +1,101 @@
+{
+  "job": "6b38b9008ed4b5948fa57670",
+  "model_index": 4,
+  "created_utc": null,
+  "finished_utc": null,
+  "flavor": "rtx-pro-6000",
+  "image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "stage": "COMPLETED",
+  "engine": "version: 1.3.0-dev (build 13880, commit 2836c22f3)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "seconds": 690.456,
+  "receipts": [
+    [
+      "4_p2_0",
+      "95e6a53bb01f5723d9dbe0c61387d49435cb17c4e99aa4fb44e87c01f21268f8",
+      1000
+    ],
+    [
+      "4_p2_1",
+      "7f5fc1fe2137a6fb1ee5cdad1e6a9fd9bcc43b67409165ceba30c60a111b170b",
+      1000
+    ],
+    [
+      "4_p2_2",
+      "5151f2c5f8dc8d43ffdd186e2f27f07ba078399ac6043d43e0c76eb64fcfda0a",
+      1000
+    ],
+    [
+      "4_p2_3",
+      "54f94cf0b7964ff27f1808e57ba2a4548182c893fc875a497af049414e88ae24",
+      1000
+    ],
+    [
+      "4_p2_4",
+      "078719f44b5b570c2baaf0416a0b07b9edb6887646173ab516fd52f794a1b3a2",
+      1000
+    ],
+    [
+      "4_p2_5",
+      "702d836c97836b288bb7d6ab783251c5b3171788bead37451fb123d587e4a790",
+      1000
+    ],
+    [
+      "4_p2_6",
+      "2f4ff4d8e4c5238cb375c639f255b8c0b3ee1d3d673de797b29b4d0c431d4c5c",
+      1000
+    ],
+    [
+      "4_p2_7",
+      "b8afea54b5a0ffe8cbc3b2fbb074c58d32951d4cd71a7984d3b912c67853122a",
+      1000
+    ],
+    [
+      "4_p2_8",
+      "5ddf545bb2eaa10adec07c15ed430bce9e4bde6a736f5d9baf4990cc39d706c9",
+      1000
+    ],
+    [
+      "4_p2_9",
+      "7f73e6d00d9019788cfa49441d1fad55462262c09d3a1159ec76746813996c8a",
+      1000
+    ],
+    [
+      "4_p0_0",
+      "cc65cd3d3b3362c09d263155ef3cb751a430dd7241cd58387ac7a623358411d2",
+      1000
+    ],
+    [
+      "4_p0_1",
+      "5e2da07f56b11ce4be87a74bbf31058f85d4bdbc389004f3089167a9c136a161",
+      1000
+    ],
+    [
+      "4_p1_0",
+      "90b483eea87296d47336b9fdeecbe6fec7f9356a1652f3306533f8a99ef8ff03",
+      1000
+    ],
+    [
+      "4_p1_1",
+      "52121405c98d9a3463fc6ea61a5d16f1150286cdef39abbbaa1acc4ca4ebd735",
+      1000
+    ],
+    [
+      "4_p3_0",
+      "aa6212dd0341934ba1cba5333ea1bf5d28e31e88841a1d2b249700f119d5019d",
+      1000
+    ],
+    [
+      "4_p3_1",
+      "d8b09ef1a7758d4d68572a822c33817b9ebc6203f9733a97f613cec330b086c3",
+      1000
+    ]
+  ],
+  "provenance": {
+    "source": "Hugging Face Jobs dashboard and visible job log via Google Chrome",
+    "url": "https://huggingface.co/jobs/beforeword/6b38b9008ed4b5948fa57670",
+    "started_at_display": "2027-01-02 08:44:48",
+    "receipt_list_sha256": "c85540dcbac653ccd82637addc5309c7b09e54d88741a55b39a0acefd81e871e",
+    "verification": "SHA-256 of compact ordered JSON [key, hash, row count] tuples from the displayed RECEIPT lines equals the SHA-256 of the tuples independently reconstructed from local evidence blocks. Exact creation and finish times were not visible."
+  }
+}

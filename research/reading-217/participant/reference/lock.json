@@ -1,0 +1,28 @@
+{
+  "version": "2.17",
+  "date": "2027-01-02",
+  "inputs": "645e70bae7c16cf5e14a81fb504ed7e10d4d0157fe3b831a51f071630e0aa724",
+  "seed": "b948a2921e86e5074e43f71d10c5c4a428d1ff4dfa13d1bbc3e5291da196eba6",
+  "generator": "29d6c11b28b9778b8b475d58e1b2617cce21489d904dea2fe4c9da431058629c",
+  "scorer": "ff82708e4ac83458a2076de66800bd1d87d08432dabdebf6c435b71107231d9b",
+  "models": [
+    0,
+    1,
+    2,
+    4,
+    5
+  ],
+  "files": {
+    "en.txt": "0a15935f8b51382f57257a5023609d64d999d28c7cb16fb86dbabbed15d9165b",
+    "ru.txt": "ce5efb7c39294ab94be9e2e8534198eaa3cd6efb443741d30cece9db43c12a4a",
+    "panel.json": "9fdc376bc199445aa704a58c759fea4f7f15033ac518ee4878857ae736ec34ee",
+    "disclosure.py": "b97d9617f16a05336dea3a4bac670a6716b0a907d3cefd1bcb09fb739a29281c",
+    "engine.py": "950fe59f600b1fe210f69d4506ea21d036ef36e247f1f462e5b560de03b59e0c",
+    "legacy.json": "5f0beb6a0773145d0cdffc3779653bde6327080ae1779497233b840f8709fbc7",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "study.py": "d7e46b22ee646cd1750a25f21fde0f41467e3cd5d680ec57c079d0f493cb567a",
+    "preflight.py": "d72f8c93f73241c19eded682c43e30b1722378745898882b404ad952a160b513"
+  },
+  "design": "10,000 distinct lines held back for inference. Five families with 1,600 EN and 400 RU each. Related templates, not independent samples. Single user message. p2 beforeword on all. On the same preselected 20% per language and family (2,000 lines) also p0 no system prompt, p1 identical mechanical instructions without the opening three sentences. p3 separate public replay of 2,000 prior 2.16 controls with 2.17. Not a blinded replication. No demonstrations. Each request is a new chat. No semantic judgements. Compare Unicode without normalization and positioned marks (pinned font). Equations are to be copied, never solved. Report both graded and assigned counts; paired gains/losses on common graded positions. Separate EN and RU.",
+  "execution": "HF Jobs, RTX PRO 6000, llama.cpp GGUF, temperature 0 seed 42 max 48 tokens, 128 server slots. Retry service errors twice, never retry differences or withheld responses. Null grades for truncation, withheld, empty, service failures and unavailable records. Unsupported marks excluded from rendering only. Publish final text only. If a block is not received it may be resumed. Order by budget: Qwen3, Mistral, Qwen4, Gemma, Llama (latter two subject to available funding). A separate prior-only replay may be run if the full model panel exceeds available compute. No models selected based on grades. Report missing runs. No claim of equivalence across checkpoints. No inference about agreement, thought, feelings or events from literal copying."
+}

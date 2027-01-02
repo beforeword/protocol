@@ -1,0 +1,24 @@
+{
+  "job": "6b38c2378ed4b5948fa587f4",
+  "model_index": 2,
+  "created_utc": "2027-01-02 09:24:07.082000+00:00",
+  "finished_utc": "2027-01-02 09:28:11.551000+00:00",
+  "stage": "COMPLETED",
+  "image": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "flavor": "rtx-pro-6000",
+  "engine": "version: 1.3.0-dev (build 13897, commit 1642219b9)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "seconds": 174.516,
+  "receipts": [
+    [
+      "2_f1_1",
+      "19e54cb2f9d209361298697385c5edb7cd10ce04bff377de7c304518d95873fb",
+      1000
+    ]
+  ],
+  "sharedJob": true,
+  "sharedJobBlocks": [
+    "2_p3_1",
+    "2_f1_1"
+  ]
+}

@@ -1,5 +1,9 @@
 # Release history
 
+## beforeword benchmark 2.17 · 2027-01-02
+
+[Two 10,000-line studies](research/reading-217/) on five model checkpoints with matched controls and row-level replays. The archive keeps 2.17 and the revised 2.17.1 separate. [Core 2.17](integrations/decision/literal217/) tests extraction and restoration under separate local grants. The [reading protocol](https://beforeword.xyz/protocol/) opens with a child's question in 25 languages.
+
 ## beforeword benchmark 2.16 · 2027-01-02
 
 [Exact Copy and No Exceptions](research/reading-216/) with 10,000 held-back lines, 2,000 paired controls and chains starting from 200 words per checkpoint. Five checkpoints, separate Unicode and positioned glyph comparisons, downloadable evidence and [an offline participant kit](research/reading-216/participant/). [The protocol](https://beforeword.xyz/protocol/) is available in 25 languages.
