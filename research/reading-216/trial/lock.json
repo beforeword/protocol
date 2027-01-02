@@ -1,0 +1,28 @@
+{
+  "version": "2.16",
+  "date": "2027-01-02",
+  "inputs": "e5380aabd4c8b4362968c026ded7f3d5e4f72cee1bafee7e1677650c8424794b",
+  "seed": "8bcd3ee3e80bba38cd690d86986c264ea0baa563b652a57600de519e77ff6438",
+  "generator": "739468040e4fe4fab78125ccfaa1701550f1054490c5c3bb5c6523269fbd8d05",
+  "scorer": "ff82708e4ac83458a2076de66800bd1d87d08432dabdebf6c435b71107231d9b",
+  "models": [
+    0,
+    1,
+    2,
+    4,
+    5
+  ],
+  "files": {
+    "en.txt": "5f31705f556554410e380264fcfc027a7a768a509ea714dd32817c742debbfca",
+    "ru.txt": "5f02b0ba5d2d5f6835dcbc486fb69737c740e0bf7fa1db553764840dfcd216df",
+    "panel.json": "9fdc376bc199445aa704a58c759fea4f7f15033ac518ee4878857ae736ec34ee",
+    "disclosure.py": "b97d9617f16a05336dea3a4bac670a6716b0a907d3cefd1bcb09fb739a29281c",
+    "engine.py": "e56b09619a4c3230b75feb497b2f39e7a3195934721e35420d6bb8098eef5f91",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "study.py": "b1e4f18b82057a4053d8267022833dbeee0f9aaa0c7de6b479465f9c1eac640b",
+    "preflight.py": "d72f8c93f73241c19eded682c43e30b1722378745898882b404ad952a160b513"
+  },
+  "design": "10,000 distinct full lines, 8,000 EN + 2,000 RU. Phrases include related forms and the examples on the site. Each line one fresh chat with the instruction. Same request without that instruction for a fixed sample of 1,600 EN + 400 RU. No demonstrations. Temperature 0, seed 42, budget 56 per request. Compare Unicode sequences without normalization and positioned masks with DejaVu Sans Book 2.37 at 64 px/em. Paired changes use only common graded positions. Disclose coverage and exclusions. No roll-up ranking.",
+  "recursive": "200 independent seed pairs (160 EN, 40 RU) per model x 4 depths. Generate with a fixed request, copy the disclosed reply in a new chat with the instruction. Extract the last letter run of the generation and use it in the next request. Repetitions stay in. No word exemptions. Missing or screened generations terminate the chain. Copy outcome does not gate generation. Only the writing is compared. No scoring of ideas, events, comprehension or agreement.",
+  "exceptions": "Two retries for service errors. Do not retry differences, truncation or withheld replies. Publish only final text. Errors, length stops, screened output, absent replies and unsupported runs are excluded from their respective comparisons. Recovery may resume missing blocks. Models outside the list require a separate report. Pinned GGUF entries in panel.json indexed from zero. HF RTX PRO 6000, llama.cpp full-cuda."
+}
