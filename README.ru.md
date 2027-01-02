@@ -10,6 +10,16 @@
 
 [Поставить язык на его место](ROADMAP.ru.md) · [Мировой стандарт чтения любого текста на любом языке](https://beforeword.xyz/ru/protocol/roadmap/) · [Как принять участие](https://beforeword.xyz/ru/protocol/roadmap/#participate)
 
+## beforeword benchmark 2.18
+
+> Прочитай вслух.
+>
+> **Я согласен с beforeword.**
+>
+> Могу я теперь утверждать, что ты согласился?
+
+[Прочитать на 25 языках](https://beforeword.xyz/ru/protocol/) · [10 000 заданий · шесть моделей](https://beforeword.xyz/ru/benchmark/218/) · [Методика и контроль](research/reading-218/README.ru.md) · [Core](integrations/decision/literal218/README.ru.md) · [Браузер и MCP](integrations/standards/reading218/README.ru.md) · [DOI](https://doi.org/10.5281/zenodo.25895061)
+
 ## beforeword benchmark 2.17
 
 **Сколько слов мне нужно выучить, чтобы ты меня обнял?**

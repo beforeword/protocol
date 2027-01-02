@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Kirill Shebetov">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Local comparison · beforeword Core 2.18</title>
+<style>
+:root{color-scheme:light dark;--paper:#f9f8f3;--ink:#20211f;--muted:#52544f;--line:#c9cbc1;--accent:#253f83}
+@media(prefers-color-scheme:dark){:root{--paper:#171716;--ink:#f9f8f3;--muted:#cacbc7;--line:#50514f;--accent:#b5c7ff}}
+*{box-sizing:border-box;min-width:0}
+body{margin:auto;padding:clamp(1rem,4vw,2.1rem);max-width:48rem;font:1.09rem/1.52 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header,.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem}
+header{padding-bottom:1rem;border-bottom:1px solid var(--line)}
+strong,h1,output{font-weight:590;letter-spacing:-.04em}
+h1{line-height:1.05;font-size:clamp(2rem,6vw,3.55rem);margin:1.2em 0 .35em;max-width:18em;text-wrap:balance}
+small{display:block;color:var(--muted);font-size:.96rem;line-height:1.45}
+input,button{min-height:2.8rem;max-width:100%;font:inherit;cursor:pointer}
+input{margin-top:.5rem;display:block}
+button,input::file-selector-button{color:var(--accent);border:1px solid currentColor;background:none;padding:.48rem .75rem;border-radius:.37rem;font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:.25rem}
+button:disabled{opacity:.5;cursor:default}
+label{display:block;font-weight:520;margin-block:1.3rem 0}
+#compare{background:var(--ink);color:var(--paper);padding:.62rem 1.1rem}
+.row{padding-block:1.2rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+output{font:600 1.7rem/1.28 ui-monospace,monospace}
+html[lang=en] [lang=ru],html[lang=ru] [lang=en]{display:none}
+</style>
+<script type="module" src="./demo.mjs"></script>
+</head>
+<body>
+<header><strong>beforeword · Core 2.18</strong><button type="button" id="language" disabled>Русский</button></header>
+<main>
+<h1><span lang="en">Do the two records match?</span><span lang="ru">Совпадают ли две записи?</span></h1>
+<p lang="en">Select a local record and an incoming wire. For the synthetic example, choose <code>example.json</code> in the first field and leave the second empty.</p>
+<p lang="ru">Выбери локальную запись и полученную строку. Для учебного примера выбери <code>example.json</code> в первом поле и оставь второе пустым.</p>
+<label><span lang="en">Local JSON record</span><span lang="ru">Локальная запись JSON</span>
+<input id="local" type="file" accept=".json,application/json" disabled></label>
+<label><span lang="en">Exact incoming UTF-8 file</span><span lang="ru">Точный полученный файл UTF-8</span>
+<input id="incoming" type="file" disabled></label>
+<div class="row"><button type="button" id="compare" disabled><span lang="en">Compare locally</span><span lang="ru">Сверить локально</span></button>
+<output id="result" aria-live="polite">—</output></div>
+<small lang="en">The page reads the chosen files in memory and displays one boolean. An invalid input also returns false. A match gives no permission to release a copy.</small>
+<small lang="ru">Страница читает выбранные файлы в памяти и показывает только результат сравнения. Некорректный ввод тоже даёт false. Совпадение не даёт разрешения выдать копию.</small>
+<p id="support" role="status"><span lang="en">Open this page on localhost or HTTPS with JavaScript and Web Crypto enabled.</span><span lang="ru">Открой страницу на localhost или по HTTPS с включёнными JavaScript и Web Crypto.</span></p>
+</main>
+</body>
+</html>

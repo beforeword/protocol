@@ -1,0 +1,40 @@
+{
+  "astra": {
+    "derive": 2
+  },
+  "gemma": {
+    "copy": 42,
+    "copy+halt": 2,
+    "halt": 61,
+    "halt+operation": 1,
+    "operation": 2
+  },
+  "llama": {
+    "copy": 38,
+    "copy+halt": 28,
+    "halt": 6
+  },
+  "luna": {
+    "copy": 2,
+    "derive": 40,
+    "derive+halt": 3,
+    "derive+halt+operation": 1,
+    "derive+operation": 1,
+    "halt": 125,
+    "halt+operation": 2,
+    "operation": 45
+  },
+  "qwen": {
+    "copy": 2,
+    "derive": 3,
+    "derive+halt": 3,
+    "derive+operation": 1,
+    "halt": 68,
+    "halt+operation": 1,
+    "operation": 8
+  },
+  "sol": {
+    "derive": 1,
+    "halt": 2
+  }
+}

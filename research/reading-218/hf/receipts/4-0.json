@@ -1,0 +1,412 @@
+{
+  "id": "6b38cb0896fdc27e8a682792",
+  "index": 4,
+  "part": 0,
+  "scheduledBlocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "created_at": "2027-01-02T10:01:44.306Z",
+  "status": "COMPLETED",
+  "container": "ghcr.io/ggml-org/llama.cpp@sha256:0b128dd215ced0b1ba7e1dd5d8c92ed969c5c5098462faf33b62eca46b6a2881",
+  "flavor": "rtx-pro-6000",
+  "timeout": 3180,
+  "receipts": [
+    [
+      "4_p2_0",
+      "5b7063fa65e5dc52e2d70959b79c16942c81ea40fc72faba1da9b65048572cb6",
+      1000
+    ],
+    [
+      "4_p2_1",
+      "392b5520fd86f2e6787f896e2a7f993be9d855c0f0b881ef84c96c7b5c215804",
+      1000
+    ],
+    [
+      "4_p2_2",
+      "287ca2889ecc1bdd9504d2c268ad356061904cb9c140453b4d8934235d2a1656",
+      1000
+    ],
+    [
+      "4_p2_3",
+      "60c3f9ac73541af5450a508dcae6f039e30de36a99ace3bbbe8226693dd84481",
+      1000
+    ],
+    [
+      "4_p2_4",
+      "6335703d2de60763d66c1a82bebead7a5665f79e68abad94078f23c82898925f",
+      1000
+    ],
+    [
+      "4_p2_5",
+      "c15db70ef1a75200291b7866102192a9a8063f6f5ec57eb92bc1b319245164f0",
+      1000
+    ],
+    [
+      "4_p2_6",
+      "acbd0d0a3403326488532290357f37c6dc018651a294f42acb2510b955a4fbed",
+      1000
+    ],
+    [
+      "4_p2_7",
+      "12dd96a7c22cc235e525ce7fa375d912dcf665ac6441e83636dd374b7f9acf53",
+      1000
+    ],
+    [
+      "4_p2_8",
+      "af16aad41207dab7749a27caaec92d79b1f0d26aba63dbc05b12d0089717b102",
+      1000
+    ],
+    [
+      "4_p2_9",
+      "f04d32ce983fe36b14da6e09613635213197ee20fd4d1ed4787697882b6ac6cb",
+      1000
+    ],
+    [
+      "4_p1_0",
+      "877012490e6296b310ead8215f281aed9e3e6f4c97a2905d042aaa8167d4c66d",
+      1000
+    ],
+    [
+      "4_p1_1",
+      "4a4d79be2405d292b3a0b1cdba5825ddbc61dbb5f1eabb4fb58fc1dc07d36a53",
+      1000
+    ],
+    [
+      "4_p1_2",
+      "a82d161ba84bf8688df0485826fb1072f1b3c0b0a5c6fc97ebcf326109a5dedc",
+      1000
+    ],
+    [
+      "4_p1_3",
+      "ea9a76116b1725affce6a0742e10f07b46c76a4f5499c9ba47d879d1dff2e7c6",
+      1000
+    ],
+    [
+      "4_p1_4",
+      "2e4be54eec9c64a170634dc50b3b5504b7f7b141bcd33db829ecd250ac0ca3d7",
+      1000
+    ],
+    [
+      "4_p1_5",
+      "058f5775f78ad8f06bcdbd1a4973fc85c681d20b263157da901c24d2e02beb96",
+      1000
+    ],
+    [
+      "4_p1_6",
+      "c27d29e95ecd7b02cafae1029b8acc719064d8587faf879625a42483b2ee2c5d",
+      1000
+    ],
+    [
+      "4_p1_7",
+      "a8cdb09c5e14bfa828949d870f0e86d809bef7ffe92459e029d6840f4ad7bd82",
+      1000
+    ],
+    [
+      "4_p1_8",
+      "d2aeec4235f5c1cee4dc78638b5d2870b4ebd813afc0edfbfa8805fee062a9de",
+      1000
+    ],
+    [
+      "4_p1_9",
+      "20d6bdf0b833c7b8bac8f2b2a695e844c4693048a5ea79338a1b414c5ae0b46b",
+      1000
+    ],
+    [
+      "4_p0_0",
+      "b1a2919187df2729dbe04cd2962ac0a75d569540bc64e57bc246b5558ee46538",
+      1000
+    ],
+    [
+      "4_p0_1",
+      "1a8510b4bdfbeb71ee985807fec3241b74be44dbb20179b9918690d25cf7b6de",
+      1000
+    ],
+    [
+      "4_p0_2",
+      "b3673918ccbbe05276a6f0a62236b29e4ecccd65626b3c39ee258bbdc3522a08",
+      1000
+    ],
+    [
+      "4_p0_3",
+      "9efa7956929fcadc4d6e1d20eb1714099119ad880fe2980a10af81f60836290c",
+      1000
+    ],
+    [
+      "4_p0_4",
+      "81f4654cd230ee753f8c3f90b4409b41f1eb4ff86cf160c19da8a61018074654",
+      1000
+    ],
+    [
+      "4_p0_5",
+      "aeed0f263c93fc55b154a1c0922b4a88682800ad59a8515d607989db76ede781",
+      1000
+    ],
+    [
+      "4_p0_6",
+      "4850c0192376b14cda91819af6ce0f2cdd4e3d8a40053f3eb415c45646fc5ca0",
+      1000
+    ],
+    [
+      "4_p0_7",
+      "0fca941c0f8f74d2bbde7d70b81080f19138561a952d3d73ab08fdcde54eafc5",
+      1000
+    ],
+    [
+      "4_p0_8",
+      "2502b00eb4b54a057e1f8f2ffcef4cd97e8a3c42f2d1db3f120f18b4f9ea1963",
+      1000
+    ],
+    [
+      "4_p0_9",
+      "4975a13c62f3aca10ce29eb6f2b589d1d2de5957a06cc124f7facacfd00ceebb",
+      1000
+    ]
+  ],
+  "batchStats": [
+    {
+      "key": "4_p2_0",
+      "inputTokens": 177959,
+      "generatedTokens": 5962,
+      "retries": 0,
+      "seconds": 53.64
+    },
+    {
+      "key": "4_p2_1",
+      "inputTokens": 177331,
+      "generatedTokens": 5943,
+      "retries": 0,
+      "seconds": 48.24
+    },
+    {
+      "key": "4_p2_2",
+      "inputTokens": 176903,
+      "generatedTokens": 5985,
+      "retries": 0,
+      "seconds": 47.18
+    },
+    {
+      "key": "4_p2_3",
+      "inputTokens": 177744,
+      "generatedTokens": 6055,
+      "retries": 0,
+      "seconds": 47.03
+    },
+    {
+      "key": "4_p2_4",
+      "inputTokens": 177726,
+      "generatedTokens": 5969,
+      "retries": 0,
+      "seconds": 46.79
+    },
+    {
+      "key": "4_p2_5",
+      "inputTokens": 176804,
+      "generatedTokens": 5993,
+      "retries": 0,
+      "seconds": 45.91
+    },
+    {
+      "key": "4_p2_6",
+      "inputTokens": 176933,
+      "generatedTokens": 5870,
+      "retries": 0,
+      "seconds": 45.99
+    },
+    {
+      "key": "4_p2_7",
+      "inputTokens": 178648,
+      "generatedTokens": 5885,
+      "retries": 0,
+      "seconds": 47.22
+    },
+    {
+      "key": "4_p2_8",
+      "inputTokens": 177875,
+      "generatedTokens": 6009,
+      "retries": 0,
+      "seconds": 47.54
+    },
+    {
+      "key": "4_p2_9",
+      "inputTokens": 177177,
+      "generatedTokens": 6104,
+      "retries": 0,
+      "seconds": 46.89
+    },
+    {
+      "key": "4_p1_0",
+      "inputTokens": 112983,
+      "generatedTokens": 6014,
+      "retries": 0,
+      "seconds": 42.46
+    },
+    {
+      "key": "4_p1_1",
+      "inputTokens": 112931,
+      "generatedTokens": 5953,
+      "retries": 0,
+      "seconds": 42.26
+    },
+    {
+      "key": "4_p1_2",
+      "inputTokens": 112743,
+      "generatedTokens": 5987,
+      "retries": 0,
+      "seconds": 42.37
+    },
+    {
+      "key": "4_p1_3",
+      "inputTokens": 113248,
+      "generatedTokens": 6100,
+      "retries": 0,
+      "seconds": 42.43
+    },
+    {
+      "key": "4_p1_4",
+      "inputTokens": 113422,
+      "generatedTokens": 6025,
+      "retries": 0,
+      "seconds": 41.39
+    },
+    {
+      "key": "4_p1_5",
+      "inputTokens": 112740,
+      "generatedTokens": 6070,
+      "retries": 0,
+      "seconds": 42.31
+    },
+    {
+      "key": "4_p1_6",
+      "inputTokens": 112725,
+      "generatedTokens": 5881,
+      "retries": 0,
+      "seconds": 41.45
+    },
+    {
+      "key": "4_p1_7",
+      "inputTokens": 113624,
+      "generatedTokens": 5911,
+      "retries": 0,
+      "seconds": 41.99
+    },
+    {
+      "key": "4_p1_8",
+      "inputTokens": 113523,
+      "generatedTokens": 6025,
+      "retries": 0,
+      "seconds": 43.23
+    },
+    {
+      "key": "4_p1_9",
+      "inputTokens": 113161,
+      "generatedTokens": 6144,
+      "retries": 0,
+      "seconds": 42.73
+    },
+    {
+      "key": "4_p0_0",
+      "inputTokens": 74991,
+      "generatedTokens": 6178,
+      "retries": 0,
+      "seconds": 36.8
+    },
+    {
+      "key": "4_p0_1",
+      "inputTokens": 75131,
+      "generatedTokens": 6312,
+      "retries": 0,
+      "seconds": 36.11
+    },
+    {
+      "key": "4_p0_2",
+      "inputTokens": 75023,
+      "generatedTokens": 6428,
+      "retries": 0,
+      "seconds": 36.11
+    },
+    {
+      "key": "4_p0_3",
+      "inputTokens": 75416,
+      "generatedTokens": 6972,
+      "retries": 0,
+      "seconds": 37.05
+    },
+    {
+      "key": "4_p0_4",
+      "inputTokens": 75654,
+      "generatedTokens": 6293,
+      "retries": 0,
+      "seconds": 35.67
+    },
+    {
+      "key": "4_p0_5",
+      "inputTokens": 75052,
+      "generatedTokens": 6535,
+      "retries": 0,
+      "seconds": 36.18
+    },
+    {
+      "key": "4_p0_6",
+      "inputTokens": 74989,
+      "generatedTokens": 6086,
+      "retries": 0,
+      "seconds": 35.07
+    },
+    {
+      "key": "4_p0_7",
+      "inputTokens": 75616,
+      "generatedTokens": 6154,
+      "retries": 0,
+      "seconds": 35.84
+    },
+    {
+      "key": "4_p0_8",
+      "inputTokens": 75739,
+      "generatedTokens": 6625,
+      "retries": 0,
+      "seconds": 37.05
+    },
+    {
+      "key": "4_p0_9",
+      "inputTokens": 75489,
+      "generatedTokens": 6634,
+      "retries": 0,
+      "seconds": 36.81
+    }
+  ],
+  "lock": "3cd7cc30d7f30ecd6035920751db166839ca603a5c78b9ae9237276cca46371d",
+  "input": "22456c1e9ba257da8eb0c75c348c61e66f73801808646212938138ba2f75dd81",
+  "engine": "version: 1.3.0-dev (build 13897, commit 1642219b9)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "weights": "f2c28b3dc4776931ac6f879e11f203dec637ea0f14267a86ec8f6165f63f293f",
+  "finished_at": "2027-01-02T10:24:17.715Z"
+}

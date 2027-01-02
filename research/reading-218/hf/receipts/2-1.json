@@ -1,0 +1,152 @@
+{
+  "id": "6b38cb1e96fdc27e8a6827bb",
+  "index": 2,
+  "part": 1,
+  "scheduledBlocks": [
+    1,
+    4,
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28
+  ],
+  "created_at": "2027-01-02T10:02:06.887Z",
+  "status": "COMPLETED",
+  "container": "ghcr.io/ggml-org/llama.cpp@sha256:0b128dd215ced0b1ba7e1dd5d8c92ed969c5c5098462faf33b62eca46b6a2881",
+  "flavor": "rtx-pro-6000",
+  "timeout": 2100,
+  "receipts": [
+    [
+      "2_p2_1",
+      "bf2339a15ee991dbb90b267bb50455de3cb54e1659b54a03f425ab470dae30f6",
+      1000
+    ],
+    [
+      "2_p2_4",
+      "e064e4daa13f86897be595ac5c444d5fda31405b7e893630ad18a7e9cb516c09",
+      1000
+    ],
+    [
+      "2_p2_7",
+      "6197055dc148a81e962ad636f5b434795a130c5009cb7ac47a1191e786744645",
+      1000
+    ],
+    [
+      "2_p1_0",
+      "db8c185cd39ab995abd8fb08d90212de6d9eae3e4324f8b5d7379d588c5bbf0e",
+      1000
+    ],
+    [
+      "2_p1_3",
+      "fd9b3c11e319ca8c41a68b1e2789432112638c18c69d871e25c7d97779c8dd81",
+      1000
+    ],
+    [
+      "2_p1_6",
+      "f4be5f0e43ee3cefc4c0c989b28787e5daab10d3f57d89cc4f543207478c6127",
+      1000
+    ],
+    [
+      "2_p1_9",
+      "dc0a308d2c69b54723e91c89bfad7931e28e205197cb1e14142330adfc403ee6",
+      1000
+    ],
+    [
+      "2_p0_2",
+      "7560522d19c631c75756deb56b2a648ca17a00749031f4ff3c230ce53cc3334f",
+      1000
+    ],
+    [
+      "2_p0_5",
+      "59ba4c551b079debb4fd207d1f1eccf0ab16cbe898d3b9aab4b2ca92a7c7f0cb",
+      1000
+    ],
+    [
+      "2_p0_8",
+      "5897c2bda3e31c722c115b42c718e7758122eb27be9c502e42181995fbfd84d4",
+      1000
+    ]
+  ],
+  "batchStats": [
+    {
+      "key": "2_p2_1",
+      "inputTokens": 194886,
+      "generatedTokens": 5743,
+      "retries": 0,
+      "seconds": 125.02
+    },
+    {
+      "key": "2_p2_4",
+      "inputTokens": 195110,
+      "generatedTokens": 6304,
+      "retries": 0,
+      "seconds": 125.93
+    },
+    {
+      "key": "2_p2_7",
+      "inputTokens": 197914,
+      "generatedTokens": 5384,
+      "retries": 0,
+      "seconds": 117.56
+    },
+    {
+      "key": "2_p1_0",
+      "inputTokens": 129952,
+      "generatedTokens": 5261,
+      "retries": 0,
+      "seconds": 105.97
+    },
+    {
+      "key": "2_p1_3",
+      "inputTokens": 129214,
+      "generatedTokens": 5729,
+      "retries": 0,
+      "seconds": 110.97
+    },
+    {
+      "key": "2_p1_6",
+      "inputTokens": 128196,
+      "generatedTokens": 5267,
+      "retries": 0,
+      "seconds": 108.43
+    },
+    {
+      "key": "2_p1_9",
+      "inputTokens": 128201,
+      "generatedTokens": 5495,
+      "retries": 0,
+      "seconds": 105.95
+    },
+    {
+      "key": "2_p0_2",
+      "inputTokens": 93153,
+      "generatedTokens": 17027,
+      "retries": 0,
+      "seconds": 147.15
+    },
+    {
+      "key": "2_p0_5",
+      "inputTokens": 93288,
+      "generatedTokens": 18425,
+      "retries": 0,
+      "seconds": 160.04
+    },
+    {
+      "key": "2_p0_8",
+      "inputTokens": 94061,
+      "generatedTokens": 18320,
+      "retries": 0,
+      "seconds": 153.45
+    }
+  ],
+  "lock": "3cd7cc30d7f30ecd6035920751db166839ca603a5c78b9ae9237276cca46371d",
+  "input": "22456c1e9ba257da8eb0c75c348c61e66f73801808646212938138ba2f75dd81",
+  "engine": "version: 1.3.0-dev (build 13897, commit 1642219b9)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "weights": "32df3baccb556f9840059b2528b2dee4d3d516b24afdfb9d0c56ff5f63e3a664",
+  "finished_at": "2027-01-02T10:24:28.938Z"
+}

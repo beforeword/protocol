@@ -1,0 +1,4 @@
+{
+  "tag": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+  "digest": "ghcr.io/ggml-org/llama.cpp@sha256:0b128dd215ced0b1ba7e1dd5d8c92ed969c5c5098462faf33b62eca46b6a2881"
+}

@@ -1,5 +1,9 @@
 # Release history
 
+## beforeword benchmark 2.18 · 2027-01-02
+
+[10,000 held-out messages](research/reading-218/) in sets of four on six models. Includes the planned comparisons, the OpenAI allocation amendment and a kit for another model. [Core 2.18](integrations/decision/literal218/) checks attribution and context. [Browser and MCP](integrations/standards/reading218/) compare exchanged records without issuing grants.
+
 ## beforeword benchmark 2.17 · 2027-01-02
 
 [Two 10,000-line studies](research/reading-217/) on five model checkpoints with matched controls and row-level replays. The archive keeps 2.17 and the revised 2.17.1 separate. [Core 2.17](integrations/decision/literal217/) tests extraction and restoration under separate local grants. The [reading protocol](https://beforeword.xyz/protocol/) opens with a child's question in 25 languages.

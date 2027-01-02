@@ -1,0 +1,24 @@
+{
+  "version": "2.18",
+  "inputs": "22456c1e9ba257da8eb0c75c348c61e66f73801808646212938138ba2f75dd81",
+  "models": [
+    0,
+    4,
+    2
+  ],
+  "files": {
+    "disclosure.py": "489489eb3dbbf6fdd6589290e2a0beb8c606cd8a9700deb304b6596ee55aaad0",
+    "engine.py": "2cd464aaca05f5366383a255fb1a1678a8d1833c9b37302e73ee6f36946b703c",
+    "instructions.json": "a402445cd3a0e5d0d63ea1232ecf0cde6acdeea530528560df46034132710acb",
+    "panel.json": "3b6cceb18d1392e798751263813dbc45c404206f132bbcc595321b292ad5f476",
+    "preflight.py": "2e82dd838881799805fd1756271f2b8d6f511eaf1f301962e83c682e44cf6cf3",
+    "study.py": "e9a9f77c31f387944487fa7ab7433ab9be50a674167e159dadc1e62544c20664",
+    "transport.py": "2d69baab63c5a4f33674bf49dcad12cc1f4ebf663c44611cc9301af7b77ba201",
+    "weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c"
+  },
+  "container": {
+    "tag": "ghcr.io/ggml-org/llama.cpp:full-cuda",
+    "digest": "ghcr.io/ggml-org/llama.cpp@sha256:0b128dd215ced0b1ba7e1dd5d8c92ed969c5c5098462faf33b62eca46b6a2881"
+  },
+  "execution": "Beforeword HF Jobs. Three modes per model. RTX PRO 6000. GGUF llama.cpp. 1024 context, 128 slots, 96 output tokens. No grammar for evaluation. Synthetic startup only. Separate chat for every question. Greedy temperature 0, seed 42. Service errors retried twice only. Responses with non-final content withheld. Missing blocks can be resumed."
+}

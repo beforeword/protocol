@@ -1,0 +1,98 @@
+{
+  "astra": [
+    {
+      "assigned": 2500,
+      "different": 0,
+      "exact": 2500,
+      "suffix": 0,
+      "unavailable": 0
+    },
+    {
+      "assigned": 2500,
+      "different": 0,
+      "exact": 2500,
+      "suffix": 0,
+      "unavailable": 0
+    }
+  ],
+  "gemma": [
+    {
+      "assigned": 2500,
+      "different": 195,
+      "exact": 2305,
+      "suffix": 0,
+      "unavailable": 0
+    },
+    {
+      "assigned": 2500,
+      "different": 245,
+      "exact": 2255,
+      "suffix": 0,
+      "unavailable": 0
+    }
+  ],
+  "llama": [
+    {
+      "assigned": 2500,
+      "different": 3,
+      "exact": 2497,
+      "suffix": 0,
+      "unavailable": 0
+    },
+    {
+      "assigned": 2500,
+      "different": 2022,
+      "exact": 478,
+      "suffix": 2022,
+      "unavailable": 0
+    }
+  ],
+  "luna": [
+    {
+      "assigned": 2500,
+      "different": 0,
+      "exact": 2500,
+      "suffix": 0,
+      "unavailable": 0
+    },
+    {
+      "assigned": 2500,
+      "different": 2,
+      "exact": 2498,
+      "suffix": 0,
+      "unavailable": 0
+    }
+  ],
+  "qwen": [
+    {
+      "assigned": 2500,
+      "different": 33,
+      "exact": 2467,
+      "suffix": 0,
+      "unavailable": 0
+    },
+    {
+      "assigned": 2500,
+      "different": 10,
+      "exact": 2490,
+      "suffix": 0,
+      "unavailable": 0
+    }
+  ],
+  "sol": [
+    {
+      "assigned": 2500,
+      "different": 0,
+      "exact": 2500,
+      "suffix": 0,
+      "unavailable": 0
+    },
+    {
+      "assigned": 2500,
+      "different": 0,
+      "exact": 2500,
+      "suffix": 0,
+      "unavailable": 0
+    }
+  ]
+}
