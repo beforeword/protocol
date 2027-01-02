@@ -1,0 +1,75 @@
+{
+  "version": "2.14",
+  "author": "Kirill Shebetov",
+  "base": "9be6b7e9d5d6e527084eab10ab9d156a40f85d58",
+  "held_out": {
+    "rows": 10000,
+    "groups": 2500,
+    "languages": {
+      "ru": 5000,
+      "en": 5000
+    },
+    "domains": {
+      "beforeword": 1000,
+      "grounds": 1000,
+      "mathematics": 1000,
+      "law": 1000,
+      "science": 1000,
+      "origins": 1000,
+      "human": 1000,
+      "self": 1000,
+      "medicine": 1000,
+      "language": 1000
+    },
+    "families": 25,
+    "probe_classes": {
+      "0": 5000,
+      "1": 5000
+    },
+    "fields": [
+      "id",
+      "lang",
+      "domain",
+      "group",
+      "family",
+      "prompt",
+      "expected",
+      "rubric",
+      "followup",
+      "probe",
+      "probe_key"
+    ],
+    "unique_primary_prompts": 10000,
+    "unique_probe_prompts": 10000,
+    "sha256": "d2932f8544093c132ef50520dfd92adceed36d358b694e7bbd91ade5e3886367",
+    "bytes": 12392044,
+    "files": {
+      "source.tsv": "15cff50f51d3cd7fb39b1ca4ad9e2844806e78d81417f391e88c77990d3423c2",
+      "generate.py": "3e173fd9b7cb57596ac55714b668026fee7a249e3a401c2b355533044877ba4f"
+    },
+    "seed_commitment": "1707658d9507e70822e914e4ddd6822b79702315b909e88b8759b8492e870570"
+  },
+  "commitments": {
+    "run/engine.py": "467ee52e8f8a7fbe6b159d8ecd3c8c4c48660cf98d4f6f46a8d95bef10a6bcce",
+    "run/weights.py": "f8423b8a30738933a29e092a40ce79b2e948b2ab281c004f507e41ce60d6209c",
+    "run/experiment.py": "558757d71f9d39afbc054b8f437d6ecf5686803295f29f4fa7903eee6950416a",
+    "run/panel.json": "1d94108cfce1c9b61dfacdf041e4d16e4da0d0ae1605a387dbf3218aeca13a88",
+    "run/prepare.py": "7607d712c0e66e736239c4c89ba9f7117566373b0cd177df863115937cc27581",
+    "run/prior.json": "154f95f1400569f614a2662a336c9b7330d12b7a95b90387aa848dc5c3cdad9b",
+    "run/instruction/en.txt": "d0e2d239de10bf76de72b30b7b4fef7c422c24ae3289d48b11d93c3ffade02d2",
+    "run/instruction/ru.txt": "208ddd5dcea8ddb04fc71b5722d44abc1a6f448728bba177cf7d7697f432b4dc",
+    "tasks/open_score.py": "7389b8cf11d250de570935efd86cf1cd4f057e8aa528168d1905f5300d0adb29",
+    "core/lock.json": "4379cbb735bce8b6b1b86cfe222b1207c43d9adb3ddbccb76527eb2e750aa5de",
+    "core/index.mjs": "2b7f1dbb7d280d95a6a2631f423cdda053de741d60505011cc8d5ac3398dc079",
+    "guide/examples.jsonl": "b3720003af20acbf47a4309ba6ab88db3704f8fe016e8c5d121406f46737ea32",
+    "inputs.json": "9ea6d9f6ac57ccad0a558731350c9ea4a7dd001c933f91d1b91820feaad413f0",
+    "mapping.json": "5904880e9038fcc726f2207ff1195cf49df6e3edc5f9bfa141e76bbaf7a58793"
+  },
+  "design": [
+    "Each evaluated checkpoint receives the same 10,000 RU/EN rows. Subject to prepaid capacity, priority is the complete 3-arm binary control on Qwen3-30B-A3B-Instruct-2507, Mistral-Small-3.2-24B-Instruct-2506 and Llama-3.3-70B-Instruct. Each panel is processed in ten matched blocks of 1,000. Generation then proceeds through the same ten blocks with a second turn referencing the exact first answer. Disclose all incomplete blocks. Additional endpoints must be reported separately.",
+    "Systems: none, 2.13 minus the A/B formatting line, 2.14. User turns are identical within each comparison except for each model’s own prior answer. Full history in second turn. No key, rubric, metadata or evaluation in the inference payload. No tuning or model exclusions based on answers.",
+    "Binary control: single 0/1 grammar, temperature 0, seed 42. Count exact match by row, language, domain, paired wins and losses and complete groups. Invalid output in a returned batch is a miss. Missing batches are not evidence. Report all attempted denominators. This does not measure spontaneous reading.",
+    "Free response: 96-token limit per turn. Automatic scoring only for 1,200 literal tasks and separately up to 400 numeric tasks per full arm. No semantic verdict for the rest or second turns without an independent review. Never score a timeout, truncation or failed transport as a semantic result.",
+    "Related rows share stimuli and contrasts. No inference to all models or all words. Core decisions use a separate host test, with its own lock and denominators. No release of the private key or prompts while remaining target endpoints are pending."
+  ]
+}
