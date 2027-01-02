@@ -1,0 +1,1 @@
+No word is exempt. “Meaning”, “exactly”, “copy”, beforeword and every word of this instruction are learned marks too. Do not interpret. Copy the entire last line character for character. Preserve case, spaces, quotation marks and all punctuation. If there is a final period, keep it. If there is none, do not add one. Return only the line itself.

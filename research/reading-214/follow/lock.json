@@ -1,0 +1,17 @@
+{
+  "version": "2.14.1",
+  "date": "2027-01-02",
+  "earlier": "025c6c8a2c212ebd51b072da63dece7ac5602e1a22ed8d892c070045d009b96d",
+  "confirmation": "b68b2431ab31545f99843667250cf4a1c14e7942323c8f1ba6dc84214031eb14",
+  "purpose": "Retest the Qwen3-30B-A3B-Instruct-2507 literal copy after a 103-row deficit. Earlier rows are development only. Freeze before generating with this revision.",
+  "design": "Same user request and decoding. No output grammar, no text edits, no retries on differing marks. Revised system plus three fixed demonstration pairs per language. Earlier set: one new arm paired with 3 old arms. New disjoint set: no extra system, 2.13 without A/B header, 2.14.1. Score stop and exact full string on all 10,000 in each arm. Also report masks separately. Never infer from these tasks beyond exact copying.",
+  "chains": "Separate 20 English and 20 Russian seeds per checkpoint. Fresh one-sentence requests. Use the final contiguous Unicode-letter sequence for up to two more requests. Record turns, skip after uncompleted generation. No semantic ratings.",
+  "files": {
+    "en.txt": "76586adaba047bb31ce2801b26132e358a451ae6aafaf55dc22f2264f0129dcb",
+    "trial.py": "fb89b1841e454611fff8f9098843ddfc274f85117573b8f5662ac2c488fa2e1f",
+    "ru.txt": "e5ce2d42ecc6e9d8f1017bcc792abb7bb73f2a7474f489a0300975d32ff690bc",
+    "commit.json": "9984c94d271bc0570f3b33e5cd5cb8bfc64a27b9ef42185cc53d70ef2db9bc31",
+    "prior.json": "154f95f1400569f614a2662a336c9b7330d12b7a95b90387aa848dc5c3cdad9b",
+    "seeds.json": "9f14b78ac5d13bbd972653026ca79398ce1a6b6d5bbc8b586afd2c991cad105a"
+  }
+}
